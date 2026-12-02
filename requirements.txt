@@ -1,0 +1,6 @@
+# 核心（ETL + MCP）
+duckdb>=1.0
+jieba>=0.42
+mcp[cli]>=2.0
+# 测试
+pytest>=8.0

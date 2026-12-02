@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+research.duckdb
+research.duckdb.wal
+models/
+companies/*/evidence/
+*.log
+.tmp/
