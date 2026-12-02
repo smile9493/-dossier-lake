@@ -17,7 +17,7 @@ name: dossier-lake
 
 services:
   tei-embed:
-    image: ${TEI_IMAGE:-ghcr.io/your-org/dossier-lake-tei:1.8.0-cu122-sm89}
+    image: ${TEI_IMAGE:-ghcr.io/smile9493/dossier-lake-tei:1.8.0-cu122-sm89}
     container_name: dossier-tei-embed
     restart: unless-stopped
     ports:
@@ -45,7 +45,7 @@ services:
       retries: 20
 
   tei-rerank:
-    image: ${TEI_IMAGE:-ghcr.io/your-org/dossier-lake-tei:1.8.0-cu122-sm89}
+    image: ${TEI_IMAGE:-ghcr.io/smile9493/dossier-lake-tei:1.8.0-cu122-sm89}
     container_name: dossier-tei-rerank
     restart: unless-stopped
     ports:

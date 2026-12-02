@@ -52,20 +52,20 @@ TEI 的 `Dockerfile-cuda` 支持 `sm_80..89` 分支（nvprune 保留 sm_80+sm_89
 ### 方式 A：拉 GHCR 现成镜像（推荐，免编译）
 
 ```bash
-docker pull ghcr.io/<owner>/dossier-lake-tei:1.8.0-cu122-sm89
+docker pull ghcr.io/smile9493/dossier-lake-tei:1.8.0-cu122-sm89
 ```
 
 ### 方式 B：本地自编译（约 10–20 分钟）
 
 ```bash
 cd deploy/tei-gpu
-CUDA_COMPUTE_CAP=89 IMAGE=ghcr.io/<owner>/dossier-lake-tei ./build.sh
+CUDA_COMPUTE_CAP=89 IMAGE=ghcr.io/smile9493/dossier-lake-tei ./build.sh
 ```
 
 ### 方式 C：从 HF 备份恢复 tar
 
 ```bash
-huggingface-cli download <owner>/dossier-lake-tei-images \
+huggingface-cli download smile9493/dossier-lake-tei-images \
   dossier-lake-tei-1.8.0-cu122-sm89.tar.gz --repo-type dataset --local-dir .
 gunzip -c dossier-lake-tei-1.8.0-cu122-sm89.tar.gz | docker load
 ```
@@ -84,13 +84,13 @@ docker compose logs -f tei-embed     # 首次会拉 bge-m3(~2.3G)
 # embed :8080
 docker run -d --name tei-embed --gpus all -p 8080:80 -v $PWD/models:/data \
   -e HF_ENDPOINT=https://hf-mirror.com \
-  ghcr.io/<owner>/dossier-lake-tei:1.8.0-cu122-sm89 \
+  ghcr.io/smile9493/dossier-lake-tei:1.8.0-cu122-sm89 \
   --model-id BAAI/bge-m3 --pooling cls --dtype float16 --max-batch-tokens 8192
 
 # rerank :8081
 docker run -d --name tei-rerank --gpus all -p 8081:80 -v $PWD/models:/data \
   -e HF_ENDPOINT=https://hf-mirror.com \
-  ghcr.io/<owner>/dossier-lake-tei:1.8.0-cu122-sm89 \
+  ghcr.io/smile9493/dossier-lake-tei:1.8.0-cu122-sm89 \
   --model-id BAAI/bge-reranker-v2-m3 --dtype float16
 ```
 
