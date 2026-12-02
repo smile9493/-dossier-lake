@@ -1,0 +1,59 @@
+# 构建并推送自编译 GPU TEI 到 GHCR。
+# 触发：手动（workflow_dispatch）。Runner 无需 GPU——Dockerfile 只做 CUDA 编译。
+name: build-tei-gpu
+
+on:
+  workflow_dispatch:
+    inputs:
+      cuda_compute_cap:
+        description: "目标显卡 compute cap（4060Ti=89, 3090=86, A100=80, 4090=89）"
+        default: "89"
+      tei_tag:
+        description: "TEI 源码 tag"
+        default: "v1.8.0"
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository_owner }}/dossier-lake-tei
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Checkout TEI source
+        uses: actions/checkout@v4
+        with:
+          repository: huggingface/text-embeddings-inference
+          ref: ${{ inputs.tei_tag }}
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Extract metadata
+        id: meta
+        run: |
+          echo "tag=${{ inputs.tei_tag }}-cu122-sm${{ inputs.cuda_compute_cap }}" >> "$GITHUB_OUTPUT"
+
+      - name: Build and push (grpc stage)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: Dockerfile-cuda
+          target: grpc
+          push: true
+          tags: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ steps.meta.outputs.tag }}
+          build-args: |
+            CUDA_COMPUTE_CAP=${{ inputs.cuda_compute_cap }}
+            CARGO_BUILD_JOBS=4
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

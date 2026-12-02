@@ -1,4 +1,4 @@
-# research-archive 常用命令（Windows 用 py -3；Linux/Mac 用 python3）
+# dossier-lake 常用命令（Windows 用 py -3；Linux/Mac 用 python3）
 PY ?= py -3
 DB ?= research.duckdb
 

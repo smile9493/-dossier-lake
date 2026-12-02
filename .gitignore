@@ -7,3 +7,6 @@ models/
 companies/*/evidence/
 *.log
 .tmp/
+.env
+.tei-src/
+*.tar.gz

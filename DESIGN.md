@@ -369,7 +369,7 @@ for code in universe:              # 几百只 A 股
 ## 8. 目录布局（NAS 与本地一致）
 
 ```
-/vol1/docker/research-archive/          # NAS 卷（挂给 dsh + research-mcp）
+/vol1/docker/dossier-lake/          # NAS 卷（挂给 dsh + research-mcp）
   db/research.duckdb                    # 事实层 + FTS + 向量（单文件）
   companies/<code>/dossier.json
   companies/<code>/report.html
