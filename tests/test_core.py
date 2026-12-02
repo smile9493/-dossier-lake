@@ -218,3 +218,74 @@ def test_fts_ranking_relevance_desc(tmp_path):
         ORDER BY fts_main_chunks.match_bm25(chunk_id,?) DESC LIMIT 1""", [seg, seg]).fetchall()
     c.close()
     assert rows and rows[0][0] == "relationship", f"最相关应是关系块，实际 {rows}"
+
+
+# ── network_from_market 适配器（自建内存库，不依赖外部 market.duckdb） ──
+def test_network_from_market(tmp_path):
+    import duckdb
+    import network_from_market as nfm
+
+    db = tmp_path / "mkt.duckdb"
+    c = duckdb.connect(str(db))
+    c.execute("CREATE TABLE stock_basic(symbol VARCHAR, code VARCHAR, name VARCHAR, market VARCHAR, list_date DATE)")
+    c.execute("CREATE TABLE stk_holdertrade(symbol VARCHAR, ann_date DATE, holder_name VARCHAR, holder_type VARCHAR,"
+              " in_de VARCHAR, change_vol DOUBLE, change_ratio DOUBLE, after_share DOUBLE, after_ratio DOUBLE,"
+              " avg_price DOUBLE, total_share DOUBLE, source VARCHAR)")
+    c.execute("CREATE TABLE daily_bars(symbol VARCHAR, date DATE, close DOUBLE, raw_close DOUBLE, factor DOUBLE)")
+    c.execute("CREATE TABLE pledge_stat(symbol VARCHAR, end_date DATE, pledge_ratio DOUBLE)")
+    c.executemany("INSERT INTO stock_basic VALUES (?,?,?,?,?)", [
+        ("SH600177", "600177", "雅戈尔", "A", None),
+        ("SH605138", "605138", "盛泰集团", "A", None),
+    ])
+    c.executemany("INSERT INTO stk_holdertrade VALUES (?,?,?,?,?,?,?,?,?,?,?,?)", [
+        ("SH605138", "2023-04-05", "雅戈尔服装控股有限公司", "P", "IN", 0, 2.0, 0, 31.5, 0, 0, "tushare"),
+        ("SH605138", "2026-04-14", "雅戈尔服装控股有限公司", "P", "DE", 0, 0.2, 0, 12.4, 0, 0, "tushare"),
+        ("SH600177", "2026-05-09", "昆仑信托一号", "P", "DE", 0, 1.3, 0, 8.9, 0, 0, "tushare"),
+    ])
+    c.executemany("INSERT INTO daily_bars VALUES (?,?,?,?,?)", [
+        ("SH605138", "2024-12-31", 0, 5.52, 1),
+        ("SH605138", "2025-12-31", 0, 6.96, 1),
+        ("SH605138", "2026-11-20", 0, 4.84, 1),
+    ])
+    c.execute("INSERT INTO pledge_stat VALUES ('SH600177', DATE '2026-09-30', 0.03)")
+    c.close()
+
+    con = duckdb.connect(str(db), read_only=True)
+    net = nfm.load_network(con, "600177.SH")
+    con.close()
+
+    assert net["code"] == "SH600177" and net["name"] == "雅戈尔"
+    out = {d["symbol"]: d for d in net["outbound"]}
+    assert "SH605138" in out
+    st = out["SH605138"]
+    assert st["peak_ratio"] == 31.5           # 峰值
+    assert st["last_after_ratio"] == 12.4     # 最新（已减持）
+    assert st["last_dir"] == "DE"
+    assert st["chg_2025_pct"] == round((6.96 / 5.52 - 1) * 100, 1)  # +26.1
+    # 入向应排除雅戈尔系自身，只留外部持有人
+    assert any("昆仑" in x["holder"] for x in net["inbound"])
+    assert all("雅戈尔" not in x["holder"] for x in net["inbound"])
+
+
+# ── 十大股东快照：体系持股识别 ──
+def test_top10_network():
+    import network_from_market as nfm
+    snap = {"generated": "2026-12-03", "targets": {
+        "SH600177": {"end_date": "2026-09-30", "holders": [
+            {"name": "宁波雅戈尔控股有限公司", "ratio": 40.33, "amount": 1.86e9, "change": 3.7e7},
+            {"name": "李如成", "ratio": 2.82, "amount": 1.3e8, "change": 0},
+            {"name": "昆仑信托一号", "ratio": 8.70, "amount": 4.0e8, "change": -1.3e7},
+        ]},
+        "SZ002142": {"end_date": "2026-09-30", "holders": [
+            {"name": "雅戈尔时尚股份有限公司", "ratio": 10.0, "amount": 6.6e8, "change": 0},
+            {"name": "新加坡华侨银行", "ratio": 18.69, "amount": 1.2e9, "change": 0},
+        ]},
+    }}
+    r = nfm.top10_network(snap)
+    hits = {x["target"]: x for x in r["system_hits"]}
+    # 600177 应含 控股+李如成 两席，合计 43.15%，不含昆仑信托
+    assert abs(hits["SH600177"]["total_ratio"] - 43.15) < 0.01
+    names = [h["holder"] for h in hits["SH600177"]["holders"]]
+    assert "李如成" in names and all("昆仑" not in n for n in names)
+    # 002142 雅戈尔时尚 10%
+    assert hits["SZ002142"]["total_ratio"] == 10.0
