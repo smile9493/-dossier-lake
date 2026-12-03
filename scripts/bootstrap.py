@@ -208,7 +208,7 @@ def main() -> int:
     tei_image = cfg("TEI_IMAGE") or ("ghcr.io/huggingface/text-embeddings-inference:89-1.8" if gpu
                                      else "ghcr.io/huggingface/text-embeddings-inference:cpu-1.8")
     dtype = "float16" if gpu else "float32"
-    embed_args = f"--pooling cls --dtype {dtype} --max-batch-tokens {8192 if gpu else 4096} --tokenization-workers 2"
+    embed_args = f"--pooling cls --dtype {dtype} --max-batch-tokens 8192 --tokenization-workers 2"
     rerank_args = f"--dtype {dtype} --tokenization-workers 2"
     print(f"[环境] docker_mode={args.docker} gpu={gpu} image={tei_image} dtype={dtype}")
 
