@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "光大控股 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-guangda-hold",
+  "as_of": "2026-12-04",
+  "summary": "光大集团49.74%控股+中投/汇金/国务院31.43%国家层级穿透+财政部19.29%；持首誉光控49%→银联商务9.34%。",
+  "core_ids": [
+   "co-guangda-hold",
+   "co-guangda-group",
+   "inv-huijin-gd"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-guangda-hold",
+   "name": "中国光大控股有限公司",
+   "short_name": "光大控股",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "光大系港股上市金融平台(0165.HK),首誉光控49%股东",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-guangda-group",
+   "name": "中国光大集团股份公司",
+   "short_name": "光大集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": 4,
+   "summary": "持49.74%(经光大集团(港)→Datten→Honorich)",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-guangda-limited",
+   "name": "中国光大集团有限公司",
+   "short_name": "光大集团(港)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": 3,
+   "summary": "持49.74%(100%持)",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-datten",
+   "name": "Datten Investments Limited",
+   "short_name": "Datten",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": 3,
+   "summary": "光大集团(港)100%持",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-honorich",
+   "name": "Honorich Holdings Limited",
+   "short_name": "Honorich",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": 3,
+   "summary": "Datten 100%持49.38%",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-cic-gd",
+   "name": "中国投资有限责任公司",
+   "short_name": "中投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": 3,
+   "summary": "穿透31.43%(经汇金→光大集团→光大控股)",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-huijin-gd",
+   "name": "中央汇金投资有限责任公司",
+   "short_name": "汇金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": 3,
+   "summary": "穿透31.43%(经光大集团63.16%→光大控股)",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-state-council-gd",
+   "name": "中华人民共和国国务院",
+   "short_name": "国务院",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": 3,
+   "summary": "穿透31.43%(经中投100%→汇金→光大集团→光大控股)",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-mof-gd",
+   "name": "中华人民共和国财政部",
+   "short_name": "财政部",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": 3,
+   "summary": "穿透19.29%(经光大集团16.51%+经中信系2.78%)",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-citic-life",
+   "name": "中信保诚人寿保险有限公司",
+   "short_name": "中信保诚人寿",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": 2,
+   "summary": "直持9.02%",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-prudential",
+   "name": "保诚集团股份有限公司",
+   "short_name": "保诚集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": 2,
+   "summary": "经中信保诚50%→4.51%",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-shouyu",
+   "name": "首誉光控资产管理有限公司",
+   "short_name": "首誉光控",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gd-invest",
+   "importance": 4,
+   "summary": "光大系持49%→首誉光控→银联商务9.34%",
+   "aliases": [],
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-g1",
+   "from": "co-guangda-group",
+   "to": "co-guangda-limited",
+   "type": "ownership",
+   "label": "光大集团100%持光大集团(港)",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g2",
+   "from": "co-guangda-limited",
+   "to": "co-datten",
+   "type": "ownership",
+   "label": "光大集团(港)100%持Datten",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g3",
+   "from": "co-datten",
+   "to": "co-honorich",
+   "type": "ownership",
+   "label": "Datten 100%持Honorich",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g4",
+   "from": "co-honorich",
+   "to": "co-guangda-hold",
+   "type": "ownership",
+   "label": "Honorich持光大控股49.38%",
+   "percent": 49.38,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g5",
+   "from": "co-guangda-group",
+   "to": "co-guangda-hold",
+   "type": "ownership",
+   "label": "光大集团穿透49.74%",
+   "percent": 49.74,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g6",
+   "from": "inv-huijin-gd",
+   "to": "co-guangda-group",
+   "type": "ownership",
+   "label": "汇金持光大集团63.16%",
+   "percent": 63.1644,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g7",
+   "from": "inv-huijin-gd",
+   "to": "co-guangda-hold",
+   "type": "ownership",
+   "label": "汇金穿透光大控股31.43%",
+   "percent": 31.4344,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g8",
+   "from": "inv-cic-gd",
+   "to": "inv-huijin-gd",
+   "type": "ownership",
+   "label": "中投100%持汇金",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g9",
+   "from": "gov-state-council-gd",
+   "to": "inv-cic-gd",
+   "type": "ownership",
+   "label": "国务院100%持中投",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g10",
+   "from": "gov-state-council-gd",
+   "to": "co-guangda-hold",
+   "type": "ownership",
+   "label": "国务院穿透光大控股31.43%",
+   "percent": 31.4344,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g11",
+   "from": "gov-mof-gd",
+   "to": "co-guangda-group",
+   "type": "ownership",
+   "label": "财政部持光大集团33.43%",
+   "percent": 33.4315,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g12",
+   "from": "gov-mof-gd",
+   "to": "co-guangda-hold",
+   "type": "ownership",
+   "label": "财政部穿透光大控股19.29%",
+   "percent": 19.2921,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g13",
+   "from": "co-citic-life",
+   "to": "co-guangda-hold",
+   "type": "ownership",
+   "label": "中信保诚持9.02%",
+   "percent": 9.02,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g14",
+   "from": "co-prudential",
+   "to": "co-citic-life",
+   "type": "ownership",
+   "label": "保诚持中信保诚50%",
+   "percent": 50.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g15",
+   "from": "co-guangda-hold",
+   "to": "co-shouyu",
+   "type": "ownership",
+   "label": "光大系持首誉光控49%",
+   "percent": 49.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-GUANGDA-HOLD-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-gd-structure",
+   "title": "光大集团49.74%+中投/汇金/国务院31.43%国家层级穿透",
+   "text": "光大控股由光大集团49.74%控股(经光大集团(港)→Datten→Honorich多层嵌套)；中央汇金持光大集团63.16%→穿透光大控股31.43%；中投/国务院经汇金穿透31.43%；财政部穿透19.29%(经光大集团33.43%+经中信系)。中信保诚9.02%+保诚4.51%外资参与。光大系持首誉光控49%→银联商务9.34%。",
+   "sources": [
+    "S-GUANGDA-HOLD-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-guangda-group",
+    "inv-huijin-gd",
+    "gov-state-council-gd",
+    "gov-mof-gd"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

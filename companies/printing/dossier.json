@@ -1,0 +1,128 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "印钞造币 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-printing",
+  "as_of": "2026-12-04",
+  "summary": "人民银行100%全资；持银联7.02%——人民银行经印钞造币间接持银联。",
+  "core_ids": [
+   "co-printing",
+   "gov-pbc",
+   "co-unionpay"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-printing",
+   "name": "中国印钞造币集团有限公司",
+   "short_name": "印钞造币",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "人民银行全资,持银联7.02%",
+   "aliases": [],
+   "sources": [
+    "S-PRINTING-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-pbc",
+   "name": "中国人民银行",
+   "short_name": "人民银行",
+   "type": "investor",
+   "status": "current",
+   "cluster": "printing-sh",
+   "importance": 4,
+   "summary": "100%全资",
+   "aliases": [],
+   "sources": [
+    "S-PRINTING-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-unionpay",
+   "name": "中国银联股份有限公司",
+   "short_name": "中国银联",
+   "type": "institution",
+   "status": "current",
+   "cluster": "printing-invest",
+   "importance": 5,
+   "summary": "印钞造币持7.02%",
+   "aliases": [],
+   "sources": [
+    "S-PRINTING-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-p1",
+   "from": "gov-pbc",
+   "to": "co-printing",
+   "type": "ownership",
+   "label": "人民银行100%持",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-PRINTING-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-p2",
+   "from": "co-printing",
+   "to": "co-unionpay",
+   "type": "ownership",
+   "label": "持银联7.02%",
+   "percent": 7.017,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-PRINTING-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-PRINTING-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-printing-structure",
+   "title": "人民银行100%全资的印钞造币企业",
+   "text": "中国印钞造币集团有限公司由中国人民银行100%全资持有，是人民币印制主体；持中国银联7.02%——人民银行经印钞造币间接持银联。",
+   "sources": [
+    "S-PRINTING-KUAICHA"
+   ],
+   "entity_ids": [
+    "gov-pbc",
+    "co-printing"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

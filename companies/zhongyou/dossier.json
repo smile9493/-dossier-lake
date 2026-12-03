@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中邮创业基金 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-zhongyou",
+  "as_of": "2026-12-04",
+  "summary": "首创46.37%+北京国资38.20%+中国邮政26.39%+财政部23.77%+三井住友23.68%多方混合；持首誉光控51%→银联商务9.34%。",
+  "core_ids": [
+   "co-zhongyou",
+   "co-shouchuang-zy",
+   "co-postal"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-zhongyou",
+   "name": "中邮创业基金管理股份有限公司",
+   "short_name": "中邮创业",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "多方混合基金,持首誉光控51%",
+   "aliases": [],
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-shouchuang-zy",
+   "name": "首创证券股份有限公司",
+   "short_name": "首创证券",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zy-sh",
+   "importance": 4,
+   "summary": "持46.37%",
+   "aliases": [],
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-bj-sasac-zy",
+   "name": "北京市人民政府国有资产监督管理委员会",
+   "short_name": "北京国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zy-sh",
+   "importance": 3,
+   "summary": "穿透38.20%(经首创24.67%+京投9.68%+京能3.85%)",
+   "aliases": [],
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zhongyou-sec",
+   "name": "中邮证券有限责任公司",
+   "short_name": "中邮证券",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zy-sh",
+   "importance": 3,
+   "summary": "持28.61%",
+   "aliases": [],
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-postal",
+   "name": "中国邮政集团有限公司",
+   "short_name": "中国邮政",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zy-sh",
+   "importance": 3,
+   "summary": "穿透26.39%(经中邮证券17.72%+经中邮资本8.67%)",
+   "aliases": [],
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-mof-zy",
+   "name": "中华人民共和国财政部",
+   "short_name": "财政部",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zy-sh",
+   "importance": 3,
+   "summary": "穿透23.77%(经邮政15.97%+经中邮资本7.81%)",
+   "aliases": [],
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-smbc",
+   "name": "日本三井住友银行",
+   "short_name": "三井住友",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zy-sh",
+   "importance": 3,
+   "summary": "直持23.68%",
+   "aliases": [],
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jingtou-zy",
+   "name": "北京市基础设施投资有限公司",
+   "short_name": "京投公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zy-sh",
+   "importance": 2,
+   "summary": "经首创20.87%→46.37%穿透9.68%",
+   "aliases": [],
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zhongyou-cap",
+   "name": "中邮资本管理有限公司",
+   "short_name": "中邮资本",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zy-sh",
+   "importance": 2,
+   "summary": "经中邮证券30.29%→28.61%穿透8.67%",
+   "aliases": [],
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jingneng-zy",
+   "name": "北京能源集团有限责任公司",
+   "short_name": "京能集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zy-sh",
+   "importance": 1,
+   "summary": "经首创8.31%→46.37%穿透3.85%",
+   "aliases": [],
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-shouyu-zy",
+   "name": "首誉光控资产管理有限公司",
+   "short_name": "首誉光控",
+   "type": "institution",
+   "status": "current",
+   "cluster": "zy-invest",
+   "importance": 4,
+   "summary": "中邮创业持51%→光际尚嘉→银联商务9.34%",
+   "aliases": [],
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-z1",
+   "from": "co-shouchuang-zy",
+   "to": "co-zhongyou",
+   "type": "ownership",
+   "label": "首创证券持46.37%",
+   "percent": 46.37,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z2",
+   "from": "gov-bj-sasac-zy",
+   "to": "co-zhongyou",
+   "type": "ownership",
+   "label": "北京国资委穿透38.20%",
+   "percent": 38.1995,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z3",
+   "from": "co-zhongyou-sec",
+   "to": "co-zhongyou",
+   "type": "ownership",
+   "label": "中邮证券持28.61%",
+   "percent": 28.61,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z4",
+   "from": "co-postal",
+   "to": "co-zhongyou",
+   "type": "ownership",
+   "label": "中国邮政穿透26.39%",
+   "percent": 26.3899,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z5",
+   "from": "gov-mof-zy",
+   "to": "co-zhongyou",
+   "type": "ownership",
+   "label": "财政部穿透23.77%",
+   "percent": 23.772,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z6",
+   "from": "co-smbc",
+   "to": "co-zhongyou",
+   "type": "ownership",
+   "label": "三井住友持23.68%",
+   "percent": 23.68,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z7",
+   "from": "co-postal",
+   "to": "co-zhongyou-sec",
+   "type": "ownership",
+   "label": "中国邮政持中邮证券61.95%",
+   "percent": 61.95,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z8",
+   "from": "co-zhongyou-cap",
+   "to": "co-zhongyou-sec",
+   "type": "ownership",
+   "label": "中邮资本持中邮证券30.29%",
+   "percent": 30.29,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z9",
+   "from": "co-postal",
+   "to": "co-zhongyou-cap",
+   "type": "ownership",
+   "label": "中国邮政100%持中邮资本",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z10",
+   "from": "gov-mof-zy",
+   "to": "co-postal",
+   "type": "ownership",
+   "label": "财政部持中国邮政90.08%",
+   "percent": 90.08,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z11",
+   "from": "co-zhongyou",
+   "to": "co-shouyu-zy",
+   "type": "ownership",
+   "label": "中邮创业持首誉光控51%",
+   "percent": 51.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-ZHONGYOU-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-zy-structure",
+   "title": "首创46.37%+北京国资38.20%+邮政26.39%+财政部23.77%+三井住友23.68%多方混合",
+   "text": "中邮创业基金股东高度分散：首创证券46.37%(北京国资委38.20%穿透)、中邮证券28.61%(中国邮政26.39%穿透)、财政部23.77%(经邮政90.08%+经中邮资本)、日本三井住友银行23.68%外资直持。中邮创业持首誉光控51%→银联商务9.34%。",
+   "sources": [
+    "S-ZHONGYOU-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-shouchuang-zy",
+    "co-postal",
+    "gov-mof-zy",
+    "co-smbc"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

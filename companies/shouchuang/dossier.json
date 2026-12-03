@@ -1,0 +1,307 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "首创证券 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-shouchuang",
+  "as_of": "2026-12-04",
+  "summary": "北京国资委82.38%实控；持中邮创业46.37%→首誉光控51%→银联商务9.34%。",
+  "core_ids": [
+   "co-shouchuang",
+   "gov-bj-sasac",
+   "co-shouchuang-group"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-shouchuang",
+   "name": "首创证券股份有限公司",
+   "short_name": "首创证券",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "北京国资券商(601136.SH),持中邮创业46.37%",
+   "aliases": [],
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-bj-sasac",
+   "name": "北京市人民政府国有资产监督管理委员会",
+   "short_name": "北京国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sc-sh",
+   "importance": 4,
+   "summary": "穿透82.38%(经首创集团53.2%+京投20.87%+京能8.31%)",
+   "aliases": [],
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-shouchuang-group",
+   "name": "北京首都创业集团有限公司",
+   "short_name": "首创集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sc-sh",
+   "importance": 3,
+   "summary": "直持53.2%",
+   "aliases": [],
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jingtou",
+   "name": "北京市基础设施投资有限公司",
+   "short_name": "京投公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sc-sh",
+   "importance": 3,
+   "summary": "直持20.87%",
+   "aliases": [],
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jingneng",
+   "name": "北京能源集团有限责任公司",
+   "short_name": "京能集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sc-sh",
+   "importance": 2,
+   "summary": "直持8.31%",
+   "aliases": [],
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hkex-sc",
+   "name": "香港交易及结算所有限公司",
+   "short_name": "港交所",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sc-sh",
+   "importance": 1,
+   "summary": "经港结算0.49%",
+   "aliases": [],
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zhongyou",
+   "name": "中邮创业基金管理股份有限公司",
+   "short_name": "中邮创业",
+   "type": "institution",
+   "status": "current",
+   "cluster": "sc-invest",
+   "importance": 4,
+   "summary": "持46.37%→首誉光控51%→银联商务9.34%",
+   "aliases": [],
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-shouyu",
+   "name": "首誉光控资产管理有限公司",
+   "short_name": "首誉光控",
+   "type": "institution",
+   "status": "current",
+   "cluster": "sc-invest",
+   "importance": 3,
+   "summary": "中邮创业51%持",
+   "aliases": [],
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-c1",
+   "from": "gov-bj-sasac",
+   "to": "co-shouchuang",
+   "type": "ownership",
+   "label": "北京国资委穿透82.38%",
+   "percent": 82.38,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c2",
+   "from": "co-shouchuang-group",
+   "to": "co-shouchuang",
+   "type": "ownership",
+   "label": "首创集团持53.2%",
+   "percent": 53.2,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c3",
+   "from": "co-jingtou",
+   "to": "co-shouchuang",
+   "type": "ownership",
+   "label": "京投持20.87%",
+   "percent": 20.87,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c4",
+   "from": "co-jingneng",
+   "to": "co-shouchuang",
+   "type": "ownership",
+   "label": "京能持8.31%",
+   "percent": 8.31,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c5",
+   "from": "gov-bj-sasac",
+   "to": "co-shouchuang-group",
+   "type": "ownership",
+   "label": "北京国资委100%持首创集团",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c6",
+   "from": "gov-bj-sasac",
+   "to": "co-jingtou",
+   "type": "ownership",
+   "label": "北京国资委100%持京投",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c7",
+   "from": "gov-bj-sasac",
+   "to": "co-jingneng",
+   "type": "ownership",
+   "label": "北京国资委100%持京能(经国资运营)",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c8",
+   "from": "co-shouchuang",
+   "to": "co-zhongyou",
+   "type": "ownership",
+   "label": "持中邮创业46.37%",
+   "percent": 46.37,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c9",
+   "from": "co-zhongyou",
+   "to": "co-shouyu",
+   "type": "ownership",
+   "label": "中邮创业持首誉光控51%",
+   "percent": 51.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-SHOUCHUANG-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-sc-structure",
+   "title": "北京国资委82.38%实控的国资券商",
+   "text": "首创证券由北京国资委82.38%实控(经首创集团53.2%+京投20.87%+京能8.31%)；持中邮创业46.37%→首誉光控51%→银联商务9.34%——北京国资渗透银联商务链条的节点。",
+   "sources": [
+    "S-SHOUCHUANG-KUAICHA"
+   ],
+   "entity_ids": [
+    "gov-bj-sasac",
+    "co-shouchuang-group",
+    "co-zhongyou"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}
