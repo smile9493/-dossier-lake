@@ -1,0 +1,353 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "重庆高永 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-cq-gaoyong",
+  "as_of": "2026-12-04",
+  "summary": "重庆国资高度集中：西永管委会46%+渝富系母基金45.36%+市国资委穿透43.25%；持三安光电5.28%。",
+  "core_ids": [
+   "co-cq-gaoyong",
+   "co-cq-xxz",
+   "co-cq-mufund"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cq-gaoyong",
+   "name": "重庆高永企业管理合伙企业(有限合伙)",
+   "short_name": "重庆高永",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "三安光电5.28%股东，重庆国资高度集中",
+   "aliases": [],
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cq-xxz",
+   "name": "重庆西永综合保税区管理委员会",
+   "short_name": "西永综保区管委会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cq-gy-sh",
+   "importance": 4,
+   "summary": "穿透46.00%(经科学城产业27.37%+国贸17.86%+运营0.01%+0.76%)",
+   "aliases": [],
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cq-kxc",
+   "name": "重庆科学城产业发展有限公司",
+   "short_name": "科学城产业",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cq-gy-sh",
+   "importance": 3,
+   "summary": "管委会100%持，直持高永27.37%+经国贸17.86%",
+   "aliases": [],
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cq-mufund",
+   "name": "重庆产业投资母基金合伙企业(有限合伙)",
+   "short_name": "重庆产业母基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cq-gy-sh",
+   "importance": 4,
+   "summary": "持45.36%(渝富系68.75%持母基金)",
+   "aliases": [],
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-cq-sasac",
+   "name": "重庆市国有资产监督管理委员会",
+   "short_name": "重庆市国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cq-gy-sh",
+   "importance": 4,
+   "summary": "穿透43.25%(经渝富31.18%+高新开发3.51%+科学城运营8.55%)",
+   "aliases": [],
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cq-yf",
+   "name": "重庆渝富控股集团有限公司",
+   "short_name": "渝富控股",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cq-gy-sh",
+   "importance": 4,
+   "summary": "持母基金68.75%→高永31.18%",
+   "aliases": [],
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cq-kcgm",
+   "name": "重庆科学城国际贸易有限公司",
+   "short_name": "科学城国贸",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cq-gy-sh",
+   "importance": 2,
+   "summary": "管委会100%持，直持高永27.27%",
+   "aliases": [],
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cq-gxkf",
+   "name": "重庆高新开发建设投资集团有限公司",
+   "short_name": "高新开发",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cq-gy-sh",
+   "importance": 2,
+   "summary": "穿透12.18%(经母基金3.54%+科学城运营8.64%)",
+   "aliases": [],
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cq-lj",
+   "name": "重庆市两江新区国有资产监督管理委员会",
+   "short_name": "两江新区国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cq-gy-sh",
+   "importance": 2,
+   "summary": "穿透7.09%(经两江产业10.94%→母基金4.96%+经两江开发4.69%→母基金2.13%)",
+   "aliases": [],
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanan",
+   "name": "三安光电股份有限公司",
+   "short_name": "三安光电",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cq-gy-invest",
+   "importance": 4,
+   "summary": "高永持5.28%",
+   "aliases": [],
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-y1",
+   "from": "co-cq-xxz",
+   "to": "co-cq-gaoyong",
+   "type": "ownership",
+   "label": "西永管委会穿透46.00%",
+   "percent": 46.002,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y2",
+   "from": "co-cq-kxc",
+   "to": "co-cq-gaoyong",
+   "type": "ownership",
+   "label": "科学城产业持46.00%",
+   "percent": 46.002,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y3",
+   "from": "co-cq-mufund",
+   "to": "co-cq-gaoyong",
+   "type": "ownership",
+   "label": "产业母基金持45.36%",
+   "percent": 45.3604,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y4",
+   "from": "gov-cq-sasac",
+   "to": "co-cq-gaoyong",
+   "type": "ownership",
+   "label": "重庆市国资委穿透43.25%",
+   "percent": 43.2457,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y5",
+   "from": "co-cq-yf",
+   "to": "co-cq-mufund",
+   "type": "ownership",
+   "label": "渝富持母基金68.75%",
+   "percent": 68.7491,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y6",
+   "from": "co-cq-yf",
+   "to": "co-cq-gaoyong",
+   "type": "ownership",
+   "label": "渝富经母基金持高永31.18%",
+   "percent": 31.1849,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y7",
+   "from": "co-cq-kcgm",
+   "to": "co-cq-gaoyong",
+   "type": "ownership",
+   "label": "科学城国贸持27.27%",
+   "percent": 27.2653,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y8",
+   "from": "co-cq-gxkf",
+   "to": "co-cq-gaoyong",
+   "type": "ownership",
+   "label": "高新开发穿透12.18%",
+   "percent": 12.1813,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y9",
+   "from": "co-cq-lj",
+   "to": "co-cq-gaoyong",
+   "type": "ownership",
+   "label": "两江新区穿透7.09%",
+   "percent": 7.0874,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y10",
+   "from": "co-cq-gaoyong",
+   "to": "co-sanan",
+   "type": "ownership",
+   "label": "持三安5.28%",
+   "percent": 5.2836,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-CQ-GAoyong-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-y-structure",
+   "title": "重庆国资高度集中：西永管委会46%+渝富系母基金45.36%+市国资委穿透43.25%",
+   "text": "重庆高永由西永综保区管委会穿透46%(经科学城产业27.37%+国贸17.86%)、重庆产业母基金45.36%(渝富68.75%持母基金)、重庆市国资委穿透43.25%(经渝富31.18%+高新开发3.51%+科学城运营8.55%)。持三安光电5.28%。",
+   "sources": [
+    "S-CQ-GAoyong-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-cq-xxz",
+    "co-cq-mufund",
+    "gov-cq-sasac"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "银联商务 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-upms",
+  "as_of": "2026-12-04",
+  "summary": "中国银联59.68%控股；财政部10.33%+汇金9.10%+中投8.55%+国务院8.44%国家层级穿透；光大系9.34%+浙民投系5.98%。",
+  "core_ids": [
+   "co-upms",
+   "co-unionpay",
+   "gov-mof"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-upms",
+   "name": "银联商务支付股份有限公司",
+   "short_name": "银联商务",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "支付牌照平台(雅戈尔1.13%/宁波银行0.49%)",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-unionpay",
+   "name": "中国银联股份有限公司",
+   "short_name": "中国银联",
+   "type": "investor",
+   "status": "current",
+   "cluster": "upms-sh",
+   "importance": 5,
+   "summary": "持59.68%(直持4.14%+经联银创投55.54%)",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-lian yin",
+   "name": "上海联银创业投资有限公司",
+   "short_name": "联银创投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "upms-sh",
+   "importance": 4,
+   "summary": "银联100%持，55.54%",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-mof",
+   "name": "中华人民共和国财政部",
+   "short_name": "财政部",
+   "type": "investor",
+   "status": "current",
+   "cluster": "upms-sh",
+   "importance": 4,
+   "summary": "穿透10.33%(经六大行→银联→联银)",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-guangji",
+   "name": "光际尚嘉咨询(北京)有限公司",
+   "short_name": "光际尚嘉",
+   "type": "investor",
+   "status": "current",
+   "cluster": "upms-sh",
+   "importance": 3,
+   "summary": "光大系(经首誉光控→爱奇光控→光际尚嘉)9.34%",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-huijin",
+   "name": "中央汇金投资有限责任公司",
+   "short_name": "中央汇金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "upms-sh",
+   "importance": 3,
+   "summary": "穿透9.10%(经光大/恒丰/六大行→银联→联银)",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-cic",
+   "name": "中国投资有限责任公司",
+   "short_name": "中投公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "upms-sh",
+   "importance": 3,
+   "summary": "经汇金100%穿透8.55%",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-state-council",
+   "name": "中华人民共和国国务院",
+   "short_name": "国务院",
+   "type": "investor",
+   "status": "current",
+   "cluster": "upms-sh",
+   "importance": 3,
+   "summary": "经中投100%→汇金穿透8.44%",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hkex",
+   "name": "香港交易及结算所有限公司",
+   "short_name": "港交所",
+   "type": "investor",
+   "status": "current",
+   "cluster": "upms-sh",
+   "importance": 2,
+   "summary": "穿透7.68%(经港结算→六大行/平安/中远→银联→联银)",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-qidu",
+   "name": "杭州七度投资合伙企业(有限合伙)",
+   "short_name": "杭州七度投资",
+   "type": "investor",
+   "status": "current",
+   "cluster": "upms-sh",
+   "importance": 3,
+   "summary": "浙民投系(杭州浙民投管理)5.98%",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-youngor",
+   "name": "雅戈尔时尚股份有限公司",
+   "short_name": "雅戈尔",
+   "type": "investor",
+   "status": "current",
+   "cluster": "upms-sh",
+   "importance": 2,
+   "summary": "持1.13%",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nbcb",
+   "name": "宁波银行股份有限公司",
+   "short_name": "宁波银行",
+   "type": "investor",
+   "status": "current",
+   "cluster": "upms-sh",
+   "importance": 2,
+   "summary": "持0.49%",
+   "aliases": [],
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-u1",
+   "from": "co-unionpay",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "中国银联持59.68%",
+   "percent": 59.6796,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u2",
+   "from": "co-unionpay",
+   "to": "co-lian yin",
+   "type": "ownership",
+   "label": "银联100%持联银创投",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u3",
+   "from": "co-lian yin",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "联银创投持55.54%",
+   "percent": 55.5362,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u4",
+   "from": "gov-mof",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "财政部穿透10.33%",
+   "percent": 10.3264,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u5",
+   "from": "co-guangji",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "光际尚嘉持9.34%",
+   "percent": 9.3413,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u6",
+   "from": "inv-huijin",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "中央汇金穿透9.10%",
+   "percent": 9.0951,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u7",
+   "from": "inv-cic",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "中投穿透8.55%",
+   "percent": 8.5522,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u8",
+   "from": "gov-state-council",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "国务院穿透8.44%",
+   "percent": 8.4398,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u9",
+   "from": "inv-hkex",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "港交所穿透7.68%",
+   "percent": 7.6848,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u10",
+   "from": "co-qidu",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "杭州七度投资持5.98%",
+   "percent": 5.9833,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u11",
+   "from": "co-youngor",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "雅戈尔持1.13%",
+   "percent": 1.1317,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u12",
+   "from": "co-nbcb",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "宁波银行持0.49%",
+   "percent": 0.4924,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-UPMS-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-u-structure",
+   "title": "中国银联59.68%控股+财政部10.33%+汇金9.10%+中投8.55%国家层级穿透",
+   "text": "银联商务由中国银联59.68%(直持4.14%+经联银创投55.54%)控股；财政部穿透10.33%(经六大行→银联→联银)、中央汇金9.10%、中投8.55%、国务院8.44%——国家层级高度参与；光大系9.34%、浙民投系5.98%。雅戈尔持1.13%、宁波银行持0.49%。",
+   "sources": [
+    "S-UPMS-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-unionpay",
+    "gov-mof",
+    "inv-huijin",
+    "co-qidu"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

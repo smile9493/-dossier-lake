@@ -1,0 +1,323 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "杭州工商信托 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-hz-gsxt",
+  "as_of": "2026-12-04",
+  "summary": "杭州金投57.99%控股的信托平台，绿地系19.9%参投，浙江省国资委穿透6.61%；持京海互联19.07%→格力7.83%。",
+  "core_ids": [
+   "co-hz-gsxt",
+   "inv-hz-jrtz",
+   "inv-green-fin"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-hz-gsxt",
+   "name": "杭州工商信托股份有限公司",
+   "short_name": "杭州工商信托",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "杭州国资信托平台，京海互联19.07%股东",
+   "aliases": [],
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hz-jrtz",
+   "name": "杭州市金融投资集团有限公司",
+   "short_name": "杭州金投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hz-gsxt-sh",
+   "importance": 4,
+   "summary": "持57.99%",
+   "aliases": [],
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-hz-finance",
+   "name": "杭州市财政局",
+   "short_name": "杭州财政局",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hz-gsxt-sh",
+   "importance": 4,
+   "summary": "穿透54.82%(经金投94.54%→57.99%)",
+   "aliases": [],
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-green-fin",
+   "name": "绿地金融投资控股集团有限公司",
+   "short_name": "绿地金融",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hz-gsxt-sh",
+   "importance": 3,
+   "summary": "持19.9%",
+   "aliases": [],
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-green-hold",
+   "name": "绿地控股集团股份有限公司",
+   "short_name": "绿地控股",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hz-gsxt-sh",
+   "importance": 3,
+   "summary": "穿透17.37%(经绿地金创→绿地数字→绿地金融)",
+   "aliases": [],
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zj-sasac",
+   "name": "浙江省人民政府国有资产监督管理委员会",
+   "short_name": "浙江省国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hz-gsxt-sh",
+   "importance": 3,
+   "summary": "穿透6.61%(经杭钢/物产中大/浙大控股等)",
+   "aliases": [],
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-baida",
+   "name": "百大集团股份有限公司",
+   "short_name": "百大集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hz-gsxt-sh",
+   "importance": 2,
+   "summary": "持6.26%",
+   "aliases": [],
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jinghai",
+   "name": "京海互联网科技发展有限公司",
+   "short_name": "京海互联",
+   "type": "institution",
+   "status": "current",
+   "cluster": "hz-gsxt-invest",
+   "importance": 4,
+   "summary": "工商信托持19.07%",
+   "aliases": [],
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree",
+   "name": "珠海格力电器股份有限公司",
+   "short_name": "格力电器",
+   "type": "institution",
+   "status": "current",
+   "cluster": "hz-gsxt-invest",
+   "importance": 3,
+   "summary": "京海持格力7.83%",
+   "aliases": [],
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-h1",
+   "from": "inv-hz-jrtz",
+   "to": "co-hz-gsxt",
+   "type": "ownership",
+   "label": "杭州金投持57.99%",
+   "percent": 57.992,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h2",
+   "from": "gov-hz-finance",
+   "to": "inv-hz-jrtz",
+   "type": "ownership",
+   "label": "杭州财政局持金投94.54%",
+   "percent": 94.5355,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h3",
+   "from": "gov-hz-finance",
+   "to": "co-hz-gsxt",
+   "type": "ownership",
+   "label": "杭州财政局穿透54.82%",
+   "percent": 54.823,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h4",
+   "from": "inv-green-fin",
+   "to": "co-hz-gsxt",
+   "type": "ownership",
+   "label": "绿地金融持19.9%",
+   "percent": 19.9,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h5",
+   "from": "co-green-hold",
+   "to": "inv-green-fin",
+   "type": "ownership",
+   "label": "绿地控股穿透绿地金融",
+   "percent": 19.9,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h6",
+   "from": "gov-zj-sasac",
+   "to": "co-hz-gsxt",
+   "type": "ownership",
+   "label": "浙江省国资委穿透6.61%",
+   "percent": 6.6126,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h7",
+   "from": "co-baida",
+   "to": "co-hz-gsxt",
+   "type": "ownership",
+   "label": "百大集团持6.26%",
+   "percent": 6.2625,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h8",
+   "from": "co-hz-gsxt",
+   "to": "co-jinghai",
+   "type": "ownership",
+   "label": "工商信托持京海19.07%",
+   "percent": 19.0687,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h9",
+   "from": "co-jinghai",
+   "to": "co-gree",
+   "type": "ownership",
+   "label": "京海持格力7.83%",
+   "percent": 7.83,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-HZ-GSX-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-hz-structure",
+   "title": "杭州金投57.99%控股+绿地系19.9%+浙江省国资委穿透6.61%",
+   "text": "杭州工商信托由杭州金投57.99%控股(杭州财政局穿透54.82%)；绿地金融持19.9%(经绿地控股穿透)；浙江省国资委穿透6.61%(经杭钢/物产中大/浙大控股多链)；百大集团持6.26%。工商信托持京海互联19.07%→格力7.83%。",
+   "sources": [
+    "S-HZ-GSX-KUAICHA"
+   ],
+   "entity_ids": [
+    "inv-hz-jrtz",
+    "inv-green-fin",
+    "gov-zj-sasac"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}
