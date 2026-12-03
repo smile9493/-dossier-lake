@@ -1,0 +1,263 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "杭州金投 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心·国资平台）",
+  "root_id": "co-hz-jrtz",
+  "as_of": "2026-12-04",
+  "summary": "杭州市财政局94.54%+省财政厅5.46%的杭州国资金融平台；经工商信托57.99%→京海互联19.07%渗透格力经销商网络。",
+  "core_ids": [
+   "co-hz-jrtz",
+   "gov-hz-finance",
+   "co-hz-gsxt"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-hz-jrtz",
+   "name": "杭州市金融投资集团有限公司",
+   "short_name": "杭州金投",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "杭州国资金融平台，经工商信托渗透京海互联",
+   "aliases": [],
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-hz-finance",
+   "name": "杭州市财政局",
+   "short_name": "杭州财政局",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hz-jrtz-sh",
+   "importance": 4,
+   "summary": "持94.54%",
+   "aliases": [],
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zj-finance",
+   "name": "浙江省财政厅",
+   "short_name": "浙江省财政厅",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hz-jrtz-sh",
+   "importance": 3,
+   "summary": "经财开持5.46%",
+   "aliases": [],
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjcaikai",
+   "name": "浙江省财开集团有限公司",
+   "short_name": "浙江财开",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hz-jrtz-sh",
+   "importance": 3,
+   "summary": "省财政100%持有",
+   "aliases": [],
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hz-gsxt",
+   "name": "杭州工商信托股份有限公司",
+   "short_name": "杭州工商信托",
+   "type": "institution",
+   "status": "current",
+   "cluster": "hz-jrtz-sub",
+   "importance": 4,
+   "summary": "金投持57.99%，京海互联股东",
+   "aliases": [],
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jinghai",
+   "name": "京海互联网科技发展有限公司",
+   "short_name": "京海互联",
+   "type": "institution",
+   "status": "current",
+   "cluster": "hz-jrtz-invest",
+   "importance": 4,
+   "summary": "工商信托持19.07%→京海(穿透10.45%)",
+   "aliases": [],
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree",
+   "name": "珠海格力电器股份有限公司",
+   "short_name": "格力电器",
+   "type": "institution",
+   "status": "current",
+   "cluster": "hz-jrtz-invest",
+   "importance": 3,
+   "summary": "京海持格力7.83%(杭州国资通道可达)",
+   "aliases": [],
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-h1",
+   "from": "gov-hz-finance",
+   "to": "co-hz-jrtz",
+   "type": "ownership",
+   "label": "杭州财政局持94.54%",
+   "percent": 94.5355,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h2",
+   "from": "gov-zj-finance",
+   "to": "inv-zjcaikai",
+   "type": "ownership",
+   "label": "省财政厅100%持财开",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h3",
+   "from": "inv-zjcaikai",
+   "to": "co-hz-jrtz",
+   "type": "ownership",
+   "label": "财开持杭州金投5.46%",
+   "percent": 5.4645,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h4",
+   "from": "co-hz-jrtz",
+   "to": "co-hz-gsxt",
+   "type": "ownership",
+   "label": "金投持工商信托57.99%",
+   "percent": 57.992,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h5",
+   "from": "co-hz-gsxt",
+   "to": "co-jinghai",
+   "type": "ownership",
+   "label": "工商信托持京海19.07%",
+   "percent": 19.0687,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h6",
+   "from": "gov-hz-finance",
+   "to": "co-jinghai",
+   "type": "ownership",
+   "label": "杭州国资穿透京海10.45%",
+   "percent": 10.454,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-h7",
+   "from": "co-jinghai",
+   "to": "co-gree",
+   "type": "ownership",
+   "label": "京海持格力7.83%",
+   "percent": 7.83,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-HZ-JRTZ-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-hz-structure",
+   "title": "杭州财政局94.54%+省财政厅5.46%的杭州国资金融平台",
+   "text": "杭州金投由杭州市财政局94.54%直持+浙江省财政厅5.46%(经财开)构成；持杭州工商信托57.99%→京海互联19.07%(穿透10.45%)→格力电器7.83%，是杭州国资渗透格力经销商网络的通道。",
+   "sources": [
+    "S-HZ-JRTZ-KUAICHA"
+   ],
+   "entity_ids": [
+    "gov-hz-finance",
+    "co-hz-gsxt",
+    "co-jinghai"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

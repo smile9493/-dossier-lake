@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "浙江交投 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心·国资平台）",
+  "root_id": "co-zjjt",
+  "as_of": "2026-12-04",
+  "summary": "省国资委90%+省财政厅10%的省属交通基建平台；持浙商财险60.1%(直持30%+商业15.3%+经建投10%+国大4.8%)。",
+  "core_ids": [
+   "co-zjjt",
+   "gov-zj-sasac",
+   "co-zs-ins"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-zjjt",
+   "name": "浙江省交通投资集团有限公司",
+   "short_name": "浙江交投",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "省属交通基建平台，持浙商财险60.1%",
+   "aliases": [],
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zj-sasac",
+   "name": "浙江省人民政府国有资产监督管理委员会",
+   "short_name": "浙江省国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zjjt-sh",
+   "importance": 4,
+   "summary": "持90%",
+   "aliases": [],
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zj-finance",
+   "name": "浙江省财政厅",
+   "short_name": "浙江省财政厅",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zjjt-sh",
+   "importance": 3,
+   "summary": "经财开→浙财社保持10%",
+   "aliases": [],
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjcaikai",
+   "name": "浙江省财开集团有限公司",
+   "short_name": "浙江财开",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zjjt-sh",
+   "importance": 3,
+   "summary": "省财政100%持有",
+   "aliases": [],
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjsshebao",
+   "name": "浙江省浙财社保股权管理有限公司",
+   "short_name": "浙财社保",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zjjt-sh",
+   "importance": 3,
+   "summary": "财开100%持(2025-10-31新设)",
+   "aliases": [],
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zs-ins",
+   "name": "浙商财产保险股份有限公司",
+   "short_name": "浙商财险",
+   "type": "institution",
+   "status": "current",
+   "cluster": "zjjt-invest",
+   "importance": 4,
+   "summary": "交投系持60.1%",
+   "aliases": [],
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zjcom",
+   "name": "浙江省商业集团有限公司",
+   "short_name": "浙江商业集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zjjt-sub",
+   "importance": 3,
+   "summary": "交投100%持，直持浙商财险15.3%",
+   "aliases": [],
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zjjs",
+   "name": "浙江省经济建设投资有限公司",
+   "short_name": "浙江经建投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zjjt-sub",
+   "importance": 3,
+   "summary": "交投100%持，直持浙商财险10%",
+   "aliases": [],
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zjguoda",
+   "name": "浙江国大集团有限责任公司",
+   "short_name": "国大集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zjjt-sub",
+   "importance": 2,
+   "summary": "商业集团100%持，直持浙商财险4.8%",
+   "aliases": [],
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zjenergy",
+   "name": "浙江省能源集团有限公司",
+   "short_name": "浙能集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zjjt-share",
+   "importance": 3,
+   "summary": "省属能源，持浙商财险12%",
+   "aliases": [],
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-z1",
+   "from": "gov-zj-sasac",
+   "to": "co-zjjt",
+   "type": "ownership",
+   "label": "省国资委持90%",
+   "percent": 90.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z2",
+   "from": "gov-zj-finance",
+   "to": "inv-zjcaikai",
+   "type": "ownership",
+   "label": "省财政厅100%持财开",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z3",
+   "from": "inv-zjcaikai",
+   "to": "inv-zjsshebao",
+   "type": "ownership",
+   "label": "财开100%持浙财社保",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z4",
+   "from": "inv-zjsshebao",
+   "to": "co-zjjt",
+   "type": "ownership",
+   "label": "浙财社保持交投10%",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z5",
+   "from": "co-zjjt",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "交投系持浙商财险60.1%",
+   "percent": 60.1,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z6",
+   "from": "co-zjjt",
+   "to": "co-zjcom",
+   "type": "ownership",
+   "label": "交投100%持商业集团",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z7",
+   "from": "co-zjjt",
+   "to": "co-zjjs",
+   "type": "ownership",
+   "label": "交投100%持经建投",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z8",
+   "from": "co-zjcom",
+   "to": "co-zjguoda",
+   "type": "ownership",
+   "label": "商业集团100%持国大",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z9",
+   "from": "co-zjcom",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "商业集团直持浙商财险15.3%",
+   "percent": 15.3,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z10",
+   "from": "co-zjjs",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "经建投直持浙商财险10%",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z11",
+   "from": "co-zjguoda",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "国大持浙商财险4.8%",
+   "percent": 4.8,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z12",
+   "from": "co-zjenergy",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "浙能持浙商财险12%",
+   "percent": 12.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-ZJJT-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-zj-structure",
+   "title": "省国资委90%+省财政厅10%的省属交通平台",
+   "text": "浙江交投由省国资委90%直持+省财政厅10%(经财开→浙财社保)构成；持浙商财险60.1%(直持30%+商业集团15.3%+经建投10%+国大4.8%)，另有浙能集团12%为并列股东。",
+   "sources": [
+    "S-ZJJT-KUAICHA"
+   ],
+   "entity_ids": [
+    "gov-zj-sasac",
+    "gov-zj-finance",
+    "co-zs-ins"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}
