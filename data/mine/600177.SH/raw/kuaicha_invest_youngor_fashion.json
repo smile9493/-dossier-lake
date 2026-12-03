@@ -1,0 +1,155 @@
+{
+ "entity": "雅戈尔时尚股份有限公司",
+ "source": "kuaicha_basic_get_invest_abroad(p1-3)",
+ "fetched": "2026-12-03T22:37:22.813857",
+ "total": 65,
+ "rows": [
+  {
+   "name": "雅戈尔(香港)实业有限公司",
+   "orgid": "T000112434",
+   "province": "香港特别行政区",
+   "ratio": "100%",
+   "amount": null
+  },
+  {
+   "name": "逸动国际(香港)有限公司",
+   "orgid": "Q11CB3E558",
+   "province": "香港特别行政区",
+   "ratio": "100%",
+   "amount": null
+  },
+  {
+   "name": "星动时尚(香港)有限公司",
+   "orgid": "Q121049372",
+   "province": "香港特别行政区",
+   "ratio": "100%",
+   "amount": null
+  },
+  {
+   "name": "跃动时尚(香港)有限公司",
+   "orgid": "Q11F3A424C",
+   "province": "香港特别行政区",
+   "ratio": "100%",
+   "amount": null
+  },
+  {
+   "name": "横店柏晖创业投资(杭州)合伙企业(有限合伙)",
+   "orgid": "Q133890076",
+   "province": "浙江省",
+   "ratio": "13.3333%",
+   "amount": 22000
+  },
+  {
+   "name": "雅榕极光(温州)创业投资合伙企业(有限合伙)",
+   "orgid": "Q1336772F1",
+   "province": "浙江省",
+   "ratio": "99.903%",
+   "amount": 5150
+  },
+  {
+   "name": "宁波雅戈尔纺织服装科技有限公司",
+   "orgid": "Q12BC3B39F",
+   "province": "浙江省",
+   "ratio": "100%",
+   "amount": 5000
+  },
+  {
+   "name": "宁波雅戈尔富宫管理咨询有限公司",
+   "orgid": "Q120E85B7E",
+   "province": "浙江省",
+   "ratio": "100%",
+   "amount": 5724
+  },
+  {
+   "name": "国品品牌发展(宁波)有限公司",
+   "orgid": "Q11F4642DD",
+   "province": "浙江省",
+   "ratio": "10%",
+   "amount": 210
+  },
+  {
+   "name": "三亚长浙宏基创业投资基金合伙企业(有限合伙)",
+   "orgid": "Q11F25EAB0",
+   "province": "海南省",
+   "ratio": "44.4444%",
+   "amount": 100000
+  },
+  {
+   "name": "雅戈尔时尚(上海)科技有限公司",
+   "orgid": "Q11F11CDE3",
+   "province": "上海市",
+   "ratio": "100%",
+   "amount": 380000
+  },
+  {
+   "name": "雅戈尔康旅控股有限公司",
+   "orgid": "Q01B73AD18",
+   "province": "浙江省",
+   "ratio": "100%",
+   "amount": 13476
+  },
+  {
+   "name": "雅戈尔服装制造科技有限公司",
+   "orgid": "Q01B52A01B",
+   "province": "浙江省",
+   "ratio": "100%",
+   "amount": 66000
+  },
+  {
+   "name": "坤能智慧能源服务集团股份有限公司",
+   "orgid": "Q00410AB85",
+   "province": "浙江省",
+   "ratio": "29.8078%",
+   "amount": 16400
+  },
+  {
+   "name": "浙商财产保险股份有限公司",
+   "orgid": "T0000026481",
+   "province": "浙江省",
+   "ratio": "12.6%",
+   "amount": 63000
+  },
+  {
+   "name": "新疆格莱雪冰川水制造有限公司",
+   "orgid": "Q001057258",
+   "province": "新疆维吾尔自治区",
+   "ratio": "4.7169%",
+   "amount": 623.6559
+  },
+  {
+   "name": "雅戈尔服装控股有限公司",
+   "orgid": "T000076075",
+   "province": "浙江省",
+   "ratio": "100%",
+   "amount": 501491.1383
+  },
+  {
+   "name": "银联商务支付股份有限公司",
+   "orgid": "T000028887",
+   "province": "上海市",
+   "ratio": "1.1317%",
+   "amount": 3156.5819
+  },
+  {
+   "name": "宁波银行股份有限公司",
+   "orgid": "03133814",
+   "province": "浙江省",
+   "ratio": "10%",
+   "amount": 660360057
+  },
+  {
+   "name": "雅戈尔置业控股有限公司",
+   "orgid": "T000028683",
+   "province": "浙江省",
+   "ratio": "100%",
+   "amount": 114276
+  },
+  {
+   "name": "宁波新华投资有限公司",
+   "orgid": "00070996",
+   "province": "浙江省",
+   "ratio": "100%",
+   "amount": 4800
+  }
+ ]
+}

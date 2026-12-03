@@ -1,0 +1,386 @@
+{
+ "entity": "雅戈尔时尚股份有限公司",
+ "source": "qcc_get_external_investments",
+ "fetched": "2026-12-03T22:36:37.948229",
+ "total": 54,
+ "rows": [
+  {
+   "name": "宁波银行股份有限公司",
+   "status": "存续",
+   "established": "1997-04-10",
+   "ratio": "10%",
+   "capital": "660,360,057股"
+  },
+  {
+   "name": "雅戈尔服装控股有限公司",
+   "status": "存续",
+   "established": "2007-02-28",
+   "ratio": "100%",
+   "capital": "501491.138328万元"
+  },
+  {
+   "name": "雅戈尔时尚（上海）科技有限公司",
+   "status": "存续",
+   "established": "2021-01-27",
+   "ratio": "100%",
+   "capital": "380000万元"
+  },
+  {
+   "name": "宁波泓懿股权投资合伙企业（有限合伙）",
+   "status": "存续",
+   "established": "2017-11-24",
+   "ratio": "99.9%",
+   "capital": "199800万元"
+  },
+  {
+   "name": "雅戈尔置业控股有限公司",
+   "status": "存续",
+   "established": "1992-07-25",
+   "ratio": "100%",
+   "capital": "114276万元"
+  },
+  {
+   "name": "宁波雅戈尔企业管理合伙企业（有限合伙）",
+   "status": "存续",
+   "established": "2015-08-05",
+   "ratio": "70%",
+   "capital": "70000万元"
+  },
+  {
+   "name": "浙商财产保险股份有限公司",
+   "status": "存续",
+   "established": "2009-06-25",
+   "ratio": "12.6%",
+   "capital": "630,000,000股"
+  },
+  {
+   "name": "宁波泓雅投资有限公司",
+   "status": "存续",
+   "established": "2011-03-31",
+   "ratio": "50%",
+   "capital": "100000万元"
+  },
+  {
+   "name": "横店柏晖创业投资（杭州）合伙企业（有限合伙）",
+   "status": "存续",
+   "established": "2026-06-08",
+   "ratio": "13.3333%",
+   "capital": "22000万元"
+  },
+  {
+   "name": "坤能智慧能源服务集团股份有限公司",
+   "status": "存续",
+   "established": "2018-08-13",
+   "ratio": "29.8078%",
+   "capital": "16400万元"
+  },
+  {
+   "name": "天一证券有限责任公司",
+   "status": "存续",
+   "established": "1994-06-28",
+   "ratio": "14.9692%",
+   "capital": "15000万元"
+  },
+  {
+   "name": "雅榕极光（温州）创业投资合伙企业（有限合伙）",
+   "status": "存续",
+   "established": "2026-05-21",
+   "ratio": "99.903%",
+   "capital": "5150万元"
+  },
+  {
+   "name": "宁波雅戈尔纺织服装科技有限公司",
+   "status": "存续",
+   "established": "2025-08-14",
+   "ratio": "100%",
+   "capital": "5000万元"
+  },
+  {
+   "name": "银联商务支付股份有限公司",
+   "status": "存续",
+   "established": "2002-01-08",
+   "ratio": "1.1317%",
+   "capital": "3156.5819万元"
+  },
+  {
+   "name": "嵊州陌桑高科股份有限公司",
+   "status": "存续",
+   "established": "2015-12-29",
+   "ratio": "4.73%",
+   "capital": "7,160,298股"
+  },
+  {
+   "name": "新疆格莱雪冰川水制造有限公司",
+   "status": "存续",
+   "established": "2009-02-12",
+   "ratio": "4.7169%",
+   "capital": "623.6559万元"
+  },
+  {
+   "name": "上海艺鼎经济贸易有限公司",
+   "status": "存续",
+   "established": "1998-07-02",
+   "ratio": "2.3256%",
+   "capital": "1万元"
+  },
+  {
+   "name": "新馬服裝國際有限公司",
+   "status": "仍注册",
+   "established": "2007-11-01",
+   "ratio": "100%",
+   "capital": ""
+  },
+  {
+   "name": "上海雅戈尔置业开发有限公司",
+   "status": "注销",
+   "established": "2017-07-28",
+   "ratio": "50%",
+   "capital": "100000万元"
+  },
+  {
+   "name": "三亚长浙宏基创业投资基金合伙企业（有限合伙）",
+   "status": "注销",
+   "established": "2021-02-22",
+   "ratio": "44.4444%",
+   "capital": "100000万元"
+  },
+  {
+   "name": "雅戈尔服装制造科技有限公司",
+   "status": "注销",
+   "established": "2019-01-21",
+   "ratio": "100%",
+   "capital": "66000万元"
+  },
+  {
+   "name": "雅戈尔纺织控股有限公司",
+   "status": "注销",
+   "established": "2016-06-15",
+   "ratio": "100%",
+   "capital": "55000万元"
+  },
+  {
+   "name": "宁波雅戈尔日中纺织印染有限公司",
+   "status": "注销",
+   "established": "2001-12-27",
+   "ratio": "100%",
+   "capital": "53973.8297万元"
+  },
+  {
+   "name": "宁波盛达投资有限公司",
+   "status": "注销",
+   "established": "2011-04-06",
+   "ratio": "100%",
+   "capital": "30000万元"
+  },
+  {
+   "name": "宁波雅戈尔毛纺织染整有限公司",
+   "status": "注销",
+   "established": "2002-12-10",
+   "ratio": "100%",
+   "capital": "16970.6348万元"
+  },
+  {
+   "name": "雅戈尔康旅控股有限公司",
+   "status": "注销",
+   "established": "2019-05-23",
+   "ratio": "100%",
+   "capital": "13476万元"
+  },
+  {
+   "name": "宁波雅戈尔投资有限公司",
+   "status": "注销",
+   "established": "2011-07-15",
+   "ratio": "100%",
+   "capital": "10000万元"
+  },
+  {
+   "name": "宁波雅戈尔进出口有限公司",
+   "status": "注销",
+   "established": "1995-01-16",
+   "ratio": "100%",
+   "capital": "8000万元"
+  },
+  {
+   "name": "宁波雅戈尔针织染整有限公司",
+   "status": "注销",
+   "established": "2001-12-28",
+   "ratio": "60%",
+   "capital": "960万美元"
+  },
+  {
+   "name": "宁波雅戈尔富宫管理咨询有限公司",
+   "status": "注销",
+   "established": "2022-02-22",
+   "ratio": "100%",
+   "capital": "5724万元"
+  },
+  {
+   "name": "宁波市鄞州英达纺织后整理有限公司",
+   "status": "注销",
+   "established": "2000-05-09",
+   "ratio": "90%",
+   "capital": "5602.5万元"
+  },
+  {
+   "name": "宁波雅戈尔纺织有限公司",
+   "status": "注销",
+   "established": "2005-11-24",
+   "ratio": "63%",
+   "capital": "756万美元"
+  },
+  {
+   "name": "亚盛国际贸易有限公司注",
+   "status": "注销",
+   "established": "2007-04-26",
+   "ratio": "100%",
+   "capital": "5000万元"
+  },
+  {
+   "name": "宁波雅戈尔投资管理有限公司",
+   "status": "注销",
+   "established": "2015-07-23",
+   "ratio": "100%",
+   "capital": "5000万元"
+  },
+  {
+   "name": "无锡领峰创业投资有限公司",
+   "status": "注销",
+   "established": "2009-12-11",
+   "ratio": "41.07%",
+   "capital": "2053.5万元"
+  },
+  {
+   "name": "宁波雅戈尔钱湖置地有限公司",
+   "status": "注销",
+   "established": "2002-07-09",
+   "ratio": "70%",
+   "capital": "1820万元"
+  },
+  {
+   "name": "宁波中雅软件有限公司",
+   "status": "注销",
+   "established": "2002-04-26",
+   "ratio": "75%",
+   "capital": "1200万元"
+  },
+  {
+   "name": "宁波雅戈尔休闲服有限公司",
+   "status": "注销",
+   "established": "2001-12-28",
+   "ratio": "75%",
+   "capital": "150万美元"
+  },
+  {
+   "name": "宁波雅戈尔职业制服有限公司",
+   "status": "注销",
+   "established": "2001-12-28",
+   "ratio": "75%",
+   "capital": "150万美元"
+  },
+  {
+   "name": "宁波市鄞州英华服饰有限公司",
+   "status": "注销",
+   "established": "1999-09-06",
+   "ratio": "100%",
+   "capital": "1000万元"
+  },
+  {
+   "name": "重庆雅戈尔置业有限公司",
+   "status": "注销",
+   "established": "2008-09-04",
+   "ratio": "30%",
+   "capital": "600万元"
+  },
+  {
+   "name": "宁波雅戈尔商标辅料有限公司",
+   "status": "注销",
+   "established": "2002-09-27",
+   "ratio": "75%",
+   "capital": "86.31万美元"
+  },
+  {
+   "name": "宁波联合通信投资有限公司",
+   "status": "注销",
+   "established": "1996-10-07",
+   "ratio": "15%",
+   "capital": "450万元"
+  },
+  {
+   "name": "宁波东南商报经营有限公司",
+   "status": "注销",
+   "established": "2004-05-26",
+   "ratio": "45%",
+   "capital": "450万元"
+  },
+  {
+   "name": "宁波雅戈尔.松永制衣有限公司",
+   "status": "注销",
+   "established": "1997-03-20",
+   "ratio": "65%",
+   "capital": "65万美元"
+  },
+  {
+   "name": "宁波英伦服装辅料有限公司",
+   "status": "注销",
+   "established": "1999-05-04",
+   "ratio": "75%",
+   "capital": "63万美元"
+  },
+  {
+   "name": "中冠（宁波）纺织制衣有限公司",
+   "status": "注销",
+   "established": "1992-10-22",
+   "ratio": "60%",
+   "capital": "360万元"
+  },
+  {
+   "name": "宁波雅戈尔天虹服饰有限公司",
+   "status": "注销",
+   "established": "2000-04-10",
+   "ratio": "40%",
+   "capital": "320万元"
+  },
+  {
+   "name": "宁波市海曙雅戈尔贵宾楼酒店有限公司",
+   "status": "注销",
+   "established": "2005-06-29",
+   "ratio": "100%",
+   "capital": "310万元"
+  },
+  {
+   "name": "宁波锦生毛纺织有限公司",
+   "status": "注销",
+   "established": "1985-05-14",
+   "ratio": "100%",
+   "capital": "300万元"
+  },
+  {
+   "name": "宁波雅戈尔公务服装有限公司",
+   "status": "注销",
+   "established": "2003-02-28",
+   "ratio": "45%",
+   "capital": "225万元"
+  },
+  {
+   "name": "国品品牌发展（宁波）有限公司",
+   "status": "注销",
+   "established": "2021-03-19",
+   "ratio": "10%",
+   "capital": "210万元"
+  },
+  {
+   "name": "宁波市宁盛房地产投资咨询有限公司",
+   "status": "注销",
+   "established": "2005-04-11",
+   "ratio": "90%",
+   "capital": "180万元"
+  },
+  {
+   "name": "上海东雅艺术设计工程有限公司",
+   "status": "注销",
+   "established": "1999-12-03",
+   "ratio": "45%",
+   "capital": "45万元"
+  }
+ ]
+}

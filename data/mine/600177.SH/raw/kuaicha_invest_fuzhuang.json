@@ -1,0 +1,128 @@
+{
+ "entity": "雅戈尔服装控股有限公司",
+ "source": "kuaicha invest_abroad p1-2",
+ "fetched": "2026-12-03T22:42:07.433159",
+ "total": 31,
+ "rows": [
+  {
+   "name": "大雅服饰有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 5000
+  },
+  {
+   "name": "夸父科技有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": null
+  },
+  {
+   "name": "西子文化产业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": null
+  },
+  {
+   "name": "宁波青春服装有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": null
+  },
+  {
+   "name": "安徽新昊服饰有限公司",
+   "ratio": 56.0,
+   "province": "安徽省",
+   "amount": null
+  },
+  {
+   "name": "宁波汉麻生物科技有限公司",
+   "ratio": 30.0,
+   "province": "浙江省",
+   "amount": null
+  },
+  {
+   "name": "雅戈尔(珲春)有限公司",
+   "ratio": 100.0,
+   "province": "吉林省",
+   "amount": null
+  },
+  {
+   "name": "哈特马克斯商贸有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": null
+  },
+  {
+   "name": "苏州富宫大酒店有限公司",
+   "ratio": 100.0,
+   "province": "江苏省",
+   "amount": null
+  },
+  {
+   "name": "宁波雅戈尔针织内衣有限公司",
+   "ratio": 75.0,
+   "province": "浙江省",
+   "amount": 75
+  },
+  {
+   "name": "宁波雅戈尔裤业有限公司",
+   "ratio": 75.0,
+   "province": "浙江省",
+   "amount": 1350
+  },
+  {
+   "name": "宁波雅戈尔北方服饰有限公司",
+   "ratio": 75.0,
+   "province": "浙江省",
+   "amount": 1800
+  },
+  {
+   "name": "宁波雅戈尔英立服装有限公司",
+   "ratio": 75.0,
+   "province": "浙江省",
+   "amount": 2520
+  },
+  {
+   "name": "宁波雅戈尔法轩针织有限公司",
+   "ratio": 75.0,
+   "province": "浙江省",
+   "amount": 60
+  },
+  {
+   "name": "上海雅戈尔商业广场有限公司",
+   "ratio": 100.0,
+   "province": "上海市",
+   "amount": 8000
+  },
+  {
+   "name": "雅戈尔服装制造有限公司",
+   "ratio": 75.0,
+   "province": "浙江省",
+   "amount": 5439.59
+  },
+  {
+   "name": "宁波雅戈尔南方服饰有限公司",
+   "ratio": 75.0,
+   "province": "浙江省",
+   "amount": 375
+  },
+  {
+   "name": "宁波雅戈尔针织服装有限公司",
+   "ratio": 75.0,
+   "province": "浙江省",
+   "amount": 300
+  },
+  {
+   "name": "宁波雅戈尔服饰有限公司",
+   "ratio": 95.0,
+   "province": "浙江省",
+   "amount": 26600
+  },
+  {
+   "name": "宁波雅戈尔西服有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 6500
+  }
+ ]
+}

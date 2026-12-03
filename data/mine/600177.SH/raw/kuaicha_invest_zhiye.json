@@ -1,0 +1,326 @@
+{
+ "entity": "雅戈尔置业控股有限公司",
+ "source": "kuaicha invest_abroad p1-4",
+ "fetched": "2026-12-03T22:42:07.432349",
+ "total": 63,
+ "rows": [
+  {
+   "name": "苏州雅戈尔富宫万创酒店管理有限公司",
+   "ratio": 60.0,
+   "province": "江苏省",
+   "amount": 180
+  },
+  {
+   "name": "宁波雅湖置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": null
+  },
+  {
+   "name": "雅戈尔旅游管理有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": null
+  },
+  {
+   "name": "上海雅原置业有限公司",
+   "ratio": 100.0,
+   "province": "上海市",
+   "amount": null
+  },
+  {
+   "name": "宁波鸿强房地产开发有限公司",
+   "ratio": 30.0,
+   "province": "浙江省",
+   "amount": null
+  },
+  {
+   "name": "上海昉港置业有限公司",
+   "ratio": 19.0,
+   "province": "上海市",
+   "amount": null
+  },
+  {
+   "name": "海雅众湘置业有限公司",
+   "ratio": 35.5,
+   "province": "湖南省",
+   "amount": null
+  },
+  {
+   "name": "宁波甬炽置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": null
+  },
+  {
+   "name": "杭州招雅置业有限公司",
+   "ratio": 34.286,
+   "province": "浙江省",
+   "amount": null
+  },
+  {
+   "name": "宁波甬川置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": null
+  },
+  {
+   "name": "宁波市园筑置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 500
+  },
+  {
+   "name": "宁波市雅拓商务服务有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 45676
+  },
+  {
+   "name": "宁波铂澜置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 500
+  },
+  {
+   "name": "宁波森雅商务服务有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 100
+  },
+  {
+   "name": "宁波森尔商务服务有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 100
+  },
+  {
+   "name": "宁波雅戈尔健康产业投资有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 2000
+  },
+  {
+   "name": "浙江舟山中轴置业有限公司",
+   "ratio": 50.0,
+   "province": "浙江省",
+   "amount": 5000
+  },
+  {
+   "name": "宁波铂筑置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 500
+  },
+  {
+   "name": "宁波铂境置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 500
+  },
+  {
+   "name": "甘肃雅戈尔西北置业有限公司",
+   "ratio": 60.0,
+   "province": "甘肃省",
+   "amount": 600
+  },
+  {
+   "name": "上海硅岗商贸有限公司",
+   "ratio": 100.0,
+   "province": "上海市",
+   "amount": 10
+  },
+  {
+   "name": "宁波雅戈尔东城置业有限公司",
+   "ratio": 33.3333,
+   "province": "浙江省",
+   "amount": 300
+  },
+  {
+   "name": "宁波天境置业有限公司",
+   "ratio": 33.3333,
+   "province": "浙江省",
+   "amount": 300
+  },
+  {
+   "name": "兰州雅戈尔置业有限公司",
+   "ratio": 100.0,
+   "province": "甘肃省",
+   "amount": 1000
+  },
+  {
+   "name": "上海雅戈尔置业开发有限公司",
+   "ratio": 50.0,
+   "province": "上海市",
+   "amount": 100000
+  },
+  {
+   "name": "嵊州雅戈尔盛泰置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 1000
+  },
+  {
+   "name": "宁波雅星置业有限公司",
+   "ratio": 50.0,
+   "province": "浙江省",
+   "amount": 500
+  },
+  {
+   "name": "宁波维科城西置业有限公司",
+   "ratio": 30.0,
+   "province": "浙江省",
+   "amount": 150
+  },
+  {
+   "name": "杭州雄发投资管理有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 10
+  },
+  {
+   "name": "宁波雅致园林景观有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 200
+  },
+  {
+   "name": "宁波青春投资有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 80000
+  },
+  {
+   "name": "宁波姚景房地产开发有限公司",
+   "ratio": 50.0,
+   "province": "浙江省",
+   "amount": 2025
+  },
+  {
+   "name": "上海雅戈尔置业有限公司",
+   "ratio": 100.0,
+   "province": "上海市",
+   "amount": 10
+  },
+  {
+   "name": "苏州中海雅戈尔房地产有限公司",
+   "ratio": 49.0,
+   "province": "江苏省",
+   "amount": 980
+  },
+  {
+   "name": "宁波东吴置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 100
+  },
+  {
+   "name": "宁波兴普东城房产有限公司",
+   "ratio": 40.0,
+   "province": "浙江省",
+   "amount": 400
+  },
+  {
+   "name": "宁波雅戈尔姚江置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 100
+  },
+  {
+   "name": "宁波茶亭置业有限公司",
+   "ratio": 35.0,
+   "province": "浙江省",
+   "amount": 1225
+  },
+  {
+   "name": "宁波雅戈尔汉文创意艺术设计有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 2000
+  },
+  {
+   "name": "重庆雅戈尔置业有限公司",
+   "ratio": 70.0,
+   "province": "重庆市",
+   "amount": 1400
+  },
+  {
+   "name": "宁波雅戈尔南城置业有限公司",
+   "ratio": 60.0,
+   "province": "浙江省",
+   "amount": 9000
+  },
+  {
+   "name": "宁波雅戈尔北城置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 500
+  },
+  {
+   "name": "宁波雅致装饰工程有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 1000
+  },
+  {
+   "name": "宁波雅盛地产投资咨询有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 200
+  },
+  {
+   "name": "杭州雅戈尔置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 100
+  },
+  {
+   "name": "宁波雅戈尔新城置业有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 1000
+  },
+  {
+   "name": "宁波雅戈尔达蓬山旅游投资开发有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 2000
+  },
+  {
+   "name": "苏州雅戈尔置业有限公司",
+   "ratio": 100.0,
+   "province": "江苏省",
+   "amount": 10000
+  },
+  {
+   "name": "宁波野生动物园有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 10000
+  },
+  {
+   "name": "宁波雅戈尔钱湖投资开发有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 30000
+  },
+  {
+   "name": "宁波雅戈尔钱湖置地有限公司",
+   "ratio": 30.0,
+   "province": "浙江省",
+   "amount": 780
+  },
+  {
+   "name": "苏州雅戈尔汉麻酒店管理有限公司",
+   "ratio": 100.0,
+   "province": "江苏省",
+   "amount": 100
+  },
+  {
+   "name": "宁波甬城房地产有限公司",
+   "ratio": 100.0,
+   "province": "浙江省",
+   "amount": 2000
+  }
+ ]
+}
