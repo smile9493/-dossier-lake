@@ -21,3 +21,4 @@ research.duckdb.bak*
 .dossier-lake.local.json
 *.local.*
 data-sources.local.md
+dist/

@@ -1,15 +1,16 @@
 # dossier-lake 单容器编排：TEI embed(:8080) + TEI rerank(:8081) + research-mcp(:8790) + 浏览页(:8800)
 #
 # 用法：
-#   cp .env.example .env
-#   docker compose up -d --build
+#   make bootstrap                # 全新克隆一键首跑（推荐，自动检测 GPU）
+#   make up                       # GPU 机器：本文件 + docker-compose.gpu.yml
+#   make up-cpu                   # 无 GPU：仅本文件（TEI_IMAGE 需为 cpu 版）
 #   docker compose logs -f
 #
 # 说明：
-#   - 一个容器内由 entrypoint.sh 并行拉起三个进程，任一退出整容器重建（restart 策略）。
+#   - 本文件默认不预留 GPU（任何机器可解析通过）；GPU 加速用 docker-compose.gpu.yml 覆盖。
+#   - 一个容器内由 entrypoint.sh 并行拉起各进程，任一退出整容器重建（restart 策略）。
 #   - 宿主仍可直连 8080/8081，供 etl.py --embed / eval_recall.py 使用。
 #   - research.duckdb 只读挂载；host 端入库(读写下)前先 docker compose stop，避免文件锁冲突。
-#   - 无 GPU 机器：TEI_IMAGE 换 cpu-1.8，并删掉下方 deploy.resources 的 GPU 预留段。
 
 name: dossier-lake
 
@@ -41,10 +42,3 @@ services:
       LLM_BASE_URL: ${LLM_BASE_URL:-}
       LLM_API_KEY: ${LLM_API_KEY:-}
       LLM_MODEL: ${LLM_MODEL:-}
-    deploy:
-      resources:
-        reservations:
-          devices:
-            - driver: nvidia
-              count: 1
-              capabilities: [gpu]

@@ -1,0 +1,13 @@
+interface:
+  display_name: 资本网络深度挖掘
+  short_description: 以一家公司为圆心，沿持股/控股/投资横向追查资本网络，富化被投上市公司绩效，识别口径陷阱
+  default_prompt: 使用 $capital-network-investigation 以目标公司为圆心，沿持股、控股链、实控人和历史参股横向追查 1–2 层，富化被投上市公司的绩效与股价，交付含关系网络与持仓画像的可溯源 HTML 报告。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

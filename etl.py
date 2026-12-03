@@ -8,7 +8,8 @@
 用法：
     py -3 etl.py --dossier dossier.json --code 600177.SH --db research.duckdb
     py -3 etl.py --dossier dossier.json --code 600177.SH --db research.duckdb --no-embed
-    py -3 etl.py --all --root companies/600177 --db research.duckdb
+    # 批量：py -3 scripts/bootstrap.py（全新克隆首跑）或 py -3 runner.py ingest --root .
+    # 注意：etl.py 本身一次只处理一家公司，没有 --all/--root 参数
 """
 from __future__ import annotations
 

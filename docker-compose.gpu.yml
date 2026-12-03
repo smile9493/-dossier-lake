@@ -1,0 +1,12 @@
+# GPU 加速覆盖：与 docker-compose.yml 叠加使用
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d
+# 需要宿主机安装 NVIDIA 驱动 + Docker GPU 支持（nvidia-container-toolkit / Docker Desktop GPU）。
+services:
+  dossier-lake:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

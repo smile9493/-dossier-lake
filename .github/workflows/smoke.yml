@@ -1,0 +1,45 @@
+# 冒烟测试：单测 + 从 dossier 建 FTS 库 + 宿主侧起服务自检（不依赖 GPU/TEI/模型）
+name: smoke
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: pip install -r requirements.txt
+      - name: Unit tests
+        run: python -m pytest tests/ -q
+      - name: Build FTS-only DB from dossiers
+        run: |
+          python - <<'PY'
+          import pathlib, etl
+          root = pathlib.Path("companies")
+          db = pathlib.Path("research.duckdb")
+          for p in sorted(root.glob("*/dossier.json")):
+              d = p.parent.name
+              sfx = ".SH" if d[0] in "69" else (".SZ" if d[0] in "023" else ".BJ")
+              etl.run(p, d + sfx, db, False, None)
+          print("db built")
+          PY
+      - name: Service self-check
+        run: |
+          python research_mcp.py --db research.duckdb --host 127.0.0.1 --port 18790 &
+          python web_ui.py --db research.duckdb --host 127.0.0.1 --port 18800 &
+          for i in $(seq 1 30); do
+            curl -fsS http://127.0.0.1:18800/healthz >/dev/null 2>&1 && break
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:18800/healthz
+          curl -fsS http://127.0.0.1:18800/ | grep -q "调查档案湖"
+          curl -fsS http://127.0.0.1:18800/company/600177 | grep -q "600177"
+          curl -fsS http://127.0.0.1:18800/config | grep -q "配置"
+          curl -fsS "http://127.0.0.1:18800/?q=%E5%AE%81%E6%B3%A2%E9%93%B6%E8%A1%8C" | grep -q "宁波银行"
+          python -c "import socket; socket.create_connection(('127.0.0.1', 18790), 8).close(); print('mcp ok')"

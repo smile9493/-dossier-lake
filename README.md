@@ -20,6 +20,23 @@ A股公司调查**档案湖**：`dossier.json` → DuckDB（事实层 + FTS + �
 
 原则：**结构化优先、LLM 补叙事**；向量是派生索引，随时可重建；hybrid 检索（metadata 过滤 → FTS ∪ 向量 → RRF）。
 
+## 零、全新克隆首跑（约 5 分钟 + 模型下载）
+
+```bash
+cp .env.example .env                 # 可选：改模型目录 / 端口 / TEI_RERANK_ENABLED
+py -3 -m pip install -r requirements.txt
+py -3 scripts/bootstrap.py --download-models   # 或 make bootstrap；缺模型时自动下载（约 4.5GB）
+```
+
+bootstrap 会：检查依赖与模型 → 临时起 TEI 把 `companies/*/dossier.json` 建库到 `research.duckdb`
+（embedding 失败自动降级纯 FTS）→ 构建镜像并启动单容器 → 健康检查 → 打印入口：
+
+- 浏览页 http://localhost:8800/ ；配置自检 http://localhost:8800/config ；MCP http://localhost:8790/mcp
+- GPU 自动检测：有 GPU 用 `89-1.8` 镜像 + float16；无 GPU 用 `cpu-1.8` + float32
+- 常用参数：`--rebuild`（强制重建库）、`--no-embed`（纯 FTS）、`--no-up`（只建库）
+
+已有库时日常启动：`make up`（GPU）/ `make up-cpu`（无 GPU）。调查新公司需要安装 `skills/`（见 [skills/README.md](skills/README.md)）。
+
 ## 目录
 
 | 路径 | 作用 |
@@ -32,8 +49,11 @@ A股公司调查**档案湖**：`dossier.json` → DuckDB（事实层 + FTS + �
 | `runner.py` | 批量编排状态机（discovered→…→indexed，断点续跑） |
 | `eval_recall.py` | recall@k / MRR 评测（FTS / 向量 / hybrid 对比） |
 | `Dockerfile` / `entrypoint.sh` | 单容器镜像：TEI embed + rerank + research-mcp + 浏览页 |
-| `web_ui.py` | 只读浏览页（Starlette，:8800；检索/公司档案/主体反查） |
-| `docker-compose.yml` | 单容器一键编排（8080/8081/8790/8800） |
+| `web_ui.py` | 只读浏览页（Starlette，:8800；检索/公司档案/主体反查/配置自检） |
+| `docker-compose.yml` | 单容器编排（8080/8081/8790/8800；默认不占 GPU） |
+| `docker-compose.gpu.yml` | GPU 加速覆盖（与上文件叠加） |
+| `scripts/bootstrap.py` | 全新克隆一键首跑（建库→起容器→健康检查） |
+| `skills/` | 配套调查技能包（安装方式与数据源开通清单） |
 | `deploy/tei-gpu/` | 特殊架构备用：自编译 GPU TEI（官方镜像已覆盖，通常不需要） |
 | `.github/workflows/build-tei-gpu.yml` | GHCR 自动构建 sm_89 TEI（备用） |
 
@@ -59,8 +79,8 @@ py -3 -m pip install -r requirements.txt   # duckdb jieba mcp[cli] pytest
 
 ```bash
 cp .env.example .env      # 按需改 TEI_IMAGE / 模型目录 / RESEARCH_DB_FILE
-docker compose up -d --build
-docker compose logs -f
+make bootstrap            # 或 make up（GPU 机器）/ make up-cpu（无 GPU，需 cpu 镜像）
+docker compose logs -f    # 看启动日志
 ```
 
 起好后浏览器打开 `http://<host>:8800/` 即可检索/浏览档案。

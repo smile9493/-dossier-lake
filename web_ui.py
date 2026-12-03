@@ -8,6 +8,7 @@
   /atlas            档案湖全景图谱（跨公司星座图，支持按公司筛选与缩放拖拽）
   /compare?codes=   多公司并排对比台（2~3 家公司摘要/指标/规模条/核心判断）
   /entity?name=     主体反查（跨公司 1 跳星图 + 明细）
+  /config           配置自检（服务状态 + 新用户配置指引）
   /api/quick        Cmd+K 命令面板轻量索引接口
   /static/*         静态资源（report.css / app.js）
   /healthz          健康检查
@@ -19,7 +20,9 @@ import argparse
 import html
 import json as _json
 import math
+import os
 import re
+import urllib.request
 from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import quote, urlencode
@@ -412,6 +415,7 @@ def _home_side(active_path: str) -> str:
         ("全景图谱", "/atlas", active_path == "/atlas"),
         ("公司对比", "/compare", active_path == "/compare"),
         ("主体反查", "/entity", active_path == "/entity"),
+        ("配置自检", "/config", active_path == "/config"),
     ])
 
 
@@ -1425,12 +1429,86 @@ async def healthz(request):
     return PlainTextResponse("ok")
 
 
+def _alive(url: str) -> bool:
+    try:
+        urllib.request.urlopen(url.rstrip("/") + "/health", timeout=2)
+        return True
+    except Exception:
+        return False
+
+
+def _tag(ok: bool, yes: str = "正常", no: str = "未就绪") -> str:
+    style = "" if ok else ' style="color:#a17739;border-color:#e3d3b4;background:#f7f1e3"'
+    return f'<span class="type-tag"{style}>{E(yes if ok else no)}</span>'
+
+
+def config_page(request):
+    db = os.environ.get("RESEARCH_DB", "research.duckdb")
+    docs = _scalar("SELECT count(*) FROM documents")
+    chunks = _scalar("SELECT count(*) FROM chunks")
+    vectors = _scalar("SELECT count(*) FROM chunks WHERE embedding IS NOT NULL")
+    embed_up = _alive("http://127.0.0.1:8080")
+    rerank_on = os.environ.get("TEI_RERANK_ENABLED", "1") != "0"
+    rerank_up = _alive("http://127.0.0.1:8081") if rerank_on else False
+    llm_on = bool(os.environ.get("LLM_BASE_URL") or os.environ.get("AI_BASE_URL"))
+
+    def row(name: str, key: str, ok: bool, hint: str, yes: str = "正常", no: str = "未就绪") -> str:
+        return (f"<tr><td>{E(name)}</td><td><code>{E(key)}</code></td><td>{_tag(ok, yes, no)}</td>"
+                f'<td class="muted">{E(hint)}</td></tr>')
+
+    status_rows = "".join([
+        row("事实层数据库", db, docs > 0, f"{docs} 家公司 / {chunks} 块 / {vectors} 条向量"),
+        row("TEI embedding", "TEI_EMBED_URL", embed_up,
+            ":8080 正常" if embed_up else "不可用：检索退化为纯 FTS"),
+        row("TEI rerank", "TEI_RERANK_ENABLED", rerank_up or not rerank_on,
+            "已关闭（RRF 排序，省内存）" if not rerank_on else
+            (":8081 正常" if rerank_up else "已启用但不可达：检索退化为 RRF")),
+        row("RAG LLM", "LLM_BASE_URL / LLM_MODEL", llm_on,
+            "未配置：answer 降级为带引用的抽取式"),
+    ])
+
+    guide = [
+        ("模型（约 4.5GB）", ".env: TEI_MODEL_DIR / TEI_RERANK_MODEL_DIR",
+         "README「全新克隆首跑」有下载命令；或 scripts/bootstrap.py --download-models"),
+        ("同花顺·快查密钥", "KUAICHA_API_KEY（宿主侧）",
+         "iFinD 终端→工具→常用工具→数据 MCP→开通试用→仅密钥；见 skills/capital-network-investigation/references/config-registry.md §2"),
+        ("企查查 QCC", "宿主 MCP 设置（OAuth）", "无需本地密钥；授权后以完整登记名/18 位代码查询"),
+        ("CCTV 搜索", "CCTV_KEY（api.cctv.mba）", "该服务控制台申请/购买；可选通道"),
+        ("行情旁证库", "MARKET_DB（~/.dossier-lake.local.json）", "可选：十大股东/财务结构化核验"),
+        ("调查技能包", "skills/ 目录", "安装到 ~/.qoder/skills 或 ~/.claude/skills；见 skills/README.md"),
+        ("内存控制", "TEI_RERANK_ENABLED / TEI_*_ARGS",
+         "不跑 rerank 省约 2.6GB；tokenization-workers 默认已压到 2"),
+    ]
+    guide_rows = "".join(
+        f'<tr><td>{E(a)}</td><td><code>{E(b)}</code></td><td class="muted">{E(c)}</td></tr>'
+        for a, b, c in guide)
+
+    body = f"""<section class="section hero">
+<div class="eyebrow">配置自检 <span>{date.today().isoformat()}</span></div>
+<h1>配置</h1>
+<p class="hero-subtitle">服务器侧配置实时状态 + 新用户配置指引。密钥只显示是否就绪，不显示内容。</p>
+</section>
+<section class="section">
+<div class="section-head"><div><span class="eyebrow">运行状态</span><h2>服务与数据</h2></div></div>
+<div class="table-scroll"><table><thead><tr><th>项</th><th>键</th><th>状态</th><th>说明</th></tr></thead>
+<tbody>{status_rows}</tbody></table></div>
+</section>
+<section class="section last">
+<div class="section-head"><div><span class="eyebrow">新用户指引</span><h2>这些配置在哪配</h2></div></div>
+<div class="table-scroll"><table><thead><tr><th>配置项</th><th>键 / 位置</th><th>说明</th></tr></thead>
+<tbody>{guide_rows}</tbody></table></div>
+</section>"""
+    side = _home_side("/config")
+    return _layout("配置", body, side)
+
+
 routes = [
     Route("/", home),
     Route("/company/{code}", company),
     Route("/atlas", atlas),
     Route("/compare", compare),
     Route("/entity", entity),
+    Route("/config", config_page),
     Route("/api/quick", api_quick),
     Route("/api/graph/company/{code}", api_graph_company),
     Route("/api/graph/atlas", api_graph_atlas),
