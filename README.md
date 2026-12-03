@@ -37,6 +37,10 @@ bootstrap 会：检查依赖与模型 → 临时起 TEI 把 `companies/*/dossier
 
 已有库时日常启动：`make up`（GPU）/ `make up-cpu`（无 GPU）。调查新公司需要安装 `skills/`（见 [skills/README.md](skills/README.md)）。
 
+**挖完数据同步**（标准流程）：本地 `py -3 scripts/build_db.py --embed --tei-url http://127.0.0.1:8080` 重建库
+→ `make server-push` 直推 `research.duckdb + companies/*/dossier.json` 到部署服务器并自动重建容器；
+脚本带旧盖新防护（本地 DB 过旧 / 远端有本地没有的档案会阻断）。
+
 ## 目录
 
 | 路径 | 作用 |

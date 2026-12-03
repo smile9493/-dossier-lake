@@ -16,6 +16,7 @@ help:
 	@echo "make etl-embed D=... C=...                 # 单司入库(带向量,需TEI)"
 	@echo "make mcp           # 宿主直跑检索服务 :8790"
 	@echo "make verify MCP_URL=... MCP_TOKEN=...   # MCP 鉴权与协议自检"
+	@echo "make server-push   # 挖完数据：推 DB+dossier 到 admin.wumingaicg.website 并重建容器"
 	@echo "make status        # 批量进度"
 	@echo "make skills-zip    # 打包 skills/ 为 dist/dossier-lake-skills.zip"
 	@echo "make clean         # 删库与缓存"
@@ -49,6 +50,9 @@ mcp:
 
 verify:
 	$(PY) scripts/verify_mcp.py --url "$(MCP_URL)" --token "$(MCP_TOKEN)"
+
+server-push:
+	$(PY) scripts/push_data.py
 
 status:
 	$(PY) runner.py --db $(DB) status
