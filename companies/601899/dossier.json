@@ -1,0 +1,1194 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "紫金矿业集团股份有限公司 资本网络调查",
+  "subtitle": "关系拓扑调查",
+  "root_id": "co-zijin",
+  "as_of": "2026-12-03",
+  "language": "zh",
+  "summary": "紫金矿业(601899.SH/02899.HK)是全球领先的金铜矿业公司，实际控制人为上杭县财政局（经闽西兴杭国资持22.88%），H股（香港中央结算）21.51%。与雅戈尔、吉林敖东『利润靠投资收益』完全不同，紫金是『经营驱动型』：营收从2019年1361亿增至2025年3491亿，归母净利从42.8亿增至517.8亿（约12倍），靠的是金/铜/锂矿产量扩张叠加2025-2026大宗商品超级周期（2026H1伦金均价同比+53%、伦铜+38.5%、碳酸锂+132%）。公司以『逆周期并购』著称，上市后累计并购金额超600亿元，在全球拿下卡莫阿、巨龙、塞尔维亚Timok、武里蒂卡、阿根廷3Q锂盐湖等世界级矿山，2026年上半年跻身全球前三。",
+  "core_ids": [
+   "co-zijin",
+   "inv-minxi",
+   "gov-shanghang",
+   "mine-kamoa",
+   "mine-julong",
+   "mine-timok",
+   "mine-buritica",
+   "mine-li3q",
+   "co-longjing",
+   "inv-zijin-gold",
+   "inv-zijin-intl"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-zijin",
+   "name": "紫金矿业集团股份有限公司",
+   "short_name": "紫金矿业",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "A+H上市全球矿业巨头(601899.SH/02899.HK)，2000-09成立，总部福建上杭。主营金、铜、锂等金属矿产资源勘查与开发。国有控股（上杭县财政局），2026H1跻身全球矿企前三。经营驱动型：利润随金铜锂产量与价格周期波动，而非依赖投资收益。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "601899.SH / 02899.HK（A+H）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "2000-09成立；2008-04-25 A股上市",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "注册地/总部",
+     "value": "福建省龙岩市上杭县紫金大道1号",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "实际控制人",
+     "value": "上杭县财政局（经闽西兴杭国资22.88%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025营收",
+     "value": "3490.8亿元",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "2025归母净利",
+     "value": "517.8亿元（2019年为42.8亿，约12倍）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "主营构成(2026H1)",
+     "value": "冶炼产品1022.8亿 + 矿产品966.0亿 + 贸易550.7亿（亿元）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "总市值/PB/PE",
+     "value": "约6310亿元 / PB3.03 / PE8.83（2026-11-20）",
+     "sources": [
+      "S004"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-minxi",
+   "name": "闽西兴杭国有资产投资经营有限公司",
+   "short_name": "闽西兴杭国资",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 4,
+   "summary": "紫金矿业第一大股东，持22.88%。上杭县财政局100%持股的国有独资平台，是紫金的控股股东。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "22.88%（第一大股东）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "国有独资（上杭县财政局100%）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gov-shanghang",
+   "name": "上杭县财政局",
+   "short_name": "上杭县财政局",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 3,
+   "summary": "紫金矿业实际控制人。经闽西兴杭国资100%→持紫金22.88%，为地方国资控股。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "控制路径",
+     "value": "上杭县财政局→100%闽西兴杭国资→22.88%紫金",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mine-kamoa",
+   "name": "卡莫阿-卡库拉铜矿（刚果金）",
+   "short_name": "卡莫阿铜矿",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 5,
+   "summary": "全球顶级铜矿（刚果金），铜资源量超4300万吨。2015-05紫金以4.12亿美元收购艾芬豪旗下卡莫阿49.5%股权（含债权），是紫金逆周期并购的标志性一役，使其铜资源量跃入国际第一梯队。",
+   "sources": [
+    "S005"
+   ],
+   "fields": [
+    {
+     "label": "紫金权益",
+     "value": "49.5%（2015-05收购，4.12亿美元）",
+     "sources": [
+      "S005"
+     ]
+    },
+    {
+     "label": "资源量",
+     "value": "铜资源量超4300万吨（全球前列）",
+     "sources": [
+      "S005"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mine-julong",
+   "name": "巨龙铜业（西藏）",
+   "short_name": "巨龙铜矿",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 4,
+   "summary": "中国最大铜矿之一（西藏）。2020年紫金收购巨龙铜业50.1%权益取得控制权，二期已投产，是紫金国内铜产量增长的核心支撑。",
+   "sources": [
+    "S005"
+   ],
+   "fields": [
+    {
+     "label": "紫金权益",
+     "value": "50.1%（2020收购）",
+     "sources": [
+      "S005"
+     ]
+    },
+    {
+     "label": "状态",
+     "value": "二期投产，支撑铜产量增长",
+     "sources": [
+      "S006"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mine-timok",
+   "name": "塞尔维亚紫金铜业（Timok/BOR）",
+   "short_name": "塞尔维亚紫金",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 4,
+   "summary": "紫金在欧洲的铜金基地。2018-2019全面收购塞尔维亚Timok铜(金)矿上、下带矿100%权益，并运营BOR铜业，是紫金欧洲桥头堡。",
+   "sources": [
+    "S005"
+   ],
+   "fields": [
+    {
+     "label": "紫金权益",
+     "value": "Timok上/下带矿100%（2019全面收购）",
+     "sources": [
+      "S005"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mine-buritica",
+   "name": "武里蒂卡金矿（哥伦比亚）",
+   "short_name": "武里蒂卡金矿",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "哥伦比亚大型金矿。2020年紫金收购武里蒂卡金矿69.28%股权，是其在南美的核心金矿资产。",
+   "sources": [
+    "S005"
+   ],
+   "fields": [
+    {
+     "label": "紫金权益",
+     "value": "69.28%（2020收购）",
+     "sources": [
+      "S005"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mine-li3q",
+   "name": "阿根廷3Q锂盐湖",
+   "short_name": "3Q锂盐湖",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 4,
+   "summary": "位于南美『锂三角』的世界级锂盐湖。2021-10紫金收购加拿大新锂公司（LIEX）100%股权，核心资产即3Q锂盐湖，标志紫金切入新能源锂赛道。",
+   "sources": [
+    "S005",
+    "S006"
+   ],
+   "fields": [
+    {
+     "label": "紫金权益",
+     "value": "100%（2021-10 收购新锂公司LIEX）",
+     "sources": [
+      "S005"
+     ]
+    },
+    {
+     "label": "区位",
+     "value": "阿根廷『锂三角』，世界级盐湖",
+     "sources": [
+      "S005"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-longjing",
+   "name": "龙净环保（紫金龙净）",
+   "short_name": "紫金龙净",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 4,
+   "summary": "A股环保上市龙头(600388.SH)。紫金矿业集团2022年起通过二级市场持续增持取得控制权，2025-02持股21.08%，为控股股东。主营大气污染治理/环保装备。是紫金矿业唯一控股的A股上市公司，承载其『矿业+环保』协同布局。市值约230.9亿元，2025年股价+28.9%。",
+   "sources": [
+    "S007",
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600388.SH",
+     "sources": [
+      "S007"
+     ]
+    },
+    {
+     "label": "紫金持股",
+     "value": "21.08%（控股，2025-02，连续增持）",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "市值/PB/PE",
+     "value": "约230.9亿元 / PB1.74 / PE18.1（2026-11-20）",
+     "sources": [
+      "S007"
+     ]
+    },
+    {
+     "label": "2025股价",
+     "value": "+28.9%",
+     "sources": [
+      "S007"
+     ]
+    },
+    {
+     "label": "主营",
+     "value": "大气污染治理、环保装备制造",
+     "sources": [
+      "S007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-zijin-gold",
+   "name": "紫金黄金(集团)有限公司",
+   "short_name": "紫金黄金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 4,
+   "summary": "紫金100%持股的黄金板块平台（2023-11成立，注册资本50亿元）。整合黄金矿山资产与投资，是紫金黄金业务的专业化运营与持股主体。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "紫金持股",
+     "value": "100%",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "50亿元",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-zijin-intl",
+   "name": "紫金国际控股有限公司",
+   "short_name": "紫金国际控股",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "紫金100%持股的海外/国际业务平台（海南，180亿元注册资本，2020成立）。承载海外矿业投资的境内控股平台。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "紫金持股",
+     "value": "100%",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "180亿元（海南）",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-zijin-sh",
+   "name": "紫金矿业投资(上海)有限公司",
+   "short_name": "紫金投资(上海)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "紫金100%持股的专业投资平台（上海，10亿元，2021成立）。从事股权投资/资产管理，并作为厦门紫信系列创投基金的关联主体。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "紫金持股",
+     "value": "100%",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "定位",
+     "value": "股权投资/资产管理平台",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fin-zijin-finance",
+   "name": "紫金矿业集团财务有限公司",
+   "short_name": "紫金财务公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "紫金96%控股的非银行金融机构（2009成立）——集团内部资金归集与结算平台，属内部金融服务。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "紫金持股",
+     "value": "96%",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "类型",
+     "value": "非银行金融机构（集团财务公司）",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fin-shanghang-bank",
+   "name": "福建上杭农村商业银行股份有限公司",
+   "short_name": "上杭农商行",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "紫金持10%的本地农商行，属财务性参股的金融资产（总部上杭，与紫金同城）。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "紫金持股",
+     "value": "10%（7.32亿元/股）",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-hydrogen",
+   "name": "福大紫金氢能科技股份有限公司",
+   "short_name": "福大紫金氢能",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "紫金63.29%控股的氢能科技公司（2022成立），布局新兴能源/储氢材料，是紫金切入氢能赛道的平台。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "紫金持股",
+     "value": "63.29%（控股）",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "方向",
+     "value": "氢能/储氢材料/新能源",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-changqing",
+   "name": "福建常青新能源科技有限公司",
+   "short_name": "常青新能源",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "紫金参股30%的动力电池回收/梯次利用公司（2018成立），属锂电回收环节布局，与紫金锂资源战略协同。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "紫金持股",
+     "value": "30%（参股）",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "方向",
+     "value": "动力电池回收/梯次利用",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-gov-minxi",
+   "from": "gov-shanghang",
+   "to": "inv-minxi",
+   "type": "ownership",
+   "label": "100%持股",
+   "percent": 100,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "id": "rel-minxi-zijin",
+   "from": "inv-minxi",
+   "to": "co-zijin",
+   "type": "ownership",
+   "label": "控股22.88%",
+   "percent": 22.88,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "id": "rel-zijin-kamoa",
+   "from": "co-zijin",
+   "to": "mine-kamoa",
+   "type": "investment",
+   "label": "持股49.5%（2015收购）",
+   "percent": 49.5,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S005"
+   ]
+  },
+  {
+   "id": "rel-zijin-julong",
+   "from": "co-zijin",
+   "to": "mine-julong",
+   "type": "ownership",
+   "label": "控股50.1%（2020收购）",
+   "percent": 50.1,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S005"
+   ]
+  },
+  {
+   "id": "rel-zijin-timok",
+   "from": "co-zijin",
+   "to": "mine-timok",
+   "type": "ownership",
+   "label": "100%权益（2019全面收购）",
+   "percent": 100,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S005"
+   ]
+  },
+  {
+   "id": "rel-zijin-buritica",
+   "from": "co-zijin",
+   "to": "mine-buritica",
+   "type": "investment",
+   "label": "持股69.28%（2020收购）",
+   "percent": 69.28,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S005"
+   ]
+  },
+  {
+   "id": "rel-zijin-li3q",
+   "from": "co-zijin",
+   "to": "mine-li3q",
+   "type": "ownership",
+   "label": "100%（2021收购新锂公司）",
+   "percent": 100,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S005"
+   ]
+  },
+  {
+   "id": "rel-zijin-longjing",
+   "from": "co-zijin",
+   "to": "co-longjing",
+   "type": "ownership",
+   "label": "控股21.08%（2022起增持取得控制权）",
+   "percent": 21.08,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ]
+  },
+  {
+   "id": "rel-zijin-goldpt",
+   "from": "co-zijin",
+   "to": "inv-zijin-gold",
+   "type": "ownership",
+   "label": "100%全资（黄金板块平台）",
+   "percent": 100,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ]
+  },
+  {
+   "id": "rel-zijin-intl",
+   "from": "co-zijin",
+   "to": "inv-zijin-intl",
+   "type": "ownership",
+   "label": "100%全资（海外平台）",
+   "percent": 100,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ]
+  },
+  {
+   "id": "rel-zijin-sh",
+   "from": "co-zijin",
+   "to": "inv-zijin-sh",
+   "type": "ownership",
+   "label": "100%全资（投资平台）",
+   "percent": 100,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ]
+  },
+  {
+   "id": "rel-zijin-finance",
+   "from": "co-zijin",
+   "to": "fin-zijin-finance",
+   "type": "ownership",
+   "label": "控股96%（集团财务公司）",
+   "percent": 96,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ]
+  },
+  {
+   "id": "rel-zijin-shbank",
+   "from": "co-zijin",
+   "to": "fin-shanghang-bank",
+   "type": "investment",
+   "label": "参股10%（本地农商行）",
+   "percent": 10,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ]
+  },
+  {
+   "id": "rel-zijin-h2",
+   "from": "co-zijin",
+   "to": "co-hydrogen",
+   "type": "ownership",
+   "label": "控股63.29%（氢能）",
+   "percent": 63.29,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ]
+  },
+  {
+   "id": "rel-zijin-cq",
+   "from": "co-zijin",
+   "to": "co-changqing",
+   "type": "investment",
+   "label": "参股30%（锂电回收）",
+   "percent": 30,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "紫金矿业 工商基本信息",
+   "url": "#source-S001",
+   "kind": "registry",
+   "publisher": "同花顺·快查",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "orgid 03134633",
+   "excerpt": "2000-09成立，上杭县，A+H上市，国有控股。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S002",
+   "title": "紫金矿业 穿透股东/控制链",
+   "url": "#source-S002",
+   "kind": "registry",
+   "publisher": "同花顺·快查",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "basic_get_penetrate_holder_info orgid 03134633",
+   "excerpt": "上杭县财政局100%→闽西兴杭国资22.88%→紫金；香港中央结算21.51%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S003",
+   "title": "紫金矿业 历年利润与主营构成",
+   "url": "#source-S003",
+   "kind": "registry",
+   "publisher": "NAS 冷库 market.duckdb（Tushare finance_income/fina_mainbz）",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "finance_income/fina_mainbz symbol=SH601899",
+   "excerpt": "营收2019=1361→2025=3490.8亿；归母2019=42.8→2025=517.8亿；2026H1冶炼1022.8/矿产966/贸易550.7亿。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S004",
+   "title": "行情与估值",
+   "url": "#source-S004",
+   "kind": "registry",
+   "publisher": "本地行情库 market.duckdb（Tushare）",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "valuation_daily SH601899",
+   "excerpt": "市值约6310亿元，PB3.03，PE8.83，股息3.36%（2026-11-20）。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S005",
+   "title": "紫金矿业发展历程/海外并购（官网 + 财经媒体）",
+   "url": "https://www.zjky.cn/about/history.htm",
+   "kind": "official",
+   "publisher": "紫金矿业官网 + 新浪财经/雪球/虎嗅",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "官网发展历程 + 并购报道",
+   "excerpt": "2015卡莫阿49.5%(4.12亿美元)、2019塞尔维亚Timok 100%、2020武里蒂卡69.28%/巨龙50.1%/奥罗拉100%、2021阿根廷3Q锂盐湖；累计并购超600亿。",
+   "src_type": "权威媒体"
+  },
+  {
+   "id": "S006",
+   "title": "紫金矿业2026半年报与2026-2028产量路线图",
+   "url": "https://www.zjky.cn/upload/file/2026/08/21/e978b5218f824602a4db3f5b20f4dd6f.pdf",
+   "kind": "official",
+   "publisher": "紫金矿业2026半年报 + 雪球路线图分析",
+   "published_at": "2026-08-21",
+   "observed_at": "2026-12-03",
+   "locator": "2026半年报",
+   "excerpt": "2026H1伦金均价+53%、伦铜+38.5%、碳酸锂+132%；计划2028矿产铜150-160万吨(+49% vs 2023)、金+47%。",
+   "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S007",
+   "title": "龙净环保(600388) 行情与估值",
+   "url": "#source-S007",
+   "kind": "registry",
+   "publisher": "本地行情库 market.duckdb（Tushare）",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "valuation_daily/daily_bars SH600388",
+   "excerpt": "市值230.9亿，PB1.74，PE18.1；2025股价+28.9%。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S008",
+   "title": "紫金矿业 全量对外投资(78笔)与持股明细",
+   "url": "#source-S008",
+   "kind": "registry",
+   "publisher": "同花顺·快查（basic_get_invest_abroad orgid 03134633）+ NAS stk_holdertrade",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "orgid 03134633 对外投资78笔",
+   "excerpt": "龙净环保21.08%(控股A股)、紫金黄金100%、紫金国际控股100%、投资上海100%、财务公司96%、上杭农商行10%、福大紫金氢能63.29%、常青新能源30%。",
+   "src_type": "数据库实测"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-operating-driven",
+   "title": "核心：经营驱动型——利润随金铜锂产量与周期，12倍增长靠实业",
+   "text": "紫金与雅戈尔、吉林敖东『利润靠投资收益』截然不同：营收2019年1361亿→2025年3490.8亿，归母净利42.8亿→517.8亿（约12倍），营业利润2025达821.1亿。增长来自金/铜/锂矿产量扩张 + 2025-2026大宗商品超级周期（2026H1伦金均价同比+53%、伦铜+38.5%、碳酸锂+132%）。这是真正的『经营驱动』——利润来自采矿卖金属，而非参股金融的权益法或分红。对照：同为资源/周期股，紫金PE仅8.83而净利爆发，与雅戈尔/吉林敖东依靠权益法的『虚胖利润』形成鲜明反差。",
+   "sources": [
+    "S003",
+    "S006"
+   ],
+   "entity_ids": [
+    "co-zijin"
+   ]
+  },
+  {
+   "id": "finding-control",
+   "title": "地方国资控股：上杭县财政局经闽西兴杭持22.88%，H股占21.51%",
+   "text": "紫金实际控制人为上杭县财政局（100%持闽西兴杭国资，后者持紫金22.88%），属地方国企控股。H股（香港中央结算代理人）持21.51%、香港中央结算6.31%，境外流通盘大，阿布扎比投资局、摩根大通、瑞银等外资在册。国资相对控股 + 市场化经营，是紫金兼具资源获取力与经营效率的治理基础。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zijin",
+    "inv-minxi",
+    "gov-shanghang"
+   ]
+  },
+  {
+   "id": "finding-full-network",
+   "title": "全量网络：78笔投资构成『矿业为主 + 金融/新能源/环保为辅』的集团矩阵",
+   "text": "按快查工商全量对外投资（78笔）梳理，紫金的资本版图分四层：①矿业核心资产——卡莫阿、巨龙、塞尔维亚Timok、武里蒂卡、3Q锂盐湖等世界级矿山；②专业平台——紫金黄金(集团)100%(黄金板块)、紫金国际控股100%(海外,180亿)、紫金矿业投资(上海)100%(投资)、金璞矿业100%；③金融牌照——集团财务公司96%(内部金融)、上杭农商行10%(本地银行)；④新能源/环保——福大紫金氢能63.29%(氢能)、常青新能源30%(锂电回收)、并控股A股龙净环保21.08%(环保)。与前两例（雅戈尔/吉林敖东）最大不同：紫金的平台都是『为实业扩张服务』的产业/投融资平台，而非靠投资收益粉饰利润。",
+   "sources": [
+    "S008"
+   ],
+   "entity_ids": [
+    "co-zijin",
+    "co-longjing",
+    "inv-zijin-gold",
+    "inv-zijin-intl",
+    "inv-zijin-sh",
+    "fin-zijin-finance",
+    "fin-shanghang-bank",
+    "co-hydrogen",
+    "co-changqing"
+   ]
+  },
+  {
+   "id": "finding-reverse",
+   "title": "反向核验：龙净环保是紫金唯一A股控股平台；自身被陆股通/券商小幅减持",
+   "text": "反向扫描全市场『大股东含紫金』的股票，只命中龙净环保(600388)——即紫金在A股的唯一控股上市平台，且2024-2025持续增持至21.08%。反向看紫金自身股东变动：2026年下半年主要为陆股通(香港中央结算)、中金上海分公司、国泰君安等券商营业部的小额减持（<0.04%级），无控股股东或大机构大幅减持，控制权稳定。与雅戈尔『控股股东连续22次增持』不同，紫金国资控股比例仅22.88%，且未见控股方主动增持。",
+   "sources": [
+    "S008",
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zijin",
+    "co-longjing",
+    "inv-minxi"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "section-core",
+   "title": "核心：经营驱动 vs 投资驱动的分野",
+   "kicker": "三案对照",
+   "intro": "紫金是『实业赚钱』，雅戈尔/吉林敖东是『投资赚钱』。",
+   "blocks": [
+    {
+     "title": "12倍利润靠挖矿",
+     "text": "营收1361→3491亿，归母42.8→517.8亿；利润来自金铜锂产量+价格，非投资收益。",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "title": "对照前两案",
+     "text": "雅戈尔利润101%靠投资、吉林敖东91%靠广发权益法；紫金PE8.83是实打实的经营利润。",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [],
+ "timeline": [
+  {
+   "date": "2000-09-06",
+   "title": "紫金矿业成立",
+   "text": "在福建上杭成立，开发紫金山金铜矿起家。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-zijin"
+   ]
+  },
+  {
+   "date": "2008-04-25",
+   "title": "A股上市（此前2003年H股上市）",
+   "text": "形成A+H两地上市格局。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-zijin"
+   ]
+  },
+  {
+   "date": "2015-05-01",
+   "title": "低价区间收购卡莫阿（2015年铜价低谷）：4.12亿美元收购49.5%",
+   "text": "铜价低谷期收购艾芬豪旗下刚果金卡莫阿铜矿49.5%股权及债权，铜资源量跃入国际第一梯队。",
+   "sources": [
+    "S005"
+   ],
+   "entity_ids": [
+    "co-zijin",
+    "mine-kamoa"
+   ]
+  },
+  {
+   "date": "2019-01-01",
+   "title": "全面收购塞尔维亚Timok铜(金)矿",
+   "text": "取得Timok上、下带矿100%权益，建立欧洲铜金基地。",
+   "sources": [
+    "S005"
+   ],
+   "entity_ids": [
+    "co-zijin",
+    "mine-timok"
+   ]
+  },
+  {
+   "date": "2020-01-01",
+   "title": "一年三购：武里蒂卡69.28%、巨龙50.1%、奥罗拉100%",
+   "text": "收购哥伦比亚武里蒂卡金矿69.28%、西藏巨龙铜业50.1%、圭亚那奥罗拉金矿100%。",
+   "sources": [
+    "S005"
+   ],
+   "entity_ids": [
+    "co-zijin",
+    "mine-buritica",
+    "mine-julong"
+   ]
+  },
+  {
+   "date": "2021-10-01",
+   "title": "切入锂赛道：收购阿根廷3Q锂盐湖",
+   "text": "收购加拿大新锂公司(LIEX)100%股权，核心资产为阿根廷3Q锂盐湖，布局新能源。",
+   "sources": [
+    "S005"
+   ],
+   "entity_ids": [
+    "co-zijin",
+    "mine-li3q"
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "title": "2024年分红约101亿元",
+   "text": "港股每10股派2.8元+中期分红，全年分红总额约101亿元。",
+   "sources": [
+    "S005"
+   ],
+   "entity_ids": [
+    "co-zijin"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "2025年归母净利517.8亿元",
+   "text": "营收3490.8亿、归母517.8亿，较2019年增长约12倍。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-zijin"
+   ]
+  },
+  {
+   "date": "2026-08-21",
+   "title": "2026H1：金+53%铜+38.5%锂+132%，跻身全球前三",
+   "text": "伦金均价4693美元/盎司(+53%)、伦铜13083美元/吨(+38.5%)、碳酸锂16.34万/吨(+132%)；公司进入全球矿企前三。",
+   "sources": [
+    "S006"
+   ],
+   "entity_ids": [
+    "co-zijin"
+   ]
+  },
+  {
+   "date": "2022-05-01",
+   "title": "控股龙净环保，切入环保板块",
+   "text": "紫金通过二级市场增持取得龙净环保(600388)控制权，将其作为矿业+环保协同平台，后续增持至21.08%。",
+   "sources": [
+    "S008"
+   ],
+   "entity_ids": [
+    "co-zijin",
+    "co-longjing"
+   ]
+  },
+  {
+   "date": "2025-05-27",
+   "title": "公告分拆紫金黄金国际赴港上市",
+   "text": "拟将境外黄金矿山资产重组至紫金黄金国际并分拆港股上市，高估值黄金资产单飞。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zijin"
+   ]
+  },
+  {
+   "date": "2026-01-29",
+   "title": "股价见顶43.45元（PE25.4/PB6.9，市值1.15万亿）",
+   "text": "金价冲上5500美元、盈利与估值三重顶，紫金市值达1.15万亿。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zijin"
+   ]
+  },
+  {
+   "date": "2026-06-24",
+   "title": "金价暴跌，板块系统性回调（Q2 -26.4%）",
+   "text": "美联储转鹰、美元美债双高、获利踩踏，金价急跌，紫金Q2跌26.4%。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zijin"
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "title": "现货金跌破4000美元，紫金二次下跌",
+   "text": "金价跌破4000美元关口，叠加证金减持/资金切向科技，紫金Q4再跌19.2%至23.73。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zijin"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025营收",
+   "value": "3490.8亿元",
+   "detail": "2019年为1361亿",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "2025归母净利",
+   "value": "517.8亿元",
+   "detail": "2019年42.8亿，约12倍",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "实际控制人",
+   "value": "上杭县财政局",
+   "detail": "经闽西兴杭国资持22.88%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "总市值/PB/PE",
+   "value": "6310亿/PB3.03/PE8.83",
+   "detail": "2026-11-20",
+   "sources": [
+    "S004"
+   ]
+  },
+  {
+   "label": "累计并购金额",
+   "value": "超600亿元",
+   "detail": "上市以来逆周期并购",
+   "sources": [
+    "S005"
+   ]
+  },
+  {
+   "label": "股息率",
+   "value": "约3.36%",
+   "detail": "2024全年分红约101亿",
+   "sources": [
+    "S004"
+   ]
+  },
+  {
+   "label": "对外投资笔数",
+   "value": "78笔（工商全量）",
+   "detail": "矿业+平台+金融+新能源",
+   "sources": [
+    "S008"
+   ]
+  },
+  {
+   "label": "A股控股平台",
+   "value": "龙净环保21.08%",
+   "detail": "市值230.9亿",
+   "sources": [
+    "S007",
+    "S008"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "紫金矿业2025年营收3490.8亿元、归母净利517.8亿元，2019年分别为1361亿、42.8亿。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-zijin"
+   ],
+   "source_ids": [
+    "S003"
+   ],
+   "locator": "finance_income 年报",
+   "published_at": "2026-04-01",
+   "effective_at": null,
+   "as_of": "2026-12-03",
+   "accessed_at": "2026-12-03",
+   "evidence": []
+  },
+  {
+   "id": "c2",
+   "text": "上杭县财政局经闽西兴杭国资100%持股→持有紫金22.88%，为实际控制人。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-zijin",
+    "inv-minxi",
+    "gov-shanghang"
+   ],
+   "source_ids": [
+    "S002"
+   ],
+   "locator": "穿透股东",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-03",
+   "accessed_at": "2026-12-03",
+   "evidence": []
+  },
+  {
+   "id": "c3",
+   "text": "紫金2015年以4.12亿美元收购卡莫阿铜矿49.5%股权，2021年收购阿根廷3Q锂盐湖，累计并购超600亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-zijin"
+   ],
+   "source_ids": [
+    "S005"
+   ],
+   "locator": "官网发展历程+并购报道",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-03",
+   "accessed_at": "2026-12-03",
+   "evidence": []
+  }
+ ],
+ "evidence_manifest": []
+}

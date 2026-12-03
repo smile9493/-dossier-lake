@@ -1,0 +1,3512 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "雅戈尔时尚股份有限公司｜深度背景调查",
+  "subtitle": "男装主业、地产收缩与股权投资驱动的资本结构",
+  "root_id": "co-youngor",
+  "as_of": "2026-12-03",
+  "summary": "雅戈尔（600177.SH）是一家以男装起家、深度绑定宁波的民营控股上市公司。名义主业为品牌服装，2025年时尚板块营收74.33亿元却只贡献0.96亿元净利；地产结转41.57亿元并首次亏损1.06亿元；公司24.47亿元归母净利润几乎全部来自对宁波银行、中信股份等蓝筹的股权投资（投资净利24.71亿元）。2026年5月完成代际传承，李如成卸任、其女李寒穷接任董事长兼总裁，控股股东雅戈尔控股持股40.33%。",
+  "core_ids": [
+   "co-youngor",
+   "person-li-rucheng",
+   "person-li-hanqiong",
+   "co-group",
+   "co-holding",
+   "co-nbcb",
+   "co-citic",
+   "co-gree",
+   "co-citic-sec",
+   "co-yintai",
+   "brand-youngor",
+   "inv-ygc-invest",
+   "inv-hongyi-cap",
+   "inv-hongyi-fund"
+  ],
+  "language": "zh-CN",
+  "navigation": [
+   {
+    "label": "先认识公司",
+    "target": "overview"
+   },
+   {
+    "label": "关联公司主线",
+    "target": "network"
+   },
+   {
+    "label": "资本与股东",
+    "target": "section-capital"
+   },
+   {
+    "label": "资本网络",
+    "target": "section-network"
+   },
+   {
+    "label": "三大板块与资金",
+    "target": "section-segments"
+   },
+   {
+    "label": "品牌与渠道",
+    "target": "section-brand"
+   },
+   {
+    "label": "人物与传承",
+    "target": "section-people"
+   },
+   {
+    "label": "核心问题",
+    "target": "questions"
+   },
+   {
+    "label": "完整资料档案",
+    "target": "archives"
+   }
+  ]
+ },
+ "entities": [
+  {
+   "id": "co-youngor",
+   "name": "雅戈尔时尚股份有限公司",
+   "short_name": "雅戈尔",
+   "type": "company",
+   "status": "current",
+   "cluster": "company",
+   "importance": 5,
+   "summary": "上交所主板上市公司（600177.SH），前身1979年青春服装厂。业务横跨品牌服装（时尚）、地产开发与股权投资三大板块；2023年12月由“雅戈尔集团股份有限公司”更名为现名，2026年5月完成代际传承，李寒穷接任董事长兼总裁。",
+   "aliases": [
+    "雅戈尔集团股份有限公司（旧名）",
+    "YOUNGOR"
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S004"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600177.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "公司全称",
+     "value": "雅戈尔时尚股份有限公司（2023-12 更名）",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "注册/办公地",
+     "value": "浙江省宁波市海曙区鄞县大道西段2号",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "李寒穷（2026-05 起，董事长兼总裁）",
+     "sources": [
+      "S004"
+     ]
+    },
+    {
+     "label": "集团口径（勿混用）",
+     "value": "雅戈尔集团2025销售收入1812亿元、总资产1212亿元，含未上市板块",
+     "sources": [
+      "S014"
+     ]
+    },
+    {
+     "label": "实际控制人",
+     "value": "李如成",
+     "sources": [
+      "S005"
+     ]
+    },
+    {
+     "label": "2025年营业收入",
+     "value": "115.82 亿元，同比 -18.37%",
+     "sources": [
+      "S001",
+      "S003"
+     ]
+    },
+    {
+     "label": "2025年归母净利润",
+     "value": "24.47 亿元，同比 -11.57%",
+     "sources": [
+      "S001",
+      "S003"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "三大板块：时尚（品牌服装）、地产开发、股权投资。2025年归母净利润几乎全部来自投资业务。",
+     "date": "2026-04-28",
+     "sources": [
+      "S001",
+      "S002"
+     ]
+    },
+    {
+     "text": "2023年12月完成名称变更，聚焦时尚主业，证券简称仍为“雅戈尔”。",
+     "date": "2023-12-28",
+     "sources": [
+      "S008"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "title": "公司是什么",
+     "text": "一家以男装起家、深度绑定宁波的民营控股上市公司。名义主业为品牌服装，但盈利高度依赖对宁波银行、中信股份等金融/蓝筹资产的长期股权投资，被市场称为“服装界的伯克希尔”。",
+     "sources": [
+      "S002",
+      "S012"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-li-rucheng",
+   "name": "李如成",
+   "type": "person",
+   "status": "current",
+   "role": "创始人、实际控制人（2026-05 卸任董事长）",
+   "cluster": "people",
+   "importance": 5,
+   "summary": "1951年生，雅戈尔创始人、实际控制人。通过持有雅戈尔集团51%→全资持有雅戈尔控股→持有上市公司40.33%形成控制，另直接持股2.82%。2026年5月卸任董事长、退出日常经营，仍为实际控制人。 除通过宁波雅戈尔控股间接控制外，李如成个人还直接持有上市公司 2.8212%（1.304亿股），位列十大股东第四。",
+   "sources": [
+    "S004",
+    "S005",
+    "S009"
+   ],
+   "career": [
+    {
+     "date": "1981-01-01",
+     "title": "经营青春服装厂",
+     "text": "自1981年起经营前身青春服装厂，后创立雅戈尔。",
+     "sources": [
+      "S009"
+     ]
+    },
+    {
+     "date": "2026-05-21",
+     "title": "卸任董事长",
+     "text": "不再参选第十二届董事，届满后退出日常经营决策。",
+     "sources": [
+      "S004"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "个人直接持股(上市公司)",
+     "value": "2.8212%（1.304亿股，2026-09-30 十大股东）",
+     "sources": [
+      "S021"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "2.82%（2026-09-30）",
+     "sources": [
+      "S005"
+     ]
+    },
+    {
+     "label": "控制路径",
+     "value": "通过宁波雅戈尔控股间接控制上市公司",
+     "sources": [
+      "S005"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-li-hanqiong",
+   "name": "李寒穷",
+   "type": "person",
+   "status": "current",
+   "role": "董事长兼总裁、法定代表人（2026-05 起）",
+   "cluster": "people",
+   "importance": 5,
+   "summary": "1977年生，李如成之女，香港居民。持有雅戈尔集团49%；历任公司副董事长、总经理、总裁，2026-05-21当选董事长兼总裁、法定代表人。直接持有上市公司约0.09%。",
+   "sources": [
+    "S004",
+    "S002"
+   ],
+   "career": [
+    {
+     "date": "2016-01-01",
+     "title": "兼任总经理",
+     "text": "2016年兼任公司总经理。",
+     "sources": [
+      "S004"
+     ]
+    },
+    {
+     "date": "2017-01-01",
+     "title": "任副董事长",
+     "text": "2017年任公司副董事长。",
+     "sources": [
+      "S004"
+     ]
+    },
+    {
+     "date": "2023-01-01",
+     "title": "副董事长兼总裁",
+     "text": "2023年起任副董事长兼总裁。",
+     "sources": [
+      "S004"
+     ]
+    },
+    {
+     "date": "2026-05-21",
+     "title": "董事长兼总裁",
+     "text": "当选第十二届董事长兼总裁、法定代表人。",
+     "sources": [
+      "S004"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "约0.09%（约400万股）",
+     "sources": [
+      "S002",
+      "S016"
+     ]
+    },
+    {
+     "label": "身份",
+     "value": "香港居民；持有雅戈尔集团49%",
+     "sources": [
+      "S016"
+     ]
+    },
+    {
+     "label": "持雅戈尔集团",
+     "value": "49%（与父李如成51%共同控制顶层平台）",
+     "sources": [
+      "S022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-holding",
+   "name": "宁波雅戈尔控股有限公司",
+   "short_name": "雅戈尔控股",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 4,
+   "summary": "上市公司控股股东，李如成设立并控制。2026-09-30持有上市公司40.33%股份。 与李如成个人(2.82%)、雅戈尔集团(0.86%)合计控制 44.01%，控制权稳固。",
+   "sources": [
+    "S005"
+   ],
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "40.33%（2026-09-30）",
+     "sources": [
+      "S005"
+     ]
+    },
+    {
+     "label": "历史持股",
+     "value": "2026-06-30 为39.52%；2025-12-31 为38.90%",
+     "sources": [
+      "S005"
+     ]
+    },
+    {
+     "label": "雅戈尔系合计持股(上市公司)",
+     "value": "44.01%（控股40.33% + 李如成2.82% + 集团0.86%，2026-09-30）",
+     "sources": [
+      "S021"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-kunlun",
+   "name": "昆仑信托·添盈投资一号集合资金信托计划",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "上市公司第二大股东，2026-09-30 持4.024亿股（8.7037%），较2025年末9.24%下降，属财务投资的信托集合资金计划。",
+   "sources": [
+    "S005"
+   ],
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "8.70%（2026-09-30）",
+     "sources": [
+      "S005"
+     ]
+    },
+    {
+     "label": "持股(股数)",
+     "value": "4.024亿股（8.7037%，2026-09-30，较上期-1300万股）",
+     "sources": [
+      "S021"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-csf",
+   "name": "中国证券金融股份有限公司",
+   "short_name": "证金公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "国家队机构股东，2026-09-30持股5.43%，多个季度保持稳定。",
+   "sources": [
+    "S005"
+   ],
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "5.43%（2026-09-30）",
+     "sources": [
+      "S005"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-nbcb",
+   "name": "宁波银行股份有限公司",
+   "short_name": "宁波银行",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 5,
+   "summary": "城商行（002142.SZ）。雅戈尔持股10.00%（6.60亿股，2026-09-30），第三大股东，按权益法核算。是投资板块利润的主要来源：2026前三季度权益法收益24.97亿元，占投资板块归母净利八成以上。",
+   "sources": [
+    "S015",
+    "S018",
+    "S020"
+   ],
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "10.00%（6.60亿股，2026-09-30）",
+     "sources": [
+      "S015"
+     ]
+    },
+    {
+     "label": "会计分类",
+     "value": "长期股权投资·权益法（进损益，不受股价波动影响）",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "2025营收",
+     "value": "719.69亿元（+8.01%）",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "2025归母净利",
+     "value": "293.33亿元（+8.13%）",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "股价表现",
+     "value": "2025自然年约+21%；2026年初至12-02 +28.03%",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "股息率(TTM)",
+     "value": "约3.79%",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "对雅戈尔贡献",
+     "value": "2026前三季度权益法收益24.97亿元（+2.53亿）",
+     "sources": [
+      "S020"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-citic",
+   "name": "中国中信股份有限公司",
+   "short_name": "中信股份",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 5,
+   "summary": "港股蓝筹（0267.HK）。雅戈尔持股约1.89%（约5.5亿股，2026-09-30），最大单一持仓（2026中报账面约49.99亿元），FVOCI核算——涨跌只影响净资产、仅分红进损益。历史峰值曾持4.99%（2015年斥119.86亿港元认购8.59亿股，累计成本170.62亿元）。媒体误传的9.61%实为中信证券(600030)旧持股。",
+   "sources": [
+    "S015",
+    "S018",
+    "S019",
+    "S020"
+   ],
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "约1.89%（约5.5亿股，2026-09-30）",
+     "sources": [
+      "S015"
+     ]
+    },
+    {
+     "label": "历史峰值持股",
+     "value": "约4.99%（累计成本170.62亿元；2015年斥119.86亿港元认购8.59亿股）",
+     "sources": [
+      "S019"
+     ]
+    },
+    {
+     "label": "会计分类",
+     "value": "FVOCI（其他权益工具；涨跌进其他综合收益，仅分红进损益）",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "2025营收",
+     "value": "7692.64亿元（+3.0%）",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "2025归母净利",
+     "value": "587.30亿元（+0.9%）",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "股价表现",
+     "value": "2025自然年+38.1%（公司口径）；2026年初至12-02 +8.57%",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "股息率(TTM)",
+     "value": "约5.55%",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "对雅戈尔贡献",
+     "value": "2025分红3.10亿元；2025减持回收现金77.14亿元（其中卖出中信72.7亿）",
+     "sources": [
+      "S019",
+      "S020"
+     ]
+    },
+    {
+     "label": "股东结构(港股)",
+     "value": "中信集团53.12% + 正大光明投资20% + 中信金融资产9.89%（雅戈尔1.89%为外部小股东）",
+     "sources": [
+      "S023"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-yintai",
+   "name": "银泰商业（银泰百货）",
+   "short_name": "银泰",
+   "type": "company",
+   "status": "current",
+   "cluster": "business",
+   "importance": 3,
+   "summary": "2024年12月由雅戈尔集团及银泰管理团队财团以约74亿元从阿里巴巴收购（阿里原持约99%）；2025年2月获市场监管总局无条件批准，用于拓展时尚零售渠道。持股主体为雅戈尔集团层面（非上市公司本体）。",
+   "sources": [
+    "S013"
+   ],
+   "fields": [
+    {
+     "label": "交易金额",
+     "value": "约74亿元（收购阿里所持约99%股权）",
+     "sources": [
+      "S013",
+      "S017"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brand-youngor",
+   "name": "YOUNGOR（雅戈尔）",
+   "type": "brand",
+   "status": "current",
+   "cluster": "product",
+   "importance": 4,
+   "summary": "主品牌，男装（衬衫、西服、休闲）为核心。直营渠道占比95%以上，截至2025年末直营门店1884家。",
+   "sources": [
+    "S002",
+    "S010"
+   ]
+  },
+  {
+   "id": "brand-multi",
+   "name": "多品牌矩阵（MAYOR / HART MARX / HANP / Bonpoint / Undefeated等）",
+   "type": "brand",
+   "status": "current",
+   "cluster": "product",
+   "importance": 3,
+   "summary": "高端及细分品牌组合：MAYOR、HART MARX、汉麻世家HANP；2025年1月收购法国童装Bonpoint 100%；另持美国潮牌Undefeated 40%股权。2025年多品牌营收16.27亿元，占比24.54%。",
+   "sources": [
+    "S010",
+    "S011",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "多品牌营收",
+     "value": "16.27亿元，占比24.54%（2025年）",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-gree",
+   "name": "珠海格力电器股份有限公司",
+   "short_name": "格力电器",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 4,
+   "summary": "家电龙头(000651.SZ)。雅戈尔经全资子公司宁波雅戈尔服饰持股约1.65%(9245.60万股)，2026Q3新进为第六大股东，FVOCI口径。是2026年新增的“高股息补充”，TTM股息率7.51%为三大持仓最高。",
+   "sources": [
+    "S015",
+    "S018",
+    "S020"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "约1.65%（9245.60万股，2026Q3）",
+     "sources": [
+      "S015"
+     ]
+    },
+    {
+     "label": "会计分类",
+     "value": "FVOCI",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "2025营收",
+     "value": "1704.47亿元（-9.89%）",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "2025归母净利",
+     "value": "290.03亿元（-9.89%，扣非-7.95%）",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "股价表现",
+     "value": "2025自然年约-6%；2026年初至12-02 +7.16%",
+     "sources": [
+      "S020"
+     ]
+    },
+    {
+     "label": "股息率(TTM)",
+     "value": "约7.51%（三大持仓最高）",
+     "sources": [
+      "S020"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-group",
+   "name": "雅戈尔集团有限公司",
+   "short_name": "雅戈尔集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 4,
+   "summary": "李如成、李寒穷父女控制的顶层平台（orgid 00005783）。股东为李如成51%、李寒窮49%，100%持有宁波雅戈尔控股，后者持上市公司40.59%。对外投资11笔，含中核(象山)核能8.57%等。",
+   "sources": [
+    "S016",
+    "S014"
+   ],
+   "fields": [
+    {
+     "label": "股东结构",
+     "value": "李如成51% + 李寒窮49%（女儿已持集团49%）",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "对上市公司",
+     "value": "通过全资子公司雅戈尔控股间接持股40.33%，另直接持0.86%",
+     "sources": [
+      "S016"
+     ]
+    },
+    {
+     "label": "直接持上市公司",
+     "value": "0.8567%（3960.69万股，2026-09-30 十大股东）",
+     "sources": [
+      "S021"
+     ]
+    },
+    {
+     "label": "持有宁波雅戈尔控股",
+     "value": "100%（→ 上市公司40.59%）",
+     "sources": [
+      "S022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-oocl",
+   "name": "东方海外国际",
+   "short_name": "东方海外",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "港股航运蓝筹(00316.HK)。2026年6月并入雅戈尔证券投资组合，持股比例极低(未过5%)，FVOCI。",
+   "sources": [
+    "S018"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "00316.HK",
+     "sources": [
+      "S018"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-omni",
+   "name": "豪威集团",
+   "short_name": "豪威集团",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "港股半导体标的(00501.HK)。雅戈尔2026年上半年新进，比例极低，FVOCI，属硬科技持仓。",
+   "sources": [
+    "S018"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "00501.HK",
+     "sources": [
+      "S018"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-axera",
+   "name": "爱芯元智",
+   "short_name": "爱芯元智",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "港股AI芯片公司(00600.HK)。雅戈尔持仓比例极低，FVOCI，属硬科技持仓。",
+   "sources": [
+    "S018"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "00600.HK",
+     "sources": [
+      "S018"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-smei",
+   "name": "上美股份",
+   "short_name": "上美股份",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "港股化妆品公司(02145.HK，韩束母公司)。雅戈尔2020年经雅戈尔投资在IPO前入股，中报账面0.84亿元，比例极低。",
+   "sources": [
+    "S018",
+    "S019"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "02145.HK",
+     "sources": [
+      "S018",
+      "S019"
+     ]
+    },
+    {
+     "label": "账面",
+     "value": "0.84亿元(2026中报)",
+     "sources": [
+      "S018",
+      "S019"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-lqx",
+   "name": "林清轩",
+   "short_name": "林清轩",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "港股国货护肤品牌(02657.HK)。2024年8月由雅戈尔时尚(上海)科技认缴入股，中报账面1.59亿元。",
+   "sources": [
+    "S018",
+    "S019"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "02657.HK",
+     "sources": [
+      "S018",
+      "S019"
+     ]
+    },
+    {
+     "label": "账面",
+     "value": "1.59亿元(2026中报)",
+     "sources": [
+      "S018",
+      "S019"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-citic-sec",
+   "name": "中信证券股份有限公司",
+   "short_name": "中信证券",
+   "type": "institution",
+   "status": "historical",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "(600030.SH)雅戈尔1999年出资3.2亿元参与发起设立、持股9.61%(第二大股东)，2007年减持4506.56万股(收益16.51亿元)后已退出。媒体常把此9.61%误套到中信股份，需区分。",
+   "sources": [
+    "S018",
+    "S019"
+   ],
+   "fields": [
+    {
+     "label": "状态",
+     "value": "历史参股，已退出",
+     "sources": [
+      "S018"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-ygc-invest",
+   "name": "雅戈尔投资有限公司",
+   "short_name": "雅戈尔投资",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "上市公司全资的核心投资平台（上海黄浦，注册资本10亿元，李寒穷法人，orgid 03145791）。对外投资14笔，以一级市场产业基金与消费/科技股权直投为主：凯辉产业基金10%、紫牛成长25.06%、南通长涛约印4%、天津睿通3.44%、璞康数据10%、深屹实业(小店宝)8.03%、东冠健康6.67%、康铭泰克7.84%、聚有财金服10%、泓懿资本100%（李寒穷法人）等。是雅戈尔\"一级创投\"能力的主体。",
+   "sources": [
+    "S019"
+   ],
+   "fields": [
+    {
+     "label": "工商主体",
+     "value": "雅戈尔投资有限公司（上海，注册资本10亿元，李寒穷法人）",
+     "sources": [
+      "S024"
+     ]
+    },
+    {
+     "label": "对外投资",
+     "value": "14笔（一级产业基金 + 消费/科技股权直投）",
+     "sources": [
+      "S024"
+     ]
+    },
+    {
+     "label": "代表案例",
+     "value": "凯辉产业基金10%、紫牛成长25.06%、璞康数据10%、深屹实业(小店宝)8.03%、东冠健康6.67%、泓懿资本100%",
+     "sources": [
+      "S024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-kaishi",
+   "name": "上海凯石投资管理有限公司",
+   "short_name": "上海凯石投资",
+   "type": "investor",
+   "status": "historical",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "2008年10月成立，注册资本10亿元，法定代表人李如成；原雅戈尔集团持股70%、管理层30%。2012年雅戈尔收回全部股权并改名，陈继武团队出走另立凯石益正/凯石基金。现与雅戈尔无股权关系（仅中英益利5%等少数存续股权）。历史上的定增操盘平台。",
+   "sources": [
+    "S019"
+   ],
+   "fields": [
+    {
+     "label": "状态",
+     "value": "历史平台，2012年已收回全部股权、现无股权关系",
+     "sources": [
+      "S019"
+     ]
+    },
+    {
+     "label": "存续股权",
+     "value": "中英益利资产管理5%（2013设立，仍存续）",
+     "sources": [
+      "S019"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-shengtai",
+   "name": "盛泰智造集团股份有限公司",
+   "short_name": "盛泰集团",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "纺织服装制造（605138.SH，2021-10上市）。雅戈尔经服装控股持12.42%（第三大股东，财务投资）。控股股东为宁波盛泰纺织34.33%（100%由境外 EUWEN ENTERPRISES LIMITED 持有），伊藤忠卓越纤维(亚洲)17.96%为第二大。雅戈尔不控制盛泰，仅为重要财务股东；雅戈尔系自2023年峰值约31.6%持续减持至12.42%。",
+   "sources": [
+    "S021"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "605138.SH",
+     "sources": [
+      "S021",
+      "S022"
+     ]
+    },
+    {
+     "label": "雅戈尔系持股",
+     "value": "雅戈尔服装控股12.42%（第三大，财务投资，2026-09-30）",
+     "sources": [
+      "S021",
+      "S022"
+     ]
+    },
+    {
+     "label": "控股股东",
+     "value": "宁波盛泰纺织34.33%（100%由境外 EUWEN ENTERPRISES LIMITED 持有，非雅戈尔）",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "其他主要股东",
+     "value": "伊藤忠卓越纤维(亚洲)17.96%、嵊州盛新6.20%(48名自然人持股平台)、嵊州盛泰投资5.57%",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "实控归属",
+     "value": "境外 EUWEN 系（非雅戈尔），雅戈尔仅财务参股",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "减持轨迹",
+     "value": "峰值约31.6%（2023）→12.42%（2026-09），连续减持",
+     "sources": [
+      "S021"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-cnnc-xs",
+   "name": "中核(象山)核能有限公司",
+   "short_name": "中核象山核能",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "核电企业（2026-01成立，浙江象山）。雅戈尔集团有限公司持股8.5686%（认缴2301万元），为集团层面2026年新增的能源方向产业投资，与服装主业无关，属多元化布局。",
+   "sources": [
+    "S022"
+   ],
+   "fields": [
+    {
+     "label": "雅戈尔集团持股",
+     "value": "8.5686%（认缴2301万元，2026-01）",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "成立",
+     "value": "2026-01-20，浙江象山",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "主营",
+     "value": "核电/发电、输电、供配电业务",
+     "sources": [
+      "S022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zs-insurance",
+   "name": "浙商财产保险股份有限公司",
+   "short_name": "浙商保险",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "财产保险公司（2009成立，杭州）。雅戈尔持12.6%（6.3亿元），为重要金融牌照类投资，与宁波银行、中信股份共同构成金融板块布局。",
+   "sources": [
+    "S022"
+   ],
+   "fields": [
+    {
+     "label": "雅戈尔持股",
+     "value": "12.6%（出资6.3亿元）",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "成立",
+     "value": "2009-06-25，浙江",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "主营",
+     "value": "财产保险",
+     "sources": [
+      "S022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-kunnen",
+   "name": "坤能智慧能源服务集团股份有限公司",
+   "short_name": "坤能智慧能源",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "综合能源服务（光伏/储能/微电网，2018成立，宁波）。雅戈尔持29.8078%（出资1.64亿元），为新能源方向产业投资。",
+   "sources": [
+    "S022"
+   ],
+   "fields": [
+    {
+     "label": "雅戈尔持股",
+     "value": "29.8078%（出资1.64亿元）",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "成立",
+     "value": "2018-08-13，浙江宁波",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "主营",
+     "value": "光伏发电、储能、微电网、合同能源管理",
+     "sources": [
+      "S022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-mosang",
+   "name": "嵊州陌桑高科股份有限公司",
+   "short_name": "陌桑高科",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "蚕种/生物基材料（2015成立，浙江嵊州）。雅戈尔持4.73%（约716万股），为纺织上游原料（蚕丝/生物基）方向产业投资。",
+   "sources": [
+    "S022"
+   ],
+   "fields": [
+    {
+     "label": "雅戈尔持股",
+     "value": "4.73%（约716万股）",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "主营",
+     "value": "蚕种生产、生物基材料",
+     "sources": [
+      "S022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-unionpay",
+   "name": "银联商务支付股份有限公司",
+   "short_name": "银联商务",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "支付机构（2002成立，上海）。雅戈尔持1.1317%，为早期财务性股权投资的存续部分。",
+   "sources": [
+    "S022"
+   ],
+   "fields": [
+    {
+     "label": "雅戈尔持股",
+     "value": "1.1317%",
+     "sources": [
+      "S022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-yarong-aurora",
+   "name": "雅榕极光(温州)创业投资合伙企业(有限合伙)",
+   "short_name": "雅榕极光创投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "2026-05成立的创投基金，雅戈尔认缴99.903%（5150万元），GP为雅榕私募基金。标志雅戈尔2026年新增一级市场创投布局（限投未上市企业）。",
+   "sources": [
+    "S022"
+   ],
+   "fields": [
+    {
+     "label": "雅戈尔出资",
+     "value": "99.903%（5150万元）",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "成立",
+     "value": "2026-05-21，温州",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "方向",
+     "value": "创业投资（限未上市企业）",
+     "sources": [
+      "S022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-hengdian-bohui",
+   "name": "横店柏晖创业投资(杭州)合伙企业(有限合伙)",
+   "short_name": "横店柏晖创投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "2026-06成立的创投基金（横店资本为GP），雅戈尔认缴13.3333%（2.2亿元）。为2026年新增的LP型创投布局。",
+   "sources": [
+    "S022"
+   ],
+   "fields": [
+    {
+     "label": "雅戈尔出资",
+     "value": "13.3333%（2.2亿元，LP）",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "成立",
+     "value": "2026-06-08，杭州",
+     "sources": [
+      "S022"
+     ]
+    },
+    {
+     "label": "GP",
+     "value": "横店资本创业投资(浙江)有限公司",
+     "sources": [
+      "S022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-hongyi-cap",
+   "name": "泓懿资本管理有限公司",
+   "short_name": "泓懿资本",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "雅戈尔投资100%控股的私募基金管理平台（李寒穷法人）。管理\"宁波泓懿股权投资基金\"（规模20亿），该基金再出资中信资本(宁波)特殊机会基金等，是雅戈尔一级股权投资的管理中枢。",
+   "sources": [
+    "S024"
+   ],
+   "fields": [
+    {
+     "label": "归属",
+     "value": "雅戈尔投资有限公司100%",
+     "sources": [
+      "S024"
+     ]
+    },
+    {
+     "label": "法人",
+     "value": "李寒穷",
+     "sources": [
+      "S024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-hongyi-fund",
+   "name": "宁波泓懿股权投资合伙企业(有限合伙)",
+   "short_name": "宁波泓懿基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "规模20亿元的股权投资基金，泓懿资本为GP。对外投资6笔，含中信资本(宁波)特殊机会基金24.84%、青岛海纳能源环保30.79%、苏州琅壹达40%、中诚信征信2.72%、北京智象10%、宁波瑞鄞投资等，覆盖特殊机会、能源环保、征信数据方向。",
+   "sources": [
+    "S024"
+   ],
+   "fields": [
+    {
+     "label": "规模",
+     "value": "20亿元",
+     "sources": [
+      "S024"
+     ]
+    },
+    {
+     "label": "GP",
+     "value": "泓懿资本管理有限公司",
+     "sources": [
+      "S024"
+     ]
+    },
+    {
+     "label": "代表投资",
+     "value": "中信资本(宁波)特殊机会基金24.84%、青岛海纳能源环保30.79%、中诚信征信2.72%",
+     "sources": [
+      "S024"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-holding-co",
+   "from": "co-holding",
+   "to": "co-youngor",
+   "type": "ownership",
+   "label": "控股股东，持股40.33%",
+   "percent": 40.33,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S005"
+   ]
+  },
+  {
+   "id": "rel-li-control",
+   "from": "person-li-rucheng",
+   "to": "co-holding",
+   "type": "control",
+   "label": "设立并控制雅戈尔控股",
+   "date": "2020-09-21",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S005",
+    "S002"
+   ]
+  },
+  {
+   "id": "rel-li-direct",
+   "from": "person-li-rucheng",
+   "to": "co-youngor",
+   "type": "ownership",
+   "label": "直接持股2.82%",
+   "percent": 2.82,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S005"
+   ]
+  },
+  {
+   "id": "rel-kunlun",
+   "from": "inv-kunlun",
+   "to": "co-youngor",
+   "type": "ownership",
+   "label": "持股8.70%",
+   "percent": 8.7,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S005"
+   ]
+  },
+  {
+   "id": "rel-csf",
+   "from": "inv-csf",
+   "to": "co-youngor",
+   "type": "ownership",
+   "label": "持股5.43%",
+   "percent": 5.43,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S005"
+   ]
+  },
+  {
+   "id": "rel-hanqiong-chair",
+   "from": "person-li-hanqiong",
+   "to": "co-youngor",
+   "type": "employment",
+   "label": "董事长兼总裁、法定代表人",
+   "date": "2026-05-21",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S004"
+   ]
+  },
+  {
+   "id": "rel-rucheng-hanqiong",
+   "from": "person-li-rucheng",
+   "to": "person-li-hanqiong",
+   "type": "family",
+   "label": "父女",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S004",
+    "S002"
+   ]
+  },
+  {
+   "id": "rel-youngor-nbcb",
+   "from": "co-youngor",
+   "to": "co-nbcb",
+   "type": "investment",
+   "label": "持股10.00%（6.60亿股），权益法核算",
+   "percent": 10,
+   "date": "2026-05-25",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S015"
+   ]
+  },
+  {
+   "id": "rel-youngor-citic",
+   "from": "co-youngor",
+   "to": "co-citic",
+   "type": "investment",
+   "label": "持股约1.89%（约5.5亿股）",
+   "percent": 1.89,
+   "date": "2026-05-25",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S015"
+   ],
+   "detail": "2025年大幅减持、2026年重新增持；媒体9.61%为中信证券旧持股误传。"
+  },
+  {
+   "id": "rel-youngor-yintai",
+   "from": "co-youngor",
+   "to": "co-yintai",
+   "type": "acquisition",
+   "label": "财团收购100%股权（约74亿元）",
+   "date": "2024-12-17",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S013"
+   ]
+  },
+  {
+   "id": "rel-youngor-brand",
+   "from": "co-youngor",
+   "to": "brand-youngor",
+   "type": "operation",
+   "label": "运营主品牌YOUNGOR",
+   "date": "2023-12-28",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S002",
+    "S010"
+   ]
+  },
+  {
+   "id": "rel-youngor-multi",
+   "from": "co-youngor",
+   "to": "brand-multi",
+   "type": "operation",
+   "label": "运营多品牌矩阵",
+   "date": "2025-01-01",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S010",
+    "S003"
+   ]
+  },
+  {
+   "id": "rel-group-holding",
+   "from": "co-group",
+   "to": "co-holding",
+   "type": "ownership",
+   "label": "100%持有雅戈尔控股",
+   "percent": 100,
+   "date": "2025-04-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S016"
+   ]
+  },
+  {
+   "id": "rel-li-group",
+   "from": "person-li-rucheng",
+   "to": "co-group",
+   "type": "ownership",
+   "label": "持股51%",
+   "percent": 51,
+   "date": "2025-04-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S016"
+   ]
+  },
+  {
+   "id": "rel-hanqiong-group",
+   "from": "person-li-hanqiong",
+   "to": "co-group",
+   "type": "ownership",
+   "label": "持股49%",
+   "percent": 49,
+   "date": "2025-04-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S016"
+   ]
+  },
+  {
+   "id": "rel-youngor-gree",
+   "from": "co-youngor",
+   "to": "co-gree",
+   "type": "investment",
+   "label": "持股约1.65%（经子公司）",
+   "percent": 1.65,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S015"
+   ]
+  },
+  {
+   "id": "rel-youngor-oocl",
+   "from": "co-youngor",
+   "to": "co-oocl",
+   "type": "investment",
+   "label": "持仓(比例极低)",
+   "date": "2026-06-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S018"
+   ]
+  },
+  {
+   "id": "rel-youngor-omni",
+   "from": "co-youngor",
+   "to": "co-omni",
+   "type": "investment",
+   "label": "持仓(比例极低)",
+   "date": "2026-06-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S018"
+   ]
+  },
+  {
+   "id": "rel-youngor-axera",
+   "from": "co-youngor",
+   "to": "co-axera",
+   "type": "investment",
+   "label": "持仓(比例极低)",
+   "date": "2026-06-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S018"
+   ]
+  },
+  {
+   "id": "rel-youngor-smei",
+   "from": "co-youngor",
+   "to": "co-smei",
+   "type": "investment",
+   "label": "IPO前入股(比例极低)",
+   "date": "2020-01-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S018",
+    "S019"
+   ]
+  },
+  {
+   "id": "rel-youngor-lqx",
+   "from": "co-youngor",
+   "to": "co-lqx",
+   "type": "investment",
+   "label": "2024-08入股(比例极低)",
+   "date": "2024-08-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S018",
+    "S019"
+   ]
+  },
+  {
+   "id": "rel-youngor-citic-sec",
+   "from": "co-youngor",
+   "to": "co-citic-sec",
+   "type": "investment",
+   "label": "1999发起持股9.61%（3.2亿），2007起减持已退出，累计获利约80亿",
+   "date": "1999-01-01",
+   "status": "historical",
+   "nature": "capital",
+   "sources": [
+    "S018",
+    "S019"
+   ],
+   "percent": 9.61
+  },
+  {
+   "id": "rel-youngor-ygcinvest",
+   "from": "co-youngor",
+   "to": "inv-ygc-invest",
+   "type": "ownership",
+   "label": "全资投资平台",
+   "percent": 100,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S019"
+   ]
+  },
+  {
+   "id": "rel-ygcinvest-shangmei",
+   "from": "co-youngor",
+   "to": "co-smei",
+   "type": "investment",
+   "label": "2020 IPO前经雅戈尔时尚(上海)科技入股（韩束母公司）",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S019"
+   ]
+  },
+  {
+   "id": "rel-youngor-kaishi",
+   "from": "co-youngor",
+   "to": "inv-kaishi",
+   "type": "ownership",
+   "label": "2008-2012持股（已收回，现无股权关系）",
+   "status": "historical",
+   "nature": "capital",
+   "sources": [
+    "S019"
+   ]
+  },
+  {
+   "id": "rel-youngor-shengtai",
+   "from": "co-youngor",
+   "to": "co-shengtai",
+   "type": "investment",
+   "label": "经服装控股持12.42%（第三大财务股东，不控股）",
+   "percent": 12.42,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S021",
+    "S022"
+   ]
+  },
+  {
+   "id": "rel-group-cnnc",
+   "from": "co-group",
+   "to": "co-cnnc-xs",
+   "type": "investment",
+   "label": "持股8.57%（2026新投，核电）",
+   "percent": 8.5686,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S022"
+   ]
+  },
+  {
+   "id": "rel-youngor-zsins",
+   "from": "co-youngor",
+   "to": "co-zs-insurance",
+   "type": "investment",
+   "label": "持股12.6%（金融牌照）",
+   "percent": 12.6,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S022"
+   ]
+  },
+  {
+   "id": "rel-youngor-kunnen",
+   "from": "co-youngor",
+   "to": "co-kunnen",
+   "type": "investment",
+   "label": "持股29.81%（新能源）",
+   "percent": 29.8078,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S022"
+   ]
+  },
+  {
+   "id": "rel-youngor-mosang",
+   "from": "co-youngor",
+   "to": "co-mosang",
+   "type": "investment",
+   "label": "持股4.73%（纺织上游）",
+   "percent": 4.73,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S022"
+   ]
+  },
+  {
+   "id": "rel-youngor-unionpay",
+   "from": "co-youngor",
+   "to": "co-unionpay",
+   "type": "investment",
+   "label": "持股1.13%（支付牌照）",
+   "percent": 1.1317,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S022"
+   ]
+  },
+  {
+   "id": "rel-youngor-aurora",
+   "from": "co-youngor",
+   "to": "inv-yarong-aurora",
+   "type": "investment",
+   "label": "认缴99.9%（2026新设创投基金）",
+   "percent": 99.903,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S022"
+   ]
+  },
+  {
+   "id": "rel-youngor-hengdian",
+   "from": "co-youngor",
+   "to": "inv-hengdian-bohui",
+   "type": "investment",
+   "label": "认缴13.33%（2026新设创投LP）",
+   "percent": 13.3333,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S022"
+   ]
+  },
+  {
+   "id": "rel-ygcinvest-hongyi",
+   "from": "inv-ygc-invest",
+   "to": "inv-hongyi-cap",
+   "type": "ownership",
+   "label": "100%控股",
+   "percent": 100,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S024"
+   ]
+  },
+  {
+   "id": "rel-hongyi-fund-hongyi",
+   "from": "inv-hongyi-fund",
+   "to": "inv-hongyi-cap",
+   "type": "ownership",
+   "label": "泓懿资本任GP",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S024"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "雅戈尔时尚股份有限公司2025年年度报告（新浪财经公告）",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600177&id=12325391",
+   "kind": "official",
+   "publisher": "雅戈尔时尚股份有限公司 / 上交所",
+   "published_at": "2026-04-28",
+   "observed_at": "2026-12-03",
+   "locator": "2025年年报正文",
+   "excerpt": "2025年营业收入115.82亿元，同比-18.37%；归母净利润24.47亿元，同比-11.57%。",
+   "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S002",
+   "title": "搜狐/红星资本局：雅戈尔去年时尚业务净利不足1亿元，却靠投资狂赚超24亿元",
+   "url": "https://www.sohu.com/a/1018106708_100126234",
+   "kind": "media",
+   "publisher": "红星资本局（搜狐）",
+   "published_at": "2026-05-04",
+   "observed_at": "2026-12-03",
+   "locator": "正文分板块数据段",
+   "excerpt": "地产结转41.57亿元(-44.36%)、亏1.06亿元；时尚营收74.33亿元(+9.33%)、净利0.96亿元(-77.75%)；投资归母净利24.71亿元；直营门店1884家。",
+   "src_type": "普通媒体"
+  },
+  {
+   "id": "S003",
+   "title": "ef360：雅戈尔2025年营收净利润双降 2026Q1净利增长14.73%",
+   "url": "https://m.ef360.com/news/391743.html",
+   "kind": "media",
+   "publisher": "中国服装网 ef360",
+   "published_at": "2026-05-28",
+   "observed_at": "2026-12-03",
+   "locator": "年报要点",
+   "excerpt": "营收115.82亿元、归母净利24.47亿元；投资归母净利24.71亿元（2024为22.09亿元）；时尚营收74.33亿元(+9.33%)，多品牌营收16.27亿元占24.54%。",
+   "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S004",
+   "title": "上观新闻/长安街知事：李寒穷，接班雅戈尔",
+   "url": "https://www.jfdaily.com/wx/detail.do?id=1116083",
+   "kind": "media",
+   "publisher": "上观新闻",
+   "published_at": "2026-05-22",
+   "observed_at": "2026-12-03",
+   "locator": "股东会与董事会决议段",
+   "excerpt": "2026-05-21股东大会选举李寒穷为第十二届董事；李如成不再参选董事；李寒穷任董事长兼总裁、法定代表人。",
+   "src_type": "普通媒体"
+  },
+  {
+   "id": "S005",
+   "title": "新浪财经 雅戈尔(600177)主要股东（截至2026-09-30）",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/go.php/vCI_StockHolder/stockid/600177.phtml",
+   "kind": "registry",
+   "publisher": "新浪财经",
+   "published_at": "2026-10-31",
+   "observed_at": "2026-12-03",
+   "locator": "前十大股东表，报告期2026-09-30",
+   "excerpt": "宁波雅戈尔控股40.33%、昆仑信托添盈一号8.70%、证金5.43%、李如成2.82%、香港中央结算2.42%、雅戈尔投资0.86%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S006",
+   "title": "东方财富 图解财报：雅戈尔2026年一季报",
+   "url": "https://wap.eastmoney.com/a/202604293724421661.html",
+   "kind": "media",
+   "publisher": "东方财富",
+   "published_at": "2026-04-29",
+   "observed_at": "2026-12-03",
+   "locator": "一季报要点",
+   "excerpt": "2026Q1营收28.82亿元(+3.10%)、归母净利9.22亿元(+14.73%)、扣非8.77亿元；经营现金流同比-55.83%。",
+   "src_type": "权威媒体"
+  },
+  {
+   "id": "S007",
+   "title": "证券日报（雪球转载）：雅戈尔2026年上半年营收51.49亿元",
+   "url": "https://xueqiu.com/8353550788/407318479",
+   "kind": "media",
+   "publisher": "证券日报",
+   "published_at": "2026-08-30",
+   "observed_at": "2026-12-03",
+   "locator": "半年报要点",
+   "excerpt": "2026H1营收51.49亿元(+0.73%)、归母净利21.23亿元(+23.79%)；时尚板块37.95亿元(+3%)，多品牌占比26.15%。",
+   "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S008",
+   "title": "新华网：公司名称变更完毕 雅戈尔这次真的要“回归主业”了吗",
+   "url": "https://www.news.cn/fashion/20231228/86e8867333e8435680eba2a5f899a7df/c.html",
+   "kind": "media",
+   "publisher": "新华网",
+   "published_at": "2023-12-28",
+   "observed_at": "2026-12-03",
+   "locator": "正文",
+   "excerpt": "2023年12月完成名称变更为“雅戈尔时尚股份有限公司”，证券代码600177与简称“雅戈尔”不变。",
+   "src_type": "权威媒体"
+  },
+  {
+   "id": "S009",
+   "title": "凤凰网历史：雅戈尔 凭着几个知青2万元的知青安置费起家",
+   "url": "https://news.ifeng.com/history/zhiqing/ziliao/200910/1023_6858_1401792.shtml",
+   "kind": "media",
+   "publisher": "凤凰网",
+   "published_at": "2009-10-23",
+   "observed_at": "2026-12-03",
+   "locator": "正文",
+   "excerpt": "1979年宁波鄞县成立青春服装厂，戏台地下室小作坊，2万元知青安置费起家；李如成1981年起经营。",
+   "src_type": "普通媒体"
+  },
+  {
+   "id": "S010",
+   "title": "界面新闻：雅戈尔的新与旧",
+   "url": "https://en.jiemian.com/article/887040.html",
+   "kind": "media",
+   "publisher": "界面新闻",
+   "published_at": "2023-06-01",
+   "observed_at": "2026-12-03",
+   "locator": "品牌段",
+   "excerpt": "多品牌矩阵YOUNGOR、MAYOR、HART MARX、HANP等；2024年MAYOR与HART MARX改为独立开店。",
+   "src_type": "权威媒体"
+  },
+  {
+   "id": "S011",
+   "title": "纺织科技杂志：雅戈尔披露已收购美国潮牌Undefeated 40%股权",
+   "url": "https://www.htt.hk/?p=144750",
+   "kind": "media",
+   "publisher": "纺织科技杂志",
+   "published_at": "2022-01-01",
+   "observed_at": "2026-12-03",
+   "locator": "正文",
+   "excerpt": "收购美国潮牌Undefeated 40%股权；2025年1月收购法国童装Bonpoint 100%。",
+   "src_type": "普通媒体"
+  },
+  {
+   "id": "S012",
+   "title": "CBNData：二代接班，雅戈尔进入“寒穷时代”",
+   "url": "https://www.cbndata.com/information/295343",
+   "kind": "media",
+   "publisher": "CBNData",
+   "published_at": "2026-05-25",
+   "observed_at": "2026-12-03",
+   "locator": "正文",
+   "excerpt": "长期持有宁波银行约10%、中信股份约9.61%，权益法核算与分红贡献投资收益。",
+   "src_type": "普通媒体"
+  },
+  {
+   "id": "S013",
+   "title": "新华网：雅戈尔74亿接盘银泰拓展时尚零售版图",
+   "url": "https://www.news.cn/fashion/20241218/bfff81e533a24d43a497d943eb2733be/c.html",
+   "kind": "media",
+   "publisher": "新华网",
+   "published_at": "2024-12-18",
+   "observed_at": "2026-12-03",
+   "locator": "正文",
+   "excerpt": "2024-12-17阿里公告拟将银泰100%股权约74亿元售予雅戈尔集团及银泰管理团队财团；2025-02市场监管总局无条件批准。",
+   "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S014",
+   "title": "雅戈尔集团官网《集团概况》",
+   "url": "https://www.youngor.com/mobile/about/1065.html",
+   "kind": "first_party",
+   "publisher": "雅戈尔集团",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-03",
+   "locator": "集团概况正文",
+   "excerpt": "集团2025销售收入1812亿元、总资产1212亿元（含未上市板块）；旗下上市公司600177。",
+   "src_type": "权威媒体"
+  },
+  {
+   "id": "S015",
+   "title": "api.cctv.mba /deep 深度检索：中信股份持股口径纠错",
+   "url": "https://api.cctv.mba/",
+   "kind": "analysis",
+   "publisher": "Prism 深度检索（综合公开资料）",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-03",
+   "locator": "口径纠错综合",
+   "excerpt": "9.61%实为中信证券旧持股；中信股份真实持股约1.89%(5.5亿股,2026Q3)；宁波银行10%、格力1.65%。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S016",
+   "title": "api.cctv.mba /deep 深度检索：控制链与三大持仓",
+   "url": "https://api.cctv.mba/",
+   "kind": "analysis",
+   "publisher": "Prism 深度检索（综合公开资料）",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-03",
+   "locator": "控制链三层结构",
+   "excerpt": "雅戈尔集团100%持雅戈尔控股；雅戈尔集团由李如成51%、李寒穷49%持有；一致行动人合计约44.1%。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S017",
+   "title": "api.cctv.mba /deep 深度检索：2025年分板块与2026Q1",
+   "url": "https://api.cctv.mba/",
+   "kind": "analysis",
+   "publisher": "Prism 深度检索（综合公开资料）",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-03",
+   "locator": "年报要点综合",
+   "excerpt": "时尚营收74.33亿/净利0.96亿；地产营收41.57亿/亏1.06亿；投资净利24.71亿(+11.86%)；主品牌YOUNGOR营收50.1亿。",
+   "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S018",
+   "title": "api.cctv.mba /deep：雅戈尔持有上市公司股权全清单与绩效",
+   "url": "https://api.cctv.mba/",
+   "kind": "analysis",
+   "publisher": "Prism 深度检索",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-03",
+   "locator": "持股明细+绩效",
+   "excerpt": "宁波银行10%/226.5亿市值；中信股份5.5亿股；格力1.65%；另有东方海外/豪威/爱芯元智/上美/林清轩；中信证券已退出。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S019",
+   "title": "api.cctv.mba /deep：雅戈尔系股权投资与并购全景",
+   "url": "https://api.cctv.mba/",
+   "kind": "analysis",
+   "publisher": "Prism 深度检索",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-03",
+   "locator": "集团/平台/历史参股",
+   "excerpt": "雅戈尔投资13笔对外投资；凯石2012已收回；历史参股中信证券/海通/平安/交行/联创电子等。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S020",
+   "title": "api.cctv.mba /deep：宁波银行/格力/中信股份2025业绩与股价",
+   "url": "https://api.cctv.mba/",
+   "kind": "analysis",
+   "publisher": "Prism 深度检索",
+   "published_at": "2026-12-03",
+   "observed_at": "2026-12-03",
+   "locator": "三家核心持仓绩效",
+   "excerpt": "宁波银行营收719.69亿(+8%)净利293.33亿(+8.13%)；格力营收1704.47亿(-9.89%)；中信股份营收7692.64亿(+3%)。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S021",
+   "title": "十大股东明细（2026-09-30 报告期）",
+   "url": "#source-S021",
+   "kind": "registry",
+   "publisher": "NAS 冷库 market.duckdb（Tushare top10_holders）",
+   "published_at": "2026-09-30",
+   "observed_at": "2026-12-03",
+   "locator": "top10_holders.symbol in (SH600177,SH605138,SZ002142,SZ300451,SZ002036), end_date=2026-09-30",
+   "excerpt": "SH600177 十大股东：宁波雅戈尔控股40.3337%、昆仑信托添盈一号8.7037%、证金5.4317%、李如成2.8212%、香港中央结算2.4204%、雅戈尔集团0.8567%…；雅戈尔系合计44.01%。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S022",
+   "title": "工商登记：对外投资 / 穿透股东 / 最新公示股东（雅戈尔系）",
+   "url": "#source-S022",
+   "kind": "registry",
+   "publisher": "同花顺·快查企业数据引擎",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "orgid: 上市公司02600177 / 集团00005783 / 控股T000036528 / 服装控股T000076075",
+   "excerpt": "集团股东 李如成51%+李寒窮49%→集团100%→宁波雅戈尔控股→上市公司40.59%；集团对外投资11笔含中核象山核能8.57%；上市公司对外投资65笔含浙商保险12.6%/坤能智慧29.81%等。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S023",
+   "title": "中信股份(00267.HK)股东结构概览",
+   "url": "#source-S023",
+   "kind": "registry",
+   "publisher": "moomoo OpenAPI（港股机构股东）",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "quote.shareholders_overview HK.00267 period=latest",
+   "excerpt": "中信集团53.12%、正大光明投资20%、中信金融资产9.89%、Vanguard0.75%、BlackRock0.69%。雅戈尔约1.89%为外部小股东。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S024",
+   "title": "雅戈尔投资有限公司 对外投资明细（14笔）",
+   "url": "#source-S024",
+   "kind": "registry",
+   "publisher": "同花顺·快查企业数据引擎",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "orgid 03145791 basic_get_invest_abroad",
+   "excerpt": "凯辉产业基金10%、紫牛成长25.06%、南通长涛约印4%、天津睿通3.44%、璞康数据10%、深屹实业8.03%、东冠健康6.67%、康铭泰克7.84%、聚有财金服10%、泓懿资本100%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S025",
+   "title": "雅戈尔(600177) 日线/估值/股东增持 时间序列",
+   "url": "#source-S025",
+   "kind": "registry",
+   "publisher": "本地行情库 market.duckdb（Tushare）",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "daily_bars/valuation_daily/stk_holdertrade symbol=SH600177",
+   "excerpt": "2019-2026年末原始收盘价；PE_ttm/PB/股息率；2022-2026控股股东22次增持。",
+   "src_type": "数据库实测"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "finding-profit-source",
+   "title": "利润几乎全部来自投资，而非服装",
+   "text": "2025年归母净利润24.47亿元中，投资业务贡献24.71亿元（同比+11.86%），超过净利润总额；时尚板块净利仅0.96亿元（同比-77.75%），地产板块转为亏损1.06亿元。核心投资为宁波银行(10%)、中信股份(约1.89%)、格力电器(约1.65%)。",
+   "sources": [
+    "S001",
+    "S002",
+    "S017"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-nbcb",
+    "co-citic"
+   ]
+  },
+  {
+   "id": "finding-realestate-loss",
+   "title": "地产板块2025年首次年度亏损",
+   "text": "2025年地产结转营收41.57亿元（同比-44.36%），归母净利润由2024年盈利1.54亿元转为亏损1.06亿元；尾盘预售收入9.56亿元（同比-68.46%）。地产业务处于收缩尾声。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-youngor"
+   ]
+  },
+  {
+   "id": "finding-succession",
+   "title": "2026年5月完成代际传承",
+   "text": "2026-05-21年度股东大会选举李寒穷为第十二届董事，李如成不再参选、退出日常经营；李寒穷任董事长兼总裁、法定代表人。李如成仍为实际控制人。",
+   "sources": [
+    "S004"
+   ],
+   "entity_ids": [
+    "person-li-hanqiong",
+    "person-li-rucheng",
+    "co-youngor"
+   ]
+  },
+  {
+   "id": "finding-control",
+   "title": "控股股东持股40.33%，实控人为李如成",
+   "text": "三层控制链：李如成持雅戈尔集团51%、李寒穷持49%；雅戈尔集团100%持有宁波雅戈尔控股；后者持上市公司40.33%。加李如成直接2.82%、集团直接0.86%、李寒穷0.09%，一致行动人合计约44.1%。李如成为实际控制人。",
+   "sources": [
+    "S005",
+    "S016"
+   ],
+   "entity_ids": [
+    "co-holding",
+    "person-li-rucheng",
+    "co-youngor"
+   ]
+  },
+  {
+   "id": "finding-fashion-mix",
+   "title": "时尚板块靠多品牌与渠道扩张对冲主品牌压力",
+   "text": "2025年时尚营收74.33亿元（+9.33%）但净利大跌，主因毛利率与费用压力；多品牌营收16.27亿元占比升至24.54%，直营门店1884家。2026H1时尚营收37.95亿元（+3%），多品牌占比26.15%，趋势延续。",
+   "sources": [
+    "S002",
+    "S003",
+    "S007"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "brand-youngor",
+    "brand-multi"
+   ]
+  },
+  {
+   "id": "finding-caliber",
+   "title": "两个必须分清的口径：集团 vs 上市公司、中信股份 vs 中信证券",
+   "text": "其一，官网“集团2025销售收入1812亿元、总资产1212亿元”是集团合并口径（含国际贸易、产业投资等未上市板块），不等于上市公司600177的营收115.82亿元。其二，媒体常说的“持有中信股份9.61%”是错误嫁接——9.61%实为中信证券(600030)的旧持股比例，雅戈尔对中信股份(0267.HK)的真实持股约1.89%。",
+   "sources": [
+    "S014",
+    "S015"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-citic",
+    "co-group"
+   ]
+  },
+  {
+   "id": "finding-network",
+   "title": "雅戈尔=“服装+银行压舱+高股息蓝筹+时尚并购”的资本平台",
+   "text": "利润核心是宁波银行权益法收益(2026前三季约24.97亿)；增量来自中信股份/格力等高股息FVOCI；渠道靠银泰；增长靠Bonpoint等品牌并购。历史上是A股老牌炒股大户，近年战略从财务投资转向“高股息+时尚产业”双轮。",
+   "sources": [
+    "S018",
+    "S019",
+    "S020"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-nbcb",
+    "co-citic",
+    "co-gree",
+    "co-yintai"
+   ]
+  },
+  {
+   "id": "finding-hist-gains",
+   "title": "历史“炒股”获利清单：早期参股多家金融股，累计获利数十亿至数百亿",
+   "text": "雅戈尔是A股老牌“炒股大户”。1999年以3.2亿元发起中信证券(9.61%)，2007年一次减持4506.56万股获利16.51亿元，2009年减持中信证券/海通证券/金马股份获利约18.6亿元，2015年减持中国平安/广博股份/金正大获利5.36亿元；另参股交通银行、联创电子、百隆东方、金田铜业、博迁新材、美的置业等超20家上市公司后陆续减持。业内测算仅投资获利（不含分红）或超500亿元。近年转向“高股息蓝筹（宁波银行/中信/格力）+时尚产业”双轮。",
+   "sources": [
+    "S018",
+    "S019"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-citic-sec"
+   ]
+  },
+  {
+   "id": "finding-control-detail",
+   "title": "控制权口径：雅戈尔系合计44.01%，另有昆仑信托8.70%为第二大外部股东",
+   "text": "据 2026-09-30 十大股东（NAS 冷库 top10_holders 硬数据）：宁波雅戈尔控股持40.3337%，李如成个人直接持2.8212%，雅戈尔集团有限公司直接持0.8567%——雅戈尔系合计控制44.01%，控制权稳固。第二大股东为昆仑信托·添盈投资一号（8.7037%，4.02亿股，较上期减持1300万股），属财务投资的信托计划，与雅戈尔无控制关系；证金公司5.4317%为第三大股东。此前 dossier 仅记李寒穷直接持0.09%，遗漏了实控人本人2.82%与集团0.86%的直接持股。",
+   "sources": [
+    "S021"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-holding",
+    "person-li-rucheng",
+    "co-group",
+    "inv-kunlun"
+   ]
+  },
+  {
+   "id": "finding-diversify",
+   "title": "工商级硬数据揭示：除三大核心持仓外，还有金融牌照、新能源与一级创投的多元版图",
+   "text": "同花顺快查工商登记（2026-12-03）显示，雅戈尔资本版图远超‘宁波银行+中信+格力’三只：①金融牌照——浙商财产保险12.6%（6.3亿）；②新能源——坤能智慧能源29.81%（1.64亿，光伏/储能）；③纺织上游——嵊州陌桑高科4.73%（蚕丝/生物基）；④支付——银联商务1.13%；⑤2026新增一级创投——雅榕极光创投99.9%、横店柏晖创投13.33%（LP）、三亚长浙宏基基金44.44%。集团层面（李如成51%/李寒窮49%）另于2026-01新投中核(象山)核能8.57%，进入核电能源。上市公司本体对外投资共65笔，以产业子公司为主、金融/能源/创投直投为辅。",
+   "sources": [
+    "S022"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-group",
+    "co-zs-insurance",
+    "co-kunnen",
+    "co-mosang",
+    "co-unionpay",
+    "inv-yarong-aurora",
+    "inv-hengdian-bohui",
+    "co-cnnc-xs"
+   ]
+  },
+  {
+   "id": "finding-shengtai-not-control",
+   "title": "反证：盛泰集团并非雅戈尔系控制，雅戈尔仅为第三大财务股东",
+   "text": "早期材料曾把盛泰集团前十大中的雅戈尔服装控股12.42%与嵊州盛新6.20%、嵊州盛泰投资5.57%合并称‘雅戈尔系+关联方约24.19%’。经快查工商穿透核验（2026-12-03）：盛泰控股股东为宁波盛泰纺织34.33%，其100%由境外 EUWEN ENTERPRISES LIMITED 持有；嵊州盛新为48名自然人（叶建增18.65%等）组成的员工/管理层持股平台，与雅戈尔无关。故雅戈尔对盛泰仅为12.42%的第三大财务股东，不构成控制，也不存在‘关联方合计24.19%’的口径。",
+   "sources": [
+    "S022"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-shengtai"
+   ]
+  },
+  {
+   "id": "finding-reverse-verify",
+   "title": "反向核验：中信股份为央企控股港股蓝筹，雅戈尔仅为小股东；盛泰实控在境外",
+   "text": "用港股机构股东数据（moomoo，2026-12-02）反向核验：中信股份(0267.HK)由中信集团53.12%、正大光明投资20%、中信金融资产9.89%控股，雅戈尔约1.89%属外部小股东，对中信无任何控制或重大影响，纯财务/FVOCI配置。另一路反向核验（快查）：盛泰集团控股股东宁波盛泰纺织34.33%由境外EUWEN ENTERPRISES LIMITED 100%持有，雅戈尔服装控股12.42%仅第三大财务股东。二者均说明：雅戈尔的对外投资以财务性参股为主，除宁波银行(10%,权益法)外基本不控股。",
+   "sources": [
+    "S022",
+    "S023"
+   ],
+   "entity_ids": [
+    "co-citic",
+    "co-shengtai",
+    "co-youngor"
+   ]
+  },
+  {
+   "id": "finding-invest-platform",
+   "title": "核心投资平台\"雅戈尔投资\"（上海）的主战场是一级市场产业基金与消费科技直投",
+   "text": "按投资主体拆分后发现：上市公司本体的65笔对外投资以产业子公司为主；真正的金融/创投主体是\"雅戈尔投资有限公司\"（上海，10亿注册资本，李寒穷法人），14笔对外投资全是一级市场——凯辉产业基金10%、紫牛成长25.06%、南通长涛约印4%、天津睿通3.44%等产业基金，以及璞康数据10%、深屹实业(小店宝)8.03%、东冠健康6.67%、康铭泰克7.84%、聚有财金服10%等消费/科技直投，并100%控股泓懿资本(李寒穷法人)。这说明雅戈尔的股权投资已从早年二级市场\"炒股\"（中信证券等）转向一级产业基金+消费品牌。",
+   "sources": [
+    "S024"
+   ],
+   "entity_ids": [
+    "inv-ygc-invest",
+    "co-youngor"
+   ]
+  },
+  {
+   "id": "finding-platform-layers",
+   "title": "投资集团分层：雅戈尔投资→泓懿资本→20亿泓懿基金→中信资本特殊机会基金",
+   "text": "沿\"投资集团\"逐层展开（快查工商，2026-12-03）：上市公司→雅戈尔投资(上海,10亿)→100%控股泓懿资本→管理宁波泓懿基金(20亿)→出资中信资本(宁波)特殊机会基金24.84%、青岛海纳能源环保30.79%、中诚信征信2.72%等。此外雅戈尔投资还直投凯辉产业基金10%、紫牛成长25.06%、璞康数据10%、深屹实业(小店宝)8.03%、东冠健康6.67%等。这一分层显示：雅戈尔的一级股权能力集中在\"泓懿资本\"这一管理平台，通过母基金/特殊机会基金间接触达大量未上市标的，与其二级市场早年\"炒股\"（中信证券等）形成鲜明对照。",
+   "sources": [
+    "S024"
+   ],
+   "entity_ids": [
+    "inv-ygc-invest",
+    "inv-hongyi-cap",
+    "inv-hongyi-fund"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "section-capital",
+   "title": "资本与股东结构",
+   "kicker": "资本",
+   "intro": "家族控股 + 机构/信托并存的稳定股权结构，控股股东持股近年小幅上升。",
+   "blocks": [
+    {
+     "title": "三层控制链",
+     "text": "李如成（51%）+ 李寒穷（49%）→ 雅戈尔集团 → 100% 持有宁波雅戈尔控股 → 持上市公司 40.33%。加李如成直接 2.82%、集团直接 0.86%、李寒穷 0.09%，一致行动人合计约 44.1%。无单一股东直接过半，通过控股平台实现控制。",
+     "sources": [
+      "S016",
+      "S005"
+     ],
+     "entity_ids": [
+      "person-li-rucheng",
+      "person-li-hanqiong",
+      "co-group",
+      "co-holding",
+      "co-youngor"
+     ]
+    },
+    {
+     "title": "前十大股东（2026-09-30）",
+     "text": "宁波雅戈尔控股40.33%、昆仑信托·添盈一号8.70%、证金公司5.43%、李如成2.82%、香港中央结算2.42%；其余为ETF与雅戈尔投资等。",
+     "sources": [
+      "S005"
+     ],
+     "entity_ids": [
+      "co-holding",
+      "inv-kunlun",
+      "inv-csf",
+      "person-li-rucheng"
+     ]
+    },
+    {
+     "title": "长期股权投资组合",
+     "text": "宁波银行10.00%（6.60亿股，第三大股东，权益法）；中信股份约1.89%（约5.5亿股，2025大幅减持后2026重新增持）；格力电器约1.65%（经子公司，第六大股东）。",
+     "sources": [
+      "S015"
+     ],
+     "entity_ids": [
+      "co-nbcb",
+      "co-citic",
+      "co-gree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-segments",
+   "title": "三大板块与资金",
+   "kicker": "业务",
+   "intro": "时尚、地产、投资三足鼎立，但利润来源高度集中在投资。",
+   "blocks": [
+    {
+     "title": "2025年板块表现",
+     "text": "整体营收115.82亿元（-18.37%）、归母净利24.47亿元（-11.57%）。时尚营收74.33亿元（+9.33%）/净利0.96亿元（-77.75%）；地产结转41.57亿元（-44.36%）/亏1.06亿元；投资归母净利24.71亿元。",
+     "sources": [
+      "S001",
+      "S002",
+      "S003"
+     ],
+     "entity_ids": [
+      "co-youngor"
+     ],
+     "chart": {
+      "title": "2025年时尚与地产板块营收（亿元）",
+      "unit": "亿元",
+      "decimals": 2,
+      "rows": [
+       {
+        "label": "时尚板块",
+        "segments": [
+         {
+          "name": "营收",
+          "value": 74.33
+         }
+        ]
+       },
+       {
+        "label": "地产板块",
+        "segments": [
+         {
+          "name": "营收",
+          "value": 41.57
+         }
+        ]
+       }
+      ],
+      "note": "投资业务2025年归母净利24.71亿元（无对应营收口径）；地产板块净利为亏损1.06亿元，负值不入图，见正文。",
+      "sources": [
+       "S002",
+       "S003"
+      ]
+     }
+    },
+    {
+     "title": "投资资产构成",
+     "text": "长期持有宁波银行10.00%、中信股份约1.89%、格力电器约1.65%。2025年累计出售中信股份等金融资产收回现金77.14亿元（公司口径：出售72.7亿、买入15.7亿），期末证券账面价值合计56.47亿元（期初88.29亿元）。",
+     "sources": [
+      "S012",
+      "S002",
+      "S015"
+     ],
+     "entity_ids": [
+      "co-nbcb",
+      "co-citic",
+      "co-youngor"
+     ]
+    },
+    {
+     "title": "2026年最新经营",
+     "text": "2026Q1营收28.82亿元（+3.10%）、归母净利9.22亿元（+14.73%），经营现金流同比-55.83%。2026H1营收51.49亿元（+0.73%）、归母净利21.23亿元（+23.79%），时尚营收37.95亿元（+3%）。",
+     "sources": [
+      "S006",
+      "S007"
+     ],
+     "entity_ids": [
+      "co-youngor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-brand",
+   "title": "品牌、产品与渠道",
+   "kicker": "产品",
+   "intro": "以男装主品牌为基本盘，多品牌与直营渠道扩张是当前增长抓手。",
+   "blocks": [
+    {
+     "title": "主品牌与渠道",
+     "text": "主品牌YOUNGOR覆盖衬衫、西服、休闲；直营渠道占比95%以上，截至2025年末直营门店1884家（净增13家）。",
+     "sources": [
+      "S002",
+      "S010"
+     ],
+     "entity_ids": [
+      "brand-youngor",
+      "co-youngor"
+     ]
+    },
+    {
+     "title": "多品牌矩阵",
+     "text": "MAYOR、HART MARX、汉麻世家HANP等高端/细分品牌；2025年1月收购法国童装Bonpoint 100%，另持美国潮牌Undefeated 40%。2025年多品牌营收16.27亿元、占比24.54%。",
+     "sources": [
+      "S010",
+      "S011",
+      "S003"
+     ],
+     "entity_ids": [
+      "brand-multi",
+      "co-youngor"
+     ]
+    },
+    {
+     "title": "渠道并购",
+     "text": "2024年12月以约74亿元从阿里巴巴收购银泰百货100%股权，2025年2月获无条件批准，强化时尚零售渠道版图。",
+     "sources": [
+      "S013"
+     ],
+     "entity_ids": [
+      "co-yintai",
+      "co-youngor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-people",
+   "title": "人物与代际传承",
+   "kicker": "人物",
+   "intro": "创始人李如成创业四十余年，2026年将经营权交给其女李寒穷。",
+   "blocks": [
+    {
+     "title": "创始人",
+     "text": "李如成1951年生，1981年起经营青春服装厂，把2万元起家的小作坊做成上市公司；2026-05卸任董事长、退出日常经营，仍为实际控制人。",
+     "sources": [
+      "S009",
+      "S004"
+     ],
+     "entity_ids": [
+      "person-li-rucheng"
+     ]
+    },
+    {
+     "title": "接棒者",
+     "text": "李寒穷1977年生，李如成之女；历任副董事长、总经理、总裁，2026-05-21当选董事长兼总裁、法定代表人。",
+     "sources": [
+      "S004",
+      "S002"
+     ],
+     "entity_ids": [
+      "person-li-hanqiong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-network",
+   "title": "资本网络：雅戈尔系投了谁",
+   "kicker": "资本网络",
+   "intro": "雅戈尔不是单纯的服装公司，而是一个以宁波银行为最大权益法持仓、中信/格力为高股息持仓、银泰为渠道、时尚品牌并购为增长的资本平台。",
+   "blocks": [
+    {
+     "title": "当前上市公司持仓(核心3只)",
+     "text": "宁波银行10.00%(第三大股东,权益法,利润压舱)；中信股份约1.89%(最大单一持仓)；格力电器1.65%(第六大股东,高股息7.5%)。另持东方海外、豪威集团、爱芯元智、上美股份、林清轩等小仓位。",
+     "sources": [
+      "S018",
+      "S020"
+     ],
+     "entity_ids": [
+      "co-nbcb",
+      "co-citic",
+      "co-gree"
+     ]
+    },
+    {
+     "title": "三家核心持仓的绩效对比",
+     "text": "2025：宁波银行营收719.69亿(+8.01%)净利293.33亿(+8.13%)，唯一双增长，股价+21%；格力营收1704.47亿(-9.89%)，股价-6%但股息7.5%最高；中信股份营收7692.64亿(+3%)，股价+38%最强、股息5.5%。",
+     "sources": [
+      "S020"
+     ],
+     "entity_ids": [
+      "co-nbcb",
+      "co-gree",
+      "co-citic"
+     ]
+    },
+    {
+     "title": "历史“炒股大户”基因",
+     "text": "1999年发起中信证券(9.61%)、早期参股海通证券、中国平安、交通银行、联创电子、广博股份等，多次减持获利数十亿元。近年从“财务性炒股”转向“高股息蓝筹+时尚产业”双轮。",
+     "sources": [
+      "S019"
+     ],
+     "entity_ids": [
+      "co-citic-sec",
+      "co-youngor"
+     ]
+    },
+    {
+     "title": "投资平台与并购",
+     "text": "雅戈尔投资(全资)对外投资13笔(LP为主)；宁波雅戈尔控股对外投资仅2笔；凯石投资2012已被收回、现无股权关系。并购端：银泰(约74亿)、Bonpoint(约2亿欧元,100%)、Undefeated(40%)。",
+     "sources": [
+      "S019",
+      "S013"
+     ],
+     "entity_ids": [
+      "co-holding",
+      "co-yintai",
+      "co-youngor"
+     ]
+    },
+    {
+     "title": "历史参股与退出获利",
+     "text": "中信证券：1999年3.2亿发起持股9.61%，2007年减持获利16.51亿、2009年再减持获利约18.6亿，已退出。另参股海通证券、中国平安、交通银行、联创电子、广博股份、金田铜业、百隆东方、博迁新材、美的置业等超20家，多为早期参股后减持退出；2015年减持平安/广博/金正大获利5.36亿。业内测算投资获利累计或超500亿。",
+     "sources": [
+      "S018",
+      "S019"
+     ]
+    },
+    {
+     "title": "投资平台：雅戈尔投资（全资）与已剥离的凯石",
+     "text": "雅戈尔投资有限公司：上市公司全资平台，对外投资13笔（LP为主+股权直投），上美股份、林清轩经此入股。上海凯石投资：2008年成立（李如成法人，集团70%），2012年雅戈尔收回全部股权并改名，陈继武团队出走另立凯石益正/凯石基金，现与雅戈尔无股权关系。",
+     "sources": [
+      "S019"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "question-profit",
+   "question": "雅戈尔的钱到底从哪里赚？",
+   "answer": "主要来自股权投资而非服装。2025年归母净利24.47亿元中投资业务贡献24.71亿元，时尚板块净利仅0.96亿元，地产亏损1.06亿元。",
+   "why_it_matters": "判断公司本质是“时尚公司”还是“投资控股平台”，直接影响估值逻辑。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "evidence": [
+    {
+     "text": "分板块净利：投资24.71亿 > 整体净利24.47亿；时尚0.96亿；地产-1.06亿。",
+     "sources": [
+      "S002",
+      "S003"
+     ],
+     "entity_ids": [
+      "co-youngor",
+      "co-nbcb",
+      "co-citic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "question-control",
+   "question": "谁控制公司，接班后控制权是否稳定？",
+   "answer": "李如成为实际控制人，通过宁波雅戈尔控股持股40.33%并个人直持2.82%。2026年5月其女李寒穷接任董事长兼总裁，控制权在家族内平稳交接。",
+   "why_it_matters": "家族控制与代际传承是长期治理与战略连续性的核心变量。",
+   "sources": [
+    "S005",
+    "S004"
+   ],
+   "evidence": [
+    {
+     "text": "前十大股东与董事会换届公告。",
+     "sources": [
+      "S005",
+      "S004"
+     ],
+     "entity_ids": [
+      "co-holding",
+      "person-li-rucheng",
+      "person-li-hanqiong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "question-realestate",
+   "question": "地产板块是否已见底？",
+   "answer": "2025年地产结转41.57亿元（-44.36%）并首次年度亏损1.06亿元，尾盘预售9.56亿元（-68.46%），处于收缩尾声但尚未完全出清。",
+   "why_it_matters": "地产拖累与资金占用是时尚主业投入的约束条件。",
+   "sources": [
+    "S002"
+   ],
+   "evidence": [
+    {
+     "text": "地产结转、亏损与预售数据。",
+     "sources": [
+      "S002"
+     ],
+     "entity_ids": [
+      "co-youngor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "question-fashion",
+   "question": "服装主业能否独立支撑盈利？",
+   "answer": "暂不能。2025年时尚营收74.33亿元（+9.33%）但净利仅0.96亿元（-77.75%）；2026H1时尚营收37.95亿元（+3%），多品牌占比升至26.15%，修复仍需时间。",
+   "why_it_matters": "“回归主业”战略能否兑现，取决于时尚板块利润率修复。",
+   "sources": [
+    "S002",
+    "S007"
+   ],
+   "evidence": [
+    {
+     "text": "时尚板块营收/净利与多品牌占比。",
+     "sources": [
+      "S002",
+      "S007"
+     ],
+     "entity_ids": [
+      "co-youngor",
+      "brand-youngor",
+      "brand-multi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "question-caliber",
+   "question": "“雅戈尔1812亿营收”和“115.82亿营收”哪个是真的？",
+   "answer": "两个都是真的，但口径不同。1812亿元是雅戈尔集团合并口径（含国际贸易、产业投资等未上市板块，总资产1212亿元）；115.82亿元是上市公司600177（雅戈尔时尚股份有限公司）的年报口径。看投资价值应以上市公司口径为准。",
+   "why_it_matters": "口径混用会高估上市公司体量约15倍，是阅读雅戈尔资料时最常见的陷阱。",
+   "sources": [
+    "S014",
+    "S001"
+   ],
+   "evidence": [
+    {
+     "text": "官网集团概况 vs 上市公司年报。",
+     "sources": [
+      "S014",
+      "S001"
+     ],
+     "entity_ids": [
+      "co-group",
+      "co-youngor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "question-network",
+   "question": "雅戈尔的钱投到了哪些上市公司，这些投资表现如何？",
+   "answer": "另持东方海外、豪威、爱芯元智、上美、林清轩等小仓位。历史上是A股老牌“炒股大户”(中信证券、海通、平安等)。",
+   "why_it_matters": "雅戈尔的利润本质来自这些股权投资的权益法与分红，理解持仓=理解其盈利来源与风险敞口。",
+   "sources": [
+    "S018",
+    "S020"
+   ],
+   "evidence": [
+    {
+     "text": "持股清单与三家绩效/股价对比。",
+     "sources": [
+      "S018",
+      "S020"
+     ],
+     "entity_ids": [
+      "co-nbcb",
+      "co-citic",
+      "co-gree"
+     ]
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-people",
+   "title": "人物档案",
+   "intro": "创始人、接棒者及家族关系。",
+   "entity_ids": [
+    "person-li-rucheng",
+    "person-li-hanqiong"
+   ],
+   "source_ids": [
+    "S002",
+    "S004",
+    "S009"
+   ],
+   "blocks": [
+    {
+     "title": "任职与传承",
+     "text": "李如成1981年起经营青春服装厂，2026-05卸任；李寒穷2016年任总经理、2017年副董事长、2023年副董事长兼总裁、2026-05董事长兼总裁。二人为父女。",
+     "sources": [
+      "S004",
+      "S009",
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-capital",
+   "title": "资本与投资档案",
+   "intro": "控股股东、机构股东与长期股权投资标的。",
+   "entity_ids": [
+    "co-holding",
+    "inv-kunlun",
+    "inv-csf",
+    "co-nbcb",
+    "co-citic",
+    "co-gree",
+    "co-group"
+   ],
+   "source_ids": [
+    "S005",
+    "S012",
+    "S015",
+    "S016"
+   ],
+   "blocks": [
+    {
+     "title": "持股与投资",
+     "text": "控股股东40.33%；三层控制链经雅戈尔集团(李如成51%/李寒穷49%)；持宁波银行10.00%、中信股份约1.89%、格力电器约1.65%；2025年减持金融资产收回约77.14亿元，期末证券账面56.47亿元。",
+     "sources": [
+      "S005",
+      "S012",
+      "S015",
+      "S016"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-business",
+   "title": "业务与并购档案",
+   "intro": "品牌矩阵、渠道与重大并购。",
+   "entity_ids": [
+    "brand-youngor",
+    "brand-multi",
+    "co-yintai",
+    "co-youngor"
+   ],
+   "source_ids": [
+    "S002",
+    "S003",
+    "S010",
+    "S011",
+    "S013"
+   ],
+   "blocks": [
+    {
+     "title": "品牌与渠道",
+     "text": "主品牌YOUNGOR + 多品牌矩阵；2025年1月收购Bonpoint；2024年12月约74亿元收购银泰100%。",
+     "sources": [
+      "S002",
+      "S011",
+      "S013"
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1979-01-01",
+   "title": "青春服装厂成立",
+   "text": "宁波鄞县成立青春服装厂，2万元知青安置费起家的小作坊。",
+   "sources": [
+    "S009"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "person-li-rucheng"
+   ]
+  },
+  {
+   "date": "1981-01-01",
+   "title": "李如成开始经营",
+   "text": "李如成自1981年起经营青春服装厂。",
+   "sources": [
+    "S009"
+   ],
+   "entity_ids": [
+    "person-li-rucheng"
+   ]
+  },
+  {
+   "date": "2023-12-28",
+   "title": "更名雅戈尔时尚股份",
+   "text": "完成公司名称变更，聚焦时尚主业，简称与代码不变。",
+   "sources": [
+    "S008"
+   ],
+   "entity_ids": [
+    "co-youngor"
+   ]
+  },
+  {
+   "date": "2024-12-17",
+   "title": "约74亿元收购银泰",
+   "text": "雅戈尔集团及银泰管理团队财团从阿里巴巴收购银泰100%股权。",
+   "sources": [
+    "S013"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-yintai"
+   ]
+  },
+  {
+   "date": "2025-01-01",
+   "title": "收购Bonpoint 100%",
+   "text": "从EPI手中收购法国童装品牌Bonpoint全部股权。",
+   "sources": [
+    "S011"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "brand-multi"
+   ]
+  },
+  {
+   "date": "2026-04-28",
+   "title": "披露2025年年报",
+   "text": "2025年营收115.82亿元、归母净利24.47亿元；投资净利24.71亿元。",
+   "sources": [
+    "S001",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-youngor"
+   ]
+  },
+  {
+   "date": "2026-05-21",
+   "title": "二代接班",
+   "text": "李寒穷当选第十二届董事长兼总裁、法定代表人，李如成退出日常经营。",
+   "sources": [
+    "S004"
+   ],
+   "entity_ids": [
+    "person-li-hanqiong",
+    "person-li-rucheng",
+    "co-youngor"
+   ]
+  },
+  {
+   "date": "2026-08-30",
+   "title": "2026年半年报",
+   "text": "营收51.49亿元(+0.73%)、归母净利21.23亿元(+23.79%)。",
+   "sources": [
+    "S007"
+   ],
+   "entity_ids": [
+    "co-youngor"
+   ]
+  },
+  {
+   "date": "2025-04-01",
+   "title": "控制链法律意见书披露",
+   "text": "披露雅戈尔集团由李如成51%、李寒穷49%持有，集团100%持有雅戈尔控股。",
+   "sources": [
+    "S016"
+   ],
+   "entity_ids": [
+    "person-li-rucheng",
+    "person-li-hanqiong",
+    "co-group"
+   ]
+  },
+  {
+   "date": "1999-01-01",
+   "title": "发起设立中信证券",
+   "text": "出资3.2亿元参与发起中信证券，持股9.61%(第二大股东)。",
+   "sources": [
+    "S018"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-citic-sec"
+   ]
+  },
+  {
+   "date": "2020-01-01",
+   "title": "IPO前入股上美股份",
+   "text": "经雅戈尔投资在上美股份IPO前入股。",
+   "sources": [
+    "S019"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-smei"
+   ]
+  },
+  {
+   "date": "2024-08-01",
+   "title": "入股林清轩",
+   "text": "雅戈尔时尚(上海)科技认缴入股林清轩。",
+   "sources": [
+    "S019"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-lqx"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "新进格力电器第六大股东",
+   "text": "经子公司持股格力1.65%，2026Q3进入第六大股东。",
+   "sources": [
+    "S018"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-gree"
+   ]
+  },
+  {
+   "date": "2022-01-01",
+   "title": "控股股东开启连续增持（34%起点）",
+   "text": "2022年起宁波雅戈尔控股持续增持，全年多次，持股由约34%上行。",
+   "sources": [
+    "S025"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-holding"
+   ]
+  },
+  {
+   "date": "2023-11-30",
+   "title": "2023年增持密集，持股至36.9%",
+   "text": "2023年下半年密集增持9次，年末持股升至约36.9%，股价全年仅+3.5%。",
+   "sources": [
+    "S025"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-holding"
+   ]
+  },
+  {
+   "date": "2024-09-18",
+   "title": "924行情前低点：PB 0.80、股息率9.09%",
+   "text": "2024-09-18股价6.60元，PB仅0.80、股息率高达9.09%，为近年估值极低点。",
+   "sources": [
+    "S025"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-holding"
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "title": "2024年股价+35.9%，估值修复至PE12.65/PB1.02",
+   "text": "全年归母50.68亿（含处置收益），股价从6.60涨至8.90，PB重回1.0上方，股息率回落至7.87%。",
+   "sources": [
+    "S025"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-holding"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "2025年股价-14.6%，PE被动抬升至13.49",
+   "text": "归母降至24.47亿（-11.6%），股价跌至7.60，但因盈利下滑PE反升至13.49、PB回落0.83。",
+   "sources": [
+    "S025"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-holding"
+   ]
+  },
+  {
+   "date": "2026-10-17",
+   "title": "2026年增持延续，持股达41.4%",
+   "text": "2026年5-10月继续增持，控股股东持股升至41.41%；股价回升+15.3%至8.76。",
+   "sources": [
+    "S025"
+   ],
+   "entity_ids": [
+    "co-youngor",
+    "co-holding"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim-2025-profit",
+   "text": "2025年归母净利润24.47亿元，其中投资业务贡献24.71亿元，时尚板块0.96亿元，地产板块-1.06亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-youngor",
+    "co-nbcb",
+    "co-citic"
+   ],
+   "source_ids": [
+    "S002",
+    "S003",
+    "S001"
+   ],
+   "locator": "2025年报分板块数据",
+   "published_at": "2026-04-28",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-03",
+   "evidence": [
+    {
+     "source_id": "S002",
+     "locator": "正文分板块段",
+     "published_at": "2026-05-04",
+     "accessed_at": "2026-12-03",
+     "snapshot_id": "snap-sohu-2025"
+    },
+    {
+     "source_id": "S003",
+     "locator": "年报要点",
+     "published_at": "2026-05-28",
+     "accessed_at": "2026-12-03",
+     "snapshot_id": "snap-ef360"
+    }
+   ]
+  },
+  {
+   "id": "claim-control",
+   "text": "宁波雅戈尔控股持股40.33%，李如成直接持股2.82%，为实际控制人。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-holding",
+    "person-li-rucheng",
+    "co-youngor"
+   ],
+   "source_ids": [
+    "S005"
+   ],
+   "locator": "前十大股东表(2026-09-30)",
+   "published_at": "2026-10-31",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-03",
+   "evidence": [
+    {
+     "source_id": "S005",
+     "locator": "前十大股东表",
+     "published_at": "2026-10-31",
+     "accessed_at": "2026-12-03",
+     "snapshot_id": "snap-shareholders"
+    }
+   ]
+  },
+  {
+   "id": "claim-succession",
+   "text": "2026-05-21李寒穷当选董事长兼总裁、法定代表人，李如成不再参选董事。",
+   "kind": "fact",
+   "entity_ids": [
+    "person-li-hanqiong",
+    "person-li-rucheng",
+    "co-youngor"
+   ],
+   "source_ids": [
+    "S004"
+   ],
+   "locator": "股东会/董事会决议",
+   "published_at": "2026-05-22",
+   "effective_at": "2026-05-21",
+   "as_of": "2026-05-21",
+   "accessed_at": "2026-12-03",
+   "evidence": [
+    {
+     "source_id": "S004",
+     "locator": "决议段",
+     "published_at": "2026-05-22",
+     "accessed_at": "2026-12-03",
+     "snapshot_id": "snap-jfdaily"
+    }
+   ]
+  },
+  {
+   "id": "claim-investments",
+   "text": "长期持有宁波银行约10%、中信股份约9.61%，以权益法核算并获取分红。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-youngor",
+    "co-nbcb",
+    "co-citic"
+   ],
+   "source_ids": [
+    "S012"
+   ],
+   "locator": "正文",
+   "published_at": "2026-05-25",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-03",
+   "evidence": [
+    {
+     "source_id": "S012",
+     "locator": "正文",
+     "published_at": "2026-05-25",
+     "accessed_at": "2026-12-03",
+     "snapshot_id": "snap-cbn"
+    }
+   ]
+  },
+  {
+   "id": "claim-h1-2026",
+   "text": "2026H1营收51.49亿元(+0.73%)、归母净利21.23亿元(+23.79%)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-youngor"
+   ],
+   "source_ids": [
+    "S007"
+   ],
+   "locator": "半年报要点",
+   "published_at": "2026-08-30",
+   "effective_at": null,
+   "as_of": "2026-06-30",
+   "accessed_at": "2026-12-03",
+   "evidence": [
+    {
+     "source_id": "S007",
+     "locator": "要点",
+     "published_at": "2026-08-30",
+     "accessed_at": "2026-12-03",
+     "snapshot_id": "snap-h1"
+    }
+   ]
+  },
+  {
+   "id": "claim-citic-fix",
+   "text": "雅戈尔对中信股份(0267.HK)持股约1.89%(约5.5亿股,2026Q3)；媒体流传的9.61%实为中信证券(600030)旧持股，属张冠李戴。",
+   "kind": "analysis",
+   "entity_ids": [
+    "co-youngor",
+    "co-citic"
+   ],
+   "source_ids": [
+    "S015"
+   ],
+   "locator": "口径纠错综合",
+   "published_at": "2026-12-03",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-03",
+   "evidence": [
+    {
+     "source_id": "S015",
+     "locator": "中信股份口径纠错段",
+     "published_at": "2026-12-03",
+     "accessed_at": "2026-12-03",
+     "snapshot_id": "snap-citic-fix"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-sohu-2025",
+   "source_id": "S002",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-05-04",
+   "path": "evidence/sohu_2025_financials.txt",
+   "sha256": "7947da61de4577c4a1600361a4c33f74289bc1aff6d95da18c2cc8c24b3cf5e3",
+   "bytes": 1441,
+   "access_note": "从公开报道页面摘录的文本片段，保存原始出处与发布日期。"
+  },
+  {
+   "id": "snap-jfdaily",
+   "source_id": "S004",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-05-22",
+   "path": "evidence/jfdaily_succession.txt",
+   "sha256": "3a32efccee43e53ac0bd708fa92160a8a7b071c3e45723df6a34d0847b03ff49",
+   "bytes": 649,
+   "access_note": "从公开报道页面摘录的文本片段，保存原始出处与发布日期。"
+  },
+  {
+   "id": "snap-cbn",
+   "source_id": "S012",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-05-25",
+   "path": "evidence/cbn_holdings.txt",
+   "sha256": "4fae0ed222473b37e415c9821fd9a5ed3ed9172b3c9cd719cfb213cb05f6aed5",
+   "bytes": 409,
+   "access_note": "从公开报道页面摘录的文本片段，保存原始出处与发布日期。"
+  },
+  {
+   "id": "snap-ef360",
+   "source_id": "S003",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-05-28",
+   "path": "evidence/ef360_2025.txt",
+   "sha256": "20ff58877d94126a7f6c6e931e7a279f0a7cf1dcebd03313f352a0e2c5a4b4da",
+   "bytes": 548,
+   "access_note": "从公开报道页面摘录的文本片段，保存原始出处与发布日期。"
+  },
+  {
+   "id": "snap-rename",
+   "source_id": "S008",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2023-12-28",
+   "path": "evidence/renaming_2023.txt",
+   "sha256": "102fcc850deb87ae19fbd07707a08ed1303f6800353fff83bcec6e592f77c8b0",
+   "bytes": 494,
+   "access_note": "从公开报道页面摘录的文本片段，保存原始出处与发布日期。"
+  },
+  {
+   "id": "snap-founder",
+   "source_id": "S009",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2009-10-23",
+   "path": "evidence/founders_history.txt",
+   "sha256": "6c052764a199b58cb4bfd702f79aa9d1ab829669f03cf1bcea1bcf1fb9dad120",
+   "bytes": 416,
+   "access_note": "从公开报道页面摘录的文本片段，保存原始出处与发布日期。"
+  },
+  {
+   "id": "snap-brands",
+   "source_id": "S010",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2023-06-01",
+   "path": "evidence/brands_matrix.txt",
+   "sha256": "46d64dcdbf254218130edb53e6d10dca821f236e60dffde4b1b5ba54f161057d",
+   "bytes": 533,
+   "access_note": "从公开报道页面摘录的文本片段，保存原始出处与发布日期。"
+  },
+  {
+   "id": "snap-h1",
+   "source_id": "S007",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-08-30",
+   "path": "evidence/xueqiu_2026h1.txt",
+   "sha256": "40d5d517747324091eb4c2c2e7f5fec4e77d4d1b1a4015460f996b71d4ca8db3",
+   "bytes": 596,
+   "access_note": "从公开报道页面摘录的文本片段，保存原始出处与发布日期。"
+  },
+  {
+   "id": "snap-yintai",
+   "source_id": "S013",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2024-12-18",
+   "path": "evidence/yintai_74e.txt",
+   "sha256": "973c407011cb353c57f72ed2a268450e279c35a24d7a1d262b30c01ad217b1d3",
+   "bytes": 427,
+   "access_note": "从公开报道页面摘录的文本片段，保存原始出处与发布日期。"
+  },
+  {
+   "id": "snap-shareholders",
+   "source_id": "S005",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-10-31",
+   "path": "evidence/shareholders_2026q3.txt",
+   "sha256": "0e2a325ff02d076415c864611813f25ab6aa402169ebd47f73d6f463b107d5d7",
+   "bytes": 873,
+   "access_note": "从公开报道页面摘录的文本片段，保存原始出处与发布日期。"
+  },
+  {
+   "id": "snap-q1",
+   "source_id": "S006",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-04-29",
+   "path": "evidence/q1_2026.txt",
+   "sha256": "d59f892376a33143851272c720d2e6f22ede6055ef299923d5896738f614c246",
+   "bytes": 401,
+   "access_note": "从公开报道页面摘录的文本片段，保存原始出处与发布日期。"
+  },
+  {
+   "id": "snap-group",
+   "source_id": "S014",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-12-03",
+   "path": "evidence/group_vs_listed.txt",
+   "sha256": "d051eed6651184b9420b1271340ce8030cbaa1bc5a33a075690c902f750eee50",
+   "bytes": 1033,
+   "access_note": "深度检索/官网文本摘录，保留检索时间。"
+  },
+  {
+   "id": "snap-citic-fix",
+   "source_id": "S015",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-12-03",
+   "path": "evidence/deep_citic_final.md",
+   "sha256": "675a475e0c5810139e9098542f3a99233f1ec94658963caf75ad6772544a9747",
+   "bytes": 926,
+   "access_note": "深度检索/官网文本摘录，保留检索时间。"
+  },
+  {
+   "id": "snap-control",
+   "source_id": "S016",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-12-03",
+   "path": "evidence/deep_control_holdings.md",
+   "sha256": "e3cfda53797de01f9c95cba1cde684efbee899e0a753321599c5e7274331b481",
+   "bytes": 34330,
+   "access_note": "深度检索/官网文本摘录，保留检索时间。"
+  },
+  {
+   "id": "snap-segments-deep",
+   "source_id": "S017",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-12-03",
+   "path": "evidence/deep_2025_segments.md",
+   "sha256": "ee50c63b9edacf18e20c03b7000b3ce37ec5bc11225717e315f0dade6f30e722",
+   "bytes": 20632,
+   "access_note": "深度检索/官网文本摘录，保留检索时间。"
+  },
+  {
+   "id": "snap-citic-raw",
+   "source_id": "S015",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-12-03",
+   "path": "evidence/deep_citic_correction.md",
+   "sha256": "180fab30116ac2b8487e692123c42bea42744465cf375d187954f301facf0147",
+   "bytes": 28147,
+   "access_note": "深度检索/官网文本摘录，保留检索时间。"
+  },
+  {
+   "id": "snap-expand-holdings",
+   "source_id": "S018",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-12-03",
+   "path": "evidence/deep_expand_holdings.md",
+   "sha256": "d3469f09a5f653c5d69f56e31c6c4c77b80c9994b262d1d21e1e38b654f2403f",
+   "bytes": 48009,
+   "access_note": "深度检索文本摘录。"
+  },
+  {
+   "id": "snap-expand-group",
+   "source_id": "S019",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-12-03",
+   "path": "evidence/deep_expand_group.md",
+   "sha256": "8a269f2767de591273e1b17618ee55d0007e07c90ffdb4219c1e5faec6120dd5",
+   "bytes": 56085,
+   "access_note": "深度检索文本摘录。"
+  },
+  {
+   "id": "snap-expand-perf",
+   "source_id": "S020",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-12-03",
+   "path": "evidence/deep_expand_perf.md",
+   "sha256": "7ba776f8a16ebb8f837d86a0e1f63e92a36358f9e8f8830095bb3cf8febf4b4f",
+   "bytes": 39390,
+   "access_note": "深度检索文本摘录。"
+  },
+  {
+   "id": "snap-expand-summary",
+   "source_id": "S018",
+   "representation": "extracted_text",
+   "status": "stored",
+   "captured_at": "2026-12-03",
+   "path": "evidence/expand_summary.md",
+   "sha256": "f45954737bd0c353be7680554997ab9335165145b69ede1c7db1e73047218405",
+   "bytes": 2951,
+   "access_note": "深度检索文本摘录。"
+  },
+  {
+   "id": "snap-top10",
+   "source_id": "S021",
+   "representation": "original_file",
+   "status": "stored",
+   "captured_at": "2026-12-03",
+   "path": "evidence/top10_export.json",
+   "sha256": "a50ddd978c73db3b2355bfee69db4e6125392b782df3a02468688f6706646efb",
+   "bytes": 8782
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营业收入",
+   "value": "115.82亿元",
+   "detail": "上市公司口径，同比 -18.37%",
+   "sources": [
+    "S001",
+    "S003"
+   ]
+  },
+  {
+   "label": "2025年归母净利润",
+   "value": "24.47亿元",
+   "detail": "同比 -11.57%",
+   "sources": [
+    "S001",
+    "S003"
+   ]
+  },
+  {
+   "label": "投资业务净利",
+   "value": "24.71亿元",
+   "detail": "2025年，超过整体净利",
+   "sources": [
+    "S002",
+    "S017"
+   ]
+  },
+  {
+   "label": "控股股东持股",
+   "value": "40.33%",
+   "detail": "宁波雅戈尔控股，2026-09-30",
+   "sources": [
+    "S005"
+   ]
+  },
+  {
+   "label": "实际控制人",
+   "value": "李如成",
+   "detail": "经雅戈尔集团51%控制，直接持股2.82%",
+   "sources": [
+    "S005",
+    "S016"
+   ]
+  },
+  {
+   "label": "集团口径（勿混用）",
+   "value": "1812亿元",
+   "detail": "集团2025销售收入，含未上市板块",
+   "sources": [
+    "S014"
+   ]
+  },
+  {
+   "label": "宁波银行持股",
+   "value": "10.00%",
+   "detail": "第三大股东，权益法",
+   "sources": [
+    "S018"
+   ]
+  },
+  {
+   "label": "中信股份持股",
+   "value": "约1.89%",
+   "detail": "5.5亿股，最大单一持仓",
+   "sources": [
+    "S018"
+   ]
+  },
+  {
+   "label": "格力电器持股",
+   "value": "1.65%",
+   "detail": "第六大股东，股息7.5%",
+   "sources": [
+    "S018",
+    "S020"
+   ]
+  },
+  {
+   "label": "中信股份历史峰值持股",
+   "value": "约4.99%（累计成本170.62亿元）",
+   "sources": [
+    "S019"
+   ]
+  },
+  {
+   "label": "历史投资累计获利",
+   "value": "或超500亿元（业内测算，不含分红）",
+   "sources": [
+    "S018"
+   ]
+  },
+  {
+   "label": "雅戈尔系合计持股(上市公司)",
+   "value": "44.01%（2026-09-30）",
+   "sources": [
+    "S021"
+   ]
+  },
+  {
+   "label": "李如成个人直接持股",
+   "value": "2.8212%（1.304亿股）",
+   "sources": [
+    "S021"
+   ]
+  },
+  {
+   "label": "第二大股东",
+   "value": "昆仑信托·添盈投资一号 8.70%",
+   "sources": [
+    "S021"
+   ]
+  },
+  {
+   "label": "集团股东结构",
+   "value": "李如成51% + 李寒窮49%",
+   "sources": [
+    "S022"
+   ]
+  },
+  {
+   "label": "上市公司对外投资笔数",
+   "value": "65笔（工商登记）",
+   "sources": [
+    "S022"
+   ]
+  },
+  {
+   "label": "浙商保险持股",
+   "value": "12.6%",
+   "sources": [
+    "S022"
+   ]
+  }
+ ]
+}

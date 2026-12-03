@@ -20,8 +20,11 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import threading
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 import duckdb
@@ -295,6 +298,128 @@ def similar(code: str, k: int = 5) -> dict:
         ORDER BY d LIMIT ?""", [vec, f"{code}%", k]).fetchall()
     return {"available": True, "code": code,
             "similar": [{"code": c, "distance": round(float(d), 4)} for c, d in rows]}
+
+
+# ── RAG：查询改写 + 多路召回 + 带引用答案 ─────────────────────────────
+_LLM_BASE = (os.environ.get("LLM_BASE_URL") or os.environ.get("AI_BASE_URL") or "").rstrip("/")
+_LLM_KEY = os.environ.get("LLM_API_KEY") or os.environ.get("AI_API_KEY") or ""
+_LLM_MODEL = os.environ.get("LLM_MODEL") or os.environ.get("AI_MODEL") or "deepseek-chat"
+
+_REL_TYPES = {
+    "持股": ("持股", "持有", "参股", "股权"),
+    "控股": ("控股", "控制", "实控", "实际控制人", "控制权"),
+    "股东": ("股东", "十大股东", "大股东"),
+    "子公司": ("子公司", "控股子公司"),
+    "交叉持股": ("交叉持股", "互持"),
+    "投资平台": ("平台", "基金", "投资公司", "创投"),
+}
+_STOP = {"哪些", "什么", "多少", "是否", "如何", "请问", "有关", "相关", "情况",
+         "公司", "股票", "股份", "的了", "吗", "呢", "？", "?", "，", "、", "。"}
+
+
+def _rewrite(query: str) -> list[str]:
+    """长问句拆成 原问 + 关系类型扩展 + 实体/关键词 多路子查询（去重保序）。"""
+    subs = [query]
+    for typ, kws in _REL_TYPES.items():
+        if any(w in query for w in kws):
+            subs.append(f"{query} {typ}")
+    try:
+        import jieba
+        toks = [t for t in jieba.cut_for_search(query) if len(t) >= 2 and t not in _STOP]
+        if toks:
+            subs.append(" ".join(toks))
+    except Exception:
+        pass
+    seen, out = set(), []
+    for s in subs:
+        s = s.strip()
+        if s and s not in seen:
+            seen.add(s); out.append(s)
+    return out[:5]
+
+
+def multi_search_core(query: str, k: int) -> tuple[list[dict], list[str]]:
+    """多路召回：各子查询走 hybrid+rerank，再按 chunk_id 做 RRF 融合。"""
+    subs = _rewrite(query)
+    orders, rowmap = [], {}
+    for q in subs:
+        try:
+            r = search(q, k=k)
+        except Exception:
+            continue
+        ids = [x["chunk_id"] for x in r.get("results", [])]
+        orders.append(ids)
+        for x in r.get("results", []):
+            rowmap.setdefault(x["chunk_id"], x)
+    if not rowmap:
+        return [], subs
+    sc = _rrf(orders)
+    order = sorted(sc, key=sc.get, reverse=True)[:k]
+    return [rowmap[c] for c in order if c in rowmap], subs
+
+
+@mcp.tool()
+def multi_search(query: str, k: int = 8) -> dict:
+    """查询改写 + 多路召回：把长问句拆成「实体 + 关系类型」多路子查询，
+    各走 hybrid+rerank 召回后 RRF 融合，返回 merged 结果与 used_queries。"""
+    k = max(1, min(k, 30))
+    merged, subs = multi_search_core(query, k)
+    return {"query": query, "mode": "multi-route", "used_queries": subs,
+            "count": len(merged), "results": merged}
+
+
+_ANSWER_SYS = (
+    "你是资本关系档案检索助手。严格只依据用户提供的[片段]回答，不得推测、不得引入片段外知识，"
+    "不得给出买卖点/涨跌预测/目标价等任何猜测。每条论断后用 [C#] 标注引用来源；"
+    "若片段不足以回答，明确回复『档案未收录』，不要编造。回答用中文、简洁、只讲关系事实（谁持谁/控股/股东/被投）。"
+)
+
+
+def _llm_answer(query: str, context: str) -> str | None:
+    """调用 OpenAI 兼容 LLM 生成带引用答案；未配置或失败返回 None。"""
+    if not (_LLM_BASE and _LLM_KEY):
+        return None
+    url = _LLM_BASE + "/chat/completions"
+    body = {
+        "model": _LLM_MODEL, "temperature": 0.0,
+        "messages": [
+            {"role": "system", "content": _ANSWER_SYS},
+            {"role": "user", "content": f"问题：{query}\n\n档案片段：\n{context}"},
+        ],
+    }
+    headers = {"Content-Type": "application/json",
+               "Authorization": "Bearer " + _LLM_KEY}
+    try:
+        req = urllib.request.Request(url, data=json.dumps(body).encode("utf-8"), headers=headers)
+        with urllib.request.urlopen(req, timeout=90) as resp:
+            j = json.loads(resp.read().decode("utf-8"))
+            return (j["choices"][0]["message"]["content"] or "").strip() or None
+    except Exception:
+        return None
+
+
+@mcp.tool()
+def answer(query: str, k: int = 6) -> dict:
+    """基于档案的 RAG 问答：多路召回(查询改写∪FTS∪向量∪精排) → 拼上下文 →
+    LLM 生成带 [C#] 引用的答案（严格只依据档案、禁止猜测）。
+    未配置 LLM 时降级为『带引用的抽取式证据』。返回 answer / citations / used_queries / mode。"""
+    k = max(1, min(k, 12))
+    merged, subs = multi_search_core(query, k)
+    if not merged:
+        return {"query": query, "mode": "empty", "answer": "档案未收录与该问题相关的记录。",
+                "citations": [], "used_queries": subs}
+    ctx_lines, cites = [], []
+    for i, x in enumerate(merged, 1):
+        tag = f"C{i}"
+        ctx_lines.append(f"[{tag}] ({x['company_code']}/{x['kind']}) {x['text']}")
+        cites.append({"tag": tag, "chunk_id": x["chunk_id"], "company_code": x["company_code"],
+                      "kind": x["kind"], "excerpt": x["text"][:160]})
+    context = "\n".join(ctx_lines)
+    ans = _llm_answer(query, context)
+    mode = "llm" if ans else "extractive"
+    if not ans:
+        ans = ("【抽取式·未配置LLM】以下为档案原文证据，未生成推断，请据 [C#] 自行判读：\n" + context)
+    return {"query": query, "mode": mode, "answer": ans, "citations": cites, "used_queries": subs}
 
 
 def main():

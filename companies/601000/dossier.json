@@ -1,0 +1,328 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "唐山港 完整资本网络调查（红利ETF成分）",
+  "subtitle": "高股息防御画像 + 完整资本拓扑 + 多源交叉验证",
+  "root_id": "co-tsport",
+  "as_of": "2026-12-03",
+  "language": "zh",
+  "summary": "北方重要港口(601000),唐山港口实业集团控股44.88%。类债券红利:2023-25营收58/57/57亿、归母19.2/19.8/20.0亿几乎不变。网络最简单:全资港口子公司群(铁路运输/物流/维修/物业/新能源),无上市持股、无金融平台。股息3.87%,PE14.54,市值约306亿。",
+  "core_ids": [
+   "co-tsport",
+   "inv-tsport-group",
+   "co-tsport-rail"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-tsport",
+   "name": "唐山港集团股份有限公司",
+   "short_name": "唐山港",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 4,
+   "summary": "北方重要港口(601000),唐山港口实业集团控股44.88%。类债券红利:2023-25营收58/57/57亿、归母19.2/19.8/20.0亿几乎不变。网络最简单:全资港口子公司群(铁路运输/物流/维修/物业/新能源),无上市持股、无金融平台。股息3.87%,PE14.54,市值约306亿。",
+   "sources": [
+    "S001",
+    "S002",
+    "S010"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "601000.SH",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "控股",
+     "value": "唐山港口实业集团44.88%",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2023/24/25归母",
+     "value": "19.2/19.8/20.0亿(三年稳定)",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "股息/PE/PB/市值",
+     "value": "3.87%/14.54/1.40/306亿",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-tsport-group",
+   "name": "唐山港口实业集团有限公司",
+   "short_name": "唐山港口集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 3,
+   "summary": "唐山市属国有港口平台,控股唐山港44.88%。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "性质",
+     "value": "唐山市属国企",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "持唐山港",
+     "value": "44.88%",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-tsport-rail",
+   "name": "唐山港集团铁路运输有限责任公司",
+   "short_name": "唐山港铁路运输",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "唐山港100%全资子公司(2017设立),港口集疏运铁路平台。唐山港子公司群(铁路/物流/维修/物业/新能源)均为全资运营实体。",
+   "sources": [
+    "S010"
+   ],
+   "fields": [
+    {
+     "label": "唐山港持股",
+     "value": "100%",
+     "sources": [
+      "S010"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-tscg-tsport",
+   "from": "inv-tsport-group",
+   "to": "co-tsport",
+   "type": "ownership",
+   "label": "控股44.88%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ],
+   "percent": 44.88
+  },
+  {
+   "id": "r-tsport-rail",
+   "from": "co-tsport",
+   "to": "co-tsport-rail",
+   "type": "ownership",
+   "label": "全资100%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S010"
+   ],
+   "percent": 100
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "三样本财务/估值(NAS冷库)",
+   "url": "#source-S001",
+   "kind": "registry",
+   "publisher": "NAS market.duckdb finance_income/valuation_daily",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "601919/601225/601000 年报+估值",
+   "excerpt": "中远海控归母491→308.7亿、股息4.84;陕煤212/223/167亿、股息3.48;唐山港19.2/19.8/20.0亿、股息3.87。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S002",
+   "title": "三样本十大股东(NAS冷库)",
+   "url": "#source-S002",
+   "kind": "registry",
+   "publisher": "NAS market.duckdb top10_holders",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "@2026-09-30",
+   "excerpt": "中远海运集团合计~43.56%;陕煤集团65.25%;唐山港口集团44.88%。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S003",
+   "title": "陕煤/唐山港稳定性(基于S001计算)",
+   "url": "#source-S003",
+   "kind": "analysis",
+   "publisher": "本调查",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "三年净利对比",
+   "excerpt": "唐山港三年净利19.2/19.8/20.0亿几乎不变(类债券);陕煤随煤价小幅回落。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S004",
+   "title": "招商中证红利ETF(515080)成分",
+   "url": "https://www.163.com/dy/article/LD229NOL05568W0A.html",
+   "kind": "media",
+   "publisher": "网易财经/招商基金",
+   "published_at": "2026-12-01",
+   "observed_at": "2026-12-03",
+   "locator": "515080重仓股",
+   "excerpt": "515080重仓股含中远海控、陕西煤业等;跟踪中证红利指数(高股息100只)。",
+   "src_type": "普通媒体"
+  },
+  {
+   "id": "S006",
+   "title": "中远海控收购东方海外(00316)",
+   "url": "https://www.junhe.com/deals/149",
+   "kind": "media",
+   "publisher": "君合/东方海外公告",
+   "published_at": "2018-08-21",
+   "observed_at": "2026-12-03",
+   "locator": "2018要约收购",
+   "excerpt": "2018要约收购,间接持东方海外约75%绝对控股。",
+   "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S007",
+   "title": "中远海控对外投资明细(15笔,快查)",
+   "url": "#source-S007",
+   "kind": "registry",
+   "publisher": "同花顺·快查 basic_get_invest_abroad orgid 03133731",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "03133731",
+   "excerpt": "上港集团15.55%、广州港3.24%、盐田港4.39%、中远财务15.13%、福临门5.81%、香港平台矩阵100%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S008",
+   "title": "中远海运集团穿透+对外投资(28笔,快查)",
+   "url": "#source-S008",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid T000365862",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "T000365862",
+   "excerpt": "国资委90%→集团;集团4上市平台(海控/海发/海能18.76%/海特10.88%)+财务31.21%+自保100%+农商行8.29%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S009",
+   "title": "陕西煤业对外投资明细(43笔,快查)",
+   "url": "#source-S009",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid T000035321",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "T000035321",
+   "excerpt": "煤电88.65%、财务公司38.33%、彤程新材2.66%、天玛智控0.34%、多只一级创投基金。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S010",
+   "title": "唐山港子公司群(快查)",
+   "url": "#source-S010",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid T000027507",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "T000027507",
+   "excerpt": "全资子公司:铁路运输/物流/港机维修/物业/通新能等,无上市持股、无金融平台。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S012",
+   "title": "中远海运港口(1199.HK)及下属码头(快查)",
+   "url": "#source-S012",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid 03131787",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "03131787 + 武汉/南通/防城港/鹿特丹/南沙码头",
+   "excerpt": "中远海运港口(1199.HK),百慕大注册,经中远海运港口(中国)运营多码头;武汉中远海运港口码头(阳逻)/南通/防城港/鹿特丹/广州南沙供应链等。",
+   "src_type": "官方登记"
+  }
+ ],
+ "findings": [],
+ "sections": [],
+ "questions": [],
+ "timeline": [
+  {
+   "date": "2025-12-31",
+   "title": "2025:海控回落308.7亿、陕煤167.6亿、唐山港稳20亿",
+   "text": "运价/煤价回落,唐山港类债券属性凸显。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-tsport"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "2025归母20.0亿,七年类债券",
+   "text": "2019-2025净利17.8~20.9亿几乎不变",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-tsport"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025归母",
+   "value": "20.0亿",
+   "detail": "七年17.8~20.9几乎不变",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "控股",
+   "value": "唐山港口集团44.88%",
+   "detail": "唐山市属",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "股息/PE/市值",
+   "value": "3.87%/14.54/306亿",
+   "detail": "—",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "自然人大股东",
+   "value": "无",
+   "detail": "纯机构",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": []
+}

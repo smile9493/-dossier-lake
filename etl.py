@@ -8,7 +8,7 @@
 用法：
     py -3 etl.py --dossier dossier.json --code 600177.SH --db research.duckdb
     py -3 etl.py --dossier dossier.json --code 600177.SH --db research.duckdb --no-embed
-    py -3 etl.py --all --root C:\\Users\\smile\\Desktop\\youngor_investigation --db research.duckdb
+    py -3 etl.py --all --root companies/600177 --db research.duckdb
 """
 from __future__ import annotations
 

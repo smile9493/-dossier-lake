@@ -10,3 +10,9 @@ companies/*/evidence/
 .env
 .tei-src/
 *.tar.gz
+
+# 调查过程临时备份不入库
+companies/*/dossier.backup.json
+companies/*/dossier.bak*.json
+companies/*/dossier.json.specbak
+research.duckdb.bak*

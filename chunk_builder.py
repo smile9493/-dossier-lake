@@ -151,7 +151,7 @@ def diff_chunks(new_chunks: list[dict], existing: dict[str, dict],
 if __name__ == "__main__":
     import sys
     p = Path(sys.argv[1] if len(sys.argv) > 1 else
-             r"C:\Users\smile\Desktop\youngor_investigation\dossier.json")
+             r"C:\githubprogram\dossier-lake\companies\600177\dossier.json")
     d = json.load(open(p, encoding="utf-8"))
     cs = build_chunks(d, "600177.SH")
     print(f"dossier: {p.name}")

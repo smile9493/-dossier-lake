@@ -1,0 +1,484 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "陕西煤业 完整资本网络调查（红利ETF成分）",
+  "subtitle": "高股息防御画像 + 完整资本拓扑 + 多源交叉验证",
+  "root_id": "co-sxcoal",
+  "as_of": "2026-12-03",
+  "language": "zh",
+  "summary": "煤炭龙头(601225),陕煤集团控股65.25%。资源稳态红利:2023-25归母212.4/223.6/167.6亿。网络:煤电(陕煤电力88.65%)+陕煤化财务公司38.33%+一级创投基金矩阵+上市持股彤程新材2.66%、天玛智控0.34%。股息3.48%,PE12.76,市值约2695亿。",
+  "core_ids": [
+   "co-sxcoal",
+   "inv-sxcoal-group",
+   "fin-sxcoal-finance",
+   "person-tang"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-sxcoal",
+   "name": "陕西煤业股份有限公司",
+   "short_name": "陕西煤业",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "煤炭龙头(601225),陕煤集团控股65.25%。资源稳态红利:2023-25归母212.4/223.6/167.6亿。网络:煤电(陕煤电力88.65%)+陕煤化财务公司38.33%+一级创投基金矩阵+上市持股彤程新材2.66%、天玛智控0.34%。股息3.48%,PE12.76,市值约2695亿。",
+   "sources": [
+    "S001",
+    "S002",
+    "S009"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "601225.SH",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "控股",
+     "value": "陕西煤业化工集团65.25%",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2023/24/25归母",
+     "value": "212.4/223.6/167.6亿",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "股息/PE/PB/市值",
+     "value": "3.48%/12.76/2.51/2695亿",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-sxcoal-group",
+   "name": "陕西煤业化工集团有限责任公司",
+   "short_name": "陕煤集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 3,
+   "summary": "陕西省属国有独资能源化工集团,控股陕西煤业65.25%,另有陕煤化财务公司等。",
+   "sources": [
+    "S002",
+    "S009"
+   ],
+   "fields": [
+    {
+     "label": "性质",
+     "value": "陕西省属国企",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "持陕西煤业",
+     "value": "65.25%",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fin-sxcoal-finance",
+   "name": "陕西煤业化工集团财务有限公司",
+   "short_name": "陕煤化财务公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "陕煤系财务公司(非银金融),陕西煤业持38.33%。",
+   "sources": [
+    "S009"
+   ],
+   "fields": [
+    {
+     "label": "陕西煤业持股",
+     "value": "38.33%",
+     "sources": [
+      "S009"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-torrent",
+   "name": "彤程新材料集团股份有限公司",
+   "short_name": "彤程新材",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "A股新材料(603650)。陕西煤业财务性持股2.66%。",
+   "sources": [
+    "S009"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "603650.SH",
+     "sources": [
+      "S009"
+     ]
+    },
+    {
+     "label": "陕西煤业持股",
+     "value": "2.66%",
+     "sources": [
+      "S009"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-tmzk",
+   "name": "北京天玛智控科技股份有限公司",
+   "short_name": "天玛智控",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "A股煤矿智能化装备(688570)。陕西煤业持股0.34%(早期参股)。",
+   "sources": [
+    "S009"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "688570.SH",
+     "sources": [
+      "S009"
+     ]
+    },
+    {
+     "label": "陕西煤业持股",
+     "value": "0.34%",
+     "sources": [
+      "S009"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-tang",
+   "name": "唐亮",
+   "short_name": "唐亮",
+   "type": "person",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "陕西煤业十大流通股东(自然人,2026-09-30持1.1612%),重量级个人大股东。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "持陕西煤业",
+     "value": "1.1612%(十大流通股东,个人大股东)",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-sxcg-sxcoal",
+   "from": "inv-sxcoal-group",
+   "to": "co-sxcoal",
+   "type": "ownership",
+   "label": "控股65.25%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ],
+   "percent": 65.25
+  },
+  {
+   "id": "r-sxcoal-fin",
+   "from": "co-sxcoal",
+   "to": "fin-sxcoal-finance",
+   "type": "investment",
+   "label": "持股38.33%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S009"
+   ],
+   "percent": 38.33
+  },
+  {
+   "id": "r-sxcoal-torrent",
+   "from": "co-sxcoal",
+   "to": "co-torrent",
+   "type": "investment",
+   "label": "持股2.66%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S009"
+   ],
+   "percent": 2.66
+  },
+  {
+   "id": "r-sxcoal-tmzk",
+   "from": "co-sxcoal",
+   "to": "co-tmzk",
+   "type": "investment",
+   "label": "持股0.34%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S009"
+   ],
+   "percent": 0.34
+  },
+  {
+   "id": "r-tang-sxcoal",
+   "from": "person-tang",
+   "to": "co-sxcoal",
+   "type": "investment",
+   "label": "个人大股东1.16%",
+   "percent": 1.1612,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "三样本财务/估值(NAS冷库)",
+   "url": "#source-S001",
+   "kind": "registry",
+   "publisher": "NAS market.duckdb finance_income/valuation_daily",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "601919/601225/601000 年报+估值",
+   "excerpt": "中远海控归母491→308.7亿、股息4.84;陕煤212/223/167亿、股息3.48;唐山港19.2/19.8/20.0亿、股息3.87。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S002",
+   "title": "三样本十大股东(NAS冷库)",
+   "url": "#source-S002",
+   "kind": "registry",
+   "publisher": "NAS market.duckdb top10_holders",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "@2026-09-30",
+   "excerpt": "中远海运集团合计~43.56%;陕煤集团65.25%;唐山港口集团44.88%。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S003",
+   "title": "陕煤/唐山港稳定性(基于S001计算)",
+   "url": "#source-S003",
+   "kind": "analysis",
+   "publisher": "本调查",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "三年净利对比",
+   "excerpt": "唐山港三年净利19.2/19.8/20.0亿几乎不变(类债券);陕煤随煤价小幅回落。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S004",
+   "title": "招商中证红利ETF(515080)成分",
+   "url": "https://www.163.com/dy/article/LD229NOL05568W0A.html",
+   "kind": "media",
+   "publisher": "网易财经/招商基金",
+   "published_at": "2026-12-01",
+   "observed_at": "2026-12-03",
+   "locator": "515080重仓股",
+   "excerpt": "515080重仓股含中远海控、陕西煤业等;跟踪中证红利指数(高股息100只)。",
+   "src_type": "普通媒体"
+  },
+  {
+   "id": "S006",
+   "title": "中远海控收购东方海外(00316)",
+   "url": "https://www.junhe.com/deals/149",
+   "kind": "media",
+   "publisher": "君合/东方海外公告",
+   "published_at": "2018-08-21",
+   "observed_at": "2026-12-03",
+   "locator": "2018要约收购",
+   "excerpt": "2018要约收购,间接持东方海外约75%绝对控股。",
+   "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S007",
+   "title": "中远海控对外投资明细(15笔,快查)",
+   "url": "#source-S007",
+   "kind": "registry",
+   "publisher": "同花顺·快查 basic_get_invest_abroad orgid 03133731",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "03133731",
+   "excerpt": "上港集团15.55%、广州港3.24%、盐田港4.39%、中远财务15.13%、福临门5.81%、香港平台矩阵100%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S008",
+   "title": "中远海运集团穿透+对外投资(28笔,快查)",
+   "url": "#source-S008",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid T000365862",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "T000365862",
+   "excerpt": "国资委90%→集团;集团4上市平台(海控/海发/海能18.76%/海特10.88%)+财务31.21%+自保100%+农商行8.29%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S009",
+   "title": "陕西煤业对外投资明细(43笔,快查)",
+   "url": "#source-S009",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid T000035321",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "T000035321",
+   "excerpt": "煤电88.65%、财务公司38.33%、彤程新材2.66%、天玛智控0.34%、多只一级创投基金。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S010",
+   "title": "唐山港子公司群(快查)",
+   "url": "#source-S010",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid T000027507",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "T000027507",
+   "excerpt": "全资子公司:铁路运输/物流/港机维修/物业/通新能等,无上市持股、无金融平台。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S012",
+   "title": "中远海运港口(1199.HK)及下属码头(快查)",
+   "url": "#source-S012",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid 03131787",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "03131787 + 武汉/南通/防城港/鹿特丹/南沙码头",
+   "excerpt": "中远海运港口(1199.HK),百慕大注册,经中远海运港口(中国)运营多码头;武汉中远海运港口码头(阳逻)/南通/防城港/鹿特丹/广州南沙供应链等。",
+   "src_type": "官方登记"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-sxcoal-net",
+   "title": "陕西煤业拓扑:煤电+财务+一级创投+少量上市持股",
+   "text": "向上:陕煤集团65.25%。下向:陕煤电力88.65%、陕煤化财务公司38.33%、上市持股彤程新材2.66%/天玛智控0.34%,并有多只一级创投基金(超级半导体/开源雏鹰等99%级LP)。网络以煤炭产业链+金融+创投为主。",
+   "sources": [
+    "S002",
+    "S009"
+   ],
+   "entity_ids": [
+    "co-sxcoal",
+    "fin-sxcoal-finance",
+    "co-torrent",
+    "co-tmzk"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "timeline": [
+  {
+   "date": "2025-12-31",
+   "title": "2025:海控回落308.7亿、陕煤167.6亿、唐山港稳20亿",
+   "text": "运价/煤价回落,唐山港类债券属性凸显。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-sxcoal"
+   ]
+  },
+  {
+   "date": "2022-12-31",
+   "title": "2022归母351亿(煤价高峰)",
+   "text": "煤价高企,利润与分红高",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-sxcoal"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "2025归母167.6亿(煤价回落)",
+   "text": "利润温和下移但仍高位",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-sxcoal"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025归母",
+   "value": "167.6亿",
+   "detail": "2022:351;2024:224",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "控股",
+   "value": "陕煤集团65.25%",
+   "detail": "陕西省属",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "股息/PE/市值",
+   "value": "3.48%/12.76/2695亿",
+   "detail": "—",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "个人大股东",
+   "value": "唐亮1.16%",
+   "detail": "十大流通",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "上市持股",
+   "value": "彤程新材2.66%/天玛智控0.34%",
+   "detail": "财务投资",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": []
+}

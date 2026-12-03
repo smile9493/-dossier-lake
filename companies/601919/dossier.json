@@ -1,0 +1,1004 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中远海控 完整资本网络调查（红利ETF成分）",
+  "subtitle": "高股息防御画像 + 完整资本拓扑 + 多源交叉验证",
+  "root_id": "co-cosco",
+  "as_of": "2026-12-03",
+  "language": "zh",
+  "summary": "全球集装箱航运龙头(A+H:601919/01919)。中国远洋海运集团控股43.56%(国资委)。强周期红利:归母净利2024年491亿→2025年308.7亿。2018收购东方海外国际(00316)约75%;并战略持股上港集团15.55%、广州港3.24%、盐田港4.39%。股息率4.84%,PE7.95,市值约2739亿。",
+  "core_ids": [
+   "co-cosco",
+   "inv-cosco-group",
+   "co-oocl",
+   "co-sipg",
+   "co-cosco-ports"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cosco",
+   "name": "中远海运控股股份有限公司",
+   "short_name": "中远海控",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "全球集装箱航运龙头(A+H:601919/01919)。中国远洋海运集团控股43.56%(国资委)。强周期红利:归母净利2024年491亿→2025年308.7亿。2018收购东方海外国际(00316)约75%;并战略持股上港集团15.55%、广州港3.24%、盐田港4.39%。股息率4.84%,PE7.95,市值约2739亿。",
+   "sources": [
+    "S001",
+    "S002",
+    "S006",
+    "S007",
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "601919.SH/01919.HK",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "控股",
+     "value": "中国远洋海运集团合计43.56%(国资委90%)",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2024/25归母",
+     "value": "491.0/308.7亿",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "股息/PE/PB/市值",
+     "value": "4.84%/7.95/1.13/2739亿",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "short_name": "国务院国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 2,
+   "summary": "中远海控最终控制人:国资委持中远海运集团90%,经集团合计控制中远海控约43.56%。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "控制",
+     "value": "持中远海运集团90%",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-cosco-group",
+   "name": "中国远洋海运集团有限公司",
+   "short_name": "中远海运集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 4,
+   "summary": "中央企业(国资委)。国资直属航运集团,旗下4家A股上市平台:中远海控(601919)、中远海发(601866)、中远海能(600026)、中远海特(600428),另有金融牌照(财务公司31.21%、自保100%、上海农商行8.29%)与散货/重工/物流等平台。对外投资28笔。",
+   "sources": [
+    "S002",
+    "S007",
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "性质",
+     "value": "中央企业(国资委90%)",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "上市平台",
+     "value": "中远海控/中远海发/中远海能/中远海特(4家)",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "对外投资",
+     "value": "28笔(航运+金融+平台)",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-cosco-energy",
+   "name": "中远海运能源运输股份有限公司",
+   "short_name": "中远海能",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "中远系上市平台(600026),集团直接持18.76%。油轮/LNG运输龙头,同属中远海运集团。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "600026.SH",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "集团持股",
+     "value": "18.76%(直接)",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-cosco-spec",
+   "name": "中远海运特种运输股份有限公司",
+   "short_name": "中远海特",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "中远系上市平台(600428),集团直接持10.88%。特种船运输龙头。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "600428.SH",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "集团持股",
+     "value": "10.88%(直接)",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-oocl",
+   "name": "东方海外(国际)有限公司",
+   "short_name": "东方海外国际",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "港股航运(00316),中远海控2018要约收购后间接持约75%(绝对控股),海外上市核心子平台。",
+   "sources": [
+    "S006"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "00316.HK",
+     "sources": [
+      "S006"
+     ]
+    },
+    {
+     "label": "中远海控持股",
+     "value": "约75%(2018收购)",
+     "sources": [
+      "S006"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sipg",
+   "name": "上海国际港务(集团)股份有限公司",
+   "short_name": "上港集团",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "A股最大港口(600018)。中远海控战略持15.55%,是\"航运+港口\"纵向整合的关键一环。",
+   "sources": [
+    "S007"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "600018.SH",
+     "sources": [
+      "S007"
+     ]
+    },
+    {
+     "label": "中远海控持股",
+     "value": "15.55%",
+     "sources": [
+      "S007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-gzport",
+   "name": "广州港股份有限公司",
+   "short_name": "广州港",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "A股港口(601228)。中远海控持3.24%。",
+   "sources": [
+    "S007"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "601228.SH",
+     "sources": [
+      "S007"
+     ]
+    },
+    {
+     "label": "中远海控持股",
+     "value": "3.24%",
+     "sources": [
+      "S007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-ytport",
+   "name": "深圳市盐田港股份有限公司",
+   "short_name": "盐田港",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "A股港口(000088)。中远海控持4.39%。",
+   "sources": [
+    "S007"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "000088.SZ",
+     "sources": [
+      "S007"
+     ]
+    },
+    {
+     "label": "中远海控持股",
+     "value": "4.39%",
+     "sources": [
+      "S007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fin-cosco-finance",
+   "name": "中远海运集团财务有限责任公司",
+   "short_name": "中远财务公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "集团财务公司(非银金融)。集团持31.21%、中远海控持15.13%,集团内部资金归集与结算。",
+   "sources": [
+    "S007",
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "集团持股",
+     "value": "31.21%",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "中远海控持股",
+     "value": "15.13%",
+     "sources": [
+      "S007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fin-cosco-ins",
+   "name": "中远海运财产保险自保有限公司",
+   "short_name": "中远海运自保",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "集团100%自保公司(保险牌照,2017设立),服务集团成员财产/责任保险。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "集团持股",
+     "value": "100%",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fin-shbank",
+   "name": "上海农村商业银行股份有限公司",
+   "short_name": "上海农商银行",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "A股上市农商行(601825)。中远海运集团持8.29%(财务性金融资产)。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "集团持股",
+     "value": "8.29%",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-liu",
+   "name": "刘少鸾",
+   "short_name": "刘少鸾",
+   "type": "person",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "中远海控十大流通股东(自然人,2026-09-30持0.3006%),知名个人投资者(牛散)。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "持中远海控",
+     "value": "0.3006%(十大流通股东)",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-cosco-ports",
+   "name": "中远海运港口有限公司",
+   "short_name": "中远海运港口",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 4,
+   "summary": "中远系全球码头运营平台(1199.HK香港主板+美股OTC CSPKY,百慕大注册,orgid 03131787)。中远海运集团旗下专业港口投资运营主体,经中远海运港口(中国)等平台经营武汉/南通/防城港/鹿特丹/广州南沙等国内外码头;员工约3314人。是'航运+码头'全球网络的码头端。",
+   "sources": [
+    "S012"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "1199.HK(+美股OTC:CSPKY)",
+     "sources": [
+      "S012"
+     ]
+    },
+    {
+     "label": "归属",
+     "value": "中远海运集团港口运营平台",
+     "sources": [
+      "S012"
+     ]
+    },
+    {
+     "label": "运营码头",
+     "value": "武汉/南通/防城港/鹿特丹/广州南沙等(通过中远海运港口(中国)等)",
+     "sources": [
+      "S012"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-sasac-cosco",
+   "from": "gov-sasac",
+   "to": "inv-cosco-group",
+   "type": "ownership",
+   "label": "持90%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ],
+   "percent": 90
+  },
+  {
+   "id": "r-coscog-cosco",
+   "from": "inv-cosco-group",
+   "to": "co-cosco",
+   "type": "ownership",
+   "label": "合计控股43.56%(直接+中国远洋运输)",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002",
+    "S008"
+   ],
+   "percent": 43.56
+  },
+  {
+   "id": "r-coscog-energy",
+   "from": "inv-cosco-group",
+   "to": "co-cosco-energy",
+   "type": "ownership",
+   "label": "直接持18.76%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ],
+   "percent": 18.76
+  },
+  {
+   "id": "r-coscog-spec",
+   "from": "inv-cosco-group",
+   "to": "co-cosco-spec",
+   "type": "ownership",
+   "label": "直接持10.88%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ],
+   "percent": 10.88
+  },
+  {
+   "id": "r-coscog-fin",
+   "from": "inv-cosco-group",
+   "to": "fin-cosco-finance",
+   "type": "ownership",
+   "label": "持31.21%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ],
+   "percent": 31.21
+  },
+  {
+   "id": "r-coscog-ins",
+   "from": "inv-cosco-group",
+   "to": "fin-cosco-ins",
+   "type": "ownership",
+   "label": "持100%(自保)",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ],
+   "percent": 100
+  },
+  {
+   "id": "r-coscog-shbank",
+   "from": "inv-cosco-group",
+   "to": "fin-shbank",
+   "type": "investment",
+   "label": "参股8.29%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ],
+   "percent": 8.29
+  },
+  {
+   "id": "r-cosco-oocl",
+   "from": "co-cosco",
+   "to": "co-oocl",
+   "type": "ownership",
+   "label": "间接控股约75%(2018收购)",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S006"
+   ],
+   "percent": 75
+  },
+  {
+   "id": "r-cosco-sipg",
+   "from": "co-cosco",
+   "to": "co-sipg",
+   "type": "investment",
+   "label": "战略持股15.55%(航运+港口)",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S007"
+   ],
+   "percent": 15.55
+  },
+  {
+   "id": "r-cosco-gzport",
+   "from": "co-cosco",
+   "to": "co-gzport",
+   "type": "investment",
+   "label": "持股3.24%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S007"
+   ],
+   "percent": 3.24
+  },
+  {
+   "id": "r-cosco-ytport",
+   "from": "co-cosco",
+   "to": "co-ytport",
+   "type": "investment",
+   "label": "持股4.39%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S007"
+   ],
+   "percent": 4.39
+  },
+  {
+   "id": "r-cosco-fin",
+   "from": "co-cosco",
+   "to": "fin-cosco-finance",
+   "type": "investment",
+   "label": "持股15.13%",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S007"
+   ],
+   "percent": 15.13
+  },
+  {
+   "id": "r-liu-cosco",
+   "from": "person-liu",
+   "to": "co-cosco",
+   "type": "investment",
+   "label": "个人股东0.30%(牛散)",
+   "percent": 0.3006,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "id": "r-coscog-ports",
+   "from": "inv-cosco-group",
+   "to": "co-cosco-ports",
+   "type": "business",
+   "label": "集团旗下全球码头运营平台",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S012"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "三样本财务/估值(NAS冷库)",
+   "url": "#source-S001",
+   "kind": "registry",
+   "publisher": "NAS market.duckdb finance_income/valuation_daily",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "601919/601225/601000 年报+估值",
+   "excerpt": "中远海控归母491→308.7亿、股息4.84;陕煤212/223/167亿、股息3.48;唐山港19.2/19.8/20.0亿、股息3.87。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S002",
+   "title": "三样本十大股东(NAS冷库)",
+   "url": "#source-S002",
+   "kind": "registry",
+   "publisher": "NAS market.duckdb top10_holders",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "@2026-09-30",
+   "excerpt": "中远海运集团合计~43.56%;陕煤集团65.25%;唐山港口集团44.88%。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S003",
+   "title": "陕煤/唐山港稳定性(基于S001计算)",
+   "url": "#source-S003",
+   "kind": "analysis",
+   "publisher": "本调查",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "三年净利对比",
+   "excerpt": "唐山港三年净利19.2/19.8/20.0亿几乎不变(类债券);陕煤随煤价小幅回落。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S004",
+   "title": "招商中证红利ETF(515080)成分",
+   "url": "https://www.163.com/dy/article/LD229NOL05568W0A.html",
+   "kind": "media",
+   "publisher": "网易财经/招商基金",
+   "published_at": "2026-12-01",
+   "observed_at": "2026-12-03",
+   "locator": "515080重仓股",
+   "excerpt": "515080重仓股含中远海控、陕西煤业等;跟踪中证红利指数(高股息100只)。",
+   "src_type": "普通媒体"
+  },
+  {
+   "id": "S006",
+   "title": "中远海控收购东方海外(00316)",
+   "url": "https://www.junhe.com/deals/149",
+   "kind": "media",
+   "publisher": "君合/东方海外公告",
+   "published_at": "2018-08-21",
+   "observed_at": "2026-12-03",
+   "locator": "2018要约收购",
+   "excerpt": "2018要约收购,间接持东方海外约75%绝对控股。",
+   "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S007",
+   "title": "中远海控对外投资明细(15笔,快查)",
+   "url": "#source-S007",
+   "kind": "registry",
+   "publisher": "同花顺·快查 basic_get_invest_abroad orgid 03133731",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "03133731",
+   "excerpt": "上港集团15.55%、广州港3.24%、盐田港4.39%、中远财务15.13%、福临门5.81%、香港平台矩阵100%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S008",
+   "title": "中远海运集团穿透+对外投资(28笔,快查)",
+   "url": "#source-S008",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid T000365862",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "T000365862",
+   "excerpt": "国资委90%→集团;集团4上市平台(海控/海发/海能18.76%/海特10.88%)+财务31.21%+自保100%+农商行8.29%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S009",
+   "title": "陕西煤业对外投资明细(43笔,快查)",
+   "url": "#source-S009",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid T000035321",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "T000035321",
+   "excerpt": "煤电88.65%、财务公司38.33%、彤程新材2.66%、天玛智控0.34%、多只一级创投基金。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S010",
+   "title": "唐山港子公司群(快查)",
+   "url": "#source-S010",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid T000027507",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "T000027507",
+   "excerpt": "全资子公司:铁路运输/物流/港机维修/物业/通新能等,无上市持股、无金融平台。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S012",
+   "title": "中远海运港口(1199.HK)及下属码头(快查)",
+   "url": "#source-S012",
+   "kind": "registry",
+   "publisher": "同花顺·快查 orgid 03131787",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "03131787 + 武汉/南通/防城港/鹿特丹/南沙码头",
+   "excerpt": "中远海运港口(1199.HK),百慕大注册,经中远海运港口(中国)运营多码头;武汉中远海运港口码头(阳逻)/南通/防城港/鹿特丹/广州南沙供应链等。",
+   "src_type": "官方登记"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-cosco-net",
+   "title": "中远海控完整拓扑:集团4上市平台+港口战略持股+金融牌照",
+   "text": "向上:国资委90%→中远海运集团43.56%→海控。集团尚有中远海发/中远海能(18.76%)/中远海特(10.88%)三家上市平台+财务公司31.21%+自保100%+上海农商行8.29%。海控下向:东方海外75%、上港集团15.55%、广州港3.24%、盐田港4.39%、财务公司15.13%。这是三只中最复杂的网络——航运+港口+金融纵向整合。",
+   "sources": [
+    "S002",
+    "S007",
+    "S008"
+   ],
+   "entity_ids": [
+    "co-cosco",
+    "co-oocl",
+    "co-sipg",
+    "co-cosco-energy",
+    "co-cosco-spec",
+    "fin-cosco-finance",
+    "fin-cosco-ins",
+    "fin-shbank"
+   ]
+  },
+  {
+   "id": "f-port-network",
+   "title": "港口网络下探:中远系'航运+码头'全球闭环——中远海运港口(1199.HK)+中远海控持上港等",
+   "text": "继续下探中远系码头端:集团旗下中远海运港口(1199.HK,百慕大,美股OTC CSPKY)是专业全球码头平台,经中远海运港口(中国)等经营武汉(阳逻)/南通/防城港/鹿特丹/广州南沙等国内外码头;叠加中远海控战略持有的上港集团15.55%、广州港3.24%、盐田港4.39%,构成'集运(海控+东方海外)—码头(中远海运港口+上港/广州港/盐田港)'的全球纵向闭环。这是三只红利股中唯一具备'全球港口网络'纵深的主体;陕煤/唐山港无此类横向全球化布局。",
+   "sources": [
+    "S012",
+    "S007",
+    "S008"
+   ],
+   "entity_ids": [
+    "co-cosco-ports",
+    "co-cosco",
+    "co-sipg",
+    "inv-cosco-group"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "timeline": [
+  {
+   "date": "2016-02-18",
+   "title": "中远与中海两大航运集团重组为中国远洋海运集团",
+   "text": "国资委主导重组,形成中远海运集团,旗下多上市平台。",
+   "sources": [
+    "S008"
+   ],
+   "entity_ids": [
+    "inv-cosco-group"
+   ]
+  },
+  {
+   "date": "2018-07-24",
+   "title": "中远海控完成收购东方海外国际约75%",
+   "text": "要约收购后绝对控股东方海外(00316),全球化航运+港口平台。",
+   "sources": [
+    "S006"
+   ],
+   "entity_ids": [
+    "co-cosco",
+    "co-oocl"
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "title": "中远海控2024归母491亿(集运高景气)",
+   "text": "运价高企,净利与分红创高。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-cosco"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "2025:海控回落308.7亿、陕煤167.6亿、唐山港稳20亿",
+   "text": "运价/煤价回落,唐山港类债券属性凸显。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-cosco"
+   ]
+  },
+  {
+   "date": "2021-12-31",
+   "title": "中远海控2021归母893亿(运价暴涨)",
+   "text": "集运超级周期,净利由2020年99亿飙至893亿。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cosco"
+   ]
+  },
+  {
+   "date": "2022-12-31",
+   "title": "中远海控2022归母1096亿、股息率27.9%",
+   "text": "周期顶峰,当年股息率高达27.9%,随后2023骤降。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cosco"
+   ]
+  },
+  {
+   "date": "2023-12-31",
+   "title": "中远海控2023归母暴跌至238亿",
+   "text": "运价回落,净利从1096亿跌到238亿,周期股回归。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cosco"
+   ]
+  },
+  {
+   "date": "2016-09-28",
+   "title": "中远海运港口(1199.HK)成集团码头平台",
+   "text": "重组后中远海运港口成为集团全球码头投资运营主体(前身中远太平洋)。",
+   "sources": [
+    "S012"
+   ],
+   "entity_ids": [
+    "co-cosco-ports"
+   ]
+  },
+  {
+   "date": "2016-02-18",
+   "title": "中远与中海重组为中国远洋海运集团",
+   "text": "国资委主导,旗下多上市平台",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "inv-cosco-group"
+   ]
+  },
+  {
+   "date": "2018-07-24",
+   "title": "收购东方海外国际约75%",
+   "text": "要约收购,全球化航运+港口平台",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cosco",
+    "co-oocl"
+   ]
+  },
+  {
+   "date": "2021-12-31",
+   "title": "2021归母893亿(运价暴涨)",
+   "text": "集运超级周期启动",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cosco"
+   ]
+  },
+  {
+   "date": "2022-12-31",
+   "title": "2022归母1096亿、股息率27.9%",
+   "text": "周期顶峰,随后骤降",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cosco"
+   ]
+  },
+  {
+   "date": "2023-12-31",
+   "title": "2023归母暴跌至238亿",
+   "text": "运价回落,周期回归",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cosco"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025归母",
+   "value": "308.7亿",
+   "detail": "2024:491,2022:1096",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "控股",
+   "value": "中远海运集团43.56%",
+   "detail": "国资委90%",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "股息/PE/市值",
+   "value": "4.84%/7.95/2739亿",
+   "detail": "—",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "自然人大股东",
+   "value": "刘少鸾0.30%",
+   "detail": "十大流通",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c2",
+   "text": "中远海控2018收购东方海外约75%;并战略持股上港集团15.55%、广州港3.24%、盐田港4.39%。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-cosco",
+    "co-oocl",
+    "co-sipg"
+   ],
+   "source_ids": [
+    "S006",
+    "S007"
+   ],
+   "locator": "并购+对外投资",
+   "published_at": "2018-07-24",
+   "effective_at": null,
+   "as_of": "2026-12-03",
+   "accessed_at": "2026-12-03",
+   "evidence": []
+  },
+  {
+   "id": "c3",
+   "text": "中远海控由国资委经中远海运集团合计控制约43.56%(NAS与快查双源一致)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-cosco",
+    "inv-cosco-group",
+    "gov-sasac"
+   ],
+   "source_ids": [
+    "S002",
+    "S008"
+   ],
+   "locator": "穿透+top10",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-03",
+   "accessed_at": "2026-12-03",
+   "evidence": []
+  }
+ ],
+ "evidence_manifest": []
+}

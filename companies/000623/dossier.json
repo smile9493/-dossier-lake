@@ -1,0 +1,842 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "吉林敖东药业集团股份有限公司 资本网络调查",
+  "subtitle": "券商影子股的深度折价：医药主业 + 广发证券16%权益法压舱",
+  "root_id": "co-aodong",
+  "as_of": "2026-12-03",
+  "language": "zh",
+  "summary": "吉林敖东(000623.SZ)是A股典型「券商影子股」：主业为医药（中成药/鹿茸/保健品），但利润几乎全部来自参股广发证券16.01%（第二大股东，权益法核算）的投资收益。2026-11-20自身总市值仅198亿元，而其持有的广发16.01%股权对应市值约231亿元——持股市值已达自身市值的116.6%，即市场按『八五折买广发+白送全部医药资产』定价。控制权为敦化金诚实业(27.35%)领衔的管理层集体控股，李秀林任董事长。广发证券另反向持有吉林敖东3.6%，形成交叉持股。",
+  "core_ids": [
+   "co-aodong",
+   "co-gf-sec",
+   "co-holding-jc",
+   "person-li-xiulin",
+   "co-liaoning-chengda",
+   "co-zs-utility"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-aodong",
+   "name": "吉林敖东药业集团股份有限公司",
+   "short_name": "吉林敖东",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000623.SZ)，1993年成立，注册地吉林敦化。主业医药（中成药、鹿茸制品、保健品、医药商业），同时是广发证券第二大股东(16.01%)。利润高度依赖广发权益法投资收益，是A股老牌「券商影子股」。董事长李秀林，管理层通过敦化金诚实业集体控股。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000623.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "1993-03-20 成立",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "注册地",
+     "value": "吉林省敦化市敖东大街2158号",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "董事长",
+     "value": "李秀林",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "总市值",
+     "value": "约198亿元（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "PB",
+     "value": "0.61（2026-11-20，长期破净）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "核心资产",
+     "value": "广发证券16.01%股权（对应市值约231亿元）",
+     "sources": [
+      "S003",
+      "S004"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-gf-sec",
+   "name": "广发证券股份有限公司",
+   "short_name": "广发证券",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 5,
+   "summary": "头部券商(000776.SZ/1776.HK)。吉林敖东持16.01%（12.53亿股，第二大股东，权益法核算），是吉林敖东利润的主要来源。同时反向持吉林敖东3.6%，形成交叉持股。与辽宁成大(12.4%)、中山公用(8.78%)合称「广发三剑客」，三家均为影子股。",
+   "sources": [
+    "S004",
+    "S005",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "吉林敖东持股",
+     "value": "A股16.01%（12.53亿股，第二大股东）；含一致行动人+香港子公司H股合计约18.22%",
+     "sources": [
+      "S004",
+      "S007"
+     ]
+    },
+    {
+     "label": "会计分类",
+     "value": "长期股权投资·权益法（进损益）",
+     "sources": [
+      "S005"
+     ]
+    },
+    {
+     "label": "广发持吉林敖东",
+     "value": "3.6%（反向交叉持股）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "总市值",
+     "value": "约1444亿元（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "PB",
+     "value": "1.02",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "分红历史",
+     "value": "2000-2023吉林敖东累计从广发获分红约45亿元",
+     "sources": [
+      "S007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-holding-jc",
+   "name": "敦化市金诚实业有限责任公司",
+   "short_name": "敦化金诚实业",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 4,
+   "summary": "吉林敖东控股股东，持27.35%。由修刚、李秀林、郭淑芹等管理层自然人持股，是管理层集体控股平台（非单一实控人）。另有敦化金源投资持7.90%为一致行动。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "27.35%（控股股东）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "管理层自然人持股平台（修刚/李秀林/郭淑芹等）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "一致行动",
+     "value": "敦化金源投资7.90%",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-li-xiulin",
+   "name": "李秀林",
+   "short_name": "李秀林",
+   "type": "person",
+   "status": "current",
+   "cluster": "control",
+   "importance": 3,
+   "summary": "吉林敖东董事长，管理层核心。通过敦化金诚实业间接控制吉林敖东，穿透持股约5.73%，并直接持上市公司少量股份。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "间接持股",
+     "value": "约5.73%（经金诚实业20.96%×27.35%）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-liaoning-chengda",
+   "name": "辽宁成大股份有限公司",
+   "short_name": "辽宁成大",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "广发三剑客之一(600739.SH)，持广发证券12.4%。同为影子股，自身市值145亿 < 持广发179亿，折价率124%，是折价最深的一家。",
+   "sources": [
+    "S004",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "持广发",
+     "value": "12.4%",
+     "sources": [
+      "S004"
+     ]
+    },
+    {
+     "label": "折价率",
+     "value": "持广发179亿/自身145亿=124%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zs-utility",
+   "name": "中山公用事业集团股份有限公司",
+   "short_name": "中山公用",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "广发三剑客之一(000685.SZ)，持广发证券8.78%。主业为水务/环保较重，自身市值148亿 > 持广发127亿，折价率86%，是三剑客中影子属性最弱的一家。",
+   "sources": [
+    "S004",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "持广发",
+     "value": "8.78%",
+     "sources": [
+      "S004"
+     ]
+    },
+    {
+     "label": "折价率",
+     "value": "持广发127亿/自身148亿=86%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-guangfa-xinde",
+   "name": "珠海广发信德敖东医药产业股权投资中心(有限合伙)",
+   "short_name": "广发信德敖东医药基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 2,
+   "summary": "吉林敖东的医药产业基金平台，认缴2亿元。与广发乾和投资、贝克(珠海)私募共同设立，医药投资仍与广发系深度绑定。",
+   "sources": [
+    "S006"
+   ],
+   "fields": [
+    {
+     "label": "吉林敖东出资",
+     "value": "认缴2亿元",
+     "sources": [
+      "S006"
+     ]
+    },
+    {
+     "label": "合作方",
+     "value": "广发乾和投资 + 贝克(珠海)私募",
+     "sources": [
+      "S006"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-aodong-gf",
+   "from": "co-aodong",
+   "to": "co-gf-sec",
+   "type": "investment",
+   "label": "持股16.01%（第二大股东，权益法）",
+   "percent": 16.01,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S004"
+   ]
+  },
+  {
+   "id": "rel-gf-aodong",
+   "from": "co-gf-sec",
+   "to": "co-aodong",
+   "type": "ownership",
+   "label": "反向持股3.6%（交叉持股）",
+   "percent": 3.6,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "id": "rel-jc-aodong",
+   "from": "co-holding-jc",
+   "to": "co-aodong",
+   "type": "ownership",
+   "label": "控股27.35%",
+   "percent": 27.35,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "id": "rel-lixiulin-jc",
+   "from": "person-li-xiulin",
+   "to": "co-holding-jc",
+   "type": "ownership",
+   "label": "间接持股（管理层）",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "id": "rel-aodong-guangfa-xinde",
+   "from": "co-aodong",
+   "to": "co-guangfa-xinde",
+   "type": "investment",
+   "label": "认缴2亿元（医药基金）",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S006"
+   ]
+  },
+  {
+   "id": "rel-chengda-gf",
+   "from": "co-liaoning-chengda",
+   "to": "co-gf-sec",
+   "type": "investment",
+   "label": "持股12.4%（三剑客）",
+   "percent": 12.4,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S004"
+   ]
+  },
+  {
+   "id": "rel-zs-gf",
+   "from": "co-zs-utility",
+   "to": "co-gf-sec",
+   "type": "investment",
+   "label": "持股8.78%（三剑客）",
+   "percent": 8.78,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S004"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "吉林敖东 工商基本信息",
+   "url": "#source-S001",
+   "kind": "registry",
+   "publisher": "同花顺·快查",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "orgid 01000623",
+   "excerpt": "成立1993-03-20，吉林敦化，董事长李秀林，医药制造。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S002",
+   "title": "吉林敖东 穿透股东/控制链",
+   "url": "#source-S002",
+   "kind": "registry",
+   "publisher": "同花顺·快查",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "basic_get_penetrate_holder_info orgid 01000623",
+   "excerpt": "敦化金诚实业27.35%、金源投资7.90%、广发证券3.6%反向持股；李秀林/郭淑芹/修刚管理层控股。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S003",
+   "title": "行情/估值时间序列",
+   "url": "#source-S003",
+   "kind": "registry",
+   "publisher": "本地行情库 market.duckdb（Tushare）",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "daily_bars/valuation_daily 000623/000776/600739/000685",
+   "excerpt": "吉林敖东市值198亿PB0.61；广发1444亿PB1.02；三剑客折价率117%/124%/86%。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S004",
+   "title": "广发证券 最新股东（三剑客）",
+   "url": "#source-S004",
+   "kind": "registry",
+   "publisher": "同花顺·快查",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "basic_get_share_holder_newest orgid 01000776",
+   "excerpt": "吉林敖东16.01%(12.53亿股)、辽宁成大12.4%、中山公用8.78%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S005",
+   "title": "会计口径：权益法核算",
+   "url": "#source-S005",
+   "kind": "analysis",
+   "publisher": "本调查分析",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "长期股权投资权益法",
+   "excerpt": "持广发16.01%按权益法计入投资收益，股价波动不影响损益。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S006",
+   "title": "广发信德敖东医药基金 出资结构",
+   "url": "#source-S006",
+   "kind": "registry",
+   "publisher": "同花顺·快查",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "basic_get_share_holder_newest T000667841",
+   "excerpt": "吉林敖东认缴2亿 + 广发乾和 + 贝克(珠海)私募。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S007",
+   "title": "广发证券股权之争/吉林敖东增持（财联社、21世纪经济报道）",
+   "url": "https://www.cls.cn/detail/1065083",
+   "kind": "media",
+   "publisher": "财联社/21世纪经济报道",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "广发股权之争报道",
+   "excerpt": "吉林敖东及一致行动人持股由18.06%升至18.22%，辽宁成大17.94%，差值0.28pct；2020/2022多次增持。",
+   "src_type": "权威媒体"
+  },
+  {
+   "id": "S008",
+   "title": "吉林敖东2025年报解读：对广发投资收益25.63亿(+46.53%)，净利+54.39%",
+   "url": "https://wap.eastmoney.com/a/202604173709193756.html",
+   "kind": "media",
+   "publisher": "东方财富（引吉林敖东2025年报）；交叉核对：新浪财经同口径",
+   "published_at": "2026-04-18",
+   "observed_at": "2026-12-03",
+   "locator": "一手源：巨潮 2025年报(图片型PDF，文本不可提取)；二手：东方财富/新浪引述年报原文",
+   "excerpt": "2025对广发证券投资收益25.63亿元(+46.53%)；归母净利23.95亿(+54.39%)；拟10派3元。NAS finance_income独立验证归母23.95亿、2024为15.51亿(同比+54.4%)。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S009",
+   "title": "吉林敖东2026半年报：营收10.31亿降8.47%，归母净利20.50亿增近60%",
+   "url": "https://wap.eastmoney.com/a/202608283858582382.html",
+   "kind": "media",
+   "publisher": "东方财富",
+   "published_at": "2026-08-28",
+   "observed_at": "2026-12-03",
+   "locator": "2026半年报",
+   "excerpt": "营收10.31亿(-8.47%)，归母净利20.50亿(+近60%)，产融双轮驱动。",
+   "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S010",
+   "title": "吉林敖东第十二届董事会换届、回购注销、中期分红",
+   "url": "https://finance.sina.com.cn/jjxw/2026-07-18/doc-iniiemqk3998537.shtml",
+   "kind": "official",
+   "publisher": "新浪财经/吉林敖东公告",
+   "published_at": "2026-07-18",
+   "observed_at": "2026-12-03",
+   "locator": "换届公告/回购公告/分红公告",
+   "excerpt": "2026-07-17换届李秀林续任董事长；2026-11-20回购1-2亿注销；2026-10每10股派2元。",
+   "src_type": "交易所公告/年报"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-profit-source",
+   "title": "利润几乎全部来自广发权益法，医药主业贡献有限",
+   "text": "吉林敖东医药主业实际盈利（2026H1医药营收7.86亿、利润4.3亿），但体量小；利润大头来自广发权益法。2025年报明确：净利润按权益法调增投资收益25.63亿元，而归母净利仅24.47亿——即权益法收益已超过当年归母净利，医药主业及其他贡献为负或微薄。2026H1更典型：营收10.31亿(-8.47%)，归母净利却20.50亿(+近60%)，增收不增利的反向——利润完全由广发盈利驱动。这与雅戈尔『利润靠宁波银行权益法』同构，且集中度更高。",
+   "sources": [
+    "S008",
+    "S009",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-aodong",
+    "co-gf-sec"
+   ]
+  },
+  {
+   "id": "finding-three-swordsmen",
+   "title": "广发三剑客：吉林敖东/辽宁成大/中山公用，折价率117%/124%/86%",
+   "text": "广发证券三大影子股东：吉林敖东16.01%、辽宁成大12.4%、中山公用8.78%。持广发市值/自身市值：吉林敖东117%、辽宁成大124%、中山公用86%。前两家『持股市值已超自身全部市值』，中山公用因水务主业较重影子属性最弱。2025年广发涨+35.8%，三剑客仅+8~26%，涨幅被折价稀释。",
+   "sources": [
+    "S003",
+    "S004"
+   ],
+   "entity_ids": [
+    "co-aodong",
+    "co-gf-sec",
+    "co-liaoning-chengda",
+    "co-zs-utility"
+   ]
+  },
+  {
+   "id": "finding-control",
+   "title": "管理层集体控股，非单一实控人；与广发交叉持股",
+   "text": "吉林敖东由敦化金诚实业(27.35%)控股，金诚实业由修刚、李秀林、郭淑芹等管理层自然人持股，属『管理层集体控股』而非单一实控人。另有敦化金源投资(7.90%)为一致行动。广发证券反向持吉林敖东3.6%，形成交叉持股，进一步绑定双方利益。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-aodong",
+    "co-holding-jc",
+    "person-li-xiulin",
+    "co-gf-sec"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "section-core",
+   "title": "核心：为什么说吉林敖东是『打折的广发证券』",
+   "kicker": "影子股折价",
+   "intro": "一句话：买吉林敖东≈八五折买广发+白送医药资产。",
+   "blocks": [
+    {
+     "title": "持股市值已超自身市值",
+     "text": "自身市值198亿，持广发16.01%值231亿（116.6%）。",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "title": "利润靠广发权益法",
+     "text": "PE 6.6~18剧烈波动，由广发净利主导，医药主业贡献有限。",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-network",
+   "title": "资本网络：三剑客与交叉持股",
+   "kicker": "广发系",
+   "intro": "吉林敖东不是孤例，是广发三大影子股之一。",
+   "blocks": [
+    {
+     "title": "广发三剑客",
+     "text": "吉林敖东16.01%、辽宁成大12.4%、中山公用8.78%，合计持广发37.19%。",
+     "sources": [
+      "S004"
+     ]
+    },
+    {
+     "title": "交叉持股",
+     "text": "广发反向持吉林敖东3.6%，利益深度绑定。",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [],
+ "timeline": [
+  {
+   "date": "1993-03-20",
+   "title": "吉林敖东成立",
+   "text": "吉林敦化成立，后深交所上市(000623)。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-aodong"
+   ]
+  },
+  {
+   "date": "2000-01-01",
+   "title": "参股广发证券，开启20余年股权绑定",
+   "text": "吉林敖东与辽宁成大成为广发证券长期前两大股东；2000-2023累计从广发获分红约45亿元。",
+   "sources": [
+    "S007"
+   ],
+   "entity_ids": [
+    "co-aodong",
+    "co-gf-sec"
+   ]
+  },
+  {
+   "date": "2015-01-01",
+   "title": "广发股权之争：中民投系欲间接控股广发",
+   "text": "中民投系资金拟通过入股辽宁成大间接控股广发证券（当时辽宁成大第一大股东），引发控制权争夺。",
+   "sources": [
+    "S007"
+   ],
+   "entity_ids": [
+    "co-aodong",
+    "co-gf-sec",
+    "co-liaoning-chengda"
+   ]
+  },
+  {
+   "date": "2020-05-01",
+   "title": "辽宁成大增持争第一，吉林敖东跟进",
+   "text": "2020-05辽宁成大增持志在第一大股东；吉林敖东当月两次增持H股(8.27港元)应对。",
+   "sources": [
+    "S007"
+   ],
+   "entity_ids": [
+    "co-aodong",
+    "co-gf-sec",
+    "co-liaoning-chengda"
+   ]
+  },
+  {
+   "date": "2022-07-01",
+   "title": "股权之争再起：吉林敖东耗资5000万增持H股",
+   "text": "2022-07-05吉林敖东场内增持495.74万股广发H股，耗资5035万港元；持股18.06%→18.22%，领先辽宁成大0.28pct。",
+   "sources": [
+    "S007"
+   ],
+   "entity_ids": [
+    "co-aodong",
+    "co-gf-sec"
+   ]
+  },
+  {
+   "date": "2026-04-18",
+   "title": "2025年报：权益法调增投资收益25.63亿",
+   "text": "年报明确净利润按权益法调增投资收益约25.63亿元，是当年归母(24.47亿)的全部来源。",
+   "sources": [
+    "S008"
+   ],
+   "entity_ids": [
+    "co-aodong",
+    "co-gf-sec"
+   ]
+  },
+  {
+   "date": "2026-07-17",
+   "title": "第十二届董事会换届，李秀林续任董事长",
+   "text": "换届完成，李秀林续任董事长、郭淑芹副董事长，任期至2029。",
+   "sources": [
+    "S010"
+   ],
+   "entity_ids": [
+    "co-aodong",
+    "person-li-xiulin"
+   ]
+  },
+  {
+   "date": "2026-08-28",
+   "title": "2026半年报：营收降8.47%但归母增近60%",
+   "text": "营收10.31亿(-8.47%)，归母净利20.50亿(+近60%)，增收不增利的反向，利润全由广发盈利驱动。",
+   "sources": [
+    "S009"
+   ],
+   "entity_ids": [
+    "co-aodong",
+    "co-gf-sec"
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "title": "回购1-2亿注销 + 中期分红每10股2元",
+   "text": "董事长李秀林提议并实施回购1-2亿元用于注销减资；2026-10中期分红每10股派2元。",
+   "sources": [
+    "S010"
+   ],
+   "entity_ids": [
+    "co-aodong"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "总市值",
+   "value": "约198亿元",
+   "detail": "2026-11-20",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "持广发比例",
+   "value": "16.01%",
+   "detail": "12.53亿股，第二大股东",
+   "sources": [
+    "S004"
+   ]
+  },
+  {
+   "label": "持广发市值",
+   "value": "约231亿元",
+   "detail": "=自身市值116.6%",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "PB",
+   "value": "0.61",
+   "detail": "长期破净",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "敦化金诚实业27.35%",
+   "detail": "管理层集体控股",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "广发反向持股",
+   "value": "3.6%",
+   "detail": "交叉持股",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "吉林敖东持有广发证券16.01%股权（12.53亿股），为第二大股东，按权益法核算。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-aodong",
+    "co-gf-sec"
+   ],
+   "source_ids": [
+    "S004"
+   ],
+   "locator": "广发最新股东",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-03",
+   "accessed_at": "2026-12-03",
+   "evidence": []
+  },
+  {
+   "id": "c2",
+   "text": "2026-11-20吉林敖东总市值198亿，所持广发16.01%对应市值231亿，达自身116.6%。",
+   "kind": "analysis",
+   "entity_ids": [
+    "co-aodong",
+    "co-gf-sec"
+   ],
+   "source_ids": [
+    "S003"
+   ],
+   "locator": "市值计算",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-03",
+   "accessed_at": "2026-12-03",
+   "evidence": []
+  },
+  {
+   "id": "c3",
+   "text": "2025年报净利润按权益法调增投资收益约25.63亿元，超过当年归母净利24.47亿。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-aodong",
+    "co-gf-sec"
+   ],
+   "source_ids": [
+    "S008"
+   ],
+   "locator": "2025年报非主营业务",
+   "published_at": "2026-04-18",
+   "effective_at": null,
+   "as_of": "2026-12-03",
+   "accessed_at": "2026-12-03",
+   "evidence": []
+  },
+  {
+   "id": "c4",
+   "text": "口径注意：广发债券募集书载吉林敖东2024净利润15.19亿为净利润总额，而年报归母净利为15.51亿，二者差0.32亿(少数股东损益)，引用须区分。",
+   "kind": "analysis",
+   "entity_ids": [
+    "co-aodong"
+   ],
+   "source_ids": [
+    "S008"
+   ],
+   "locator": "净利润 vs 归母净利",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-03",
+   "accessed_at": "2026-12-03",
+   "evidence": []
+  }
+ ],
+ "evidence_manifest": []
+}

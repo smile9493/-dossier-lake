@@ -1,0 +1,1364 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国平安 完整资本网络调查(网格金融ETF成分)",
+  "subtitle": "全牌照",
+  "root_id": "co-pingan",
+  "as_of": "2026-12-03",
+  "language": "zh",
+  "summary": "中国平安(601318.SH/2318.HK)是A股最完整的综合金融控股集团,却'无控股股东、无实际控制人'(H股35.95%+深投控5.32%+汇金/正大,管理层马明哲主导)。全牌照:寿/产/养/健四家保险+平安银行49.56%(唯一A股上市子银行)+信托/证券/资管/租赁+平安科技+众安在线8.9%。保险周期属性:归母净利2019年1494亿→2022年838亿谷底→2025年1348亿修复,PB 2023年破净0.83、现0.96。是本地网格'金融ETF(510230)/上证50(510050)'成分。",
+  "core_ids": [
+   "co-pingan",
+   "co-pab",
+   "co-palife",
+   "inv-hkscc",
+   "inv-szic",
+   "person-ma",
+   "co-zhongan"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-pingan",
+   "name": "中国平安保险(集团)股份有限公司",
+   "short_name": "中国平安",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "A+H+美股OTC综合金融集团(601318.SH/2318.HK/PNGAY),1988成立,董事长马明哲。无控股股东/无实际控制人,股权高度分散(H股香港中央结算35.95%+深圳投控5.32%+汇金/正大系)。全牌照:寿险/产险/养老/健康险+平安银行(49.56%)+信托/证券/资管/租赁+科技。保险周期:归母净利2019年1494亿→2022年838亿(谷底)→2025年1348亿(修复);2023 PB破净0.83,现0.96。日均成交42亿。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "601318.SH/2318.HK/PNGAY(美股OTC)",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "实控人",
+     "value": "无控股股东、无实际控制人(股权分散)",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025归母净利",
+     "value": "1347.8亿(2019:1494→2022:838→2025:1347.8)",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "股息/PE/PB/市值",
+     "value": "4.91%/10.2/0.96/约1.0万亿(2026-11-20)",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "核心控股",
+     "value": "平安银行49.56%、平安人寿99.54%、平安产险99.55%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算(代理人)有限公司",
+   "short_name": "香港中央结算(代理人)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 2,
+   "summary": "中国平安第一大股东(代表H股股东),持35.95%。非实际控制人,系H股名义持有人。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "持平安",
+     "value": "35.95%(H股名义)",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-szic",
+   "name": "深圳市投资控股有限公司",
+   "short_name": "深圳投控",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 3,
+   "summary": "中国平安第二大股东(深圳国资),持5.32%。平安无实控人,深投控为第一大单一境内股东但不构成控制。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "持平安",
+     "value": "5.32%(深圳国资)",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-ma",
+   "name": "马明哲",
+   "short_name": "马明哲",
+   "type": "person",
+   "status": "current",
+   "cluster": "control",
+   "importance": 3,
+   "summary": "中国平安创始人、董事长兼CEO,集团灵魂人物。平安为无实控人治理结构,管理层主导经营。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长兼CEO",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-pab",
+   "name": "平安银行股份有限公司",
+   "short_name": "平安银行",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 4,
+   "summary": "平安唯一控股的A股上市银行(000001.SZ,原深发展),中国平安持49.56%,是集团'保险+银行'综合金融的银行端。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "000001.SZ",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "平安持股",
+     "value": "49.56%(控股)",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-palife",
+   "name": "中国平安人寿保险股份有限公司",
+   "short_name": "平安人寿",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 4,
+   "summary": "寿险核心子公司,平安持99.54%,贡献集团主要价值(新业务价值)。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "99.54%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-papc",
+   "name": "中国平安财产保险股份有限公司",
+   "short_name": "平安产险",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "财险子公司,平安持99.55%,车险为核心。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "99.55%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-pahealth",
+   "name": "平安健康保险股份有限公司",
+   "short_name": "平安健康险",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "健康险子公司,平安持74.38%。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "74.38%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-paannuity",
+   "name": "平安养老保险股份有限公司",
+   "short_name": "平安养老",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "养老险子公司,平安持94.19%。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "94.19%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-patrust",
+   "name": "平安信托有限责任公司",
+   "short_name": "平安信托",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "信托子公司,平安持99.88%。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "99.88%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-pasec",
+   "name": "平安证券股份有限公司",
+   "short_name": "平安证券",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "券商子公司,平安持40.96%。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "40.96%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-paam",
+   "name": "平安资产管理有限责任公司",
+   "short_name": "平安资管",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "保险资管平台,平安持98.66%,管理保险资金。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "98.66%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-palease",
+   "name": "平安国际融资租赁有限公司",
+   "short_name": "平安租赁",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "融资租赁子公司,平安持69.44%。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "69.44%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-patech",
+   "name": "平安科技(深圳)有限公司",
+   "short_name": "平安科技",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "科技子公司,平安持37.66%,支撑集团数字化。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "37.66%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-pafk",
+   "name": "深圳平安金融科技咨询有限公司",
+   "short_name": "平安金科",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "金融科技平台,平安100%全资。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "100%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zhongan",
+   "name": "众安在线财产保险股份有限公司",
+   "short_name": "众安在线",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "互联网保险第一股(6060.HK),中国平安参股8.9%(蚂蚁/腾讯同为发起股东),财务投资。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "6060.HK",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "平安持股",
+     "value": "8.9%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fin-pafc",
+   "name": "平安消费金融有限公司",
+   "short_name": "平安消费金融",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "消费金融公司,平安持30%。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "30%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fin-gzf",
+   "name": "广州期货交易所股份有限公司",
+   "short_name": "广期所",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "广州期货交易所,平安持15%(金融基础设施战略参股)。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "15%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-pao",
+   "name": "中国平安保险海外(控股)有限公司",
+   "short_name": "平安海外控股",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "香港海外投资控股平台,平安100%,下辖平安资本(香港)、平安证券(香港)等境外主体。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "100%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-ocft",
+   "name": "金融壹账通(壹账通金融科技)",
+   "short_name": "金融壹账通",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "金融科技输出平台,原6638.HK/OCFT.N上市。平安经全资附属铂煜有限公司私有化:原持约32.12%,2025-11私有化生效后持股升至100%,港美两地退市,转为集团技术中台。",
+   "sources": [
+    "S007"
+   ],
+   "fields": [
+    {
+     "label": "状态",
+     "value": "2025-11私有化退市,平安100%",
+     "sources": [
+      "S007"
+     ]
+    },
+    {
+     "label": "私有化主体",
+     "value": "铂煜有限公司(平安全资)",
+     "sources": [
+      "S007"
+     ]
+    },
+    {
+     "label": "背景",
+     "value": "ADS自2019上市累计跌超95%",
+     "sources": [
+      "S007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-lufax",
+   "name": "陆金所控股",
+   "short_name": "陆金所控股",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "零售信贷/财富管理平台,原NYSE LU上市。2024-07-30起成为平安集团附属公司(退市整合入平安生态)。",
+   "sources": [
+    "S007"
+   ],
+   "fields": [
+    {
+     "label": "状态",
+     "value": "2024-07-30成为平安附属(退市整合)",
+     "sources": [
+      "S007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-pagd",
+   "name": "平安好医生(平安健康)",
+   "short_name": "平安好医生",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 3,
+   "summary": "互联网医疗平台(1833.HK)。moomoo口径2026-12-03:平安系第一大股东持53.71%(绝对控股)。2026前三季收入35.08亿(-5.8%)、净利2.48亿(+35%)。",
+   "sources": [
+    "S008"
+   ],
+   "fields": [
+    {
+     "label": "代码",
+     "value": "1833.HK",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "平安持股",
+     "value": "53.71%(2026-12-03,moomoo)",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "label": "2026前三季",
+     "value": "收入35.08亿(-5.8%),净利2.48亿(+35%)",
+     "sources": [
+      "S008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fin-paob",
+   "name": "PAO Bank Limited(平安壹账通银行)",
+   "short_name": "PAO Bank",
+   "type": "institution",
+   "status": "current",
+   "cluster": "asset",
+   "importance": 2,
+   "summary": "香港虚拟银行牌照,快查工商口径:中国平安直接持66.85%。",
+   "sources": [
+    "S007"
+   ],
+   "fields": [
+    {
+     "label": "平安持股",
+     "value": "66.85%(快查工商)",
+     "sources": [
+      "S007"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-hkscc-pa",
+   "from": "inv-hkscc",
+   "to": "co-pingan",
+   "type": "ownership",
+   "label": "H股名义第一35.95%(非实控人)",
+   "percent": 35.95,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "id": "r-szic-pa",
+   "from": "inv-szic",
+   "to": "co-pingan",
+   "type": "investment",
+   "label": "第二股东5.32%(深圳国资,不控制)",
+   "percent": 5.32,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "id": "r-ma-pa",
+   "from": "person-ma",
+   "to": "co-pingan",
+   "type": "control",
+   "label": "创始人/董事长(管理层主导)",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "id": "r-pa-co-pab",
+   "from": "co-pingan",
+   "to": "co-pab",
+   "type": "investment",
+   "label": "控股49.56%(唯一A股上市银行)",
+   "percent": 49.56,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-co-palife",
+   "from": "co-pingan",
+   "to": "co-palife",
+   "type": "ownership",
+   "label": "持股99.54%",
+   "percent": 99.54,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-co-papc",
+   "from": "co-pingan",
+   "to": "co-papc",
+   "type": "ownership",
+   "label": "持股99.55%",
+   "percent": 99.55,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-co-pahealth",
+   "from": "co-pingan",
+   "to": "co-pahealth",
+   "type": "ownership",
+   "label": "持股74.38%",
+   "percent": 74.38,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-co-paannuity",
+   "from": "co-pingan",
+   "to": "co-paannuity",
+   "type": "ownership",
+   "label": "持股94.19%",
+   "percent": 94.19,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-co-patrust",
+   "from": "co-pingan",
+   "to": "co-patrust",
+   "type": "ownership",
+   "label": "持股99.88%",
+   "percent": 99.88,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-co-pasec",
+   "from": "co-pingan",
+   "to": "co-pasec",
+   "type": "investment",
+   "label": "持股40.96%",
+   "percent": 40.96,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-co-paam",
+   "from": "co-pingan",
+   "to": "co-paam",
+   "type": "ownership",
+   "label": "持股98.66%",
+   "percent": 98.66,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-co-palease",
+   "from": "co-pingan",
+   "to": "co-palease",
+   "type": "ownership",
+   "label": "持股69.44%",
+   "percent": 69.44,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-co-patech",
+   "from": "co-pingan",
+   "to": "co-patech",
+   "type": "investment",
+   "label": "持股37.66%",
+   "percent": 37.66,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-co-pafk",
+   "from": "co-pingan",
+   "to": "co-pafk",
+   "type": "ownership",
+   "label": "全资100%",
+   "percent": 100,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-inv-pao",
+   "from": "co-pingan",
+   "to": "inv-pao",
+   "type": "ownership",
+   "label": "全资100%(海外平台)",
+   "percent": 100,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-fin-pafc",
+   "from": "co-pingan",
+   "to": "fin-pafc",
+   "type": "investment",
+   "label": "参股30%",
+   "percent": 30,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-fin-gzf",
+   "from": "co-pingan",
+   "to": "fin-gzf",
+   "type": "investment",
+   "label": "参股15%",
+   "percent": 15,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-zhongan",
+   "from": "co-pingan",
+   "to": "co-zhongan",
+   "type": "investment",
+   "label": "参股8.9%(互联网保险)",
+   "percent": 8.9,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "r-pa-ocft",
+   "from": "co-pingan",
+   "to": "co-ocft",
+   "type": "ownership",
+   "label": "私有化后100%(经铂煜)",
+   "percent": 100,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S007"
+   ]
+  },
+  {
+   "id": "r-pa-lufax",
+   "from": "co-pingan",
+   "to": "co-lufax",
+   "type": "ownership",
+   "label": "附属公司(2024-07并入)",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S007"
+   ]
+  },
+  {
+   "id": "r-pa-pagd",
+   "from": "co-pingan",
+   "to": "co-pagd",
+   "type": "ownership",
+   "label": "控股53.71%(港股上市)",
+   "percent": 53.71,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S008"
+   ]
+  },
+  {
+   "id": "r-pa-paob",
+   "from": "co-pingan",
+   "to": "fin-paob",
+   "type": "ownership",
+   "label": "持66.85%(香港虚拟银行)",
+   "percent": 66.85,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S007"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "中国平安 财务/估值/年度序列(NAS冷库)",
+   "url": "#source-S001",
+   "kind": "registry",
+   "publisher": "NAS market.duckdb finance_income/valuation_daily",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "SH601318 2019-2026",
+   "excerpt": "归母1494(2019)→838(2022谷底)→1348(2025);PE10.2/PB0.96/股息4.91(2026-11-20);PB2023低至0.83。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S002",
+   "title": "中国平安 十大股东(无实控人)",
+   "url": "#source-S002",
+   "kind": "registry",
+   "publisher": "NAS market.duckdb top10_holders/top10_floatholders",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "@2026-09-30",
+   "excerpt": "香港中央结算(代理人)35.95%、深圳投控5.32%、长期服务计划3.56%、汇金2.60%、商发控股2.54%;无控股股东/实控人;无自然人。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S003",
+   "title": "中国平安 对外投资明细(41笔,快查)",
+   "url": "#source-S003",
+   "kind": "registry",
+   "publisher": "同花顺·快查 basic_get_invest_abroad orgid 03133314",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "03133314",
+   "excerpt": "平安银行49.56%、平安人寿99.54%、平安产险99.55%、平安养老94.19%、健康险74.38%、信托99.88%、证券40.96%、资管98.66%、租赁69.44%、众安8.9%、广期所15%、消费金融30%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S004",
+   "title": "工商主体(快查)",
+   "url": "#source-S004",
+   "kind": "registry",
+   "publisher": "同花顺·快查",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "orgid 03133314",
+   "excerpt": "1988-03成立,深圳福田,马明哲,综合金融,A+H+美股OTC。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S006",
+   "title": "网格ETF成分确认(金融ETF)",
+   "url": "#source-S006",
+   "kind": "registry",
+   "publisher": "本地网格ETF池 config.py+成分",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "510230金融ETF/510050上证50",
+   "excerpt": "金融ETF(510230)、上证50(510050)成分含中国平安;属网格低波/卫星池。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S007",
+   "title": "平安境外私有化/香港银行(快查+媒体)",
+   "url": "https://www.stcn.com/article/detail/3509837.html",
+   "kind": "media",
+   "publisher": "证券时报/东方财富/21世纪经济报道",
+   "published_at": "2025-11-25",
+   "observed_at": "2026-12-03",
+   "locator": "金融壹账通私有化公告+陆金所并入+PAO Bank工商",
+   "excerpt": "金融壹账通2025-11私有化生效(铂煜,平安持32.12%→100%,港美退市);陆金所2024-07-30成为平安附属;PAO Bank平安持66.85%。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S008",
+   "title": "平安好医生(1833.HK)股东结构",
+   "url": "https://pagd.net/investorPage/investorHome",
+   "kind": "registry",
+   "publisher": "moomoo OpenAPI quote_shareholders_overview",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "HK.01833",
+   "excerpt": "平安集团53.71%第一大股东(绝对控股);富国基金3.18%、Vanguard1.91%、大摩1.19%。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S009",
+   "title": "企查查:实际控制人/对外投资(权威交叉)",
+   "url": "#source-S009",
+   "kind": "registry",
+   "publisher": "企查查(QCC) MCP",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "91440300100012316L",
+   "excerpt": "实际控制人:未发现任何记录(官方确认无实控人);对外投资21条:平安银行49.56%(9,618,540,236股)、人寿99.5379%、养老94.1957%、健康险74.38%、信托99.8809%、证券40.9596%、资管98.6667%、租赁69.4432%、众安8.9%、广期所15%、消费金融30%、平安科技37.6625%、平安海外控股100%(仍注册);另有5条90年代已注销历史投资。",
+   "src_type": "官方登记"
+  },
+  {
+   "id": "S010",
+   "title": "NAS:分红/质押/股东户数",
+   "url": "#source-S010",
+   "kind": "registry",
+   "publisher": "NAS market.duckdb dividend/pledge_stat/stk_holdernumber",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "SH601318",
+   "excerpt": "分红:2025年报每10股1.75元+中期0.95元、2026中期0.98元(持续提升);质押率仅0.22%(几乎无质押);股东户数76.05万(2026-09-30)。",
+   "src_type": "数据库实测"
+  },
+  {
+   "id": "S011",
+   "title": "TDX实时快照(通达信在线)",
+   "url": "#source-S011",
+   "kind": "registry",
+   "publisher": "tdx-tq MCP snapshot",
+   "published_at": null,
+   "observed_at": "2026-12-03",
+   "locator": "601318.SH",
+   "excerpt": "现价55.56(昨收56.20),日内55.40-56.04,成交2.5亿,内外盘均衡(227049/223289),XsFlag=2。",
+   "src_type": "数据库实测"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-noctrl",
+   "title": "治理核心:中国平安无控股股东、无实际控制人,股权高度分散",
+   "text": "十大股东:香港中央结算(代理人,即H股)35.95%、深圳投控5.32%、集团长期服务计划3.56%、香港中央结算2.93%、汇金2.60%、正大/商发控股2.54%、嘉实/工银瑞信(汇金资管)各约1.8%。无任何单一股东构成控制,平安长期为'无实控人+管理层主导(马明哲)'治理结构——这与雅戈尔/紫金/红利三只的'国资或家族控股'截然不同。 企查查actual_controller权威库亦返回'未发现实际控制人记录',双源确认。",
+   "sources": [
+    "S002",
+    "S004",
+    "S009"
+   ],
+   "entity_ids": [
+    "co-pingan",
+    "inv-hkscc",
+    "inv-szic",
+    "person-ma"
+   ]
+  },
+  {
+   "id": "f-conglomerate",
+   "title": "综合金融全牌照:保险+银行+资管+科技+互联网的控股矩阵",
+   "text": "对外投资41笔,控股:平安银行49.56%(唯一A股上市子银行000001)、平安人寿99.54%、平安产险99.55%、平安养老94.19%、平安健康险74.38%(保险全覆盖);平安信托99.88%、平安证券40.96%、平安资管98.66%、平安租赁69.44%(资管/证券/租赁);平安科技37.66%、平安金科100%(科技);参股众安在线8.9%(6060.HK)、广州期货交易所15%、平安消费金融30%;香港平安海外控股100%。是A股最完整的综合金融控股集团。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-pingan",
+    "co-pab",
+    "co-palife",
+    "co-patrust",
+    "co-pasec",
+    "co-zhongan",
+    "inv-pao"
+   ]
+  },
+  {
+   "id": "f-cycle",
+   "title": "保险周期:净利1494→838谷底→1348修复,PB 2023破净0.83",
+   "text": "归母净利2019年1494亿→2020年1431→2021年1016→2022年838(谷底,寿险改革+地产敞口拖累)→2023年857→2024年1266→2025年1348(修复)。股价2020年86.98→2021年50.41(腰斩)→2023年40.3(低)→2025年68.4(修复)。PB 2023年低至0.83(破净),2026年0.96。与紫金'商品周期'不同,平安是'寿险负债端+资产端(地产/权益)'共振的金融周期。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-pingan"
+   ]
+  },
+  {
+   "id": "f-xverify",
+   "title": "多源交叉验证一致",
+   "text": "净利/估值:NAS finance_income与valuation一致(2025归母1347.8亿,PB0.96);股权:NAS top10与快查工商(深圳投控/正大)一致且共同印证'无实控人';控股比例:快查对外投资(平安银行49.56%)与公开年报口径一致。三源交叉无冲突。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-pingan"
+   ]
+  },
+  {
+   "id": "f-overseas",
+   "title": "境外/港股层下探到底:科技四平台全部收回平安体内",
+   "text": "继续下探境外上市层,挖到底的结论:①金融壹账通(6638.HK/OCFT)2025-11经平安全资附属铂煜私有化,持股32.12%→100%,港美退市,'金融科技第一股'六年退场(ADS累跌95%);②陆金所(LU)2024-07-30已成平安附属(退市整合);③平安好医生(1833.HK)仍在上市,平安系持53.71%绝对控股;④PAO Bank(平安壹账通银行)平安直接持66.85%(香港虚拟银行);⑤汽车之家(ATHM)已私有化退市。至此平安境外科技四平台全部收回体内或绝对控股——境外可挖公开层到此为止(更下层为BVI/开曼SPV,不公开)。",
+   "sources": [
+    "S007",
+    "S008"
+   ],
+   "entity_ids": [
+    "co-ocft",
+    "co-lufax",
+    "co-pagd",
+    "fin-paob",
+    "co-pingan"
+   ]
+  },
+  {
+   "id": "f-4source",
+   "title": "四源交叉验证:企查查/NAS/快查/tdx 全部一致,无实控人获官方数据库确认",
+   "text": "接入企查查(QCC)权威商业数据库后完成第四源交叉:①实控人——企查查actual_controller返回'未发现任何记录',与NAS十大股东推导的'无实控人'互证,结论升级为双源权威确认;②对外投资——企查查21条与快查41笔的境内主体逐项一致(平安银行49.56%/人寿99.5379%/信托99.8809%/证券40.9596%等),且企查查给出精确股数(平安银行9,618,540,236股)与5条90年代已注销历史投资(北京平安房地产25%等);③分红——NAS dividend:2025年报每10股1.75元+中期0.95、2026中期0.98,分红持续提升,与4.91%股息率一致;④质押——pledge_stat仅0.22%,大股东几乎无质押,控股结构稳定;⑤tdx实时快照确认现价55.56、内外盘均衡。四源(企查查/NAS/快查/moomoo)+tdx实时,五个独立数据通道全部一致。",
+   "sources": [
+    "S009",
+    "S010",
+    "S011",
+    "S002",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-pingan",
+    "co-pab",
+    "inv-hkscc",
+    "inv-szic"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "section-core",
+   "title": "核心:无实控人的综合金融巨头",
+   "kicker": "治理+牌照",
+   "intro": "A股最完整的综合金融控股集团,却无实控人。",
+   "blocks": [
+    {
+     "title": "无实控人",
+     "text": "H股35.95%+深投控5.32%+汇金/正大,无单一控制,管理层主导。",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "title": "全牌照",
+     "text": "寿/产/养/健+平安银行49.56%+信托/证券/资管/租赁+科技+众安8.9%。",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-noctrl",
+   "question": "无实控人对中国平安意味着什么?",
+   "answer": "股权高度分散(H股35.95%+深投控5.32%+汇金/正大),无单一控股股东,经营由管理层(马明哲)主导。好处:市场化、抗单一股东风险;风险:易被资本举牌/治理制衡较弱。这是它与国资控股(紫金)、家族控股(雅戈尔)最大的治理差异。",
+   "why_it_matters": "治理结构决定长期战略稳定性和被收购/举牌风险。",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1988-03-21",
+   "title": "中国平安在深圳蛇口成立",
+   "text": "马明哲创立,后发展为中国综合金融集团。",
+   "sources": [
+    "S004"
+   ],
+   "entity_ids": [
+    "co-pingan",
+    "person-ma"
+   ]
+  },
+  {
+   "date": "2004-06-24",
+   "title": "H股香港上市;2007年A股上市",
+   "text": "形成A+H两地上市。",
+   "sources": [
+    "S004"
+   ],
+   "entity_ids": [
+    "co-pingan"
+   ]
+  },
+  {
+   "date": "2011-07-01",
+   "title": "控股深发展并更名为平安银行",
+   "text": "整合银行牌照,持平安银行约49.56%,补齐'保险+银行'版图。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-pingan",
+    "co-pab"
+   ]
+  },
+  {
+   "date": "2022-12-31",
+   "title": "归母净利降至838亿(寿险改革+地产拖累谷底)",
+   "text": "2021-2022寿险代理人改革与地产敞口拖累,净利从1494跌至838,股价腰斩。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-pingan"
+   ]
+  },
+  {
+   "date": "2023-12-31",
+   "title": "PB跌破1至0.83,估值历史低位",
+   "text": "市场对资产端担忧,PB破净。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-pingan"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "归母净利修复至1348亿,股价回升",
+   "text": "寿险改革见效+资产端改善,净利与股价同步修复。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-pingan"
+   ]
+  },
+  {
+   "date": "2024-07-30",
+   "title": "陆金所控股成为平安附属(退市整合)",
+   "text": "LU退市并入平安生态。",
+   "sources": [
+    "S007"
+   ],
+   "entity_ids": [
+    "co-pingan",
+    "co-lufax"
+   ]
+  },
+  {
+   "date": "2025-11-17",
+   "title": "金融壹账通私有化生效,平安100%(港美退市)",
+   "text": "铂煜(平安全资)私有化,持股32.12%→100%。",
+   "sources": [
+    "S007"
+   ],
+   "entity_ids": [
+    "co-pingan",
+    "co-ocft"
+   ]
+  },
+  {
+   "date": "1994-01-18",
+   "title": "90年代多元化尝试:平安地产/基金(均已注销)",
+   "text": "北京平安房地产(25%)、福州平安房地产(75%)、半岛投资基金(21%)等90年代投资现已全部注销,平安90年代曾试水地产与基金后聚焦金融主业。",
+   "sources": [
+    "S009"
+   ],
+   "entity_ids": [
+    "co-pingan"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025归母净利",
+   "value": "1347.8亿",
+   "detail": "2019:1494→2022:838→2025:1347.8",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "实控人",
+   "value": "无(股权分散)",
+   "detail": "H股35.95%+深投控5.32%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "控股平安银行",
+   "value": "49.56%",
+   "detail": "000001.SZ",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "股息/PE/PB",
+   "value": "4.91%/10.2/0.96",
+   "detail": "2026-11-20;2023PB曾0.83",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "平安好医生持股",
+   "value": "53.71%(1833.HK)",
+   "detail": "2026-12-03",
+   "sources": [
+    "S008"
+   ]
+  },
+  {
+   "label": "金融壹账通",
+   "value": "私有化后100%",
+   "detail": "2025-11港美退市",
+   "sources": [
+    "S007"
+   ]
+  },
+  {
+   "label": "质押率",
+   "value": "0.22%",
+   "detail": "大股东几乎无质押",
+   "sources": [
+    "S010"
+   ]
+  },
+  {
+   "label": "2025年分红",
+   "value": "每10股1.75元+中期0.95元",
+   "detail": "分红持续提升",
+   "sources": [
+    "S010"
+   ]
+  },
+  {
+   "label": "实时价(tdx)",
+   "value": "55.56元",
+   "detail": "2026-12-03盘中",
+   "sources": [
+    "S011"
+   ]
+  },
+  {
+   "label": "平安银行持股数",
+   "value": "9,618,540,236股(49.56%)",
+   "detail": "企查查精确口径",
+   "sources": [
+    "S009"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "中国平安无控股股东、无实际控制人,第一大股东为香港中央结算(代理人,代表H股)持35.95%。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-pingan",
+    "inv-hkscc"
+   ],
+   "source_ids": [
+    "S002"
+   ],
+   "locator": "top10_holders",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-03",
+   "accessed_at": "2026-12-03",
+   "evidence": []
+  },
+  {
+   "id": "c2",
+   "text": "中国平安持平安银行49.56%(控股)、平安人寿99.54%、平安产险99.55%、众安在线8.9%等,构成综合金融控股矩阵。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-pingan",
+    "co-pab",
+    "co-zhongan"
+   ],
+   "source_ids": [
+    "S003"
+   ],
+   "locator": "对外投资",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-03",
+   "accessed_at": "2026-12-03",
+   "evidence": []
+  }
+ ],
+ "evidence_manifest": []
+}
