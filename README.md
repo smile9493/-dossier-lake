@@ -35,6 +35,11 @@ bootstrap 会：检查依赖与模型 → 临时起 TEI 把 `companies/*/dossier
 - GPU 自动检测：有 GPU 用 `89-1.8` 镜像 + float16；无 GPU 用 `cpu-1.8` + float32
 - 常用参数：`--rebuild`（强制重建库）、`--no-embed`（纯 FTS）、`--no-up`（只建库）
 
+**模型与数据源（都可选，不阻塞开箱）**：
+- 模型下载可自己动手（README 下方有手动命令），`--download-models` 只是省事的可选项；
+- **商业数据源（快查/企查查）留空即可跑**：基础调查用网页检索 + 公告就能做，配置后质量更高；
+- 行情旁证库 `MARKET_DB` 同样可换使用者自己的库（接口契约见 [docs/data-sources.md](docs/data-sources.md)）。
+
 已有库时日常启动：`make up`（GPU）/ `make up-cpu`（无 GPU）。调查新公司需要安装 `skills/`（见 [skills/README.md](skills/README.md)）。
 
 **挖完数据同步**（标准流程）：本地 `py -3 scripts/build_db.py --embed --tei-url http://127.0.0.1:8080` 重建库
