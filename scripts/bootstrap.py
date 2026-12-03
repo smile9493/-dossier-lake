@@ -162,6 +162,21 @@ def build_db_docker(image: str, embed: bool, tei_url: str) -> bool:
     return run(cmd).returncode == 0
 
 
+def persist_env_defaults(keys: dict[str, str]) -> None:
+    """把检测到的关键默认值补写进 .env（只补缺失键），保证后续手动 compose up 不回退到 GPU 默认。"""
+    path = ROOT / ".env"
+    lines = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+    present = {ln.split("=", 1)[0].strip() for ln in lines if "=" in ln}
+    added = []
+    for k, v in keys.items():
+        if k not in present:
+            lines.append(f"{k}={v}")
+            added.append(k)
+    if added:
+        path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        print(f"[env] 已写入 .env 默认值: {', '.join(added)}")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--docker", action="store_true",
@@ -211,6 +226,10 @@ def main() -> int:
     embed_args = f"--pooling cls --dtype {dtype} --max-batch-tokens 8192 --tokenization-workers 2" if gpu \
         else "--pooling cls --dtype float32 --max-batch-tokens 4096 --auto-truncate --tokenization-workers 2"
     rerank_args = f"--dtype {dtype} --tokenization-workers 2"
+    persist_env_defaults({"TEI_IMAGE": tei_image,
+                          "TEI_EMBED_ARGS": embed_args,
+                          "TEI_RERANK_ARGS": rerank_args,
+                          "TEI_RERANK_ENABLED": DOTENV.get("TEI_RERANK_ENABLED", "1")})
     print(f"[环境] docker_mode={args.docker} gpu={gpu} image={tei_image} dtype={dtype}")
 
     image = cfg("DOSSIER_IMAGE", "dossier-lake:local")
