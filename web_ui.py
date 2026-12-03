@@ -17,11 +17,15 @@
 from __future__ import annotations
 
 import argparse
+import base64
+import hashlib
+import hmac
 import html
 import json as _json
 import math
 import os
 import re
+import time
 import urllib.request
 from datetime import date, datetime
 from pathlib import Path
@@ -29,7 +33,7 @@ from urllib.parse import quote, urlencode
 
 import uvicorn
 from starlette.applications import Starlette
-from starlette.responses import HTMLResponse, JSONResponse, PlainTextResponse
+from starlette.responses import HTMLResponse, JSONResponse, PlainTextResponse, RedirectResponse
 from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
@@ -410,13 +414,16 @@ def _render_search_answer(q: str) -> tuple[str, str]:
 
 
 def _home_side(active_path: str) -> str:
-    return _side([
+    entries = [
         ("公司清单", "/", active_path == "/"),
         ("全景图谱", "/atlas", active_path == "/atlas"),
         ("公司对比", "/compare", active_path == "/compare"),
         ("主体反查", "/entity", active_path == "/entity"),
         ("配置自检", "/config", active_path == "/config"),
-    ])
+    ]
+    if WEB_AUTH_ENABLED:
+        entries.append(("退出登录", "/logout", False))
+    return _side(entries)
 
 
 def home(request):
@@ -749,6 +756,8 @@ def company(request):
         entries.append(("来源", "#sources", False))
     if has_sim:
         entries.append(("相似公司", "#similar", False))
+    if WEB_AUTH_ENABLED:
+        entries.append(("退出登录", "/logout", False))
 
     hero = [f'''<section class="section hero" id="overview">
 <div class="eyebrow">公司画像与关键判断 <span>as of {_fmt(d.get("as_of"))}</span></div>
@@ -1465,6 +1474,9 @@ def config_page(request):
             (":8081 正常" if rerank_up else "已启用但不可达：检索退化为 RRF")),
         row("RAG LLM", "LLM_BASE_URL / LLM_MODEL", llm_on,
             "未配置：answer 降级为带引用的抽取式"),
+        row("浏览页鉴权", "MCP_AUTH_TOKENS", True,
+            "已启用（登录后免重输，见 /login）" if WEB_AUTH_ENABLED else "未配置：内网免登录模式",
+            "已启用", "未启用"),
     ])
 
     guide = [
@@ -1502,6 +1514,162 @@ def config_page(request):
     return _layout("配置", body, side)
 
 
+# ── 浏览页鉴权：与 MCP 共用 MCP_AUTH_TOKENS；未配置=内网免登录 ──
+COOKIE_NAME = "dl_session"
+
+
+def _auth_tokens() -> dict[str, str]:
+    """name -> sha256(token)，与 research_mcp 同一配置源。"""
+    out: dict[str, str] = {}
+    for item in os.environ.get("MCP_AUTH_TOKENS", "").strip().split(","):
+        item = item.strip()
+        if not item:
+            continue
+        name, sep, tok = item.partition(":")
+        if not sep:
+            name, tok = "default", item
+        out[name] = hashlib.sha256(tok.encode()).hexdigest()
+    return out
+
+
+WEB_AUTH_ENABLED = bool(_auth_tokens())
+WEB_SESSION_HOURS = float(os.environ.get("WEB_SESSION_HOURS", "168"))
+_SESSION_SECRET = hashlib.sha256(
+    ("web-session-v1|" + "|".join(sorted(_auth_tokens().values()))).encode()).digest()
+
+
+def _match_token(token: str) -> str | None:
+    th = hashlib.sha256(token.encode()).hexdigest()
+    for name, h in _auth_tokens().items():
+        if hmac.compare_digest(h, th):
+            return name
+    return None
+
+
+def _sign(body: str) -> str:
+    return hmac.new(_SESSION_SECRET, body.encode(), hashlib.sha256).hexdigest()
+
+
+def _make_session(name: str) -> str:
+    payload = _json.dumps({"c": name, "exp": time.time() + WEB_SESSION_HOURS * 3600},
+                          separators=(",", ":")).encode()
+    body = base64.urlsafe_b64encode(payload).decode().rstrip("=")
+    return f"{body}.{_sign(body)}"
+
+
+def _read_session(value: str) -> str | None:
+    try:
+        body, sig = value.rsplit(".", 1)
+    except ValueError:
+        return None
+    if not hmac.compare_digest(_sign(body), sig):
+        return None
+    try:
+        data = _json.loads(base64.urlsafe_b64decode(body + "=" * (-len(body) % 4)))
+    except Exception:
+        return None
+    if float(data.get("exp", 0)) < time.time():
+        return None
+    name = str(data.get("c", ""))
+    return name if name in _auth_tokens() else None
+
+
+def _login_html(err: str = "", nxt: str = "/") -> str:
+    msg = '<div class="login-err">令牌无效，请重试。</div>' if err else ""
+    return f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登录 · dossier-lake</title><link rel="stylesheet" href="/static/report.css"><style>
+body{{display:grid;place-items:center;min-height:100vh}}
+.login-card{{background:white;border:1px solid var(--line);border-radius:16px;padding:34px 36px;width:min(420px,92vw);box-shadow:0 12px 40px #173c3512}}
+.login-brand{{display:flex;gap:11px;align-items:center;font-weight:750;font-size:18px;color:var(--ink)}}
+.login-mark{{display:grid;place-items:center;width:38px;height:42px;border-radius:10px 3px 10px 3px;background:var(--ink);color:var(--lime);font-size:30px;box-shadow:4px 4px 0 #dfe9ce}}
+.login-sub{{font-size:12px;color:var(--muted);margin:10px 0 22px}}
+.login-card input{{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:9px;font-size:14px;margin-bottom:14px}}
+.login-card button{{width:100%;background:var(--ink);color:#fff;border:0;border-radius:9px;padding:11px;font-size:14px;font-weight:600;cursor:pointer}}
+.login-err{{color:#a17739;background:#f7f1e3;border:1px solid #e3d3b4;border-radius:8px;padding:8px 12px;font-size:12px;margin-bottom:14px}}
+.login-hint{{font-size:11px;color:var(--muted);margin-top:16px;line-height:1.7}}
+</style></head><body>
+<div class="login-card">
+<div class="login-brand"><span class="login-mark">◈</span>dossier-lake</div>
+<div class="login-sub">调查档案湖 · 请输入访问令牌</div>
+{msg}
+<form method="post" action="/login">
+<input type="hidden" name="next" value="{E(nxt)}">
+<input type="password" name="token" placeholder="访问令牌" autofocus autocomplete="current-password">
+<button type="submit">登录</button>
+</form>
+<div class="login-hint">令牌由部署方在服务器 .env 的 MCP_AUTH_TOKENS 中配置；登录后 {int(WEB_SESSION_HOURS / 24)} 天内免重输。</div>
+</div></body></html>"""
+
+
+async def login_page(request):
+    if not WEB_AUTH_ENABLED:
+        return RedirectResponse("/", status_code=302)
+    nxt = request.query_params.get("next") or "/"
+    if not nxt.startswith("/") or nxt.startswith("//"):
+        nxt = "/"
+    return HTMLResponse(_login_html(request.query_params.get("err", ""), nxt))
+
+
+async def login_submit(request):
+    form = await request.form()
+    token = str(form.get("token", "")).strip()
+    nxt = str(form.get("next") or "/")
+    if not nxt.startswith("/") or nxt.startswith("//"):
+        nxt = "/"
+    name = _match_token(token)
+    if not name:
+        return RedirectResponse("/login?" + urlencode({"err": "1", "next": nxt}), status_code=303)
+    resp = RedirectResponse(nxt, status_code=303)
+    resp.set_cookie(COOKIE_NAME, _make_session(name), max_age=int(WEB_SESSION_HOURS * 3600),
+                    httponly=True, samesite="lax")
+    return resp
+
+
+async def logout(request):
+    resp = RedirectResponse("/", status_code=303)
+    resp.delete_cookie(COOKIE_NAME)
+    return resp
+
+
+PUBLIC_PATHS = {"/login", "/logout", "/healthz"}
+PUBLIC_PREFIXES = ("/static/",)
+
+
+class WebAuthMiddleware:
+    """未登录 → /login（页面 302，API 401）；登录页/登出/健康检查/静态资源放行。"""
+
+    def __init__(self, app):
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http" or not WEB_AUTH_ENABLED:
+            await self.app(scope, receive, send)
+            return
+        path = scope.get("path", "/")
+        if path in PUBLIC_PATHS or path.startswith(PUBLIC_PREFIXES):
+            await self.app(scope, receive, send)
+            return
+        cookies: dict[str, str] = {}
+        for key, val in scope.get("headers", []):
+            if key == b"cookie":
+                for kv in val.decode("latin-1").split(";"):
+                    k, _, v = kv.strip().partition("=")
+                    cookies[k] = v
+        name = _read_session(cookies.get(COOKIE_NAME, "")) if cookies.get(COOKIE_NAME) else None
+        if name is None:
+            if path.startswith("/api/"):
+                resp = JSONResponse({"error": "unauthorized"}, status_code=401)
+            else:
+                nxt = quote(path, safe="/")
+                if scope.get("query_string"):
+                    nxt += "?" + scope["query_string"].decode("latin-1")
+                resp = RedirectResponse("/login?" + urlencode({"next": nxt}), status_code=302)
+            await resp(scope, receive, send)
+            return
+        await self.app(scope, receive, send)
+
+
 routes = [
     Route("/", home),
     Route("/company/{code}", company),
@@ -1514,12 +1682,16 @@ routes = [
     Route("/api/graph/atlas", api_graph_atlas),
     Route("/api/graph/expand", api_graph_expand),
     Route("/api/graph/path", api_graph_path),
+    Route("/login", login_page, methods=["GET"]),
+    Route("/login", login_submit, methods=["POST"]),
+    Route("/logout", logout, methods=["GET", "POST"]),
     Route("/healthz", healthz),
 ]
 if STATIC_DIR.is_dir():
     routes.append(Mount("/static", app=StaticFiles(directory=str(STATIC_DIR)), name="static"))
 
 app = Starlette(routes=routes)
+app.add_middleware(WebAuthMiddleware)
 
 
 def main():

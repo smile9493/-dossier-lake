@@ -174,6 +174,9 @@ py -3 eval_recall.py --db research.duckdb --k 5 --modes fts,vec,hybrid,rerank   
 py -3 scripts/verify_mcp.py --url https://mcp.example.com/mcp --token <token> --query 宁波银行
 ```
 
+- **浏览页鉴权**：与 MCP 共用 `MCP_AUTH_TOKENS`。设置后浏览器打开 :8800 会先跳登录页（输入任一 token，
+  HMAC 签名 Cookie 会话，默认 7 天，`WEB_SESSION_HOURS` 可调）；未配置=内网免登录模式。
+
 - 反代要点：streamable-http 要关闭响应缓冲、放宽读超时（Caddy 用 `flush_interval -1` + `read_timeout 15m`）；
   TEI 的 8080/8081 不对外；给 MCP/浏览页加限流与访问日志。
 
