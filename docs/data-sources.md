@@ -31,8 +31,10 @@
 - 远程拉取仅是「SSH + 导出 JSON + SCP」的一种参考；换 scp/rsync/对象存储/直连数据库都行。
 
 ## 6. 环境变量一览（值不入库）
-`EMBED_BASE_URL` `RERANK_BASE_URL` `LLM_BASE_URL` `LLM_API_KEY` `LLM_MODEL`
-`MARKET_DB`（可选旁证库路径）`SSH_HOST` `SSH_USER` `SSH_PASS`（若用参考拉取脚本）`CCTV_KEY`（若用该搜索源）
+`DOSSIER_LAKE` `RESEARCH_DB` `MARKET_DB` `EMBED_BASE_URL` `RERANK_BASE_URL`
+`LLM_BASE_URL` `LLM_API_KEY` `LLM_MODEL`
+`SSH_HOST` `SSH_USER` `SSH_PASS` `SSH_CONTAINER` `SSH_DB` `SSH_STATE_DIR`
+`CCTV_KEY`
 
 ## 7. 本地私有覆盖
 把私有取值写进 `~/.dossier-lake.local.json`（不在仓库内），键名同环境变量；

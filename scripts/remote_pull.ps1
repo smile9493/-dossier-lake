@@ -1,18 +1,25 @@
 # remote_pull.ps1 — 从远程库(容器,如 docker exec)拉公司事实，UTF-8 安全落盘。
-# 密码只从环境变量读：$env:SSH_PASS（不要写进本文件/命令历史）。
+# 全部连接信息与库路径走环境变量（见 references/config-registry.md）：
+#   SSH_HOST / SSH_USER / SSH_PASS / SSH_CONTAINER / SSH_DB / SSH_STATE_DIR
 # 用法：
-#   $env:SSH_PASS="***"; pwsh -NoProfile -File remote_pull.ps1 -Symbols "SH601318,SZ000001" -Out C:\tmp\pa.json
+#   $env:SSH_PASS="***"; $env:SSH_HOST="..."; $env:SSH_USER="..."; $env:SSH_CONTAINER="..."; $env:SSH_DB="/path/in/container/market.duckdb"
+#   pwsh -NoProfile -File remote_pull.ps1 -Symbols "SH601318,SZ000001" -Out C:\tmp\pa.json
 # 产物：{ "<SYM>": {series, top10, natural_float, liquidity}, ... }
 param(
   [Parameter(Mandatory=$true)][string]$Symbols,
   [Parameter(Mandatory=$true)][string]$Out,
   [string]$HostName = $env:SSH_HOST,
   [string]$User = $env:SSH_USER,
-  [string]$Container = $(if($env:SSH_CONTAINER){$env:SSH_CONTAINER}else{"db-container"}),
+  [string]$Container = $env:SSH_CONTAINER,
+  [string]$DbPath = $env:SSH_DB,
   [string]$PassEnv = "SSH_PASS",
   [string]$StateDir = $(if($env:SSH_STATE_DIR){$env:SSH_STATE_DIR}else{"/tmp"})
 )
 $ErrorActionPreference = "Stop"
+if ([string]::IsNullOrEmpty($HostName)) { throw "SSH_HOST 未设置（远程主机）" }
+if ([string]::IsNullOrEmpty($User)) { throw "SSH_USER 未设置" }
+if ([string]::IsNullOrEmpty($Container)) { throw "SSH_CONTAINER 未设置（库所在容器名）" }
+if ([string]::IsNullOrEmpty($DbPath)) { throw "SSH_DB 未设置（容器内行情库绝对路径）" }
 Import-Module Posh-SSH -ErrorAction Stop
 $pwPlain = [Environment]::GetEnvironmentVariable($PassEnv)
 if ([string]::IsNullOrEmpty($pwPlain)) { throw "环境变量 $PassEnv 未设置（远程密码）" }
@@ -27,7 +34,7 @@ if ($symList.Count -eq 1) { $symJson = "[$symJson]" }
 $py = @'
 import duckdb,json,sys,os
 syms=json.loads(sys.argv[1])
-c=duckdb.connect("/storage/duckdb/market.duckdb", read_only=True)
+c=duckdb.connect(os.environ["DB_PATH"], read_only=True)
 t={r[0] for r in c.execute("SELECT table_name FROM information_schema.tables").fetchall()}
 out={}
 for sym in syms:
@@ -58,7 +65,7 @@ json.dump(out,open(os.path.join(os.environ.get("PULL_DIR","/tmp"),"_pull.json"),
 print("WROTE")
 '@
 $b64 = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($py))
-$cmd = "echo $b64 | base64 -d | docker exec -i -e PULL_DIR=$StateDir $Container python - '$symJson'"
+$cmd = "echo $b64 | base64 -d | docker exec -i -e PULL_DIR=$StateDir -e DB_PATH=$DbPath $Container python - '$symJson'"
 try {
   $r = Invoke-SSHCommand -SessionId $s.SessionId -Command $cmd -TimeOut 120
   if ($r.Output -notmatch "WROTE") { throw "远端执行失败: $($r.Error -join ';')" }

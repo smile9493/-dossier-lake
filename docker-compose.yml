@@ -1,98 +1,50 @@
-# dossier-lake 本地/GPU 机一键编排
-#
-# 三条链路：
-#   tei-embed   :8080  bge-m3 向量（官方 sm_89 预编译镜像，免自编译）
-#   tei-rerank  :8081  bge-reranker-v2-m3 精排
-#   research-mcp:8790  只读检索 MCP（挂载同一份 DuckDB）
+# dossier-lake 单容器编排：TEI embed(:8080) + TEI rerank(:8081) + research-mcp(:8790) + 浏览页(:8800)
 #
 # 用法：
-#   cp .env.example .env      # 按需改镜像名/模型路径
-#   docker compose up -d
-#   docker compose logs -f tei-embed
+#   cp .env.example .env
+#   docker compose up -d --build
+#   docker compose logs -f
 #
 # 说明：
-#   - TEI 官方镜像 tag = 显卡 compute cap：4060Ti/4090(Ada)=89、3090(Ampere)=86、A100=80、H100=90。
-#     无需自编译；例如 89-1.8 即 sm_89 版。
-#   - 模型默认从 HF 拉取；国内若遇 "Header etag is missing"（hf-mirror 缺 etag），
-#     改用本地模型目录挂载：把 TEI_MODEL_DIR 指向含 config.json/pytorch_model.bin 的目录，
-#     容器内 --model-id /model。首次用 huggingface-cli 下载后 cp -L 解软链（HF 缓存是符号链接）。
-#   - research.duckdb 以只读挂载进 mcp，事实层由宿主机 etl.py 写入。
+#   - 一个容器内由 entrypoint.sh 并行拉起三个进程，任一退出整容器重建（restart 策略）。
+#   - 宿主仍可直连 8080/8081，供 etl.py --embed / eval_recall.py 使用。
+#   - research.duckdb 只读挂载；host 端入库(读写下)前先 docker compose stop，避免文件锁冲突。
+#   - 无 GPU 机器：TEI_IMAGE 换 cpu-1.8，并删掉下方 deploy.resources 的 GPU 预留段。
+
 name: dossier-lake
 
 services:
-  tei-embed:
-    image: ${TEI_IMAGE:-ghcr.io/huggingface/text-embeddings-inference:89-1.8}
-    container_name: dossier-tei-embed
+  dossier-lake:
+    build:
+      context: .
+      args:
+        TEI_IMAGE: ${TEI_IMAGE:-ghcr.io/huggingface/text-embeddings-inference:89-1.8}
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-}
+    image: ${DOSSIER_IMAGE:-dossier-lake:local}
+    container_name: dossier-lake
     restart: unless-stopped
     ports:
-      - "8080:80"
-    volumes:
-      - ./models:/data
-      - ${TEI_MODEL_DIR:-./models/bge-m3-local}:/model:ro
-    environment:
-      HF_ENDPOINT: ${HF_ENDPOINT:-https://hf-mirror.com}
-    command: >
-      --model-id /model
-      --pooling cls
-      --dtype float16
-      --max-batch-tokens 8192
-    deploy:
-      resources:
-        reservations:
-          devices:
-            - driver: nvidia
-              count: 1
-              capabilities: [gpu]
-    healthcheck:
-      test: ["CMD", "curl", "-fsS", "http://localhost:80/health"]
-      interval: 15s
-      timeout: 5s
-      retries: 20
-
-  tei-rerank:
-    image: ${TEI_IMAGE:-ghcr.io/huggingface/text-embeddings-inference:89-1.8}
-    container_name: dossier-tei-rerank
-    restart: unless-stopped
-    ports:
-      - "8081:80"
-    volumes:
-      - ./models:/data
-      - ${TEI_RERANK_MODEL_DIR:-./models/bge-reranker-local}:/model:ro
-    environment:
-      HF_ENDPOINT: ${HF_ENDPOINT:-https://hf-mirror.com}
-    command: >
-      --model-id /model
-      --dtype float16
-    deploy:
-      resources:
-        reservations:
-          devices:
-            - driver: nvidia
-              count: 1
-              capabilities: [gpu]
-    healthcheck:
-      test: ["CMD", "curl", "-fsS", "http://localhost:80/health"]
-      interval: 15s
-      timeout: 5s
-      retries: 20
-
-  research-mcp:
-    image: ${MCP_IMAGE:-python:3.12-slim}
-    container_name: dossier-research-mcp
-    restart: unless-stopped
-    working_dir: /app
-    depends_on:
-      tei-embed:
-        condition: service_healthy
-    ports:
+      - "8080:8080"
+      - "8081:8081"
       - "8790:8790"
+      - "8800:8800"
     volumes:
-      - ./:/app
-      - ./research.duckdb:/app/research.duckdb:ro
+      - ./models:/data
+      - ${TEI_MODEL_DIR:-./models/bge-m3-local}:/models/embed:ro
+      - ${TEI_RERANK_MODEL_DIR:-./models/bge-reranker-local}:/models/rerank:ro
+      - ${RESEARCH_DB_FILE:-./research.duckdb}:/app/db/research.duckdb:ro
     environment:
-      RESEARCH_DB: /app/research.duckdb
-      TEI_EMBED_URL: http://tei-embed:80
-      TEI_RERANK_URL: http://tei-rerank:80
-    command: >
-      sh -c "pip install --no-cache-dir -r requirements.txt &&
-             python research_mcp.py --db /app/research.duckdb --host 0.0.0.0 --port 8790"
+      HF_ENDPOINT: ${HF_ENDPOINT:-https://hf-mirror.com}
+      TEI_RERANK_ENABLED: ${TEI_RERANK_ENABLED:-1}
+      TEI_EMBED_ARGS: ${TEI_EMBED_ARGS:-}
+      TEI_RERANK_ARGS: ${TEI_RERANK_ARGS:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

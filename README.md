@@ -31,9 +31,11 @@ A股公司调查**档案湖**：`dossier.json` → DuckDB（事实层 + FTS + �
 | `research_mcp.py` | 只读 MCP 服务（5 工具） |
 | `runner.py` | 批量编排状态机（discovered→…→indexed，断点续跑） |
 | `eval_recall.py` | recall@k / MRR 评测（FTS / 向量 / hybrid 对比） |
-| `deploy/tei-gpu/` | 自编译 GPU TEI 构建与发布脚本 |
-| `docker-compose.yml` | TEI(embed/rerank) + research-mcp 一键编排 |
-| `.github/workflows/build-tei-gpu.yml` | GHCR 自动构建 sm_89 TEI |
+| `Dockerfile` / `entrypoint.sh` | 单容器镜像：TEI embed + rerank + research-mcp + 浏览页 |
+| `web_ui.py` | 只读浏览页（Starlette，:8800；检索/公司档案/主体反查） |
+| `docker-compose.yml` | 单容器一键编排（8080/8081/8790/8800） |
+| `deploy/tei-gpu/` | 特殊架构备用：自编译 GPU TEI（官方镜像已覆盖，通常不需要） |
+| `.github/workflows/build-tei-gpu.yml` | GHCR 自动构建 sm_89 TEI（备用） |
 
 ## 依赖
 
@@ -41,11 +43,29 @@ A股公司调查**档案湖**：`dossier.json` → DuckDB（事实层 + FTS + �
 py -3 -m pip install -r requirements.txt   # duckdb jieba mcp[cli] pytest
 ```
 
-## 一、起 embedding / rerank 服务（TEI，Rust）
+## 一、部署（单容器：TEI×2 + research-mcp）
 
-### 直接用官方预编译镜像（免自编译）
+一个容器内跑四个进程（`entrypoint.sh` 拉起，任一退出整容器重启）：
 
-**关键：TEI 官方镜像的 tag 就是显卡 compute cap 数字**，无需自己编译。
+| 端口 | 进程 | 用途 |
+|---|---|---|
+| 8080 | TEI embed（bge-m3） | 入库 embedding / 检索向量化（宿主 `etl.py` 也直连它） |
+| 8081 | TEI rerank（bge-reranker-v2-m3） | 检索精排 |
+| 8790 | research-mcp | MCP 客户端接入 `/mcp` |
+| 8800 | web_ui（Starlette） | 浏览器浏览页：检索 / 公司档案 / 主体反查 |
+
+`Dockerfile` 是两段式：从 TEI 官方镜像 COPY 静态 `text-embeddings-router` 二进制（含 CUDA），
+基础层用 `python:3.12-slim`——duckdb 2.x 存储版本(69)要求 Python≥3.11，TEI 镜像的 Ubuntu 22.04 只有 3.10。
+
+```bash
+cp .env.example .env      # 按需改 TEI_IMAGE / 模型目录 / RESEARCH_DB_FILE
+docker compose up -d --build
+docker compose logs -f
+```
+
+起好后浏览器打开 `http://<host>:8800/` 即可检索/浏览档案。
+
+**关键：TEI_IMAGE 的 tag 就是显卡 compute cap 数字**（只作为二进制来源）：
 
 | 显卡 | compute cap | 镜像 tag |
 |---|---|---|
@@ -54,29 +74,19 @@ py -3 -m pip install -r requirements.txt   # duckdb jieba mcp[cli] pytest
 | A100 | 80 | `:80-1.8` |
 | H100（Hopper） | 90 | `:90-1.8` |
 | T4（Turing） | 75 | `:75-1.8` |
-
-```bash
-docker pull ghcr.io/huggingface/text-embeddings-inference:89-1.8   # 本机 4060Ti=sm_89
-```
-
-> 早期误用 `turing`/`hopper` 标签（=sm_75/sm_90）才报 "compute cap 89 not compatible"，
-> 其实官方早就有 `89` 标签。`deploy/tei-gpu/` 的自编译脚本已不再需要，仅留作特殊架构备用。
-
-### 启动（docker compose 一把起，推荐）
-
-```bash
-cp .env.example .env      # 填 TEI_IMAGE（默认 89-1.8）与本地模型目录
-docker compose up -d
-docker compose logs -f tei-embed
-```
+| 无 GPU | — | `:cpu-1.8`（同时删 compose 里 GPU 预留段） |
 
 模型两种加载方式：
-- **在线拉**：`--model-id BAAI/bge-m3`，容器设 `HF_ENDPOINT`。国内 hf-mirror 常报 `Header etag is missing`。
-- **本地目录（推荐，绕开下载）**：先用 `huggingface-cli download BAAI/bge-m3 --local-dir models/bge-m3-hf`，
+- **本地目录（推荐，绕开下载）**：`huggingface-cli download BAAI/bge-m3 --local-dir models/bge-m3-hf`，
   再 `cp -L models/bge-m3-hf/* models/bge-m3-local/`（HF 缓存是符号链接，`cp -L` 解成真实文件），
-  容器挂 `./models/bge-m3-local:/model:ro` 且 `--model-id /model`。
+  compose 默认挂到容器 `/models/embed`。
+- **在线拉**：`TEI_EMBED_MODEL_DIR=BAAI/bge-m3`（落到挂载的 `./models:/data` 缓存）。国内 hf-mirror 常报 `Header etag is missing`。
 
-或手动（Windows Git Bash 注意用 `MSYS_NO_PATHCONV=1` + `cygpath -w` 避免路径被转换）：
+> 内存提示：TEI 的宿主内存大头是 **tokenizer worker（默认按 CPU 核数起，每个一份完整分词器）** 和模型加载路径，
+> 权重本身在显存里。本仓库默认 `--tokenization-workers 2`（32 核机器上可省 1-2GB）；
+> 内存仍紧张时设 `TEI_RERANK_ENABLED=0`：省约 2.6GB 内存 + 1.5GB 显存，检索自动退化为 RRF 排序（recall 不变，MRR 0.943 vs 1.0）。
+
+> 只想要 TEI、不跑 MCP 时，也可手动单起（Windows Git Bash 用 `MSYS_NO_PATHCONV=1` + `cygpath -w`）：
 
 ```bash
 docker run -d --name tei-embed --gpus all -p 8080:80 \
@@ -138,6 +148,8 @@ MCP 客户端接入示例（以 dsh 的 cordis.patch.yml 为例）：
 4. **纯 FTS 排序 summary 霸榜**（长文本覆盖词多）→ 需 hybrid + reranker 纠偏。
 5. **embed 失败必须抛错**，绝不写零向量。
 6. TEI 预编译镜像与显卡 compute cap 必须匹配（见上）。
+7. **DuckDB 2.0 存储版本(69) duckdb 1.x 读不了**：容器 Python 必须 ≥3.11，故单容器基础层用 `python:3.12-slim`（不沿用 TEI 镜像的 py3.10）。
+8. **入库会与只读 MCP 抢文件锁**：host 端跑 `etl.py`（读写下）前先 `docker compose stop`，入库后再 `up -d`。
 
 ## 五、验收（第 0 号样本 雅戈尔 600177.SH）
 

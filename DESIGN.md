@@ -294,7 +294,11 @@ POST :8081/rerank          {query, documents:[...], top_n} → {results:[{index,
 ```
 
 ### 4.3 部署形态
-- **不建新容器（现阶段）**：research-mcp 是一个 Python 进程（FastMCP/stdio 或 SSE），可跑在 NAS 现有任一容器旁，或独立小容器。
+- **单容器（现行）**：`Dockerfile` 两段式——从 TEI 官方镜像 COPY 静态 `text-embeddings-router`（含 CUDA），
+  基础层用 `python:3.12-slim`（duckdb 2.x 存储版本要求 Python≥3.11）；`entrypoint.sh` 并行拉起
+  embed(:8080) / rerank(:8081) / research-mcp(:8790) / web_ui(:8800)，任一退出整容器重启。编排见 `docker-compose.yml`。
+- **浏览页**：`web_ui.py`（Starlette，:8800）提供检索/公司档案/主体反查的只读 HTML 界面，复用同一套检索函数与事实层。
+- research-mcp 也可单独跑（`python research_mcp.py`，streamable-http /mcp），指向任意 TEI 兼容服务。
 - MCP 客户端接入示例（以 dsh 为例）：
   ```yaml
   - id: mcp-research
@@ -424,6 +428,8 @@ for code in universe:              # 几百只 A 股
 | `embed_client.py` | P2 推理 | ✅ TEI HTTP 封装，失败即抛错（不写零向量） |
 | `etl.py` | P1 事实层 | ✅ 13 表 + FTS + HNSW，幂等（reused 复用） |
 | `research_mcp.py` | P3 服务 | ✅ 5 工具全通，streamable-http /mcp |
+| `Dockerfile`+`entrypoint.sh` | 部署 | ✅ 单容器（TEI embed+rerank + MCP + 浏览页 四进程） |
+| `web_ui.py` | 服务 | ✅ 只读浏览页 :8800（检索/公司/主体） |
 | `research.duckdb` | 事实层 | ✅ 雅戈尔第 0 号样本已入库 |
 
 
