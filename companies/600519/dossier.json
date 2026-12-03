@@ -1,0 +1,630 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "贵州茅台 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（独立圆心）",
+  "root_id": "co-moutai",
+  "as_of": "2026-12-03",
+  "summary": "贵州省国资体系控股的酱香白酒龙头，实控链：贵州省财政厅(金控100%→集团90%)+国资委90%，集团56.73%；对外投资以销售/财务/新产业为主，2025-26加速数科与生物科技布局。",
+  "core_ids": [
+   "co-moutai",
+   "inv-mtjt",
+   "gov-gz-sasac"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-moutai",
+   "name": "贵州茅台酒股份有限公司",
+   "short_name": "贵州茅台",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "酱香白酒龙头上市公司",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "A股白酒第一股"
+    }
+   ]
+  },
+  {
+   "id": "inv-mtjt",
+   "name": "中国贵州茅台酒厂(集团)有限责任公司",
+   "short_name": "茅台集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "moutai-sh",
+   "importance": 4,
+   "summary": "控股股东，贵州省国资90%持有",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份 56.73%"
+    }
+   ]
+  },
+  {
+   "id": "gov-gz-sasac",
+   "name": "贵州省人民政府国有资产监督管理委员会",
+   "short_name": "贵州省国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "moutai-sh",
+   "importance": 3,
+   "summary": "实际控制人(经茅台集团90%)",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-gzjkin",
+   "name": "贵州金融控股集团有限责任公司(贵州贵民投资集团有限责任公司)",
+   "short_name": "贵州金控/贵民",
+   "type": "investor",
+   "status": "current",
+   "cluster": "moutai-sh",
+   "importance": 3,
+   "summary": "贵州省财政厅独资金控平台，合计权益10.51%",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-gz-state-cap",
+   "name": "贵州省国有资本运营有限责任公司",
+   "short_name": "贵州国资运营",
+   "type": "investor",
+   "status": "current",
+   "cluster": "moutai-sh",
+   "importance": 2,
+   "summary": "贵州金控100%持有，直接持茅台4.56%",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-gz-mtjs",
+   "name": "贵州茅台酒厂(集团)技术开发有限公司",
+   "short_name": "茅台技开",
+   "type": "investor",
+   "status": "current",
+   "cluster": "moutai-sh",
+   "importance": 2,
+   "summary": "茅台集团全资，持股份2.23%",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hkcc",
+   "name": "香港中央结算有限公司",
+   "short_name": "港股通",
+   "type": "institution",
+   "status": "current",
+   "cluster": "moutai-sh",
+   "importance": 2,
+   "summary": "港股通持仓4.42%",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-mt-sales",
+   "name": "贵州茅台酒销售有限公司",
+   "short_name": "茅台销售",
+   "type": "company",
+   "status": "current",
+   "cluster": "moutai-sub",
+   "importance": 3,
+   "summary": "95%持股的股份公司核心销售主体(注册资本1000万)",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-mt-import",
+   "name": "贵州茅台酒进出口有限责任公司",
+   "short_name": "茅台进出口",
+   "type": "company",
+   "status": "current",
+   "cluster": "moutai-sub",
+   "importance": 2,
+   "summary": "70%持股进出口平台(1993年成立)",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-mt-finance",
+   "name": "贵州茅台集团财务有限公司",
+   "short_name": "茅台财务",
+   "type": "institution",
+   "status": "current",
+   "cluster": "moutai-sub",
+   "importance": 3,
+   "summary": "51%持股集团财务公司(注册资本25亿)",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-mt-jiang",
+   "name": "贵州茅台酱香酒营销有限公司",
+   "short_name": "茅台酱香",
+   "type": "company",
+   "status": "current",
+   "cluster": "moutai-sub",
+   "importance": 2,
+   "summary": "100%持股酱香系列酒营销主体",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-mt-laimao",
+   "name": "贵州赖茅酒业有限公司",
+   "short_name": "赖茅",
+   "type": "company",
+   "status": "current",
+   "cluster": "moutai-sub",
+   "importance": 2,
+   "summary": "43%持股赖茅酒业",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-mt-bio",
+   "name": "贵州茅台生物科技研发有限责任公司",
+   "short_name": "茅台生物科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "moutai-new",
+   "importance": 3,
+   "summary": "2025-09新设，49%持股生物科技研发(注册资本10亿)",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-mt-aimoutai",
+   "name": "贵州爱茅台数字科技有限公司",
+   "short_name": "爱茅台数科",
+   "type": "company",
+   "status": "current",
+   "cluster": "moutai-new",
+   "importance": 3,
+   "summary": "2026-01新设数字科技公司(100%持股,注册资本6亿)",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-mt-jinshi",
+   "name": "茅台金石(贵州)产业发展基金合伙企业(有限合伙)",
+   "short_name": "茅台金石基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "moutai-fund",
+   "importance": 3,
+   "summary": "41.55%门槛下茅台持90.74%的55.1亿产业基金",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-mt-zhaohua",
+   "name": "茅台招华(贵州)产业发展基金合伙企业(有限合伙)",
+   "short_name": "茅台招华基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "moutai-fund",
+   "importance": 3,
+   "summary": "55.1亿产业基金(招华/茅台私募管理)",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-mt-trade",
+   "name": "北京友谊使者商贸有限公司",
+   "short_name": "北京友谊使者",
+   "type": "company",
+   "status": "current",
+   "cluster": "moutai-sub",
+   "importance": 2,
+   "summary": "70%持股北京商超特渠经销商",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-mt-custom",
+   "name": "国酒茅台定制营销(贵州)有限公司",
+   "short_name": "国酒定制",
+   "type": "company",
+   "status": "current",
+   "cluster": "moutai-sub",
+   "importance": 2,
+   "summary": "70%持股定制酒营销",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-mt-1",
+   "from": "gov-gz-sasac",
+   "to": "inv-mtjt",
+   "type": "ownership",
+   "label": "省国资90%持有茅台集团",
+   "percent": 90.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-2",
+   "from": "inv-mtjt",
+   "to": "co-moutai",
+   "type": "ownership",
+   "label": "茅台集团控股(54.5%直接+2.23%经技开)",
+   "percent": 56.73,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-3",
+   "from": "gov-gz-sasac",
+   "to": "co-moutai",
+   "type": "ownership",
+   "label": "省国资穿透合计51.057%(实控)",
+   "percent": 51.057,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-4",
+   "from": "inv-gzjkin",
+   "to": "inv-gz-state-cap",
+   "type": "ownership",
+   "label": "贵州金控100%持有国资运营",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-5",
+   "from": "inv-gz-state-cap",
+   "to": "co-moutai",
+   "type": "investment",
+   "label": "国资运营直接持4.56%",
+   "percent": 4.56,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-6",
+   "from": "inv-mtjt",
+   "to": "inv-gz-mtjs",
+   "type": "ownership",
+   "label": "集团全资技开公司",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-7",
+   "from": "inv-gz-mtjs",
+   "to": "co-moutai",
+   "type": "investment",
+   "label": "技开持2.23%",
+   "percent": 2.23,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-8",
+   "from": "inv-hkcc",
+   "to": "co-moutai",
+   "type": "investment",
+   "label": "港股通持4.42%",
+   "percent": 4.42,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-9",
+   "from": "co-moutai",
+   "to": "co-mt-sales",
+   "type": "ownership",
+   "label": "核心销售主体",
+   "percent": 95.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-10",
+   "from": "co-moutai",
+   "to": "co-mt-import",
+   "type": "ownership",
+   "label": "进出口平台",
+   "percent": 70.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-11",
+   "from": "co-moutai",
+   "to": "co-mt-finance",
+   "type": "ownership",
+   "label": "集团财务公司",
+   "percent": 51.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-12",
+   "from": "co-moutai",
+   "to": "co-mt-jiang",
+   "type": "ownership",
+   "label": "酱香系列酒营销",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-13",
+   "from": "co-moutai",
+   "to": "co-mt-laimao",
+   "type": "investment",
+   "label": "赖茅合资",
+   "percent": 43.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-14",
+   "from": "co-moutai",
+   "to": "co-mt-bio",
+   "type": "investment",
+   "label": "生物科技研发(2025-09)",
+   "percent": 49.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-15",
+   "from": "co-moutai",
+   "to": "co-mt-aimoutai",
+   "type": "ownership",
+   "label": "爱茅台数科(2026-01)",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-16",
+   "from": "co-moutai",
+   "to": "inv-mt-jinshi",
+   "type": "investment",
+   "label": "茅台金石产业基金LP",
+   "percent": 90.7441,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-17",
+   "from": "co-moutai",
+   "to": "inv-mt-zhaohua",
+   "type": "investment",
+   "label": "茅台招华产业基金LP",
+   "percent": null,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-18",
+   "from": "co-moutai",
+   "to": "co-mt-trade",
+   "type": "ownership",
+   "label": "北京特渠",
+   "percent": 70.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-mt-19",
+   "from": "co-moutai",
+   "to": "co-mt-custom",
+   "type": "ownership",
+   "label": "定制酒",
+   "percent": 70.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-NEW-KUAICHA",
+   "title": "快查企业数据引擎 持股穿透+对外投资(2026-12-03)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "title": "三重国资穿透：茅台集团56.73%→贵州金控/贵民10.51%→财政厅系",
+   "text": "茅台集团54.5%直接持股，另经技开公司2.23%；贵州金控10%入局茅台集团并100%持有国资运营(直接持4.56%)，贵州省财政厅为终极实控(经金控100%→集团90%→股份56.73%，另直神通关4.56%)。港股通4.42%。",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-moutai",
+    "inv-mtjt",
+    "inv-gzjkin",
+    "inv-gz-state-cap"
+   ],
+   "id": "f-mt-control"
+  },
+  {
+   "title": "2025-26年新布局：生物科技+数字科技+双产业基金",
+   "text": "2025-09新设茅台生物科技研发(注册资本10亿,49%)，2026-01新设爱茅台数科(6亿,100%)，2023年与招商局/金石投资共建两只55.1亿产业基金(茅招、茅金)。",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-mt-bio",
+    "co-mt-aimoutai",
+    "inv-mt-jinshi",
+    "inv-mt-zhaohua"
+   ],
+   "id": "f-mt-new"
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

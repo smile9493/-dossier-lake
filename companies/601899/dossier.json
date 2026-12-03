@@ -524,6 +524,466 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-zijin-x0",
+   "name": "福建紫金稀贵金属有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "贵金属(金/银)冶炼平台，注册资本50亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x1",
+   "name": "福建省金璞矿业投资有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "矿业投资平台，注册资本50亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x3",
+   "name": "福建紫金矿业贸易有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "贸易平台，注册资本10亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x4",
+   "name": "西藏紫金锂业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "西藏锂矿主体，注册资本20亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x5",
+   "name": "紫金矿业集团黄金珠宝有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "黄金珠宝终端，注册资本7.3亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x6",
+   "name": "紫金矿业集团东北亚有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "东北亚区域平台，注册资本6亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x7",
+   "name": "紫金矿业集团西南有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "西南区域平台，注册资本11.8亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x8",
+   "name": "紫金国际矿业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "国际矿业投资平台，注册资本19.7亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x9",
+   "name": "福建紫金商务服务有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "商务服务平台，注册资本5亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x10",
+   "name": "紫金矿业新能源新材料科技(长沙)有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "长沙新能源新材料研发平台，注册资本2亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x11",
+   "name": "紫金智信智控(厦门)科技有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "智控科技平台，注册资本8039万",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x12",
+   "name": "紫金环保科技有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "环保治理平台，注册资本1亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x13",
+   "name": "紫金国际融资租赁(海南)有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "海南融资租赁平台，注册资本2亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x14",
+   "name": "厦门紫金铜冠投资发展有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "铜产业投资平台，注册资本17.2亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股51%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x15",
+   "name": "中色紫金地质勘查(北京)有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "地质勘查合资平台，注册资本5.2亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股50%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x16",
+   "name": "福建马坑矿业股份有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 2,
+   "summary": "马坑铁矿参股，注册资本11.1亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股33%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x17",
+   "name": "厦门紫金矿冶技术有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "矿冶技术研发平台",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x18",
+   "name": "福建金山黄金冶炼有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 3,
+   "summary": "金山黄金冶炼平台，注册资本3亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x19",
+   "name": "紫金天风期货股份有限公司",
+   "short_name": null,
+   "type": "institution",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 2,
+   "summary": "期货牌照平台，参股44.05%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股44%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x20",
+   "name": "紫金龙净环保新能源股份有限公司",
+   "short_name": null,
+   "type": "institution",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 2,
+   "summary": "新能源环保平台(与龙净合资重组)，参股29.03%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股29%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x21",
+   "name": "新疆华健投资有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 2,
+   "summary": "新疆投资平台，参股49%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股49%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x22",
+   "name": "和静县备战矿业有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 2,
+   "summary": "备战铁矿参股49%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股49%"
+    }
+   ]
+  },
+  {
+   "id": "co-zijin-x23",
+   "name": "青海恒域丰盐化产业(集团)有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "zijin-sub",
+   "importance": 2,
+   "summary": "盐化工参股1.39%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股1%"
+    }
+   ]
   }
  ],
  "relationships": [
@@ -721,6 +1181,328 @@
    "sources": [
     "S008"
    ]
+  },
+  {
+   "id": "r-zi-x0",
+   "from": "co-zijin",
+   "to": "co-zijin-x0",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x1",
+   "from": "co-zijin",
+   "to": "co-zijin-x1",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x3",
+   "from": "co-zijin",
+   "to": "co-zijin-x3",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x4",
+   "from": "co-zijin",
+   "to": "co-zijin-x4",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x5",
+   "from": "co-zijin",
+   "to": "co-zijin-x5",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x6",
+   "from": "co-zijin",
+   "to": "co-zijin-x6",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x7",
+   "from": "co-zijin",
+   "to": "co-zijin-x7",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x8",
+   "from": "co-zijin",
+   "to": "co-zijin-x8",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x9",
+   "from": "co-zijin",
+   "to": "co-zijin-x9",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x10",
+   "from": "co-zijin",
+   "to": "co-zijin-x10",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x11",
+   "from": "co-zijin",
+   "to": "co-zijin-x11",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x12",
+   "from": "co-zijin",
+   "to": "co-zijin-x12",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x13",
+   "from": "co-zijin",
+   "to": "co-zijin-x13",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x14",
+   "from": "co-zijin",
+   "to": "co-zijin-x14",
+   "type": "investment",
+   "label": "持股51.0000%",
+   "percent": 51.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x15",
+   "from": "co-zijin",
+   "to": "co-zijin-x15",
+   "type": "investment",
+   "label": "持股50.5000%",
+   "percent": 50.5,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x16",
+   "from": "co-zijin",
+   "to": "co-zijin-x16",
+   "type": "investment",
+   "label": "持股33.6100%",
+   "percent": 33.61,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x17",
+   "from": "co-zijin",
+   "to": "co-zijin-x17",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x18",
+   "from": "co-zijin",
+   "to": "co-zijin-x18",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x19",
+   "from": "co-zijin",
+   "to": "co-zijin-x19",
+   "type": "investment",
+   "label": "持股44.0503%",
+   "percent": 44.0503,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x20",
+   "from": "co-zijin",
+   "to": "co-zijin-x20",
+   "type": "investment",
+   "label": "持股29.0300%",
+   "percent": 29.03,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x21",
+   "from": "co-zijin",
+   "to": "co-zijin-x21",
+   "type": "investment",
+   "label": "持股49.0000%",
+   "percent": 49.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x22",
+   "from": "co-zijin",
+   "to": "co-zijin-x22",
+   "type": "investment",
+   "label": "持股49.0000%",
+   "percent": 49.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
+  },
+  {
+   "id": "r-zi-x23",
+   "from": "co-zijin",
+   "to": "co-zijin-x23",
+   "type": "investment",
+   "label": "持股1.3862%",
+   "percent": 1.3862,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601899-KUAICHA-ALL"
+   ]
   }
  ],
  "sources": [
@@ -819,6 +1601,13 @@
    "locator": "orgid 03134633 对外投资78笔",
    "excerpt": "龙净环保21.08%(控股A股)、紫金黄金100%、紫金国际控股100%、投资上海100%、财务公司96%、上杭农商行10%、福大紫金氢能63.29%、常青新能源30%。",
    "src_type": "数据库实测"
+  },
+  {
+   "id": "S-MINE-601899-KUAICHA-ALL",
+   "title": "快查 对外投资全量78条精选(2026-12-03)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
   }
  ],
  "findings": [

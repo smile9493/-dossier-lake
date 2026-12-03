@@ -192,6 +192,342 @@
      ]
     }
    ]
+  },
+  {
+   "id": "gov-sx-sasac",
+   "name": "陕西省人民政府国有资产监督管理委员会",
+   "short_name": "陕西省国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sxcoal-sh",
+   "importance": 3,
+   "summary": "经陕煤化工集团100%控股陕西煤业65.25%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-tplife",
+   "name": "太平人寿保险有限公司",
+   "short_name": "太平人寿",
+   "type": "institution",
+   "status": "current",
+   "cluster": "sxcoal-sh",
+   "importance": 2,
+   "summary": "中国太平系保险资金，持陕西煤业1.18%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-sxyshs",
+   "name": "陕西有色金属控股集团有限责任公司",
+   "short_name": "陕西有色",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sxcoal-sh",
+   "importance": 2,
+   "summary": "陕西省属国企，持陕西煤业0.83%(交叉持股)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-huaneng",
+   "name": "华能国际电力开发公司",
+   "short_name": "华能开发",
+   "type": "institution",
+   "status": "current",
+   "cluster": "sxcoal-sh",
+   "importance": 2,
+   "summary": "华能系电力央企，持陕西煤业0.63%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-sx-ximei-pay",
+   "name": "陕西西煤支付有限公司",
+   "short_name": "西煤支付",
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-fin",
+   "importance": 2,
+   "summary": "2025-12新设非银行支付牌照公司，陕西煤业持股9%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-sx-sm-gyl",
+   "name": "陕西陕煤供应链管理有限公司",
+   "short_name": "陕煤供应链",
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "45.33%参股的煤炭供应链平台(注册资本45亿)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sx-x0",
+   "name": "陕西省煤层气开发利用有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "煤层气开发(控股)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股86.34%"
+    }
+   ]
+  },
+  {
+   "id": "co-sx-x1",
+   "name": "陕西神渭煤炭管道运输有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "神渭输煤管道",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-sx-x2",
+   "name": "陕西煤业物资有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "物资供应",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-sx-x3",
+   "name": "陕西小保当矿业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 2,
+   "summary": "小保当煤矿(控股)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股55.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-sx-x4",
+   "name": "陕西陕煤彬长矿业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "彬长矿业",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-sx-x5",
+   "name": "陕西陕煤黄陵矿业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "黄陵矿业",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-sx-x6",
+   "name": "陕西陕煤铜川矿业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "铜川矿业",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-sx-x7",
+   "name": "陕西陕煤蒲白矿业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "蒲白矿业",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-sx-x8",
+   "name": "陕西陕煤韩城矿业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "韩城矿业",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-sx-x9",
+   "name": "陕西陕煤澄合矿业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "澄合矿业",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-sx-x10",
+   "name": "陕西陕煤榆北煤业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "榆北煤业",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-sx-x11",
+   "name": "陕西煤业化工物资集团有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "sxcoal-sub",
+   "importance": 3,
+   "summary": "化工物资集团",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
   }
  ],
  "relationships": [
@@ -258,6 +594,258 @@
    "nature": "capital",
    "sources": [
     "S002"
+   ]
+  },
+  {
+   "id": "r-sxsh",
+   "from": "gov-sx-sasac",
+   "to": "inv-sxcoal-group",
+   "type": "ownership",
+   "label": "省国资委100%持陕煤化工集团",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-tplife",
+   "from": "inv-tplife",
+   "to": "co-sxcoal",
+   "type": "investment",
+   "label": "太平人寿持股",
+   "percent": 1.18,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-sxys",
+   "from": "inv-sxyshs",
+   "to": "co-sxcoal",
+   "type": "investment",
+   "label": "陕西有色持股(省属交叉)",
+   "percent": 0.83,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-hn",
+   "from": "inv-huaneng",
+   "to": "co-sxcoal",
+   "type": "investment",
+   "label": "华能开发持股",
+   "percent": 0.63,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-xmpay",
+   "from": "co-sxcoal",
+   "to": "inv-sx-ximei-pay",
+   "type": "investment",
+   "label": "参股西煤支付(支付牌照)",
+   "percent": 9.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-gyl",
+   "from": "co-sxcoal",
+   "to": "inv-sx-sm-gyl",
+   "type": "investment",
+   "label": "参股陕煤供应链平台",
+   "percent": 45.3333,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-sx-2x0",
+   "from": "co-sxcoal",
+   "to": "co-sx-x0",
+   "type": "ownership",
+   "label": "持股86.34%",
+   "percent": 86.3409,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-sx-2x1",
+   "from": "co-sxcoal",
+   "to": "co-sx-x1",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-sx-2x2",
+   "from": "co-sxcoal",
+   "to": "co-sx-x2",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-sx-2x3",
+   "from": "co-sxcoal",
+   "to": "co-sx-x3",
+   "type": "ownership",
+   "label": "持股55.00%",
+   "percent": 55.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-sx-2x4",
+   "from": "co-sxcoal",
+   "to": "co-sx-x4",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-sx-2x5",
+   "from": "co-sxcoal",
+   "to": "co-sx-x5",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-sx-2x6",
+   "from": "co-sxcoal",
+   "to": "co-sx-x6",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-sx-2x7",
+   "from": "co-sxcoal",
+   "to": "co-sx-x7",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-sx-2x8",
+   "from": "co-sxcoal",
+   "to": "co-sx-x8",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-sx-2x9",
+   "from": "co-sxcoal",
+   "to": "co-sx-x9",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-sx-2x10",
+   "from": "co-sxcoal",
+   "to": "co-sx-x10",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-sx-2x11",
+   "from": "co-sxcoal",
+   "to": "co-sx-x11",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601225-KUAICHA-P23"
    ]
   }
  ],
@@ -381,6 +969,20 @@
    "locator": "03131787 + 武汉/南通/防城港/鹿特丹/南沙码头",
    "excerpt": "中远海运港口(1199.HK),百慕大注册,经中远海运港口(中国)运营多码头;武汉中远海运港口码头(阳逻)/南通/防城港/鹿特丹/广州南沙供应链等。",
    "src_type": "官方登记"
+  },
+  {
+   "id": "S-MINE-601225-KUAICHA",
+   "title": "快查 股东穿透+对外投资(2026-12-03)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
+  },
+  {
+   "id": "S-MINE-601225-KUAICHA-P23",
+   "title": "快查 对外投资p2/p3+股东p2/p3(2026-12-03)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
   }
  ],
  "findings": [

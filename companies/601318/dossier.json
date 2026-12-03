@@ -596,6 +596,210 @@
      ]
     }
    ]
+  },
+  {
+   "id": "inv-syjt",
+   "name": "深业集团有限公司",
+   "short_name": "深业集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "pa-shareholders",
+   "importance": 2,
+   "summary": "深圳国资旗下，经深圳国资委100%持股平安1.42%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-huijin",
+   "name": "中央汇金投资有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "pa-shareholders",
+   "importance": 3,
+   "summary": "国家出资平台，国务院100%→中投100%→中央汇金，间接持有平安",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-huijin-am",
+   "name": "中央汇金资产管理有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "pa-shareholders",
+   "importance": 2,
+   "summary": "中央汇金100%持股主体，直接持有平安2.6%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-cic",
+   "name": "中国投资有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "pa-shareholders",
+   "importance": 3,
+   "summary": "国家主权财富基金，国务院100%控股中央汇金",
+   "aliases": [
+    "中投公司"
+   ],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-cpgroup",
+   "name": "卜蜂集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "pa-shareholders",
+   "importance": 2,
+   "summary": "泰国正大(CP)集团，经香港商发控股100%持有平安2.54%",
+   "aliases": [
+    "正大集团"
+   ],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-shangfa",
+   "name": "商发控股有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "pa-shareholders",
+   "importance": 1,
+   "summary": "卜蜂集团香港平台，100%持有平安2.54%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-pa-hk-ins",
+   "name": "中国平安保险(香港)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "pa-hk",
+   "importance": 2,
+   "summary": "平安香港寿险/产险平台",
+   "aliases": [
+    "平安香港"
+   ],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-pa-am-hk",
+   "name": "中国平安资产管理(香港)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "pa-hk",
+   "importance": 2,
+   "summary": "平安香港资管平台",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-pa-cap-hk",
+   "name": "中国平安资本(香港)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "pa-hk",
+   "importance": 2,
+   "summary": "平安香港投行平台",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-pasec-hk",
+   "name": "平安证券(香港)控股有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "pa-hk",
+   "importance": 2,
+   "summary": "平安证券香港控股，旗下期货/资管/经纪多家96.55%持股",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-pare-hk",
+   "name": "平安不动产资本有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "pa-hk",
+   "importance": 1,
+   "summary": "平安不动产香港平台，平安持99.63%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-fzc-hk",
+   "name": "方正证券(香港)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "pa-hk",
+   "importance": 1,
+   "summary": "方正证券香港平台，平安持19%",
+   "aliases": [
+    "方正证券(HK)"
+   ],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-fzam-hk",
+   "name": "方正资产管理(香港)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "pa-hk",
+   "importance": 1,
+   "summary": "方正香港资管平台，平安持19%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
   }
  ],
  "relationships": [
@@ -882,6 +1086,188 @@
    "sources": [
     "S007"
    ]
+  },
+  {
+   "id": "r-syjt",
+   "from": "inv-syjt",
+   "to": "co-pingan",
+   "type": "investment",
+   "label": "深圳国资委经深业集团持股(国资口径并入6.74%)",
+   "percent": 1.42,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-huijin",
+   "from": "inv-huijin-am",
+   "to": "co-pingan",
+   "type": "investment",
+   "label": "汇金资管直接持股",
+   "percent": 2.6,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-huijin-up",
+   "from": "inv-huijin",
+   "to": "inv-huijin-am",
+   "type": "ownership",
+   "label": "中央汇金100%持有资管平台",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-cic",
+   "from": "inv-cic",
+   "to": "inv-huijin",
+   "type": "ownership",
+   "label": "中投100%持有中央汇金",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-cp",
+   "from": "inv-cpgroup",
+   "to": "inv-shangfa",
+   "type": "ownership",
+   "label": "卜蜂集团100%持有商发控股",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-shangfa",
+   "from": "inv-shangfa",
+   "to": "co-pingan",
+   "type": "investment",
+   "label": "商发控股(卜蜂系)持股",
+   "percent": 2.54,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-pahk",
+   "from": "co-pingan",
+   "to": "co-pa-hk-ins",
+   "type": "ownership",
+   "label": "全资香港保险平台",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-pahk-2",
+   "from": "co-pingan",
+   "to": "co-pa-am-hk",
+   "type": "ownership",
+   "label": "全资香港资管",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-pahk-3",
+   "from": "co-pingan",
+   "to": "co-pa-cap-hk",
+   "type": "ownership",
+   "label": "持股香港投行",
+   "percent": 96.55,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-pahk-4",
+   "from": "co-pingan",
+   "to": "co-pasec-hk",
+   "type": "ownership",
+   "label": "香港证券控股",
+   "percent": 96.55,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-pahk-5",
+   "from": "co-pingan",
+   "to": "co-pare-hk",
+   "type": "ownership",
+   "label": "香港不动产平台",
+   "percent": 99.63,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-fzc",
+   "from": "co-pingan",
+   "to": "co-fzc-hk",
+   "type": "investment",
+   "label": "参股方正证券香港",
+   "percent": 19.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-fzam",
+   "from": "co-pingan",
+   "to": "co-fzam-hk",
+   "type": "investment",
+   "label": "参股方正资管香港",
+   "percent": 19.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601318-KUAICHA"
+   ],
+   "date": "2026-12-03"
   }
  ],
  "sources": [
@@ -1004,6 +1390,20 @@
    "locator": "601318.SH",
    "excerpt": "现价55.56(昨收56.20),日内55.40-56.04,成交2.5亿,内外盘均衡(227049/223289),XsFlag=2。",
    "src_type": "数据库实测"
+  },
+  {
+   "id": "S-MINE-601318-KUAICHA",
+   "title": "快查企业数据引擎 持股穿透+对外投资",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
+  },
+  {
+   "id": "S-MINE-601318-QCC",
+   "title": "企查查 实控人扫描+统一信用代码",
+   "url": "qcc.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
   }
  ],
  "findings": [

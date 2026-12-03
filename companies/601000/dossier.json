@@ -110,6 +110,430 @@
      ]
     }
    ]
+  },
+  {
+   "id": "gov-hb-sasac",
+   "name": "河北省人民政府国有资产监督管理委员会",
+   "short_name": "河北省国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "tsport-sh",
+   "importance": 3,
+   "summary": "经河北建设投资/河北国控间接控制唐山港(合计口径约35.3%)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hbjt",
+   "name": "河北港口集团有限公司",
+   "short_name": "河北港口集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "tsport-sh",
+   "importance": 4,
+   "summary": "河北省港口整合平台，经唐山港口实业44.88%+津冀投资1.81%合计持唐山港46.69%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-tsgk",
+   "name": "唐山国控集团有限公司",
+   "short_name": "唐山国控",
+   "type": "investor",
+   "status": "current",
+   "cluster": "tsport-sh",
+   "importance": 2,
+   "summary": "唐山市国资平台，经曹妃甸国控间接持唐山港15.52%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hbjtjt",
+   "name": "河北建投交通投资有限责任公司",
+   "short_name": "河北建投交通",
+   "type": "investor",
+   "status": "current",
+   "cluster": "tsport-sh",
+   "importance": 2,
+   "summary": "直接持唐山港10.2%+经河北港口3.24%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-bbjingdai",
+   "name": "北京北控京泰投资管理有限公司",
+   "short_name": "北控京泰",
+   "type": "investor",
+   "status": "current",
+   "cluster": "tsport-sh",
+   "importance": 2,
+   "summary": "北京市国资背景，持唐山港3.91%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ts-baoshui",
+   "name": "唐山港集团保税物流有限公司",
+   "short_name": "保税物流",
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "保税物流全资子公司",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ts-tongxineng",
+   "name": "唐山港通新能服务发展有限公司",
+   "short_name": "通新能",
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "新能源服务(SOLAR/充电/储能/氢能)全资子公司",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ts-yuanli",
+   "name": "唐山港智慧国际物流园有限公司",
+   "short_name": "智慧物流园",
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "多式联运物流园，持股74%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ts-coal-trading",
+   "name": "全国煤炭交易中心有限公司",
+   "short_name": "全国煤交中心",
+   "type": "institution",
+   "status": "current",
+   "cluster": "tsport-invest",
+   "importance": 2,
+   "summary": "全国性煤炭交易平台，唐山港参股2%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ts-x0",
+   "name": "唐山外轮理货有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "外轮理货",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股84.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x1",
+   "name": "唐山港集团物业服务有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "物业服务",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x2",
+   "name": "唐山港集团海正房地产开发有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "海正房地产",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x3",
+   "name": "洋浦华诚海运有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "洋浦海运",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股60.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x4",
+   "name": "唐山津航疏浚工程有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "津航疏浚",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股30.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x5",
+   "name": "京唐港液体化工码头有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "液体化工码头",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x6",
+   "name": "唐山港口实业集团新港开发有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "新港开发",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x7",
+   "name": "唐山港集团信息产业发展有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "信息产业",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x8",
+   "name": "唐山港口实业集团京唐港区港机港务有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "港机港务",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x9",
+   "name": "唐山港集团物流有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "物流",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x10",
+   "name": "唐山港集团国际货运有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "国际货运",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股95.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x11",
+   "name": "唐山港集团唐山湾国际物流有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "tsport-sub",
+   "importance": 2,
+   "summary": "唐山湾物流",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股70.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x12",
+   "name": "张家口市交通建设投资控股集团有限公司",
+   "short_name": null,
+   "type": "investor",
+   "status": "current",
+   "cluster": "tsport-sh",
+   "importance": 2,
+   "summary": "经河北建投交投间接0.88%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股1.01%"
+    }
+   ]
+  },
+  {
+   "id": "co-ts-x13",
+   "name": "中国雄安集团有限公司",
+   "short_name": null,
+   "type": "investor",
+   "status": "current",
+   "cluster": "tsport-sh",
+   "importance": 2,
+   "summary": "经河北建投交投间接0.59%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股0.74%"
+    }
+   ]
   }
  ],
  "relationships": [
@@ -138,6 +562,342 @@
     "S010"
    ],
    "percent": 100
+  },
+  {
+   "id": "r-hbjt-1",
+   "from": "inv-hbjt",
+   "to": "inv-tsport-group",
+   "type": "ownership",
+   "label": "河北港口集团100%持有唐山港口实业",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-hbjt-2",
+   "from": "inv-hbjt",
+   "to": "co-tsport",
+   "type": "ownership",
+   "label": "集团口径46.69%(实业44.88%+津冀1.81%)",
+   "percent": 46.69,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-hbsac",
+   "from": "gov-hb-sasac",
+   "to": "inv-hbjt",
+   "type": "ownership",
+   "label": "省国资委控股河北港口集团",
+   "percent": 56.9895,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-tsgk",
+   "from": "inv-tsgk",
+   "to": "co-tsport",
+   "type": "investment",
+   "label": "唐山国控间接15.52%",
+   "percent": 15.5243,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-hbjtwh",
+   "from": "inv-hbjtjt",
+   "to": "co-tsport",
+   "type": "investment",
+   "label": "河北建投交通直接10.2%+间接3.24%",
+   "percent": 11.7142,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-bjkj",
+   "from": "inv-bbjingdai",
+   "to": "co-tsport",
+   "type": "investment",
+   "label": "北控京泰持股",
+   "percent": 3.91,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-tsb1",
+   "from": "co-tsport",
+   "to": "co-ts-baoshui",
+   "type": "ownership",
+   "label": "全资保税物流",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-tsb2",
+   "from": "co-tsport",
+   "to": "co-ts-tongxineng",
+   "type": "ownership",
+   "label": "全资新能源平台",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-tsb3",
+   "from": "co-tsport",
+   "to": "co-ts-yuanli",
+   "type": "ownership",
+   "label": "智慧物流园74%",
+   "percent": 74.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-tsb4",
+   "from": "co-tsport",
+   "to": "co-ts-coal-trading",
+   "type": "investment",
+   "label": "参股全国煤交中心",
+   "percent": 2.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-ts-2x0",
+   "from": "co-tsport",
+   "to": "co-ts-x0",
+   "type": "investment",
+   "label": "持股84.00%",
+   "percent": 84.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x1",
+   "from": "co-tsport",
+   "to": "co-ts-x1",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x2",
+   "from": "co-tsport",
+   "to": "co-ts-x2",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x3",
+   "from": "co-tsport",
+   "to": "co-ts-x3",
+   "type": "investment",
+   "label": "持股60.00%",
+   "percent": 60.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x4",
+   "from": "co-tsport",
+   "to": "co-ts-x4",
+   "type": "investment",
+   "label": "持股30.00%",
+   "percent": 30.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x5",
+   "from": "co-tsport",
+   "to": "co-ts-x5",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x6",
+   "from": "co-tsport",
+   "to": "co-ts-x6",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x7",
+   "from": "co-tsport",
+   "to": "co-ts-x7",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x8",
+   "from": "co-tsport",
+   "to": "co-ts-x8",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x9",
+   "from": "co-tsport",
+   "to": "co-ts-x9",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x10",
+   "from": "co-tsport",
+   "to": "co-ts-x10",
+   "type": "investment",
+   "label": "持股95.00%",
+   "percent": 95.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x11",
+   "from": "co-tsport",
+   "to": "co-ts-x11",
+   "type": "investment",
+   "label": "持股70.00%",
+   "percent": 70.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x12",
+   "from": "co-tsport",
+   "to": "co-ts-x12",
+   "type": "investment",
+   "label": "持股1.01%",
+   "percent": 1.0074,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
+  },
+  {
+   "id": "r-ts-2x13",
+   "from": "co-tsport",
+   "to": "co-ts-x13",
+   "type": "investment",
+   "label": "持股0.74%",
+   "percent": 0.7432,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601000-KUAICHA-P23"
+   ]
   }
  ],
  "sources": [
@@ -260,6 +1020,20 @@
    "locator": "03131787 + 武汉/南通/防城港/鹿特丹/南沙码头",
    "excerpt": "中远海运港口(1199.HK),百慕大注册,经中远海运港口(中国)运营多码头;武汉中远海运港口码头(阳逻)/南通/防城港/鹿特丹/广州南沙供应链等。",
    "src_type": "官方登记"
+  },
+  {
+   "id": "S-MINE-601000-KUAICHA",
+   "title": "快查 股东穿透+对外投资(2026-12-03)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
+  },
+  {
+   "id": "S-MINE-601000-KUAICHA-P23",
+   "title": "快查 对外投资p2/p3+股东p2/p3(2026-12-03)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
   }
  ],
  "findings": [],

@@ -298,6 +298,86 @@
      ]
     }
    ]
+  },
+  {
+   "id": "inv-jinyuan",
+   "name": "敦化市金源投资有限责任公司",
+   "short_name": "金源投资",
+   "type": "investor",
+   "status": "current",
+   "cluster": "aodong-sh",
+   "importance": 3,
+   "summary": "金诚实业重要股东(持金诚28.89%)，与金诚构成双层控股，间接持敖东7.90%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000623-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gfxd",
+   "name": "广发信德投资管理有限公司",
+   "short_name": "广发信德",
+   "type": "institution",
+   "status": "current",
+   "cluster": "aodong-invest",
+   "importance": 3,
+   "summary": "广发证券旗下PE平台，敖东多只医药产业基金合作GP",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000623-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-aodong-drug",
+   "name": "吉林敖东大药房连锁有限公司",
+   "short_name": "敖东大药房",
+   "type": "company",
+   "status": "current",
+   "cluster": "aodong-sub",
+   "importance": 2,
+   "summary": "全资零售药房连锁，注册资本2.7亿",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000623-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-aodong-pack",
+   "name": "吉林敖东瑞丰包装有限公司",
+   "short_name": "瑞丰包装",
+   "type": "company",
+   "status": "current",
+   "cluster": "aodong-sub",
+   "importance": 2,
+   "summary": "全资药用包装材料子公司",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000623-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-aodong-deer",
+   "name": "吉林敖东红石鹿业有限责任公司",
+   "short_name": "红石鹿业",
+   "type": "company",
+   "status": "current",
+   "cluster": "aodong-sub",
+   "importance": 2,
+   "summary": "全资梅花鹿养殖/鹿副产品基地",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000623-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
   }
  ],
  "relationships": [
@@ -389,6 +469,90 @@
    "sources": [
     "S004"
    ]
+  },
+  {
+   "id": "r-jy1",
+   "from": "inv-jinyuan",
+   "to": "co-holding-jc",
+   "type": "ownership",
+   "label": "金源持金诚28.8874%",
+   "percent": 28.8874,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000623-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-jy2",
+   "from": "inv-jinyuan",
+   "to": "co-aodong",
+   "type": "ownership",
+   "label": "间接持敖东7.9007%(经金诚27.35%)",
+   "percent": 7.9007,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000623-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-p1",
+   "from": "co-aodong",
+   "to": "co-aodong-drug",
+   "type": "ownership",
+   "label": "全资大药房",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000623-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-p2",
+   "from": "co-aodong",
+   "to": "co-aodong-pack",
+   "type": "ownership",
+   "label": "全资包装",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000623-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-p3",
+   "from": "co-aodong",
+   "to": "co-aodong-deer",
+   "type": "ownership",
+   "label": "全资鹿业",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000623-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-p4",
+   "from": "co-gfxd",
+   "to": "co-guangfa-xinde",
+   "type": "ownership",
+   "label": "广发信德任敖东医药基金GP",
+   "percent": null,
+   "status": "current",
+   "nature": "management",
+   "sources": [
+    "S-MINE-000623-KUAICHA"
+   ],
+   "date": "2026-12-03"
   }
  ],
  "sources": [
@@ -511,6 +675,13 @@
    "locator": "换届公告/回购公告/分红公告",
    "excerpt": "2026-07-17换届李秀林续任董事长；2026-11-20回购1-2亿注销；2026-10每10股派2元。",
    "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S-MINE-000623-KUAICHA",
+   "title": "快查 股东穿透+对外投资(2026-12-03)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
   }
  ],
  "findings": [

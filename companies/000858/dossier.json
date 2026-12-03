@@ -1,0 +1,1201 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "宜宾五粮液 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（独立圆心）",
+  "root_id": "co-wly",
+  "as_of": "2026-12-03",
+  "summary": "宜宾市国资体系(宜宾发展56.13%)控股的浓香白酒龙头，实控链：宜宾市国资委90%+省财政10%→宜宾发展→(直接34.43%+集团21.7%)；对外区域并购五谷春/永不分梨，2025加速科创平台建设。",
+  "core_ids": [
+   "co-wly",
+   "inv-ybfz",
+   "gov-yb-sasac"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-wly",
+   "name": "宜宾五粮液股份有限公司",
+   "short_name": "五粮液",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "浓香白酒龙头上市公司(000858.SZ)",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-ybfz",
+   "name": "宜宾发展控股集团有限公司",
+   "short_name": "宜宾发展控股",
+   "type": "investor",
+   "status": "current",
+   "cluster": "wly-sh",
+   "importance": 4,
+   "summary": "控股股东，宜宾市国资90%+省财政10%，直接+经集团合计56.13%",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-yb-sasac",
+   "name": "宜宾市政府国有资产监督管理委员会",
+   "short_name": "宜宾市国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "wly-sh",
+   "importance": 3,
+   "summary": "实控人(经宜宾发展90%)",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-wlyjt",
+   "name": "四川省宜宾五粮液集团有限公司",
+   "short_name": "五粮液集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "wly-sh",
+   "importance": 3,
+   "summary": "宜宾发展100%持有，直接持股份21.7%",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-sc-finance",
+   "name": "四川省财政厅",
+   "short_name": "四川省财政厅",
+   "type": "investor",
+   "status": "current",
+   "cluster": "wly-sh",
+   "importance": 2,
+   "summary": "经宜宾发展10%权益间接持股5.613%",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-csf",
+   "name": "中国证券金融股份有限公司",
+   "short_name": "证金公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "wly-sh",
+   "importance": 2,
+   "summary": "证金公司持股1.61%",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hkccw",
+   "name": "香港中央结算有限公司",
+   "short_name": "港股通",
+   "type": "institution",
+   "status": "current",
+   "cluster": "wly-sh",
+   "importance": 2,
+   "summary": "港股通持仓1.46%",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-ruizhong",
+   "name": "瑞众人寿保险有限责任公司",
+   "short_name": "瑞众人寿",
+   "type": "institution",
+   "status": "current",
+   "cluster": "wly-sh",
+   "importance": 2,
+   "summary": "保险资金持股0.86%",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wly-sales",
+   "name": "四川五粮液浓香酒有限公司",
+   "short_name": "五粮液浓香",
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 2,
+   "summary": "95%持股浓香酒销售平台",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wly-retail",
+   "name": "四川五粮液新零售管理有限公司",
+   "short_name": "五粮液新零售",
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 2,
+   "summary": "90%持股新零售平台(注册资本1亿)",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wly-tech",
+   "name": "宜宾五粮液科技创新有限公司",
+   "short_name": "五粮液科创",
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-new",
+   "importance": 2,
+   "summary": "2025-07新设全资科技创新(注册资本1亿)",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wly-finance",
+   "name": "四川省宜宾五粮液集团财务有限公司",
+   "short_name": "五粮液财务",
+   "type": "institution",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 2,
+   "summary": "40.56%持股集团财务公司",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wly-henan",
+   "name": "河南五谷春酒业股份有限公司",
+   "short_name": "河南五谷春",
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-out",
+   "importance": 2,
+   "summary": "51.03%控股河南酒企",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wly-handan",
+   "name": "邯郸永不分梨酒业股份有限公司",
+   "short_name": "邯郸永不分梨",
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-out",
+   "importance": 2,
+   "summary": "51%控股河北酒企",
+   "aliases": [],
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wly-x0",
+   "name": "宜宾五粮液酒类销售有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "酒类销售核心(注册资本2亿)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股95%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x1",
+   "name": "四川省宜宾五粮液酒厂有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "酿酒主体",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股99%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x2",
+   "name": "四川省宜宾普拉斯包装材料有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "普拉斯包装(注册资本6.5亿)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x3",
+   "name": "四川省宜宾普什集团3D有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "普什3D打印包装平台",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x4",
+   "name": "四川省宜宾环球格拉斯玻璃制造有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "环球玻璃制造(注册资本2亿)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x5",
+   "name": "四川省宜宾环球神州包装科技有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "环球神州包装(纸制品/玻璃)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x6",
+   "name": "四川省宜宾普光科技有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "激光镭射全息防伪膜技术",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x7",
+   "name": "四川宜宾五粮液精美印务有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "精美印务包装印刷",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股97%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x8",
+   "name": "四川省宜宾五粮液环保产业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 2,
+   "summary": "环保产业/污水处理(注册资本5.4亿)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股51%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x9",
+   "name": "四川省宜宾五粮液投资(咨询)有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "投资咨询平台(注册资本5000万)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股95%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x10",
+   "name": "四川省宜宾五粮液供销有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "供销平台",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股99%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x11",
+   "name": "宜宾真武山酒业有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "真武山酒业(白酒生产)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x12",
+   "name": "宜宾长江源酒业有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "长江源酒业(粮储/白酒)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x13",
+   "name": "宜宾世纪酒业有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "世纪酒业(白酒生产)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x14",
+   "name": "宜宾翠屏山酒业有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "翠屏山酒业(白酒生产)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x15",
+   "name": "宜宾酱酒酒业有限责任公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "宜宾酱酒(酱香生产/包装)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股100%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x16",
+   "name": "宜宾五粮液仙林生态酒业有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 2,
+   "summary": "仙林生态酒业(生态酒/果酒)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股90%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x17",
+   "name": "五粮液大世界(北京)商贸有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 3,
+   "summary": "北京商贸展示平台",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股95%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x18",
+   "name": "瞭望东方传媒有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 2,
+   "summary": "瞭望东方传媒参股49%(品牌传播)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股49%"
+    }
+   ]
+  },
+  {
+   "id": "co-wly-x19",
+   "name": "四川中国白酒金三角品牌运营发展股份有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "wly-sub",
+   "importance": 2,
+   "summary": "川酒金三角品牌平台参股1%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查对外投资 持股1%"
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-wl-1",
+   "from": "gov-yb-sasac",
+   "to": "inv-ybfz",
+   "type": "ownership",
+   "label": "宜宾市国资90%持宜宾发展",
+   "percent": 90.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-2",
+   "from": "inv-ybfz",
+   "to": "inv-wlyjt",
+   "type": "ownership",
+   "label": "宜宾发展100%持五粮液集团",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-3",
+   "from": "inv-ybfz",
+   "to": "co-wly",
+   "type": "ownership",
+   "label": "宜宾发展控股(34.43%直接+21.7%经集团)",
+   "percent": 56.13,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-4",
+   "from": "inv-wlyjt",
+   "to": "co-wly",
+   "type": "ownership",
+   "label": "五粮液集团直接持21.7%",
+   "percent": 21.7,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-5",
+   "from": "gov-yb-sasac",
+   "to": "co-wly",
+   "type": "ownership",
+   "label": "市国资穿透50.517%(实控)",
+   "percent": 50.517,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-6",
+   "from": "gov-sc-finance",
+   "to": "inv-ybfz",
+   "type": "ownership",
+   "label": "省财政10%持宜宾发展",
+   "percent": 10.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-7",
+   "from": "gov-sc-finance",
+   "to": "co-wly",
+   "type": "investment",
+   "label": "省财政间接5.613%",
+   "percent": 5.613,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-8",
+   "from": "inv-csf",
+   "to": "co-wly",
+   "type": "investment",
+   "label": "证金持股",
+   "percent": 1.61,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-9",
+   "from": "inv-hkccw",
+   "to": "co-wly",
+   "type": "investment",
+   "label": "港股通",
+   "percent": 1.46,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-10",
+   "from": "inv-ruizhong",
+   "to": "co-wly",
+   "type": "investment",
+   "label": "瑞众人寿",
+   "percent": 0.86,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-11",
+   "from": "co-wly",
+   "to": "co-wly-sales",
+   "type": "ownership",
+   "label": "浓香销售",
+   "percent": 95.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-12",
+   "from": "co-wly",
+   "to": "co-wly-retail",
+   "type": "ownership",
+   "label": "新零售",
+   "percent": 90.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-13",
+   "from": "co-wly",
+   "to": "co-wly-tech",
+   "type": "ownership",
+   "label": "科创平台(2025-07)",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-14",
+   "from": "co-wly",
+   "to": "co-wly-finance",
+   "type": "investment",
+   "label": "集团财务公司",
+   "percent": 40.56,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-15",
+   "from": "co-wly",
+   "to": "co-wly-henan",
+   "type": "ownership",
+   "label": "控股河南五谷春",
+   "percent": 51.0287,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-16",
+   "from": "co-wly",
+   "to": "co-wly-handan",
+   "type": "ownership",
+   "label": "控股邯郸永不分梨",
+   "percent": 51.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-wl-x0",
+   "from": "co-wly",
+   "to": "co-wly-x0",
+   "type": "investment",
+   "label": "持股95.0000%",
+   "percent": 95.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x1",
+   "from": "co-wly",
+   "to": "co-wly-x1",
+   "type": "investment",
+   "label": "持股99.0000%",
+   "percent": 99.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x2",
+   "from": "co-wly",
+   "to": "co-wly-x2",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x3",
+   "from": "co-wly",
+   "to": "co-wly-x3",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x4",
+   "from": "co-wly",
+   "to": "co-wly-x4",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x5",
+   "from": "co-wly",
+   "to": "co-wly-x5",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x6",
+   "from": "co-wly",
+   "to": "co-wly-x6",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x7",
+   "from": "co-wly",
+   "to": "co-wly-x7",
+   "type": "investment",
+   "label": "持股97.0000%",
+   "percent": 97.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x8",
+   "from": "co-wly",
+   "to": "co-wly-x8",
+   "type": "investment",
+   "label": "持股51.0000%",
+   "percent": 51.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x9",
+   "from": "co-wly",
+   "to": "co-wly-x9",
+   "type": "investment",
+   "label": "持股95.0000%",
+   "percent": 95.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x10",
+   "from": "co-wly",
+   "to": "co-wly-x10",
+   "type": "investment",
+   "label": "持股99.0000%",
+   "percent": 99.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x11",
+   "from": "co-wly",
+   "to": "co-wly-x11",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x12",
+   "from": "co-wly",
+   "to": "co-wly-x12",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x13",
+   "from": "co-wly",
+   "to": "co-wly-x13",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x14",
+   "from": "co-wly",
+   "to": "co-wly-x14",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x15",
+   "from": "co-wly",
+   "to": "co-wly-x15",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x16",
+   "from": "co-wly",
+   "to": "co-wly-x16",
+   "type": "investment",
+   "label": "持股90.0000%",
+   "percent": 90.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x17",
+   "from": "co-wly",
+   "to": "co-wly-x17",
+   "type": "investment",
+   "label": "持股95.0000%",
+   "percent": 95.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x18",
+   "from": "co-wly",
+   "to": "co-wly-x18",
+   "type": "investment",
+   "label": "持股49.0000%",
+   "percent": 49.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  },
+  {
+   "id": "r-wl-x19",
+   "from": "co-wly",
+   "to": "co-wly-x19",
+   "type": "investment",
+   "label": "持股1.0000%",
+   "percent": 1.0,
+   "date": "2026-12-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-000858-KUAICHA-23"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-NEW-KUAICHA",
+   "title": "快查企业数据引擎 持股穿透+对外投资(2026-12-03)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
+  },
+  {
+   "id": "S-MINE-000858-KUAICHA-23",
+   "title": "快查 对外投资p2/p3(2026-12-03)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "title": "宜宾市国资控股链：宜宾发展56.13%(34.43%直接+集团21.7%)",
+   "text": "宜宾发展控股集团由宜宾市国资90%+四川省财政10%持有；直接持股份34.43%，另经全资五粮液集团持21.7%，合计56.13%；市国资穿透口径50.517%实控。",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-wly",
+    "inv-ybfz",
+    "inv-wlyjt"
+   ],
+   "id": "f-wly-control"
+  },
+  {
+   "title": "异地扩产与区域并购：河南五谷春51%、邯郸永不分梨51%",
+   "text": "对外投资30条中，除销售/科技/财务平台外，异地并购河南五谷春(51.03%)、邯郸永不分梨(51%)两家白酒企业，2025-07新设全资科技创新公司。",
+   "sources": [
+    "S-NEW-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-wly-henan",
+    "co-wly-handan",
+    "co-wly-tech"
+   ],
+   "id": "f-wly-out"
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

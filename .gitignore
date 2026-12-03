@@ -3,6 +3,8 @@ __pycache__/
 .pytest_cache/
 research.duckdb
 research.duckdb.wal
+research.duckdb.old-locked
+research.duckdb.*.old*
 models/
 companies/*/evidence/
 *.log

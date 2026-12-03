@@ -15,6 +15,8 @@ CASES = {
     "陕西煤业": BASE / "companies/601225/dossier.json",
     "唐山港": BASE / "companies/601000/dossier.json",
     "中国平安": BASE / "companies/601318/dossier.json",
+    "贵州茅台": BASE / "companies/600519/dossier.json",
+    "五粮液": BASE / "companies/000858/dossier.json",
 }
 
 # 猜测类关键词（出现在 dossier 正文=违规；来源标题/摘要引用媒体观点需区分）

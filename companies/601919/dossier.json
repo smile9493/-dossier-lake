@@ -429,6 +429,118 @@
      ]
     }
    ]
+  },
+  {
+   "id": "inv-saic",
+   "name": "上海汽车工业(集团)有限公司",
+   "short_name": "上汽集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cosco-sh",
+   "importance": 3,
+   "summary": "上海国资车企，持有中远海控5.29%(15.55%上港集团之外的战略协同)",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-ssf",
+   "name": "全国社会保障基金理事会",
+   "short_name": "社保基金",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cosco-sh",
+   "importance": 2,
+   "summary": "经中国远洋海运集团10%权益间接持有中远海控",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-gxzk",
+   "name": "中国国新控股有限责任公司",
+   "short_name": "国新控股",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cosco-sh",
+   "importance": 2,
+   "summary": "央企运营平台，经国新投资1.5143%+国新宏盛投资0.8%持有中远海控",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-yuanyang",
+   "name": "中国远洋运输有限公司",
+   "short_name": "中国远洋运输",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cosco-sh",
+   "importance": 3,
+   "summary": "中远海运集团全资，直接持有中远海控21.78%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-fulinmen",
+   "name": "中粮福临门股份有限公司",
+   "short_name": "福临门",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cosco-invest",
+   "importance": 2,
+   "summary": "集团参股5.814%的粮油平台",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-anji",
+   "name": "上汽安吉物流股份有限公司",
+   "short_name": "安吉物流",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cosco-invest",
+   "importance": 2,
+   "summary": "整车物流，中远海控参股10%",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cosco-container",
+   "name": "中远海运集装箱运输有限公司",
+   "short_name": "中远海运集运",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cosco-core",
+   "importance": 3,
+   "summary": "中远海控全资核心班轮运营主体",
+   "aliases": [],
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
   }
  ],
  "relationships": [
@@ -613,6 +725,132 @@
    "sources": [
     "S012"
    ]
+  },
+  {
+   "id": "r-saic",
+   "from": "inv-saic",
+   "to": "co-cosco",
+   "type": "investment",
+   "label": "上汽集团持5.29%",
+   "percent": 5.29,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-ssf",
+   "from": "inv-ssf",
+   "to": "inv-cosco-group",
+   "type": "ownership",
+   "label": "社保基金持集团10%",
+   "percent": 10.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-ssf2",
+   "from": "inv-ssf",
+   "to": "co-cosco",
+   "type": "investment",
+   "label": "间接持股4.356%",
+   "percent": 4.356,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-gxzk",
+   "from": "inv-gxzk",
+   "to": "co-cosco",
+   "type": "investment",
+   "label": "国新系合计2.3143%",
+   "percent": 2.3143,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-hy",
+   "from": "inv-cosco-group",
+   "to": "inv-yuanyang",
+   "type": "ownership",
+   "label": "集团100%持有中国远洋运输",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-hy2",
+   "from": "inv-yuanyang",
+   "to": "co-cosco",
+   "type": "ownership",
+   "label": "直接持21.78%",
+   "percent": 21.78,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-flm",
+   "from": "co-cosco",
+   "to": "inv-fulinmen",
+   "type": "investment",
+   "label": "参股粮油平台",
+   "percent": 5.814,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-anji",
+   "from": "co-cosco",
+   "to": "inv-anji",
+   "type": "investment",
+   "label": "参股整车物流",
+   "percent": 10.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-container",
+   "from": "co-cosco",
+   "to": "co-cosco-container",
+   "type": "ownership",
+   "label": "全资核心班轮主体",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-601919-KUAICHA"
+   ],
+   "date": "2026-12-03"
   }
  ],
  "sources": [
@@ -735,6 +973,13 @@
    "locator": "03131787 + 武汉/南通/防城港/鹿特丹/南沙码头",
    "excerpt": "中远海运港口(1199.HK),百慕大注册,经中远海运港口(中国)运营多码头;武汉中远海运港口码头(阳逻)/南通/防城港/鹿特丹/广州南沙供应链等。",
    "src_type": "官方登记"
+  },
+  {
+   "id": "S-MINE-601919-KUAICHA",
+   "title": "快查 持股穿透+对外投资(2026-12-03)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
   }
  ],
  "findings": [

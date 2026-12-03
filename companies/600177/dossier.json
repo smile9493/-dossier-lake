@@ -1265,6 +1265,86 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-hk-glass",
+   "name": "雅戈尔(香港)实业有限公司",
+   "short_name": "雅戈尔香港",
+   "type": "company",
+   "status": "current",
+   "cluster": "youngor",
+   "importance": 2,
+   "summary": "雅戈尔系香港全资实业平台",
+   "aliases": [],
+   "sources": [
+    "S-MINE-600177-KUAICHA"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "雅戈尔时尚全资持股"
+    }
+   ]
+  },
+  {
+   "id": "co-hk-yidong",
+   "name": "逸动国际(香港)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "youngor",
+   "importance": 1,
+   "summary": "雅戈尔系香港全资子公司",
+   "aliases": [],
+   "sources": [
+    "S-MINE-600177-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hk-xingdong",
+   "name": "星动时尚(香港)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "youngor",
+   "importance": 1,
+   "summary": "雅戈尔系香港全资子公司",
+   "aliases": [],
+   "sources": [
+    "S-MINE-600177-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hk-yuedong",
+   "name": "跃动时尚(香港)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "youngor",
+   "importance": 1,
+   "summary": "雅戈尔系香港全资子公司",
+   "aliases": [],
+   "sources": [
+    "S-MINE-600177-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hunchun",
+   "name": "雅戈尔(珲春)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "youngor",
+   "importance": 2,
+   "summary": "雅戈尔系中国东北服装制造基地",
+   "aliases": [],
+   "sources": [
+    "S-MINE-600177-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
   }
  ],
  "relationships": [
@@ -1738,6 +1818,76 @@
    "sources": [
     "S024"
    ]
+  },
+  {
+   "id": "r-mine-co-hk-glass",
+   "from": "co-youngor",
+   "to": "co-hk-glass",
+   "type": "ownership",
+   "label": "全资子公司",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-600177-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-mine-co-hk-yidong",
+   "from": "co-youngor",
+   "to": "co-hk-yidong",
+   "type": "ownership",
+   "label": "全资子公司",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-600177-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-mine-co-hk-xingdong",
+   "from": "co-youngor",
+   "to": "co-hk-xingdong",
+   "type": "ownership",
+   "label": "全资子公司",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-600177-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-mine-co-hk-yuedong",
+   "from": "co-youngor",
+   "to": "co-hk-yuedong",
+   "type": "ownership",
+   "label": "全资子公司",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-600177-KUAICHA"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "r-mine-co-hunchun",
+   "from": "co-youngor",
+   "to": "co-hunchun",
+   "type": "ownership",
+   "label": "全资子公司",
+   "percent": 100.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-MINE-600177-KUAICHA"
+   ],
+   "date": "2026-12-03"
   }
  ],
  "sources": [
@@ -2040,6 +2190,13 @@
    "locator": "daily_bars/valuation_daily/stk_holdertrade symbol=SH600177",
    "excerpt": "2019-2026年末原始收盘价；PE_ttm/PB/股息率；2022-2026控股股东22次增持。",
    "src_type": "数据库实测"
+  },
+  {
+   "id": "S-MINE-600177-KUAICHA",
+   "title": "快查企业数据引擎 对外投资/穿透查询",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-03"
   }
  ],
  "assets": [],
