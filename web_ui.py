@@ -9,7 +9,7 @@
   /hubs             资本枢纽榜（跨档桥梁排行 + 扩散雷达 + ETF 待挖队列）
   /compare?codes=   多公司并排对比台（2~3 家公司摘要/指标/规模条/核心判断）
   /entity?name=     主体反查（精确命中=跨档案合并星图+关系总账；否则模糊匹配）
-  /config           配置自检（服务状态 + 新用户配置指引）
+  /config           配置自检（服务状态 + 档案体检 + 新用户配置指引）
   /api/quick        Cmd+K 命令面板轻量索引接口
   /static/*         静态资源（report.css / app.js）
   /healthz          健康检查
@@ -2016,15 +2016,92 @@ def config_page(request):
         f'<tr><td>{E(a)}</td><td><code>{E(b)}</code></td><td class="muted">{E(c)}</td></tr>'
         for a, b, c in guide)
 
+    # ── 档案体检：逐档完整度（实体/关系/claims/来源/向量）与 as_of 新鲜度 ──
+    today_d = date.today()
+    health_rows: list[str] = []
+    n_stale = n_noclaim = n_nosrc = n_bademb = 0
+    try:
+        doc_rows = rm.con().execute("""
+            SELECT d.company_code, d.as_of, d.embed_status,
+                   (SELECT count(*) FROM entities e WHERE e.company_code = d.company_code),
+                   (SELECT count(*) FROM relationships r WHERE r.company_code = d.company_code),
+                   (SELECT count(*) FROM chunks c WHERE c.company_code = d.company_code),
+                   (SELECT count(*) FROM chunks c WHERE c.company_code = d.company_code
+                      AND c.embedding IS NULL),
+                   (SELECT count(*) FROM claims cl WHERE cl.company_code = d.company_code),
+                   (SELECT count(*) FROM sources s WHERE s.company_code = d.company_code)
+            FROM documents d ORDER BY d.as_of ASC, d.company_code""").fetchall()
+    except Exception:
+        doc_rows = []
+    for cc, as_of, est, ne, nr, nc, nnull, ncl, ns in doc_rows:
+        age = (today_d - as_of).days if as_of else 9999
+        flags: list[str] = []
+        emb_bad = (est != "done") or nnull > 0
+        if emb_bad:
+            flags.append(f"向量缺失 {nnull} 块" if nnull else f"embed={est}")
+            n_bademb += 1
+        if age > 90:
+            flags.append(f"as_of 超期 {age}d")
+            n_stale += 1
+        elif age > 30:
+            flags.append(f"as_of 偏旧 {age}d")
+            n_stale += 1
+        if ncl == 0:
+            flags.append("缺 claims")
+            n_noclaim += 1
+        if ns == 0:
+            flags.append("缺来源")
+            n_nosrc += 1
+        flag_span = (f' <span class="muted" style="font-size:10.5px">{E("；".join(flags))}</span>'
+                     if flags else "")
+        health_rows.append(
+            f'<tr><td class="nowrap">{_co_link(cc)}</td>'
+            f'<td class="num">{ne}</td><td class="num">{nr}</td><td class="num">{nc}</td>'
+            f'<td class="num">{ncl}</td><td class="num">{ns}</td>'
+            f'<td class="nowrap">{"⚠ " + str(nnull) if nnull else "✓"}</td>'
+            f'<td class="muted nowrap">{_fmt(as_of)} · {age}d</td>'
+            f'<td class="nowrap">{_tag(not flags, "健康", f"{len(flags)} 项注意")}{flag_span}</td></tr>')
+    vec_pct = round(100 * vectors / chunks) if chunks else 0
+    health_stats = _stat_html([
+        (len(doc_rows), "份档案体检"),
+        (f"{vec_pct}%", "向量覆盖"),
+        (n_noclaim, "份缺 claims"),
+        (n_stale, "份 as_of 超 30 天"),
+    ])
+    verify_note = ""
+    vp = HERE / "data" / "mine" / "web_cross_verify.md"
+    if vp.exists():
+        excerpt = ""
+        try:
+            for ln in vp.read_text(encoding="utf-8").splitlines():
+                ln = ln.strip()
+                if ln and not ln.startswith("#"):
+                    excerpt = ln[:150]
+                    break
+        except Exception:
+            pass
+        mt = time.strftime("%Y-%m-%d %H:%M", time.localtime(vp.stat().st_mtime))
+        verify_note = (f'<p class="muted">交叉验证笔记 <code>data/mine/web_cross_verify.md</code>'
+                       f'（更新于 {mt}）：{E(excerpt)}…</p>')
+
     body = f"""<section class="section hero">
 <div class="eyebrow">配置自检 <span>{date.today().isoformat()}</span></div>
 <h1>配置</h1>
-<p class="hero-subtitle">服务器侧配置实时状态 + 新用户配置指引。密钥只显示是否就绪，不显示内容。</p>
+<p class="hero-subtitle">服务器侧配置实时状态 + 档案体检 + 新用户配置指引。密钥只显示是否就绪，不显示内容。</p>
 </section>
 <section class="section">
 <div class="section-head"><div><span class="eyebrow">运行状态</span><h2>服务与数据</h2></div></div>
 <div class="table-scroll"><table><thead><tr><th>项</th><th>键</th><th>状态</th><th>说明</th></tr></thead>
 <tbody>{status_rows}</tbody></table></div>
+</section>
+<section class="section">
+<div class="section-head"><div><span class="eyebrow">档案体检</span><h2>逐档完整度与新鲜度</h2></div>
+<p>按 as_of 升序 · 缺向量 / 缺 claims / 缺来源 / as_of 超期都标注意</p></div>
+{health_stats}
+<div class="table-scroll"><table><thead><tr><th>公司</th><th>实体</th><th>关系</th><th>块</th>
+<th>claims</th><th>来源</th><th>向量</th><th>as_of</th><th>体检</th></tr></thead>
+<tbody>{"".join(health_rows)}</tbody></table></div>
+{verify_note}
 </section>
 <section class="section last">
 <div class="section-head"><div><span class="eyebrow">新用户指引</span><h2>这些配置在哪配</h2></div></div>
