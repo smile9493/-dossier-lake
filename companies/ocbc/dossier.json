@@ -1,0 +1,126 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "华侨银行OCBC 资本网络调查",
+  "subtitle": "资本网络穿透调查（宁波银行链·边界记录）",
+  "root_id": "co-ocbc",
+  "as_of": "2026-12-04",
+  "summary": "OCBC新加坡母行超出中国工商数据边界；境内可查层=华侨银行(香港)100%→OCBC；持宁波银行18.69%为二股东(淡马锡系)。",
+  "core_ids": [
+   "co-ocbc"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-ocbc",
+   "name": "华侨银行有限公司",
+   "short_name": "OCBC",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 4,
+   "summary": "新加坡银行(淡马锡系)，宁波银行18.69%二股东",
+   "aliases": [],
+   "sources": [
+    "S-OCBC-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ocbc-hk",
+   "name": "华侨银行(香港)有限公司",
+   "short_name": "华侨银行香港",
+   "type": "company",
+   "status": "current",
+   "cluster": "ocbc-sub",
+   "importance": 3,
+   "summary": "OCBC全资香港子公司(中国境内可查层)",
+   "aliases": [],
+   "sources": [
+    "S-OCBC-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nbcb",
+   "name": "宁波银行股份有限公司",
+   "short_name": "宁波银行",
+   "type": "institution",
+   "status": "current",
+   "cluster": "ocbc-invest",
+   "importance": 4,
+   "summary": "持18.69%二股东",
+   "aliases": [],
+   "sources": [
+    "S-OCBC-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-o1",
+   "from": "co-ocbc",
+   "to": "co-ocbc-hk",
+   "type": "ownership",
+   "label": "OCBC 100%持香港子公司",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-OCBC-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-o2",
+   "from": "co-ocbc",
+   "to": "co-nbcb",
+   "type": "ownership",
+   "label": "持宁波银行18.69%二股东",
+   "percent": 18.69,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-OCBC-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-OCBC-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ocbc-boundary",
+   "title": "数据边界：新加坡母行超出中国工商数据范围",
+   "text": "OCBC为新加坡注册银行，其穿透链在中国工商数据源(快查)只到华侨银行(香港)有限公司100%层；宁波银行18.69%持仓(二股东，淡马锡系)为境内可查事实。新加坡母行的全球股权/投资网络需境外数据源，超出本库边界。",
+   "sources": [
+    "S-OCBC-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-ocbc",
+    "co-ocbc-hk"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "京海互联 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-jinghai",
+  "as_of": "2026-12-04",
+  "summary": "格力全国经销商联盟平台，持格力7.83%；股东为格力系区域经销商+杭州国资通道(工商信托穿透10.45%)。",
+  "core_ids": [
+   "co-jinghai",
+   "co-cq-jingxin",
+   "co-hz-gsxt"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-jinghai",
+   "name": "京海互联网科技发展有限公司",
+   "short_name": "京海互联",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "格力全国经销商联盟持股平台(持格力7.83%)",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cq-jingxin",
+   "name": "重庆精信格力中央空调工程有限公司",
+   "short_name": "重庆精信",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jinghai-sh",
+   "importance": 3,
+   "summary": "格力重庆经销商，持22.29%",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-henan-gree",
+   "name": "河南格力安装工程有限公司",
+   "short_name": "河南格力安装",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jinghai-sh",
+   "importance": 3,
+   "summary": "格力河南经销商，持19.94%",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hz-gsxt",
+   "name": "杭州工商信托股份有限公司",
+   "short_name": "杭州工商信托",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jinghai-sh",
+   "importance": 3,
+   "summary": "杭州国资通道，持19.07%",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zj-tongcheng",
+   "name": "浙江通诚格力电器有限公司",
+   "short_name": "浙江通诚",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jinghai-sh",
+   "importance": 3,
+   "summary": "格力浙江经销商，持12.12%",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hainan-red",
+   "name": "海南红四月创业投资有限公司",
+   "short_name": "海南红四月",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jinghai-sh",
+   "importance": 3,
+   "summary": "海南创投，持11.73%",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hz-jrtz",
+   "name": "杭州市金融投资集团有限公司",
+   "short_name": "杭州金融投资",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jinghai-sh",
+   "importance": 3,
+   "summary": "杭州国资，持工商信托57.99%",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-hz-finance",
+   "name": "杭州市财政局",
+   "short_name": "杭州市财政局",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jinghai-sh",
+   "importance": 3,
+   "summary": "持杭州金融投资94.54%",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree",
+   "name": "珠海格力电器股份有限公司",
+   "short_name": "格力电器",
+   "type": "institution",
+   "status": "current",
+   "cluster": "jinghai-invest",
+   "importance": 5,
+   "summary": "京海持格力7.83%",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-zhouzhenhua",
+   "name": "周真华",
+   "short_name": "周真华",
+   "type": "person",
+   "status": "current",
+   "cluster": "jinghai-sh",
+   "importance": 2,
+   "summary": "持重庆精信65%",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-guoshuzhan",
+   "name": "郭书战",
+   "short_name": "郭书战",
+   "type": "person",
+   "status": "current",
+   "cluster": "jinghai-sh",
+   "importance": 2,
+   "summary": "持河南格力安装60%",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-duanxiufeng",
+   "name": "段秀峰",
+   "short_name": "段秀峰",
+   "type": "person",
+   "status": "current",
+   "cluster": "jinghai-sh",
+   "importance": 2,
+   "summary": "持海南红四月90%+海南乔源5%",
+   "aliases": [],
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-j1",
+   "from": "co-cq-jingxin",
+   "to": "co-jinghai",
+   "type": "ownership",
+   "label": "重庆精信持22.29%",
+   "percent": 22.2854,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j2",
+   "from": "co-henan-gree",
+   "to": "co-jinghai",
+   "type": "ownership",
+   "label": "河南格力安装持19.94%",
+   "percent": 19.9396,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j3",
+   "from": "co-hz-gsxt",
+   "to": "co-jinghai",
+   "type": "ownership",
+   "label": "杭州工商信托持19.07%",
+   "percent": 19.0687,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j4",
+   "from": "co-zj-tongcheng",
+   "to": "co-jinghai",
+   "type": "ownership",
+   "label": "浙江通诚持12.12%",
+   "percent": 12.1202,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j5",
+   "from": "co-hainan-red",
+   "to": "co-jinghai",
+   "type": "ownership",
+   "label": "海南红四月持11.73%",
+   "percent": 11.7292,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j6",
+   "from": "inv-hz-jrtz",
+   "to": "co-hz-gsxt",
+   "type": "ownership",
+   "label": "杭州金融投资持工商信托57.99%",
+   "percent": 57.992,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j7",
+   "from": "gov-hz-finance",
+   "to": "inv-hz-jrtz",
+   "type": "ownership",
+   "label": "杭州财政局持金融投资94.54%",
+   "percent": 94.5355,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j8",
+   "from": "gov-hz-finance",
+   "to": "co-jinghai",
+   "type": "ownership",
+   "label": "杭州国资穿透京海10.45%",
+   "percent": 10.454,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j9",
+   "from": "person-zhouzhenhua",
+   "to": "co-cq-jingxin",
+   "type": "ownership",
+   "label": "周真华持重庆精信65%",
+   "percent": 65.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j10",
+   "from": "person-guoshuzhan",
+   "to": "co-henan-gree",
+   "type": "ownership",
+   "label": "郭书战持河南格力安装60%",
+   "percent": 60.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j11",
+   "from": "person-duanxiufeng",
+   "to": "co-hainan-red",
+   "type": "ownership",
+   "label": "段秀峰持海南红四月90%",
+   "percent": 90.0001,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j12",
+   "from": "co-jinghai",
+   "to": "co-gree",
+   "type": "ownership",
+   "label": "京海持格力7.83%",
+   "percent": 7.83,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-JINGHAI-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-jh-structure",
+   "title": "格力经销商联盟+杭州国资双通道：持格力7.83%",
+   "text": "京海互联股东为格力系区域经销商(重庆精信22.29%/河南格力安装19.94%/浙江通诚12.12%/海南红四月11.73%)+杭州国资通道(杭州工商信托19.07%→杭州金融投资57.99%→杭州财政局94.54%，穿透10.45%)；京海持格力电器7.83%。",
+   "sources": [
+    "S-JINGHAI-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-cq-jingxin",
+    "co-hz-gsxt",
+    "gov-hz-finance"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

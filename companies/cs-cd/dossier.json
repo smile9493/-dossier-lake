@@ -1,0 +1,365 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "长沙城发 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-cs-cd",
+  "as_of": "2026-12-04",
+  "summary": "长沙国资委99.34%绝对控股的长沙国资平台；城发系持三安光电5.31%，是三安光电长沙国资基金群的重要出资人。",
+  "core_ids": [
+   "co-cs-cd",
+   "gov-cs-sasac",
+   "co-sanan"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cs-cd",
+   "name": "长沙城市发展集团有限公司",
+   "short_name": "长沙城发",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "长沙国资平台(三安光电穿透5.31%)",
+   "aliases": [],
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-cs-sasac",
+   "name": "长沙市人民政府国有资产监督管理委员会",
+   "short_name": "长沙国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-cd-sh",
+   "importance": 4,
+   "summary": "实控人99.34%(经国资产业控股16.58%+直持80%+经轨道2.76%)",
+   "aliases": [],
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cs-gzck",
+   "name": "长沙市国资产业控股集团有限公司",
+   "short_name": "长沙国资产业",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-cd-sh",
+   "importance": 3,
+   "summary": "持城发20%",
+   "aliases": [],
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cs-rail",
+   "name": "长沙市轨道交通集团有限公司",
+   "short_name": "长沙轨道",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-cd-sh",
+   "importance": 2,
+   "summary": "经国资产业控股13.79%持城发2.76%",
+   "aliases": [],
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hn-cx",
+   "name": "湖南财信金融控股集团有限公司",
+   "short_name": "湖南财信",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-cd-sh",
+   "importance": 2,
+   "summary": "省财政通道(经国有投资经营3.32%持国资产业)",
+   "aliases": [],
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hn-govt",
+   "name": "湖南省国有投资经营有限公司",
+   "short_name": "湖南国有投资",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-cd-sh",
+   "importance": 2,
+   "summary": "持国资产业控股3.32%",
+   "aliases": [],
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-hn-people",
+   "name": "湖南省人民政府",
+   "short_name": "湖南省人民政府",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-cd-sh",
+   "importance": 2,
+   "summary": "穿透省财政(经财信100%→国有投资)",
+   "aliases": [],
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanan",
+   "name": "三安光电股份有限公司",
+   "short_name": "三安光电",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cs-cd-invest",
+   "importance": 3,
+   "summary": "城发系持三安5.31%",
+   "aliases": [],
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-cs-gaoxin",
+   "name": "长沙先导高芯投资合伙企业(有限合伙)",
+   "short_name": "先导高芯",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cs-cd-invest",
+   "importance": 3,
+   "summary": "城发系基金持三安5.74%",
+   "aliases": [],
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-c1",
+   "from": "gov-cs-sasac",
+   "to": "co-cs-cd",
+   "type": "ownership",
+   "label": "长沙国资委控股",
+   "percent": 99.336,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c2",
+   "from": "gov-cs-sasac",
+   "to": "co-cs-gzck",
+   "type": "ownership",
+   "label": "国资委持国资产业控股82.89%",
+   "percent": 82.89,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c3",
+   "from": "co-cs-gzck",
+   "to": "co-cs-cd",
+   "type": "ownership",
+   "label": "国资产业持城发20%",
+   "percent": 20.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c4",
+   "from": "gov-cs-sasac",
+   "to": "co-cs-cd",
+   "type": "ownership",
+   "label": "国资委直持城发80%",
+   "percent": 80.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c5",
+   "from": "gov-cs-sasac",
+   "to": "co-cs-rail",
+   "type": "ownership",
+   "label": "国资委100%持轨道",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c6",
+   "from": "co-cs-rail",
+   "to": "co-cs-gzck",
+   "type": "ownership",
+   "label": "轨道持国资产业13.79%",
+   "percent": 13.79,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c7",
+   "from": "co-hn-cx",
+   "to": "co-hn-govt",
+   "type": "ownership",
+   "label": "湖南财信100%持国有投资",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c8",
+   "from": "co-hn-govt",
+   "to": "co-cs-gzck",
+   "type": "ownership",
+   "label": "国有投资持国资产业3.32%",
+   "percent": 3.32,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c9",
+   "from": "gov-hn-people",
+   "to": "co-hn-cx",
+   "type": "ownership",
+   "label": "省政府100%持财信",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c10",
+   "from": "gov-hn-people",
+   "to": "co-cs-cd",
+   "type": "ownership",
+   "label": "省财政穿透城发0.66%",
+   "percent": 0.664,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c11",
+   "from": "co-cs-cd",
+   "to": "co-sanan",
+   "type": "investment",
+   "label": "城发系持三安5.31%",
+   "percent": 5.3065,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-c12",
+   "from": "inv-cs-gaoxin",
+   "to": "co-sanan",
+   "type": "investment",
+   "label": "城发系基金持三安5.74%",
+   "percent": 5.74,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-CSCD-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-cs-structure",
+   "title": "长沙国资委99.34%绝对控股的三安国资伙伴",
+   "text": "长沙城发由长沙国资委99.34%控股(经国资产业控股20%+直持80%+经轨道2.76%)；湖南省财政经湖南财信→国有投资→国资产业穿透0.66%。城发系持三安光电5.31%(先导高芯基金5.74%另计)。",
+   "sources": [
+    "S-CSCD-KUAICHA"
+   ],
+   "entity_ids": [
+    "gov-cs-sasac",
+    "co-cs-gzck",
+    "co-sanan"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}
