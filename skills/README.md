@@ -1,5 +1,10 @@
 # 配套调查技能包（Skills）
 
+> **来源致谢**：技能原作者 [ZRainbow1275](https://github.com/ZRainbow1275)（[skills 仓库](https://github.com/ZRainbow1275/skills)），
+> `company-background-investigation` 出自其仓库，`capital-network-investigation` 为基于同一方法体系的扩展；
+> 版权归原作者所有（原作者仓库未附许可证，使用请遵循其意愿）。同时感谢 [linux.do](https://linux.do) 社区的分享。
+> 本目录是其在 dossier-lake 项目中的发布副本（含项目化适配与配置表）。
+
 本目录内置两个调查技能，供支持 Agent Skills 的宿主（Qoder / Claude 等）使用：
 
 | 技能 | 用途 |

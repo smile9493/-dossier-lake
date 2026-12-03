@@ -207,9 +207,14 @@ py -3 scripts/verify_mcp.py --url https://mcp.example.com/mcp --token <token> --
 - 网络关系可检索：`relationship` 块文本含两端主体名，FTS 与向量均召回。
 - MCP 5 工具全部通过；`similar` 无向量时优雅降级。
 
+## 致谢
+
+- 调查技能原作者：**[ZRainbow1275](https://github.com/ZRainbow1275)**（[ZRainbow1275/skills](https://github.com/ZRainbow1275/skills)）。`skills/company-background-investigation` 出自其仓库；`skills/capital-network-investigation` 为基于同一方法体系的资本网络扩展技能，一并致谢。
+- 感谢 [linux.do](https://linux.do) 社区的分享与讨论。
+
 ## License
 
-仅供个人投资研究使用。数据来源以各公司公告/公开报道为准，报告内均标注出处。
+两个调查技能的版权归原作者所有（原作者仓库未附许可证，使用请遵循其意愿）；其余项目代码仅供个人投资研究使用。数据来源以各公司公告/公开报道为准，报告内均标注出处。
 
 
 ## 适用范围与兼容性（开源说明）
