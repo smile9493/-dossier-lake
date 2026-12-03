@@ -1,0 +1,1082 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "交通银行 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（华宝银行ETF权重5.95%）",
+  "root_id": "co-bocom",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "2025-06 1200亿定增后财政部持股35.02%成控股股东(仍无实际控制人)，汇丰银行16%为第二大股东，社保13.06%；烟草系约3.53%以中国烟草为统一表决出口与财政部同侧；陆股通Q3增5.45亿股，关联方授信占资本净额12.96%。",
+  "core_ids": [
+   "co-bocom",
+   "gov-mof",
+   "co-hsbc-hk"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-bocom",
+   "name": "交通银行股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "国有控股大型银行(601328.SH/03328.HK)，财政部控股35.02%",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "交通银行"
+  },
+  {
+   "id": "gov-mof",
+   "name": "中华人民共和国财政部",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "5",
+   "summary": "控股股东，持35.02%(A股29.86%+H股5.15%)；国家机关无实控人",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "财政部"
+  },
+  {
+   "id": "co-hsbc-hk",
+   "name": "香港上海汇丰银行有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "5",
+   "summary": "第二大股东持16.00%(H股口径40.37%)",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "汇丰银行"
+  },
+  {
+   "id": "co-hsbc-hold",
+   "name": "HSBC Holdings plc",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "3",
+   "summary": "经HSBC Asia Holdings全资持汇丰银行",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "汇丰控股"
+  },
+  {
+   "id": "co-hsbc-asia",
+   "name": "HSBC Asia Holdings Limited",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "2",
+   "summary": "汇丰控股全资子公司，全资持汇丰银行",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "HSBC Asia"
+  },
+  {
+   "id": "co-nssf",
+   "name": "全国社会保障基金理事会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "4",
+   "summary": "第三大股东持13.06%(合计口径13.75%)",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "社保基金"
+  },
+  {
+   "id": "co-tobacco",
+   "name": "中国烟草总公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "3",
+   "summary": "定增认购45.8亿，代表7家下属公司行使表决权，烟草系合计约3.53%",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中国烟草"
+  },
+  {
+   "id": "co-shuangwei",
+   "name": "中国双维投资有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "2",
+   "summary": "中国烟草全资子公司，定增认购30亿",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "双维投资"
+  },
+  {
+   "id": "co-haiyan",
+   "name": "上海海烟投资管理有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "2",
+   "summary": "烟草系一致行动人，持0.91%",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "上海海烟"
+  },
+  {
+   "id": "co-yunhe",
+   "name": "云南合和(集团)股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "2",
+   "summary": "烟草系一致行动人，持0.84%",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "云南合和"
+  },
+  {
+   "id": "co-csf",
+   "name": "中国证券金融股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "2",
+   "summary": "持2.14%",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "证金公司"
+  },
+  {
+   "id": "co-hkscc-nom",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "2",
+   "summary": "H股名义持有人8.75%",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算代理人"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "3",
+   "summary": "陆股通持1.49%，2026Q3增持5.45亿股",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-capital-airport",
+   "name": "首都机场集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "2",
+   "summary": "央企财务性持股1.41%",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "首都机场集团"
+  },
+  {
+   "id": "co-faw",
+   "name": "一汽股权投资(天津)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bocom-sh",
+   "importance": "2",
+   "summary": "央企财务性持股0.75%",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "一汽股权投资"
+  },
+  {
+   "id": "co-boc-leasing",
+   "name": "交银租赁管理香港有限公司/交银金融租赁",
+   "type": "institution",
+   "status": "current",
+   "cluster": "bocom-sub",
+   "importance": "3",
+   "summary": "最大关联方，授信净额466.51亿(3.33%)，集团口径1144.01亿(8.18%)",
+   "aliases": [],
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "交银租赁"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-bocom-1",
+   "from": "gov-mof",
+   "to": "co-bocom",
+   "type": "ownership",
+   "label": "财政部持35.02%成控股股东",
+   "date": "2025-06-17",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 35.02,
+   "detail": "定增前23.88%，2025-06 1200亿定增后升至35.02%"
+  },
+  {
+   "id": "r-bocom-2",
+   "from": "co-hsbc-hold",
+   "to": "co-hsbc-asia",
+   "type": "ownership",
+   "label": "汇丰控股100%持HSBC Asia",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bocom-3",
+   "from": "co-hsbc-asia",
+   "to": "co-hsbc-hk",
+   "type": "ownership",
+   "label": "HSBC Asia 100%持汇丰银行",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bocom-4",
+   "from": "co-hsbc-hk",
+   "to": "co-bocom",
+   "type": "ownership",
+   "label": "汇丰银行持16.00%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 16.0
+  },
+  {
+   "id": "r-bocom-5",
+   "from": "co-nssf",
+   "to": "co-bocom",
+   "type": "ownership",
+   "label": "社保基金持13.06%（合计口径13.75%）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 13.06
+  },
+  {
+   "id": "r-bocom-6",
+   "from": "co-hkscc-nom",
+   "to": "co-bocom",
+   "type": "ownership",
+   "label": "H股名义持有人8.75%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 8.75
+  },
+  {
+   "id": "r-bocom-7",
+   "from": "co-csf",
+   "to": "co-bocom",
+   "type": "ownership",
+   "label": "证金公司持2.14%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 2.14
+  },
+  {
+   "id": "r-bocom-8",
+   "from": "co-hkscc",
+   "to": "co-bocom",
+   "type": "ownership",
+   "label": "陆股通持1.49%（Q3增5.45亿股）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 1.49
+  },
+  {
+   "id": "r-bocom-9",
+   "from": "co-capital-airport",
+   "to": "co-bocom",
+   "type": "ownership",
+   "label": "首都机场集团持1.41%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 1.41
+  },
+  {
+   "id": "r-bocom-10",
+   "from": "co-haiyan",
+   "to": "co-bocom",
+   "type": "ownership",
+   "label": "上海海烟持0.91%（烟草系一致行动）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 0.91
+  },
+  {
+   "id": "r-bocom-11",
+   "from": "co-yunhe",
+   "to": "co-bocom",
+   "type": "ownership",
+   "label": "云南合和持0.84%（烟草系一致行动）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 0.84
+  },
+  {
+   "id": "r-bocom-12",
+   "from": "co-faw",
+   "to": "co-bocom",
+   "type": "ownership",
+   "label": "一汽股权投资持0.75%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 0.75
+  },
+  {
+   "id": "r-bocom-13",
+   "from": "co-tobacco",
+   "to": "co-shuangwei",
+   "type": "ownership",
+   "label": "中国烟草100%持双维投资",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bocom-14",
+   "from": "co-tobacco",
+   "to": "co-bocom",
+   "type": "investment",
+   "label": "烟草系合计约3.53%（含7家下属公司授权表决）",
+   "date": "2025-06-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 3.53
+  },
+  {
+   "id": "r-bocom-15",
+   "from": "gov-mof",
+   "to": "co-tobacco",
+   "type": "partnership",
+   "label": "财政部与烟草系/双维投资定增后为关联方",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bocom-16",
+   "from": "co-bocom",
+   "to": "co-boc-leasing",
+   "type": "partnership",
+   "label": "关联方授信：交银租赁香港466.51亿，交银金租集团1144.01亿",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-601328-MARKET",
+   "title": "本地行情库 market.duckdb：交通银行 年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-601328-Q3",
+   "title": "交通银行2026年第三季度报告",
+   "url": "https://epaper.cs.com.cn/zgzqb/images/2026-10/31/B363/zqB36331.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "交通银行",
+   "locator": "四、前十名股东持股情况"
+  },
+  {
+   "id": "S-601328-INFO",
+   "title": "交通银行股权信息（官网）",
+   "url": "https://www.bankcomm.cn/wap/shtml/wap/cn/15605/15614/15624/list.shtml",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "交通银行",
+   "locator": "股权结构截至2026-06-30"
+  },
+  {
+   "id": "S-601328-ISSUE",
+   "title": "向特定对象发行A股结果暨股本变动公告（财政部成控股股东）",
+   "url": "https://epaper.cs.com.cn/zgzqb/html/2025-06/19/nw.D110000zgzqb_20250619_4-B057.htm",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "交通银行",
+   "locator": "2025-06-17"
+  },
+  {
+   "id": "S-601328-H1",
+   "title": "交通银行2026年中期业绩公告（主要股东权益）",
+   "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-29/601328_20260829_EBNA.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "交通银行",
+   "locator": "3.主要股东"
+  },
+  {
+   "id": "S-601328-RATING",
+   "title": "交通银行2026年跟踪评级报告",
+   "url": "https://www.cnfin.com/announ/detail/index.html?dannoun=lcdetail&id=838814518964",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "中国金融信息网",
+   "locator": "关联交易/股权质押"
+  },
+  {
+   "id": "S-601328-NEWS",
+   "title": "两家国有大行2850亿定增款到账（特别国债注资）",
+   "url": "https://www.nfnews.com/content/v3aOlblro1.html",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "南方+",
+   "locator": "2025-06"
+  },
+  {
+   "id": "S-601328-QCC",
+   "title": "企查查工商库交叉验证（get_shareholder_info/get_actual_controller，T+0官方登记口径）",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "publisher": "企查查",
+   "published_at": "2026-12-04",
+   "observed_at": "2026-12-04",
+   "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
+   "locator": ""
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-bocom-ctrl",
+   "title": "2025-06 1200亿定增后财政部成控股股东(35.02%)，但仍无实际控制人",
+   "text": "定增前财政部23.88%为第一大股东且公司无控股股东；2025-06向财政部/中国烟草/双维投资发行141.01亿股A股@8.51元募资1200亿(特别国债注资四大行5000亿的一部分，交行1200亿)，财政部持股升至35.02%成为控股股东；因未过半且财政部为国家机关，公司未披露实际控制人。新增股份锁定5年至2030-06-17。",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "co-bocom",
+    "gov-mof",
+    "co-tobacco"
+   ]
+  },
+  {
+   "id": "f-bocom-hsbc",
+   "title": "外资链：汇丰银行16%为第二大股东，汇丰控股三级持有",
+   "text": "HSBC Holdings plc→HSBC Asia Holdings→香港上海汇丰银行持交行H股141.36亿股，占总股本16.00%(H股口径40.37%)；名册外另有2.49亿股实益持有（2007年二级市场增持及送配股形成）。自2004年入股长期战略持股，无减持记录。",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "co-hsbc-hk",
+    "co-hsbc-hold",
+    "co-hsbc-asia"
+   ]
+  },
+  {
+   "id": "f-bocom-tobacco",
+   "title": "国家资本链：烟草系约3.53%以中国烟草为统一表决出口",
+   "text": "上海海烟0.91%+云南合和0.84%为一致行动人，含两者在内7家烟草下属公司均授权中国烟草出席股东会行使表决权；2025-06定增中国烟草45.8亿+双维投资30亿，财政部/烟草/双维被认定关联方。",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "co-tobacco",
+    "co-haiyan",
+    "co-yunhe",
+    "co-shuangwei"
+   ]
+  },
+  {
+   "id": "f-bocom-nssf",
+   "title": "国家队链：社保13.06%+证金2.14%+央企财务持股，陆股通Q3增5.45亿股",
+   "text": "社保基金含国资划转六户19.7亿股，合计口径13.75%；证金2.14%；首都机场1.41%+一汽0.75%为央企财务入股；陆股通2026Q3增持5.45亿股为前十大中最大变动。股东户数28.87万户环比-14.49%。",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "co-nssf",
+    "co-csf",
+    "co-hkscc"
+   ]
+  },
+  {
+   "id": "f-bocom-related",
+   "title": "关联交易网：交银金租集团授信1144亿元(占资本净额8.18%)",
+   "text": "截至2025年末全部关联方表内外授信净额1812.88亿元占资本净额12.96%；最大单一关联方交银租赁香港466.51亿(3.33%)，最大关联集团交银金租及下设机构1144.01亿(8.18%)，均未突破监管限制。村镇银行法人已全部清退。",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "co-bocom",
+    "co-boc-leasing"
+   ]
+  },
+  {
+   "id": "f-qcc-601328-xverify",
+   "title": "企查查工商库交叉验证一致",
+   "text": "企查查工商库逐值精确一致：财政部35.0200%、汇丰16.0000%、社保基金会13.0600%、H名义持有人8.7500%、证金2.1400%。get_actual_controller无记录，与'定增后财政部为第一大股东但仍无实控人'一致。",
+   "sources": [
+    "S-601328-QCC"
+   ],
+   "entity_ids": [
+    "co-bocom"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2004-01-01",
+   "title": "汇丰银行入股交通银行",
+   "text": "长期战略持股形成第二大股东。",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "co-hsbc-hk"
+   ]
+  },
+  {
+   "date": "2007-05-01",
+   "title": "A+H两地上市",
+   "text": "",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "co-bocom"
+   ]
+  },
+  {
+   "date": "2012-03-01",
+   "title": "定增297.65亿元，财政部/社保/平安资管/一汽/海烟等7家参与",
+   "text": "",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "co-bocom",
+    "co-nssf"
+   ]
+  },
+  {
+   "date": "2025-03-30",
+   "title": "披露1200亿定增预案，财政部拟认购1124.2亿",
+   "text": "同时中国烟草45.8亿、双维投资30亿。",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "gov-mof",
+    "co-tobacco"
+   ]
+  },
+  {
+   "date": "2025-05-24",
+   "title": "证监会批准定增",
+   "text": "",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "gov-mof"
+   ]
+  },
+  {
+   "date": "2025-06-17",
+   "title": "定增股份上市，财政部持股升至35.02%成控股股东",
+   "text": "发行价8.51元/股，锁定5年至2030-06-17。",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "gov-mof"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "陆股通增持5.45亿股，股东户数环比-14.49%",
+   "text": "筹码集中信号。",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "co-hkscc"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "财政部原持股18个月 lock-up 到期（观察点）",
+   "text": "潜在可流通筹码变化。",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ],
+   "entity_ids": [
+    "gov-mof"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "控股股东",
+   "value": "财政部35.02%",
+   "detail": "2025-06定增后；无实际控制人",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ]
+  },
+  {
+   "label": "第二大股东",
+   "value": "汇丰银行16.00%",
+   "detail": "H股口径40.37%",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ]
+  },
+  {
+   "label": "定增募资",
+   "value": "1200亿元@8.51元/股",
+   "detail": "2025-06，特别国债注资",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ]
+  },
+  {
+   "label": "核心一级资本充足率",
+   "value": "约11.5%(提升约1.25pct)",
+   "detail": "定增后",
+   "sources": [
+    "S-601328-MARKET",
+    "S-601328-Q3",
+    "S-601328-INFO",
+    "S-601328-ISSUE",
+    "S-601328-H1",
+    "S-601328-RATING",
+    "S-601328-NEWS"
+   ]
+  }
+ ]
+}

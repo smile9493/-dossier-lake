@@ -1,0 +1,5058 @@
+[
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600276.SH",
+  "stock_name": "恒瑞医药",
+  "weight_pct": "20.93"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603259.SH",
+  "stock_name": "药明康德",
+  "weight_pct": "17.63"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300059.SZ",
+  "stock_name": "东方财富",
+  "weight_pct": "15.19"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600036.SH",
+  "stock_name": "招商银行",
+  "weight_pct": "14.75"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600030.SH",
+  "stock_name": "中信证券",
+  "weight_pct": "14.0"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600809.SH",
+  "stock_name": "山西汾酒",
+  "weight_pct": "11.5"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000568.SZ",
+  "stock_name": "泸州老窖",
+  "weight_pct": "11.28"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601211.SH",
+  "stock_name": "国泰海通",
+  "weight_pct": "11.23"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601166.SH",
+  "stock_name": "兴业银行",
+  "weight_pct": "10.97"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600900.SH",
+  "stock_name": "长江电力",
+  "weight_pct": "10.02"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002594.SZ",
+  "stock_name": "比亚迪",
+  "weight_pct": "9.78"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300750.SZ",
+  "stock_name": "宁德时代",
+  "weight_pct": "9.31"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300274.SZ",
+  "stock_name": "阳光电源",
+  "weight_pct": "9.13"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300760.SZ",
+  "stock_name": "迈瑞医疗",
+  "weight_pct": "9.1"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601985.SH",
+  "stock_name": "中国核电",
+  "weight_pct": "8.36"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601398.SH",
+  "stock_name": "工商银行",
+  "weight_pct": "7.91"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688981.SH",
+  "stock_name": "中芯国际",
+  "weight_pct": "7.86"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300124.SZ",
+  "stock_name": "汇川技术",
+  "weight_pct": "7.13"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600905.SH",
+  "stock_name": "三峡能源",
+  "weight_pct": "6.86"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601288.SH",
+  "stock_name": "农业银行",
+  "weight_pct": "6.79"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002371.SZ",
+  "stock_name": "北方华创",
+  "weight_pct": "6.36"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002050.SZ",
+  "stock_name": "三花智控",
+  "weight_pct": "6.2"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601328.SH",
+  "stock_name": "交通银行",
+  "weight_pct": "5.95"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688041.SH",
+  "stock_name": "海光信息",
+  "weight_pct": "5.89"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688256.SH",
+  "stock_name": "寒武纪",
+  "weight_pct": "5.63"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600150.SH",
+  "stock_name": "中国船舶",
+  "weight_pct": "5.42"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600795.SH",
+  "stock_name": "国电电力",
+  "weight_pct": "5.28"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002304.SZ",
+  "stock_name": "洋河股份",
+  "weight_pct": "5.26"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603799.SH",
+  "stock_name": "华友钴业",
+  "weight_pct": "5.18"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600000.SH",
+  "stock_name": "浦发银行",
+  "weight_pct": "5.11"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688271.SH",
+  "stock_name": "联影医疗",
+  "weight_pct": "4.89"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603501.SH",
+  "stock_name": "豪威集团",
+  "weight_pct": "4.88"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600760.SH",
+  "stock_name": "中航沈飞",
+  "weight_pct": "4.82"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603369.SH",
+  "stock_name": "今世缘",
+  "weight_pct": "4.8"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601688.SH",
+  "stock_name": "华泰证券",
+  "weight_pct": "4.73"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600919.SH",
+  "stock_name": "江苏银行",
+  "weight_pct": "4.71"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002625.SZ",
+  "stock_name": "光启技术",
+  "weight_pct": "4.49"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600600.SH",
+  "stock_name": "青岛啤酒",
+  "weight_pct": "4.29"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688008.SH",
+  "stock_name": "澜起科技",
+  "weight_pct": "4.21"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600089.SH",
+  "stock_name": "特变电工",
+  "weight_pct": "4.12"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300014.SZ",
+  "stock_name": "亿纬锂能",
+  "weight_pct": "4.1"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601012.SH",
+  "stock_name": "隆基绿能",
+  "weight_pct": "4.06"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300015.SZ",
+  "stock_name": "爱尔眼科",
+  "weight_pct": "4.03"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600157.SH",
+  "stock_name": "永泰能源",
+  "weight_pct": "4.02"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600436.SH",
+  "stock_name": "片仔癀",
+  "weight_pct": "4.01"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000538.SZ",
+  "stock_name": "云南白药",
+  "weight_pct": "3.99"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601989.SH",
+  "stock_name": "",
+  "weight_pct": "3.94"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000596.SZ",
+  "stock_name": "古井贡酒",
+  "weight_pct": "3.9"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600011.SH",
+  "stock_name": "华能国际",
+  "weight_pct": "3.85"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600893.SH",
+  "stock_name": "航发动力",
+  "weight_pct": "3.83"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002179.SZ",
+  "stock_name": "中航光电",
+  "weight_pct": "3.82"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603986.SH",
+  "stock_name": "兆易创新",
+  "weight_pct": "3.77"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600886.SH",
+  "stock_name": "国投电力",
+  "weight_pct": "3.7"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688012.SH",
+  "stock_name": "中微公司",
+  "weight_pct": "3.58"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002460.SZ",
+  "stock_name": "赣锋锂业",
+  "weight_pct": "3.56"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "003816.SZ",
+  "stock_name": "中国广核",
+  "weight_pct": "3.47"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000001.SZ",
+  "stock_name": "平安银行",
+  "weight_pct": "3.4"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600999.SH",
+  "stock_name": "招商证券",
+  "weight_pct": "3.39"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600021.SH",
+  "stock_name": "上海电力",
+  "weight_pct": "3.32"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002709.SZ",
+  "stock_name": "天赐材料",
+  "weight_pct": "3.3"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600674.SH",
+  "stock_name": "川投能源",
+  "weight_pct": "3.18"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000729.SZ",
+  "stock_name": "燕京啤酒",
+  "weight_pct": "3.17"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601229.SH",
+  "stock_name": "上海银行",
+  "weight_pct": "3.1"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002001.SZ",
+  "stock_name": "新和成",
+  "weight_pct": "3.05"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000625.SZ",
+  "stock_name": "长安汽车",
+  "weight_pct": "2.95"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600016.SH",
+  "stock_name": "民生银行",
+  "weight_pct": "2.93"
+ },
+ {
+  "etf_code": "510230.SH",
+  "etf_name": "国泰上证180金融ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601601.SH",
+  "stock_name": "中国太保",
+  "weight_pct": "2.89"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002466.SZ",
+  "stock_name": "天齐锂业",
+  "weight_pct": "2.87"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002738.SZ",
+  "stock_name": "中矿资源",
+  "weight_pct": "2.84"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000768.SZ",
+  "stock_name": "中航西飞",
+  "weight_pct": "2.83"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601009.SH",
+  "stock_name": "南京银行",
+  "weight_pct": "2.82"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300450.SZ",
+  "stock_name": "先导智能",
+  "weight_pct": "2.74"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000963.SZ",
+  "stock_name": "华东医药",
+  "weight_pct": "2.73"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601825.SH",
+  "stock_name": "沪农商行",
+  "weight_pct": "2.66"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600196.SH",
+  "stock_name": "复星医药",
+  "weight_pct": "2.65"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002252.SZ",
+  "stock_name": "上海莱士",
+  "weight_pct": "2.65"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600958.SH",
+  "stock_name": "东方证券",
+  "weight_pct": "2.63"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600737.SH",
+  "stock_name": "中粮糖业",
+  "weight_pct": "2.6"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000776.SZ",
+  "stock_name": "广发证券",
+  "weight_pct": "2.58"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002422.SZ",
+  "stock_name": "科伦药业",
+  "weight_pct": "2.58"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601988.SH",
+  "stock_name": "中国银行",
+  "weight_pct": "2.52"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601169.SH",
+  "stock_name": "北京银行",
+  "weight_pct": "2.49"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601939.SH",
+  "stock_name": "建设银行",
+  "weight_pct": "2.42"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600926.SH",
+  "stock_name": "杭州银行",
+  "weight_pct": "2.38"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000661.SZ",
+  "stock_name": "长春高新",
+  "weight_pct": "2.38"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000166.SZ",
+  "stock_name": "申万宏源",
+  "weight_pct": "2.35"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600023.SH",
+  "stock_name": "浙能电力",
+  "weight_pct": "2.34"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601369.SH",
+  "stock_name": "陕鼓动力",
+  "weight_pct": "2.33"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600027.SH",
+  "stock_name": "华电国际",
+  "weight_pct": "2.31"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300759.SZ",
+  "stock_name": "康龙化成",
+  "weight_pct": "2.31"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300347.SZ",
+  "stock_name": "泰格医药",
+  "weight_pct": "2.31"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600750.SH",
+  "stock_name": "华润江中",
+  "weight_pct": "2.3"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002568.SZ",
+  "stock_name": "百润股份",
+  "weight_pct": "2.29"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600132.SH",
+  "stock_name": "重庆啤酒",
+  "weight_pct": "2.25"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601577.SH",
+  "stock_name": "长沙银行",
+  "weight_pct": "2.23"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601377.SH",
+  "stock_name": "兴业证券",
+  "weight_pct": "2.22"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600820.SH",
+  "stock_name": "隧道股份",
+  "weight_pct": "2.2"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601838.SH",
+  "stock_name": "成都银行",
+  "weight_pct": "2.18"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600372.SH",
+  "stock_name": "中航机载",
+  "weight_pct": "2.17"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603589.SH",
+  "stock_name": "口子窖",
+  "weight_pct": "2.17"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601857.SH",
+  "stock_name": "中国石油",
+  "weight_pct": "2.16"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600930.SH",
+  "stock_name": "华电新能",
+  "weight_pct": "2.16"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600584.SH",
+  "stock_name": "长电科技",
+  "weight_pct": "2.16"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601995.SH",
+  "stock_name": "中金公司",
+  "weight_pct": "2.15"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600015.SH",
+  "stock_name": "华夏银行",
+  "weight_pct": "2.14"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002340.SZ",
+  "stock_name": "格林美",
+  "weight_pct": "2.14"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000066.SZ",
+  "stock_name": "中国长城",
+  "weight_pct": "2.13"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002074.SZ",
+  "stock_name": "国轩高科",
+  "weight_pct": "2.12"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688506.SH",
+  "stock_name": "百利天恒",
+  "weight_pct": "2.1"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600566.SH",
+  "stock_name": "济川药业",
+  "weight_pct": "2.08"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601077.SH",
+  "stock_name": "渝农商行",
+  "weight_pct": "2.07"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600559.SH",
+  "stock_name": "老白干酒",
+  "weight_pct": "2.07"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601187.SH",
+  "stock_name": "厦门银行",
+  "weight_pct": "2.06"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002465.SZ",
+  "stock_name": "海格通信",
+  "weight_pct": "2.06"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600879.SH",
+  "stock_name": "航天电子",
+  "weight_pct": "2.06"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600438.SH",
+  "stock_name": "通威股份",
+  "weight_pct": "2.03"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600007.SH",
+  "stock_name": "中国国贸",
+  "weight_pct": "2.03"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002407.SZ",
+  "stock_name": "多氟多",
+  "weight_pct": "2.02"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601998.SH",
+  "stock_name": "中信银行",
+  "weight_pct": "2.01"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002049.SZ",
+  "stock_name": "紫光国微",
+  "weight_pct": "2.01"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601818.SH",
+  "stock_name": "光大银行",
+  "weight_pct": "2.0"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600025.SH",
+  "stock_name": "华能水电",
+  "weight_pct": "1.99"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002966.SZ",
+  "stock_name": "苏州银行",
+  "weight_pct": "1.99"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600803.SH",
+  "stock_name": "新奥股份",
+  "weight_pct": "1.96"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600887.SH",
+  "stock_name": "伊利股份",
+  "weight_pct": "1.94"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600482.SH",
+  "stock_name": "中国动力",
+  "weight_pct": "1.93"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601881.SH",
+  "stock_name": "中国银河",
+  "weight_pct": "1.93"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "302132.SZ",
+  "stock_name": "中航成飞",
+  "weight_pct": "1.92"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600350.SH",
+  "stock_name": "山东高速",
+  "weight_pct": "1.9"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688002.SH",
+  "stock_name": "睿创微纳",
+  "weight_pct": "1.9"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000708.SZ",
+  "stock_name": "中信特钢",
+  "weight_pct": "1.88"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600885.SH",
+  "stock_name": "宏发股份",
+  "weight_pct": "1.88"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603993.SH",
+  "stock_name": "洛阳钼业",
+  "weight_pct": "1.87"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600938.SH",
+  "stock_name": "中国海油",
+  "weight_pct": "1.87"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601963.SH",
+  "stock_name": "重庆银行",
+  "weight_pct": "1.86"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601658.SH",
+  "stock_name": "邮储银行",
+  "weight_pct": "1.85"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601788.SH",
+  "stock_name": "光大证券",
+  "weight_pct": "1.83"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600873.SH",
+  "stock_name": "梅花生物",
+  "weight_pct": "1.83"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600702.SH",
+  "stock_name": "舍得酒业",
+  "weight_pct": "1.83"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002202.SZ",
+  "stock_name": "金风科技",
+  "weight_pct": "1.82"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601555.SH",
+  "stock_name": "东吴证券",
+  "weight_pct": "1.81"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601162.SH",
+  "stock_name": "天风证券",
+  "weight_pct": "1.81"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601668.SH",
+  "stock_name": "中国建筑",
+  "weight_pct": "1.8"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601138.SH",
+  "stock_name": "工业富联",
+  "weight_pct": "1.79"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601928.SH",
+  "stock_name": "凤凰传媒",
+  "weight_pct": "1.79"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600642.SH",
+  "stock_name": "申能股份",
+  "weight_pct": "1.79"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300122.SZ",
+  "stock_name": "智飞生物",
+  "weight_pct": "1.78"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002807.SZ",
+  "stock_name": "江阴银行",
+  "weight_pct": "1.77"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000155.SZ",
+  "stock_name": "川能动力",
+  "weight_pct": "1.77"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002839.SZ",
+  "stock_name": "张家港行",
+  "weight_pct": "1.76"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688122.SH",
+  "stock_name": "西部超导",
+  "weight_pct": "1.76"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002233.SZ",
+  "stock_name": "塔牌集团",
+  "weight_pct": "1.75"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600085.SH",
+  "stock_name": "同仁堂",
+  "weight_pct": "1.74"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300832.SZ",
+  "stock_name": "新产业",
+  "weight_pct": "1.74"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601665.SH",
+  "stock_name": "齐鲁银行",
+  "weight_pct": "1.72"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000333.SZ",
+  "stock_name": "美的集团",
+  "weight_pct": "1.72"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600863.SH",
+  "stock_name": "华能蒙电",
+  "weight_pct": "1.72"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002736.SZ",
+  "stock_name": "国信证券",
+  "weight_pct": "1.72"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601901.SH",
+  "stock_name": "方正证券",
+  "weight_pct": "1.69"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000799.SZ",
+  "stock_name": "酒鬼酒",
+  "weight_pct": "1.69"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300896.SZ",
+  "stock_name": "爱美客",
+  "weight_pct": "1.69"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600461.SH",
+  "stock_name": "洪城环境",
+  "weight_pct": "1.68"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000875.SZ",
+  "stock_name": "电投绿能",
+  "weight_pct": "1.68"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600549.SH",
+  "stock_name": "厦门钨业",
+  "weight_pct": "1.68"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002812.SZ",
+  "stock_name": "恩捷股份",
+  "weight_pct": "1.67"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600757.SH",
+  "stock_name": "长江传媒",
+  "weight_pct": "1.65"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600941.SH",
+  "stock_name": "中国移动",
+  "weight_pct": "1.63"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000429.SZ",
+  "stock_name": "粤高速A",
+  "weight_pct": "1.63"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601816.SH",
+  "stock_name": "京沪高铁",
+  "weight_pct": "1.62"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601066.SH",
+  "stock_name": "中信建投",
+  "weight_pct": "1.62"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600862.SH",
+  "stock_name": "中航高科",
+  "weight_pct": "1.62"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603198.SH",
+  "stock_name": "迎驾贡酒",
+  "weight_pct": "1.61"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002126.SZ",
+  "stock_name": "银轮股份",
+  "weight_pct": "1.6"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300395.SZ",
+  "stock_name": "菲利华",
+  "weight_pct": "1.59"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300390.SZ",
+  "stock_name": "天华新能",
+  "weight_pct": "1.59"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600363.SH",
+  "stock_name": "ST联光",
+  "weight_pct": "1.58"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601607.SH",
+  "stock_name": "上海医药",
+  "weight_pct": "1.57"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601878.SH",
+  "stock_name": "浙商证券",
+  "weight_pct": "1.55"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600309.SH",
+  "stock_name": "万华化学",
+  "weight_pct": "1.54"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002797.SZ",
+  "stock_name": "第一创业",
+  "weight_pct": "1.54"
+ },
+ {
+  "etf_code": "510230.SH",
+  "etf_name": "国泰上证180金融ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601628.SH",
+  "stock_name": "中国人寿",
+  "weight_pct": "1.53"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600699.SH",
+  "stock_name": "均胜电子",
+  "weight_pct": "1.53"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601991.SH",
+  "stock_name": "大唐发电",
+  "weight_pct": "1.52"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688521.SH",
+  "stock_name": "芯原股份",
+  "weight_pct": "1.52"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002850.SZ",
+  "stock_name": "科达利",
+  "weight_pct": "1.51"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000999.SZ",
+  "stock_name": "华润三九",
+  "weight_pct": "1.49"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301358.SZ",
+  "stock_name": "湖南裕能",
+  "weight_pct": "1.48"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603659.SH",
+  "stock_name": "璞泰来",
+  "weight_pct": "1.46"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000733.SZ",
+  "stock_name": "振华科技",
+  "weight_pct": "1.45"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601088.SH",
+  "stock_name": "中国神华",
+  "weight_pct": "1.43"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603893.SH",
+  "stock_name": "瑞芯微",
+  "weight_pct": "1.43"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000591.SZ",
+  "stock_name": "太阳能",
+  "weight_pct": "1.43"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002497.SZ",
+  "stock_name": "雅化集团",
+  "weight_pct": "1.43"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600995.SH",
+  "stock_name": "南网储能",
+  "weight_pct": "1.42"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300207.SZ",
+  "stock_name": "欣旺达",
+  "weight_pct": "1.42"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601916.SH",
+  "stock_name": "浙商银行",
+  "weight_pct": "1.41"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300661.SZ",
+  "stock_name": "圣邦股份",
+  "weight_pct": "1.41"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002156.SZ",
+  "stock_name": "通富微电",
+  "weight_pct": "1.4"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601099.SH",
+  "stock_name": "太平洋",
+  "weight_pct": "1.39"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688126.SH",
+  "stock_name": "沪硅产业",
+  "weight_pct": "1.38"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000860.SZ",
+  "stock_name": "顺鑫农业",
+  "weight_pct": "1.38"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300699.SZ",
+  "stock_name": "光威复材",
+  "weight_pct": "1.37"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300037.SZ",
+  "stock_name": "新宙邦",
+  "weight_pct": "1.37"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000519.SZ",
+  "stock_name": "中兵红箭",
+  "weight_pct": "1.36"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600779.SH",
+  "stock_name": "水井坊",
+  "weight_pct": "1.35"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603019.SH",
+  "stock_name": "中科曙光",
+  "weight_pct": "1.34"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600031.SH",
+  "stock_name": "三一重工",
+  "weight_pct": "1.34"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603392.SH",
+  "stock_name": "万泰生物",
+  "weight_pct": "1.34"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601016.SH",
+  "stock_name": "节能风电",
+  "weight_pct": "1.34"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601108.SH",
+  "stock_name": "财通证券",
+  "weight_pct": "1.33"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688608.SH",
+  "stock_name": "恒玄科技",
+  "weight_pct": "1.33"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002389.SZ",
+  "stock_name": "航天彩虹",
+  "weight_pct": "1.33"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600502.SH",
+  "stock_name": "安徽建工",
+  "weight_pct": "1.31"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600460.SH",
+  "stock_name": "士兰微",
+  "weight_pct": "1.3"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002414.SZ",
+  "stock_name": "高德红外",
+  "weight_pct": "1.3"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601698.SH",
+  "stock_name": "中国卫通",
+  "weight_pct": "1.29"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688213.SH",
+  "stock_name": "思特威",
+  "weight_pct": "1.29"
+ },
+ {
+  "etf_code": "512010.SH",
+  "etf_name": "易方达300医药ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600161.SH",
+  "stock_name": "天坛生物",
+  "weight_pct": "1.27"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300751.SZ",
+  "stock_name": "迈为股份",
+  "weight_pct": "1.27"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600118.SH",
+  "stock_name": "中国卫星",
+  "weight_pct": "1.26"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300073.SZ",
+  "stock_name": "当升科技",
+  "weight_pct": "1.26"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002240.SZ",
+  "stock_name": "盛新锂能",
+  "weight_pct": "1.26"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600111.SH",
+  "stock_name": "北方稀土",
+  "weight_pct": "1.25"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601778.SH",
+  "stock_name": "晶科科技",
+  "weight_pct": "1.25"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688120.SH",
+  "stock_name": "华海清科",
+  "weight_pct": "1.25"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600483.SH",
+  "stock_name": "福能股份",
+  "weight_pct": "1.24"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600967.SH",
+  "stock_name": "内蒙一机",
+  "weight_pct": "1.23"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600435.SH",
+  "stock_name": "北方导航",
+  "weight_pct": "1.23"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600048.SH",
+  "stock_name": "保利发展",
+  "weight_pct": "1.22"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000738.SZ",
+  "stock_name": "航发控制",
+  "weight_pct": "1.22"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301269.SZ",
+  "stock_name": "华大九天",
+  "weight_pct": "1.21"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600316.SH",
+  "stock_name": "洪都航空",
+  "weight_pct": "1.21"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600578.SH",
+  "stock_name": "京能电力",
+  "weight_pct": "1.2"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300782.SZ",
+  "stock_name": "卓胜微",
+  "weight_pct": "1.2"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000783.SZ",
+  "stock_name": "长江证券",
+  "weight_pct": "1.19"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600765.SH",
+  "stock_name": "中航重机",
+  "weight_pct": "1.19"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600038.SH",
+  "stock_name": "中直股份",
+  "weight_pct": "1.19"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600109.SH",
+  "stock_name": "国金证券",
+  "weight_pct": "1.18"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600059.SH",
+  "stock_name": "古越龙山",
+  "weight_pct": "1.18"
+ },
+ {
+  "etf_code": "510230.SH",
+  "etf_name": "国泰上证180金融ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601336.SH",
+  "stock_name": "新华保险",
+  "weight_pct": "1.17"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600562.SH",
+  "stock_name": "国睿科技",
+  "weight_pct": "1.17"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002185.SZ",
+  "stock_name": "华天科技",
+  "weight_pct": "1.16"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "605117.SH",
+  "stock_name": "德业股份",
+  "weight_pct": "1.15"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "001696.SZ",
+  "stock_name": "宗申动力",
+  "weight_pct": "1.15"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002015.SZ",
+  "stock_name": "协鑫能科",
+  "weight_pct": "1.14"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000883.SZ",
+  "stock_name": "湖北能源",
+  "weight_pct": "1.13"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688396.SH",
+  "stock_name": "华润微",
+  "weight_pct": "1.12"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601198.SH",
+  "stock_name": "",
+  "weight_pct": "1.12"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600660.SH",
+  "stock_name": "福耀玻璃",
+  "weight_pct": "1.11"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601877.SH",
+  "stock_name": "正泰电器",
+  "weight_pct": "1.11"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002673.SZ",
+  "stock_name": "西部证券",
+  "weight_pct": "1.1"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000027.SZ",
+  "stock_name": "深圳能源",
+  "weight_pct": "1.09"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688568.SH",
+  "stock_name": "中科星图",
+  "weight_pct": "1.09"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300919.SZ",
+  "stock_name": "中伟新材",
+  "weight_pct": "1.09"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000690.SZ",
+  "stock_name": "宝新能源",
+  "weight_pct": "1.07"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000728.SZ",
+  "stock_name": "国元证券",
+  "weight_pct": "1.07"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688099.SH",
+  "stock_name": "晶晨股份",
+  "weight_pct": "1.07"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601127.SH",
+  "stock_name": "赛力斯",
+  "weight_pct": "1.06"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000543.SZ",
+  "stock_name": "皖能电力",
+  "weight_pct": "1.06"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688469.SH",
+  "stock_name": "芯联集成",
+  "weight_pct": "1.06"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300762.SZ",
+  "stock_name": "上海瀚讯",
+  "weight_pct": "1.06"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601728.SH",
+  "stock_name": "中国电信",
+  "weight_pct": "1.05"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600690.SH",
+  "stock_name": "海尔智家",
+  "weight_pct": "1.05"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300223.SZ",
+  "stock_name": "君正股份",
+  "weight_pct": "1.05"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002025.SZ",
+  "stock_name": "航天电器",
+  "weight_pct": "1.05"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300474.SZ",
+  "stock_name": "景嘉微",
+  "weight_pct": "1.03"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300458.SZ",
+  "stock_name": "全志科技",
+  "weight_pct": "1.03"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300568.SZ",
+  "stock_name": "星源材质",
+  "weight_pct": "1.03"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600236.SH",
+  "stock_name": "桂冠电力",
+  "weight_pct": "1.02"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002129.SZ",
+  "stock_name": "TCL中环",
+  "weight_pct": "1.02"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600452.SH",
+  "stock_name": "涪陵电力",
+  "weight_pct": "1.01"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600061.SH",
+  "stock_name": "国投资本",
+  "weight_pct": "1.0"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688347.SH",
+  "stock_name": "华虹宏力",
+  "weight_pct": "1.0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601888.SH",
+  "stock_name": "中国中免",
+  "weight_pct": "0.99"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688525.SH",
+  "stock_name": "佰维存储",
+  "weight_pct": "0.98"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300346.SZ",
+  "stock_name": "南大光电",
+  "weight_pct": "0.98"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300724.SZ",
+  "stock_name": "捷佳伟创",
+  "weight_pct": "0.98"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600406.SH",
+  "stock_name": "国电南瑞",
+  "weight_pct": "0.97"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600028.SH",
+  "stock_name": "中国石化",
+  "weight_pct": "0.97"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688072.SH",
+  "stock_name": "拓荆科技",
+  "weight_pct": "0.96"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688047.SH",
+  "stock_name": "龙芯中科",
+  "weight_pct": "0.96"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600821.SH",
+  "stock_name": "金开新能",
+  "weight_pct": "0.96"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000750.SZ",
+  "stock_name": "国海证券",
+  "weight_pct": "0.96"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688333.SH",
+  "stock_name": "铂力特",
+  "weight_pct": "0.96"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601615.SH",
+  "stock_name": "明阳智能",
+  "weight_pct": "0.96"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600199.SH",
+  "stock_name": "金种子酒",
+  "weight_pct": "0.95"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300777.SZ",
+  "stock_name": "中简科技",
+  "weight_pct": "0.95"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300001.SZ",
+  "stock_name": "特锐德",
+  "weight_pct": "0.95"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601222.SH",
+  "stock_name": "林洋能源",
+  "weight_pct": "0.93"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600509.SH",
+  "stock_name": "天富能源",
+  "weight_pct": "0.93"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601990.SH",
+  "stock_name": "南京证券",
+  "weight_pct": "0.93"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600918.SH",
+  "stock_name": "中泰证券",
+  "weight_pct": "0.93"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600416.SH",
+  "stock_name": "湘电股份",
+  "weight_pct": "0.93"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002151.SZ",
+  "stock_name": "北斗星通",
+  "weight_pct": "0.93"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601696.SH",
+  "stock_name": "中银证券",
+  "weight_pct": "0.92"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600369.SH",
+  "stock_name": "西南证券",
+  "weight_pct": "0.9"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002080.SZ",
+  "stock_name": "中材科技",
+  "weight_pct": "0.9"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300604.SZ",
+  "stock_name": "长川科技",
+  "weight_pct": "0.89"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688005.SH",
+  "stock_name": "容百科技",
+  "weight_pct": "0.89"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000009.SZ",
+  "stock_name": "中国宝安",
+  "weight_pct": "0.89"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002469.SZ",
+  "stock_name": "三维化学",
+  "weight_pct": "0.88"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688220.SH",
+  "stock_name": "翱捷科技",
+  "weight_pct": "0.88"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603160.SH",
+  "stock_name": "汇顶科技",
+  "weight_pct": "0.88"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002171.SZ",
+  "stock_name": "楚江新材",
+  "weight_pct": "0.88"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000818.SZ",
+  "stock_name": "航锦科技",
+  "weight_pct": "0.88"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300953.SZ",
+  "stock_name": "震裕科技",
+  "weight_pct": "0.88"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300409.SZ",
+  "stock_name": "道氏技术",
+  "weight_pct": "0.88"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300316.SZ",
+  "stock_name": "晶盛机电",
+  "weight_pct": "0.88"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600171.SH",
+  "stock_name": "上海贝岭",
+  "weight_pct": "0.87"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600050.SH",
+  "stock_name": "中国联通",
+  "weight_pct": "0.86"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601059.SH",
+  "stock_name": "",
+  "weight_pct": "0.86"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002461.SZ",
+  "stock_name": "珠江啤酒",
+  "weight_pct": "0.86"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300432.SZ",
+  "stock_name": "富临精工",
+  "weight_pct": "0.86"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300757.SZ",
+  "stock_name": "罗博特科",
+  "weight_pct": "0.86"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600909.SH",
+  "stock_name": "华安证券",
+  "weight_pct": "0.85"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688361.SH",
+  "stock_name": "中科飞测",
+  "weight_pct": "0.85"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688223.SH",
+  "stock_name": "晶科能源",
+  "weight_pct": "0.83"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603005.SH",
+  "stock_name": "晶方科技",
+  "weight_pct": "0.83"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600685.SH",
+  "stock_name": "中船防务",
+  "weight_pct": "0.83"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002459.SZ",
+  "stock_name": "晶澳科技",
+  "weight_pct": "0.83"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001286.SZ",
+  "stock_name": "陕西能源",
+  "weight_pct": "0.82"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603308.SH",
+  "stock_name": "应流股份",
+  "weight_pct": "0.82"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600418.SH",
+  "stock_name": "江淮汽车",
+  "weight_pct": "0.81"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600098.SH",
+  "stock_name": "广州发展",
+  "weight_pct": "0.81"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688019.SH",
+  "stock_name": "安集科技",
+  "weight_pct": "0.81"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603678.SH",
+  "stock_name": "火炬电子",
+  "weight_pct": "0.81"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002268.SZ",
+  "stock_name": "电科网安",
+  "weight_pct": "0.81"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688472.SH",
+  "stock_name": "阿特斯",
+  "weight_pct": "0.81"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000537.SZ",
+  "stock_name": "绿发电力",
+  "weight_pct": "0.8"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600155.SH",
+  "stock_name": "华创云信",
+  "weight_pct": "0.8"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601579.SH",
+  "stock_name": "会稽山",
+  "weight_pct": "0.8"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688297.SH",
+  "stock_name": "中无人机",
+  "weight_pct": "0.8"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000547.SZ",
+  "stock_name": "航天发展",
+  "weight_pct": "0.8"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688599.SH",
+  "stock_name": "天合光能",
+  "weight_pct": "0.8"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688629.SH",
+  "stock_name": "华丰科技",
+  "weight_pct": "0.78"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601606.SH",
+  "stock_name": "长城军工",
+  "weight_pct": "0.78"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688778.SH",
+  "stock_name": "厦钨新能",
+  "weight_pct": "0.78"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601766.SH",
+  "stock_name": "中国中车",
+  "weight_pct": "0.77"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688052.SH",
+  "stock_name": "纳芯微",
+  "weight_pct": "0.77"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688037.SH",
+  "stock_name": "芯源微",
+  "weight_pct": "0.77"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601718.SH",
+  "stock_name": "ST际华",
+  "weight_pct": "0.77"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300775.SZ",
+  "stock_name": "三角防务",
+  "weight_pct": "0.77"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688111.SH",
+  "stock_name": "金山办公",
+  "weight_pct": "0.76"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601619.SH",
+  "stock_name": "嘉泽新能",
+  "weight_pct": "0.76"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300373.SZ",
+  "stock_name": "扬杰科技",
+  "weight_pct": "0.76"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300008.SZ",
+  "stock_name": "天海防务",
+  "weight_pct": "0.76"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600104.SH",
+  "stock_name": "上汽集团",
+  "weight_pct": "0.75"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300045.SZ",
+  "stock_name": "华力创通",
+  "weight_pct": "0.75"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002756.SZ",
+  "stock_name": "永兴材料",
+  "weight_pct": "0.75"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000791.SZ",
+  "stock_name": "甘肃能源",
+  "weight_pct": "0.74"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002335.SZ",
+  "stock_name": "科华数据",
+  "weight_pct": "0.74"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688249.SH",
+  "stock_name": "晶合集成",
+  "weight_pct": "0.73"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002926.SZ",
+  "stock_name": "华西证券",
+  "weight_pct": "0.73"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600197.SH",
+  "stock_name": "伊力特",
+  "weight_pct": "0.73"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603712.SH",
+  "stock_name": "七一二",
+  "weight_pct": "0.73"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300035.SZ",
+  "stock_name": "中科电气",
+  "weight_pct": "0.73"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002487.SZ",
+  "stock_name": "大金重工",
+  "weight_pct": "0.73"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000600.SZ",
+  "stock_name": "建投能源",
+  "weight_pct": "0.72"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601128.SH",
+  "stock_name": "常熟银行",
+  "weight_pct": "0.72"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600764.SH",
+  "stock_name": "中国海防",
+  "weight_pct": "0.72"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000801.SZ",
+  "stock_name": "四川九洲",
+  "weight_pct": "0.72"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601689.SH",
+  "stock_name": "拓普集团",
+  "weight_pct": "0.71"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688385.SH",
+  "stock_name": "复旦微电",
+  "weight_pct": "0.71"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300666.SZ",
+  "stock_name": "江丰电子",
+  "weight_pct": "0.71"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600563.SH",
+  "stock_name": "法拉电子",
+  "weight_pct": "0.71"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600744.SH",
+  "stock_name": "华银电力",
+  "weight_pct": "0.7"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000966.SZ",
+  "stock_name": "长源电力",
+  "weight_pct": "0.7"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002939.SZ",
+  "stock_name": "长城证券",
+  "weight_pct": "0.7"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002409.SZ",
+  "stock_name": "雅克科技",
+  "weight_pct": "0.7"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002265.SZ",
+  "stock_name": "建设工业",
+  "weight_pct": "0.7"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601600.SH",
+  "stock_name": "中国铝业",
+  "weight_pct": "0.69"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301050.SZ",
+  "stock_name": "雷电微力",
+  "weight_pct": "0.69"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688116.SH",
+  "stock_name": "天奈科技",
+  "weight_pct": "0.69"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603919.SH",
+  "stock_name": "金徽酒",
+  "weight_pct": "0.68"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600456.SH",
+  "stock_name": "宝钛股份",
+  "weight_pct": "0.68"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300623.SZ",
+  "stock_name": "捷捷微电",
+  "weight_pct": "0.67"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001301.SZ",
+  "stock_name": "尚太科技",
+  "weight_pct": "0.67"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002608.SZ",
+  "stock_name": "江苏国信",
+  "weight_pct": "0.66"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002500.SZ",
+  "stock_name": "山西证券",
+  "weight_pct": "0.65"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002039.SZ",
+  "stock_name": "黔源电力",
+  "weight_pct": "0.64"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600183.SH",
+  "stock_name": "生益科技",
+  "weight_pct": "0.63"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600032.SH",
+  "stock_name": "浙江新能",
+  "weight_pct": "0.63"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600732.SH",
+  "stock_name": "爱旭股份",
+  "weight_pct": "0.63"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688303.SH",
+  "stock_name": "大全能源",
+  "weight_pct": "0.62"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601236.SH",
+  "stock_name": "红塔证券",
+  "weight_pct": "0.62"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688018.SH",
+  "stock_name": "乐鑫科技",
+  "weight_pct": "0.62"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688543.SH",
+  "stock_name": "国科军工",
+  "weight_pct": "0.62"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300763.SZ",
+  "stock_name": "锦浪科技",
+  "weight_pct": "0.62"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000767.SZ",
+  "stock_name": "晋控电力",
+  "weight_pct": "0.61"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603267.SH",
+  "stock_name": "鸿远电子",
+  "weight_pct": "0.61"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600399.SH",
+  "stock_name": "抚顺特钢",
+  "weight_pct": "0.61"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600292.SH",
+  "stock_name": "电投水电",
+  "weight_pct": "0.6"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601375.SH",
+  "stock_name": "中原证券",
+  "weight_pct": "0.6"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600095.SH",
+  "stock_name": "湘财股份",
+  "weight_pct": "0.6"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688582.SH",
+  "stock_name": "芯动联科",
+  "weight_pct": "0.6"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300034.SZ",
+  "stock_name": "钢研高纳",
+  "weight_pct": "0.59"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601006.SH",
+  "stock_name": "大秦铁路",
+  "weight_pct": "0.58"
+ },
+ {
+  "etf_code": "510230.SH",
+  "etf_name": "国泰上证180金融ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601319.SH",
+  "stock_name": "中国人保",
+  "weight_pct": "0.58"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300672.SZ",
+  "stock_name": "国科微",
+  "weight_pct": "0.58"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002056.SZ",
+  "stock_name": "横店东磁",
+  "weight_pct": "0.58"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601136.SH",
+  "stock_name": "首创证券",
+  "weight_pct": "0.57"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688536.SH",
+  "stock_name": "思瑞浦",
+  "weight_pct": "0.57"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688567.SH",
+  "stock_name": "孚能科技",
+  "weight_pct": "0.57"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "601456.SH",
+  "stock_name": "国联民生",
+  "weight_pct": "0.56"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000686.SZ",
+  "stock_name": "东北证券",
+  "weight_pct": "0.56"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "605358.SH",
+  "stock_name": "立昂微",
+  "weight_pct": "0.56"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688563.SH",
+  "stock_name": "航材股份",
+  "weight_pct": "0.56"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301511.SZ",
+  "stock_name": "德福科技",
+  "weight_pct": "0.56"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601100.SH",
+  "stock_name": "恒立液压",
+  "weight_pct": "0.55"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "920185.BJ",
+  "stock_name": "贝特瑞",
+  "weight_pct": "0.55"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000762.SZ",
+  "stock_name": "西藏矿业",
+  "weight_pct": "0.55"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601997.SH",
+  "stock_name": "贵阳银行",
+  "weight_pct": "0.54"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688728.SH",
+  "stock_name": "格科微",
+  "weight_pct": "0.54"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300457.SZ",
+  "stock_name": "赢合科技",
+  "weight_pct": "0.54"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688484.SH",
+  "stock_name": "南芯科技",
+  "weight_pct": "0.53"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688200.SH",
+  "stock_name": "华峰测控",
+  "weight_pct": "0.53"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603806.SH",
+  "stock_name": "福斯特",
+  "weight_pct": "0.53"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601390.SH",
+  "stock_name": "中国中铁",
+  "weight_pct": "0.52"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000901.SZ",
+  "stock_name": "航天科技",
+  "weight_pct": "0.52"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600206.SH",
+  "stock_name": "有研新材",
+  "weight_pct": "0.51"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002338.SZ",
+  "stock_name": "奥普光电",
+  "weight_pct": "0.51"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002149.SZ",
+  "stock_name": "西部材料",
+  "weight_pct": "0.51"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600547.SH",
+  "stock_name": "山东黄金",
+  "weight_pct": "0.5"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600522.SH",
+  "stock_name": "中天科技",
+  "weight_pct": "0.49"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300618.SZ",
+  "stock_name": "寒锐钴业",
+  "weight_pct": "0.49"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600489.SH",
+  "stock_name": "中金黄金",
+  "weight_pct": "0.48"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688281.SH",
+  "stock_name": "华秦科技",
+  "weight_pct": "0.48"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002506.SZ",
+  "stock_name": "协鑫集成",
+  "weight_pct": "0.48"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "001338.SZ",
+  "stock_name": "永顺泰",
+  "weight_pct": "0.47"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600019.SH",
+  "stock_name": "宝钢股份",
+  "weight_pct": "0.46"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688082.SH",
+  "stock_name": "盛美上海",
+  "weight_pct": "0.46"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600979.SH",
+  "stock_name": "广安爱众",
+  "weight_pct": "0.46"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000539.SZ",
+  "stock_name": "粤电力A",
+  "weight_pct": "0.46"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600906.SH",
+  "stock_name": "财达证券",
+  "weight_pct": "0.46"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002670.SZ",
+  "stock_name": "国盛证券",
+  "weight_pct": "0.46"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "605111.SH",
+  "stock_name": "新洁能",
+  "weight_pct": "0.46"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002646.SZ",
+  "stock_name": "天佑德酒",
+  "weight_pct": "0.46"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688234.SH",
+  "stock_name": "天岳先进",
+  "weight_pct": "0.45"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301536.SZ",
+  "stock_name": "星宸科技",
+  "weight_pct": "0.45"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688522.SH",
+  "stock_name": "纳睿雷达",
+  "weight_pct": "0.45"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688439.SH",
+  "stock_name": "振华风光",
+  "weight_pct": "0.45"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603290.SH",
+  "stock_name": "斯达半导",
+  "weight_pct": "0.44"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300726.SZ",
+  "stock_name": "宏达电子",
+  "weight_pct": "0.44"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601865.SH",
+  "stock_name": "福莱特",
+  "weight_pct": "0.44"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688110.SH",
+  "stock_name": "东芯股份",
+  "weight_pct": "0.43"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "001309.SZ",
+  "stock_name": "德明利",
+  "weight_pct": "0.43"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688779.SH",
+  "stock_name": "五矿新能",
+  "weight_pct": "0.43"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601669.SH",
+  "stock_name": "中国电建",
+  "weight_pct": "0.42"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600101.SH",
+  "stock_name": "明星电力",
+  "weight_pct": "0.42"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600621.SH",
+  "stock_name": "华鑫股份",
+  "weight_pct": "0.42"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002958.SZ",
+  "stock_name": "青农商行",
+  "weight_pct": "0.42"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688612.SH",
+  "stock_name": "威迈斯",
+  "weight_pct": "0.42"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002518.SZ",
+  "stock_name": "科士达",
+  "weight_pct": "0.42"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600415.SH",
+  "stock_name": "小商品城",
+  "weight_pct": "0.41"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600362.SH",
+  "stock_name": "江西铜业",
+  "weight_pct": "0.4"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600066.SH",
+  "stock_name": "宇通客车",
+  "weight_pct": "0.4"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "600877.SH",
+  "stock_name": "电科芯片",
+  "weight_pct": "0.4"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300456.SZ",
+  "stock_name": "赛微电子",
+  "weight_pct": "0.4"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688279.SH",
+  "stock_name": "峰岹科技",
+  "weight_pct": "0.39"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688141.SH",
+  "stock_name": "杰华特",
+  "weight_pct": "0.39"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300455.SZ",
+  "stock_name": "航天智装",
+  "weight_pct": "0.39"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600010.SH",
+  "stock_name": "包钢股份",
+  "weight_pct": "0.38"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600009.SH",
+  "stock_name": "上海机场",
+  "weight_pct": "0.38"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688409.SH",
+  "stock_name": "富创精密",
+  "weight_pct": "0.38"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300236.SZ",
+  "stock_name": "上海新阳",
+  "weight_pct": "0.38"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002985.SZ",
+  "stock_name": "北摩高科",
+  "weight_pct": "0.38"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600585.SH",
+  "stock_name": "海螺水泥",
+  "weight_pct": "0.37"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600160.SH",
+  "stock_name": "巨化股份",
+  "weight_pct": "0.37"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001896.SZ",
+  "stock_name": "豫能控股",
+  "weight_pct": "0.37"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000712.SZ",
+  "stock_name": "锦龙股份",
+  "weight_pct": "0.37"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688375.SH",
+  "stock_name": "国博电子",
+  "weight_pct": "0.36"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300855.SZ",
+  "stock_name": "图南股份",
+  "weight_pct": "0.35"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688006.SH",
+  "stock_name": "杭可科技",
+  "weight_pct": "0.35"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600741.SH",
+  "stock_name": "华域汽车",
+  "weight_pct": "0.34"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600346.SH",
+  "stock_name": "恒力石化",
+  "weight_pct": "0.34"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "000899.SZ",
+  "stock_name": "赣能股份",
+  "weight_pct": "0.34"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601528.SH",
+  "stock_name": "瑞丰银行",
+  "weight_pct": "0.34"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688660.SH",
+  "stock_name": "电气风电",
+  "weight_pct": "0.34"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601186.SH",
+  "stock_name": "中国铁建",
+  "weight_pct": "0.33"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601111.SH",
+  "stock_name": "中国国航",
+  "weight_pct": "0.33"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600570.SH",
+  "stock_name": "恒生电子",
+  "weight_pct": "0.33"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600426.SH",
+  "stock_name": "华鲁恒升",
+  "weight_pct": "0.33"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600644.SH",
+  "stock_name": "乐山电力",
+  "weight_pct": "0.33"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600310.SH",
+  "stock_name": "广西能源",
+  "weight_pct": "0.33"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688702.SH",
+  "stock_name": "盛科通信",
+  "weight_pct": "0.33"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688362.SH",
+  "stock_name": "甬矽电子",
+  "weight_pct": "0.33"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "000995.SZ",
+  "stock_name": "皇台酒业",
+  "weight_pct": "0.33"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688147.SH",
+  "stock_name": "微导纳米",
+  "weight_pct": "0.32"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "300776.SZ",
+  "stock_name": "帝尔激光",
+  "weight_pct": "0.32"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600989.SH",
+  "stock_name": "宝丰能源",
+  "weight_pct": "0.31"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001258.SZ",
+  "stock_name": "立新能源",
+  "weight_pct": "0.31"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603323.SH",
+  "stock_name": "苏农银行",
+  "weight_pct": "0.31"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603288.SH",
+  "stock_name": "海天味业",
+  "weight_pct": "0.3"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601633.SH",
+  "stock_name": "长城汽车",
+  "weight_pct": "0.3"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600176.SH",
+  "stock_name": "中国巨石",
+  "weight_pct": "0.29"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600908.SH",
+  "stock_name": "无锡银行",
+  "weight_pct": "0.29"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002948.SZ",
+  "stock_name": "青岛银行",
+  "weight_pct": "0.29"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "002936.SZ",
+  "stock_name": "郑州银行",
+  "weight_pct": "0.29"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001227.SZ",
+  "stock_name": "兰州银行",
+  "weight_pct": "0.29"
+ },
+ {
+  "etf_code": "512690.SH",
+  "etf_name": "鹏华酒ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603779.SH",
+  "stock_name": "威龙股份",
+  "weight_pct": "0.29"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688036.SH",
+  "stock_name": "传音控股",
+  "weight_pct": "0.28"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "605499.SH",
+  "stock_name": "东鹏饮料",
+  "weight_pct": "0.28"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601868.SH",
+  "stock_name": "中国能建",
+  "weight_pct": "0.28"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601360.SH",
+  "stock_name": "三六零",
+  "weight_pct": "0.28"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600875.SH",
+  "stock_name": "东方电气",
+  "weight_pct": "0.28"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688798.SH",
+  "stock_name": "艾为电子",
+  "weight_pct": "0.28"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688709.SH",
+  "stock_name": "成都华微",
+  "weight_pct": "0.28"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603296.SH",
+  "stock_name": "华勤技术",
+  "weight_pct": "0.27"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601872.SH",
+  "stock_name": "招商轮船",
+  "weight_pct": "0.27"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601800.SH",
+  "stock_name": "中国交建",
+  "weight_pct": "0.27"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601021.SH",
+  "stock_name": "春秋航空",
+  "weight_pct": "0.27"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601117.SH",
+  "stock_name": "中国化学",
+  "weight_pct": "0.26"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600233.SH",
+  "stock_name": "圆通速递",
+  "weight_pct": "0.26"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688586.SH",
+  "stock_name": "江航装备",
+  "weight_pct": "0.26"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603693.SH",
+  "stock_name": "江苏新能",
+  "weight_pct": "0.25"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601860.SH",
+  "stock_name": "紫金银行",
+  "weight_pct": "0.25"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301095.SZ",
+  "stock_name": "广立微",
+  "weight_pct": "0.25"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "300613.SZ",
+  "stock_name": "富瀚微",
+  "weight_pct": "0.25"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301155.SZ",
+  "stock_name": "海力风电",
+  "weight_pct": "0.25"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600039.SH",
+  "stock_name": "四川路桥",
+  "weight_pct": "0.24"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688352.SH",
+  "stock_name": "颀中科技",
+  "weight_pct": "0.24"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301592.SZ",
+  "stock_name": "六九一二",
+  "weight_pct": "0.24"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688349.SH",
+  "stock_name": "三一重能",
+  "weight_pct": "0.23"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688332.SH",
+  "stock_name": "中科蓝讯",
+  "weight_pct": "0.22"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301238.SZ",
+  "stock_name": "瑞泰新材",
+  "weight_pct": "0.22"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688549.SH",
+  "stock_name": "中巨芯",
+  "weight_pct": "0.21"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688172.SH",
+  "stock_name": "燕东微",
+  "weight_pct": "0.21"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301571.SZ",
+  "stock_name": "国科天成",
+  "weight_pct": "0.21"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601618.SH",
+  "stock_name": "中国中冶",
+  "weight_pct": "0.2"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "002945.SZ",
+  "stock_name": "华林证券",
+  "weight_pct": "0.2"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688107.SH",
+  "stock_name": "安路科技",
+  "weight_pct": "0.2"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601238.SH",
+  "stock_name": "广汽集团",
+  "weight_pct": "0.19"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301522.SZ",
+  "stock_name": "上大股份",
+  "weight_pct": "0.19"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688032.SH",
+  "stock_name": "禾迈股份",
+  "weight_pct": "0.18"
+ },
+ {
+  "etf_code": "512800.SH",
+  "etf_name": "华宝银行ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600928.SH",
+  "stock_name": "西安银行",
+  "weight_pct": "0.15"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301611.SZ",
+  "stock_name": "珂玛科技",
+  "weight_pct": "0.15"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600018.SH",
+  "stock_name": "上港集团",
+  "weight_pct": "0.14"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688009.SH",
+  "stock_name": "中国通号",
+  "weight_pct": "0.13"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603260.SH",
+  "stock_name": "合盛硅业",
+  "weight_pct": "0.13"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601018.SH",
+  "stock_name": "宁波港",
+  "weight_pct": "0.13"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600845.SH",
+  "stock_name": "宝信软件",
+  "weight_pct": "0.13"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603195.SH",
+  "stock_name": "公牛集团",
+  "weight_pct": "0.12"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601898.SH",
+  "stock_name": "中煤能源",
+  "weight_pct": "0.12"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600188.SH",
+  "stock_name": "兖矿能源",
+  "weight_pct": "0.12"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688153.SH",
+  "stock_name": "唯捷创芯",
+  "weight_pct": "0.12"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688795.SH",
+  "stock_name": "摩尔线程",
+  "weight_pct": "0.1"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001289.SZ",
+  "stock_name": "龙源电力",
+  "weight_pct": "0.09"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "600377.SH",
+  "stock_name": "宁沪高速",
+  "weight_pct": "0.06"
+ },
+ {
+  "etf_code": "510180.SH",
+  "etf_name": "华安上证180ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601298.SH",
+  "stock_name": "青岛港",
+  "weight_pct": "0.05"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688802.SH",
+  "stock_name": "沐曦股份",
+  "weight_pct": "0.04"
+ },
+ {
+  "etf_code": "516160.SH",
+  "etf_name": "南方新能源ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688726.SH",
+  "stock_name": "拉普拉斯",
+  "weight_pct": "0.04"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688783.SH",
+  "stock_name": "西安奕材",
+  "weight_pct": "0.02"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688765.SH",
+  "stock_name": "禾元生物",
+  "weight_pct": "0.02"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688790.SH",
+  "stock_name": "昂瑞微",
+  "weight_pct": "0.01"
+ },
+ {
+  "etf_code": "515030.SH",
+  "etf_name": "华夏新能源车ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688759.SH",
+  "stock_name": "必贝特",
+  "weight_pct": "0.01"
+ },
+ {
+  "etf_code": "159611.SZ",
+  "etf_name": "广发电力ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301656.SZ",
+  "stock_name": "联合动力",
+  "weight_pct": "0.01"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688809.SH",
+  "stock_name": "强一股份",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688807.SH",
+  "stock_name": "优迅股份",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688805.SH",
+  "stock_name": "健信超导",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688796.SH",
+  "stock_name": "百奥赛图",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688729.SH",
+  "stock_name": "屹唐股份",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "688727.SH",
+  "stock_name": "恒坤新材",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603418.SH",
+  "stock_name": "友升股份",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603406.SH",
+  "stock_name": "天富龙",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603376.SH",
+  "stock_name": "大明电子",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603370.SH",
+  "stock_name": "华新精科",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603334.SH",
+  "stock_name": "丰倍生物",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603262.SH",
+  "stock_name": "技源集团",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603248.SH",
+  "stock_name": "锡华科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603175.SH",
+  "stock_name": "超颖电子",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "603092.SH",
+  "stock_name": "德力佳",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "510050.SH",
+  "etf_name": "华夏上证50ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "601026.SH",
+  "stock_name": "道生天合",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301638.SZ",
+  "stock_name": "南网数字",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001386.SZ",
+  "stock_name": "马可波罗",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001280.SZ",
+  "stock_name": "中国铀业",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001233.SZ",
+  "stock_name": "海安集团",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301687.SZ",
+  "stock_name": "新广益",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301668.SZ",
+  "stock_name": "昊创瑞通",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301667.SZ",
+  "stock_name": "纳百川",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301632.SZ",
+  "stock_name": "广东建科",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301609.SZ",
+  "stock_name": "山大电力",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301584.SZ",
+  "stock_name": "建发致新",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301575.SZ",
+  "stock_name": "艾芬达",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301563.SZ",
+  "stock_name": "云汉芯城",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301491.SZ",
+  "stock_name": "汉桑科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "301449.SZ",
+  "stock_name": "天溯计量",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001396.SZ",
+  "stock_name": "誉帆科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001388.SZ",
+  "stock_name": "信通电子",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001369.SZ",
+  "stock_name": "双欣材料",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001285.SZ",
+  "stock_name": "瑞立科密",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512890.SH",
+  "etf_name": "华泰柏瑞红利低波ETF",
+  "end_date": "20251231",
+  "stock_ts_code": "001221.SZ",
+  "stock_name": "悍高集团",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603049.SH",
+  "stock_name": "中策橡胶",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301678.SZ",
+  "stock_name": "新恒汇",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301458.SZ",
+  "stock_name": "钧崴电子",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301275.SZ",
+  "stock_name": "汉朔科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "001391.SZ",
+  "stock_name": "国货航",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603409.SH",
+  "stock_name": "汇通控股",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603400.SH",
+  "stock_name": "华之杰",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603382.SH",
+  "stock_name": "海阳科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603271.SH",
+  "stock_name": "永杰新材",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603257.SH",
+  "stock_name": "中国瑞林",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603210.SH",
+  "stock_name": "泰鸿万立",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603202.SH",
+  "stock_name": "天有为",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603124.SH",
+  "stock_name": "江南新材",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603120.SH",
+  "stock_name": "肯特催化",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603072.SH",
+  "stock_name": "天和磁材",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "603014.SH",
+  "stock_name": "威高血净",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301665.SZ",
+  "stock_name": "泰禾股份",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301662.SZ",
+  "stock_name": "宏工科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301658.SZ",
+  "stock_name": "首航新能",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301636.SZ",
+  "stock_name": "泽润新能",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301602.SZ",
+  "stock_name": "超研股份",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301601.SZ",
+  "stock_name": "惠通科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301595.SZ",
+  "stock_name": "太力科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301590.SZ",
+  "stock_name": "优优绿能",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301560.SZ",
+  "stock_name": "众捷股份",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301535.SZ",
+  "stock_name": "浙江华远",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301501.SZ",
+  "stock_name": "恒鑫生活",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301479.SZ",
+  "stock_name": "弘景光电",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "301173.SZ",
+  "stock_name": "毓恬冠佳",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "001395.SZ",
+  "stock_name": "亚联机械",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "001390.SZ",
+  "stock_name": "古麒绒材",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "001382.SZ",
+  "stock_name": "新亚电缆",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "001356.SZ",
+  "stock_name": "富岭股份",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512880.SH",
+  "etf_name": "国泰证券ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "001335.SZ",
+  "stock_name": "信凯科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688775.SH",
+  "stock_name": "影石创新",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688411.SH",
+  "stock_name": "海博思创",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688758.SH",
+  "stock_name": "赛分科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688757.SH",
+  "stock_name": "胜科纳米",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688755.SH",
+  "stock_name": "汉邦科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512480.SH",
+  "etf_name": "国联安半导体ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688583.SH",
+  "stock_name": "思看科技",
+  "weight_pct": "0"
+ },
+ {
+  "etf_code": "512660.SH",
+  "etf_name": "国泰军工ETF",
+  "end_date": "20250630",
+  "stock_ts_code": "688545.SH",
+  "stock_name": "兴福电子",
+  "weight_pct": "0"
+ }
+]

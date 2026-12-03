@@ -1,0 +1,1082 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "国电电力 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（广发电力ETF权重5.28%）",
+  "root_id": "co-gdpd",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "国资委—国家能源集团直接50.68%(合计51.32%)单一股东绝对控股；国电电力是集团常规能源发电(火电+水电)唯一整合平台，与中国神华(69.97%)/龙源电力(58.71%)按电源类型分工；2026-08启动7项资产收购(在建1354万千瓦)兑现同业竞争承诺，证金5.03%+险资约7%+陆股通2.36%构成第二类资本力量。",
+  "core_ids": [
+   "co-gdpd",
+   "gov-sasac",
+   "co-nei"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-gdpd",
+   "name": "国电电力发展股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "国家能源集团常规能源发电(火电+水电)唯一整合平台(600795.SH)",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国电电力"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": "5",
+   "summary": "最终控制人",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "co-nei",
+   "name": "国家能源投资集团有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": "5",
+   "summary": "控股股东直接50.68%+间接0.64%=51.32%绝对控股",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国家能源集团"
+  },
+  {
+   "id": "co-nei-cap",
+   "name": "国家能源集团资本控股有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": "3",
+   "summary": "集团全资平台持0.64%，一致行动人",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "集团资本控股"
+  },
+  {
+   "id": "co-csf",
+   "name": "中国证券金融股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": "3",
+   "summary": "国家队战略持股5.03%",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "证金公司"
+  },
+  {
+   "id": "co-china-life",
+   "name": "中国人寿保险股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": "3",
+   "summary": "传统险持3.52%，2026Q3减持1919万股",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中国人寿"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": "3",
+   "summary": "陆股通持2.36%，2026Q3增持6510万股",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-ruizhong",
+   "name": "瑞众人寿保险有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": "2",
+   "summary": "自有资金1.37%+万能0.57%，承接原华夏人寿保单",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "瑞众人寿"
+  },
+  {
+   "id": "co-shanghai-elec",
+   "name": "上海电气控股集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": "2",
+   "summary": "国有法人持1.10%",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "上海电气控股"
+  },
+  {
+   "id": "co-xinhua",
+   "name": "新华人寿保险股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gd-sh",
+   "importance": "2",
+   "summary": "传统险0.97%+团体分红0.61%",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "新华保险"
+  },
+  {
+   "id": "co-shenhua",
+   "name": "中国神华能源股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gd-sib",
+   "importance": "4",
+   "summary": "601088.SH，集团A+H旗舰69.97%，煤电路港航化一体化，燃料端协同",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中国神华"
+  },
+  {
+   "id": "co-longyuan",
+   "name": "龙源电力集团股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gd-sib",
+   "importance": "3",
+   "summary": "001289.SZ，集团新能源(风电)整合平台58.71%",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "龙源电力"
+  },
+  {
+   "id": "co-changyuan",
+   "name": "国家能源集团长源电力股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gd-sib",
+   "importance": "2",
+   "summary": "000966.SZ，湖北区域常规能源平台59.62%",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "长源电力"
+  },
+  {
+   "id": "co-daduhe",
+   "name": "国能大渡河流域水电开发有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gd-sub",
+   "importance": "3",
+   "summary": "国电电力控股子公司，承接金沙江奔子栏/旭龙水电收购",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "大渡河公司"
+  },
+  {
+   "id": "co-asset7",
+   "name": "国能湖北松滋抽蓄/安徽能源/衡水热电/开远发电/德令哈煤电等7项资产",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gd-sub",
+   "importance": "3",
+   "summary": "2026-08启动收购，在运32万千瓦+在建1354万千瓦",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "7项收购标的"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-gd-1",
+   "from": "gov-sasac",
+   "to": "co-nei",
+   "type": "ownership",
+   "label": "国资委最终控制国家能源集团",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-gd-2",
+   "from": "co-nei",
+   "to": "co-gdpd",
+   "type": "ownership",
+   "label": "国家能源集团直接持50.68%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 50.68
+  },
+  {
+   "id": "r-gd-3",
+   "from": "co-nei",
+   "to": "co-nei-cap",
+   "type": "ownership",
+   "label": "集团控股资本控股公司",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-gd-4",
+   "from": "co-nei-cap",
+   "to": "co-gdpd",
+   "type": "ownership",
+   "label": "资本控股持0.64%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 0.64
+  },
+  {
+   "id": "r-gd-5",
+   "from": "co-nei",
+   "to": "co-gdpd",
+   "type": "ownership",
+   "label": "直接+间接合计51.32%绝对控股",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 51.32
+  },
+  {
+   "id": "r-gd-6",
+   "from": "co-csf",
+   "to": "co-gdpd",
+   "type": "ownership",
+   "label": "证金公司持5.03%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 5.03
+  },
+  {
+   "id": "r-gd-7",
+   "from": "co-china-life",
+   "to": "co-gdpd",
+   "type": "ownership",
+   "label": "中国人寿传统险持3.52%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 3.52
+  },
+  {
+   "id": "r-gd-8",
+   "from": "co-hkscc",
+   "to": "co-gdpd",
+   "type": "ownership",
+   "label": "陆股通持2.36%（Q3增6510万股）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 2.36
+  },
+  {
+   "id": "r-gd-9",
+   "from": "co-ruizhong",
+   "to": "co-gdpd",
+   "type": "ownership",
+   "label": "瑞众人寿合计约1.94%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 1.94
+  },
+  {
+   "id": "r-gd-10",
+   "from": "co-shanghai-elec",
+   "to": "co-gdpd",
+   "type": "ownership",
+   "label": "上海电气控股持1.10%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 1.1
+  },
+  {
+   "id": "r-gd-11",
+   "from": "co-xinhua",
+   "to": "co-gdpd",
+   "type": "ownership",
+   "label": "新华保险合计约1.58%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 1.58
+  },
+  {
+   "id": "r-gd-12",
+   "from": "co-nei",
+   "to": "co-shenhua",
+   "type": "investment",
+   "label": "集团持中国神华69.97%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 69.97
+  },
+  {
+   "id": "r-gd-13",
+   "from": "co-nei",
+   "to": "co-longyuan",
+   "type": "investment",
+   "label": "集团持龙源电力58.71%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 58.71
+  },
+  {
+   "id": "r-gd-14",
+   "from": "co-nei",
+   "to": "co-changyuan",
+   "type": "investment",
+   "label": "集团持长源电力59.62%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 59.62
+  },
+  {
+   "id": "r-gd-15",
+   "from": "co-gdpd",
+   "to": "co-daduhe",
+   "type": "investment",
+   "label": "控股大渡河公司",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-gd-16",
+   "from": "co-nei",
+   "to": "co-asset7",
+   "type": "investment",
+   "label": "集团7项常规能源资产待注入(关联交易)",
+   "date": "2026-08-19",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-gd-17",
+   "from": "co-daduhe",
+   "to": "co-asset7",
+   "type": "investment",
+   "label": "大渡河公司收购金沙江奔子栏/旭龙水电51%",
+   "date": "2026-08-19",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 51.0
+  },
+  {
+   "id": "r-gd-18",
+   "from": "co-shenhua",
+   "to": "co-gdpd",
+   "type": "partnership",
+   "label": "2017年火电合资：国电电力控股，神华火电资产292.74亿",
+   "date": "2017-01-01",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "percent": 100.0
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-600795-MARKET",
+   "title": "本地行情库 market.duckdb：国电电力 年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-600795-H1",
+   "title": "国电电力2026年半年度报告（最终控制方/子公司/联营企业）",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2026/08/18/1225477101.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "国电电力",
+   "locator": "第八节 财务报告"
+  },
+  {
+   "id": "S-600795-ACQ",
+   "title": "关于启动收购控股股东部分资产的公告",
+   "url": "https://paper.cnstock.com/html/2026-08/20/content_2256748.htm",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "国电电力",
+   "locator": "临2026-20"
+  },
+  {
+   "id": "S-600795-NEWS",
+   "title": "国电电力拟收购国家能源集团资产（中国基金报）",
+   "url": "https://www.163.com/dy/article/L4NR4JAI0530NLC9.html",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "中国基金报",
+   "locator": "2026-08-19"
+  },
+  {
+   "id": "S-600795-SHENHUA",
+   "title": "中国神华2024年报（集团持股各上市平台）",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2025/03/22/1222870380.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "中国神华",
+   "locator": "控股股东/实控人"
+  },
+  {
+   "id": "S-600795-MERGE",
+   "title": "神华国电合并：国电系上市公司变更实控人",
+   "url": "https://www.cs.com.cn/ssgs/zt2017/20150325_73075/01/201711/t20171121_5581981.html",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "中证网",
+   "locator": "2017-11"
+  },
+  {
+   "id": "S-600795-CHAIR",
+   "title": "国家能源集团两家旗舰上市公司同日换帅",
+   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261127232056a71255e7&s=b",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "能源情报",
+   "locator": "2026-11-26"
+  },
+  {
+   "id": "S-600795-QCC",
+   "title": "企查查工商库交叉验证（get_shareholder_info/get_actual_controller，T+0官方登记口径）",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "publisher": "企查查",
+   "published_at": "2026-12-04",
+   "observed_at": "2026-12-04",
+   "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
+   "locator": ""
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-gd-ctrl",
+   "title": "国资委—国家能源集团直接50.68%(合计51.32%)单一股东绝对控股",
+   "text": "国家能源集团直接持90.39亿股50.68%，加全资资本控股0.64%合计51.32%(年报口径)；全部无限售无质押冻结。2017年国电集团与神华集团联合重组后控股股东由国电集团变更为国家能源集团，实控人始终为国务院国资委。",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-gdpd",
+    "gov-sasac",
+    "co-nei"
+   ]
+  },
+  {
+   "id": "f-gd-platform",
+   "title": "国家能源集团上市平台矩阵：国电电力是常规能源(火电+水电)唯一整合平台",
+   "text": "集团按电源类型垂直分工：国电电力(火电+水电)、中国神华69.97%(煤电路港航化A+H旗舰)、龙源电力58.71%(风电)、长源电力59.62%(湖北区域平台，豁免注入)、龙源技术41.78%、英力特51.18%。2018年出具避免同业竞争承诺函，新增常规能源业务由国电电力整合并授予优先选择权。",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-gdpd",
+    "co-shenhua",
+    "co-longyuan"
+   ]
+  },
+  {
+   "id": "f-gd-asset",
+   "title": "2026-08启动7项资产收购（关联交易）：在运32万千瓦+在建1354万千瓦",
+   "text": "现金收购松滋抽蓄67%/安徽能源100%/衡水热电65%/开远发电100%/德令哈煤电100%，大渡河公司收购金沙江奔子栏51%/旭龙水电51%；以在建拟建为主，首次启用集团→平台单向注入通道。标的资产总额占比<5%、营收占比<1%，不构成重大资产重组。",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-asset7",
+    "co-daduhe",
+    "co-nei"
+   ]
+  },
+  {
+   "id": "f-gd-holder",
+   "title": "国家队+险资+外资约14%：证金5.03%+险资约6.5%+陆股通2.36%",
+   "text": "证金5.03%战略持股，中国人寿3.52%+瑞众1.94%+新华1.58%险资合计约7%，陆股通Q3增持6510万股至2.36%。股东户数单季-23.67%至33.63万户，自由流通盘不足35%。",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-csf",
+    "co-china-life",
+    "co-hkscc"
+   ]
+  },
+  {
+   "id": "f-gd-fin",
+   "title": "煤电一体化闭环：燃料端受益中国神华煤炭与2408公里自有铁路",
+   "text": "国电电力煤电为主，燃料端直接受益同集团中国神华的煤炭供应与运输网络(自有铁路2408公里+3个煤炭码头)，构成集团内煤电一体化闭环，相对外购煤同行具结构性差异。2026前三季营收1243.55亿(-0.68%)、归母净利39.61亿(-41.55%)，电价下行叠加燃料成本上升。",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-shenhua",
+    "co-gdpd"
+   ]
+  },
+  {
+   "id": "f-qcc-600795-xverify",
+   "title": "企查查工商库交叉验证一致",
+   "text": "企查查工商库逐值精确一致：国家能源集团50.68%、证金5.03%；合计51.32%=50.68+资本控股0.64复核成立。国资委受益终值51.3286%（国资委→国家能源集团穿透），与'直接50.68%、合计51.32%绝对控股'链条一致。",
+   "sources": [
+    "S-600795-QCC"
+   ],
+   "entity_ids": [
+    "co-gdpd"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "1997-03-18",
+   "title": "国电电力上交所主板上市",
+   "text": "",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-gdpd"
+   ]
+  },
+  {
+   "date": "2017-08-28",
+   "title": "国电集团与神华集团联合重组为国家能源集团",
+   "text": "神华集团更名并吸收合并国电集团，控股股东变更国家能源集团，实控人仍国资委。",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-nei",
+    "gov-sasac"
+   ]
+  },
+  {
+   "date": "2017-01-01",
+   "title": "火电资产重组：国电电力以373.73亿与中国神华292.74亿火电资产组合资公司",
+   "text": "国电电力控股。",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-shenhua"
+   ]
+  },
+  {
+   "date": "2018-03-01",
+   "title": "集团出具避免同业竞争承诺函（临2018-12）",
+   "text": "承诺逐步将常规能源资产注入国电电力。",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-nei"
+   ]
+  },
+  {
+   "date": "2022-01-01",
+   "title": "收购集团大渡河公司11%股权",
+   "text": "",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-daduhe"
+   ]
+  },
+  {
+   "date": "2026-08-19",
+   "title": "启动收购控股股东7项常规能源资产",
+   "text": "在运32万千瓦+在建1354万千瓦，关联交易。",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-asset7"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "title": "胡文森当选董事长（同日中国神华换帅张长岩）",
+   "text": "两平台董事长均出身原国电系统。",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ],
+   "entity_ids": [
+    "co-gdpd",
+    "co-shenhua"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "控股股东",
+   "value": "国家能源集团50.68%(合计51.32%)",
+   "detail": "国资委最终控制",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ]
+  },
+  {
+   "label": "平台定位",
+   "value": "常规能源发电唯一整合平台",
+   "detail": "火电+水电",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ]
+  },
+  {
+   "label": "7项资产收购",
+   "value": "在运32万千瓦+在建1354万千瓦",
+   "detail": "2026-08启动，关联交易",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ]
+  },
+  {
+   "label": "2026前三季归母净利",
+   "value": "39.61亿元(-41.55%)",
+   "detail": "电价下行+燃料成本上升",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-H1",
+    "S-600795-ACQ",
+    "S-600795-NEWS",
+    "S-600795-SHENHUA",
+    "S-600795-MERGE",
+    "S-600795-CHAIR"
+   ]
+  }
+ ]
+}

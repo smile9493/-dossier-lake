@@ -1,0 +1,1178 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "北方华创 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（国联安半导体ETF权重6.36%）",
+  "root_id": "co-bfhc",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "北京市国资委经北京电控合计控制40.51%（直接7.30%+七星集团33.15%），2025-12转让2%给国新投资引入央企资本；资本网络以装备并购基金『先养后收』和A吃A控股芯源微(17.87%)为特色，2026-10再以4.05亿从二期基金收购诺合键维。",
+  "core_ids": [
+   "co-bfhc",
+   "gov-bj-sasac",
+   "co-bj-elec"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-bfhc",
+   "name": "北方华创科技集团股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "半导体设备平台龙头(002371.SZ)，北京电控实控",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "北方华创"
+  },
+  {
+   "id": "gov-bj-sasac",
+   "name": "北京市人民政府国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bfhc-sh",
+   "importance": "5",
+   "summary": "最终实际控制人，经北京国有资本运营管理公司100%持北京电控",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "北京市国资委"
+  },
+  {
+   "id": "co-bj-capital",
+   "name": "北京国有资本运营管理有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bfhc-sh",
+   "importance": "4",
+   "summary": "国有独资，100%持北京电控",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "北京国资运营"
+  },
+  {
+   "id": "co-bj-elec",
+   "name": "北京电子控股有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bfhc-sh",
+   "importance": "5",
+   "summary": "直接持7.30%+经七星集团33.15%=40.51%，实际控制人",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "北京电控"
+  },
+  {
+   "id": "co-qixing",
+   "name": "北京七星华电科技集团有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bfhc-sh",
+   "importance": "5",
+   "summary": "北京电控全资子公司，持北方华创33.15%为第一大股东",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "七星集团"
+  },
+  {
+   "id": "co-nfii",
+   "name": "国家集成电路产业投资基金股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bfhc-sh",
+   "importance": "3",
+   "summary": "持北方华创4.10%",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "大基金一期"
+  },
+  {
+   "id": "co-guoxin",
+   "name": "国新投资有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bfhc-sh",
+   "importance": "3",
+   "summary": "中国国新旗下央企资本平台，2025-12受让北京电控2%",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国新投资"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "bfhc-sh",
+   "importance": "3",
+   "summary": "陆股通持10.32%，2026Q3减持1946万股",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-bfhc-micro",
+   "name": "北京北方华创微电子装备有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "bfhc-sub",
+   "importance": "4",
+   "summary": "100%全资，半导体装备研发制造主体，注册资本11.42亿",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "北方华创微电子"
+  },
+  {
+   "id": "co-huachuang-cap",
+   "name": "北方华创创新投资(北京)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "bfhc-sub",
+   "importance": "4",
+   "summary": "100%全资股权投资平台，参与装备并购基金",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "华创创投"
+  },
+  {
+   "id": "co-xinyuanwei",
+   "name": "沈阳芯源微电子设备股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "bfhc-sub",
+   "importance": "4",
+   "summary": "688037.SH，北方华创持17.87%但取得控制权纳入合并（A吃A）",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "芯源微"
+  },
+  {
+   "id": "co-fund-phase1",
+   "name": "北京集成电路装备产业投资并购基金(一期)",
+   "type": "institution",
+   "status": "current",
+   "cluster": "bfhc-fund",
+   "importance": "2",
+   "summary": "2020-10设立规模20亿，诺华资本管理，体外培育",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "装备一期基金"
+  },
+  {
+   "id": "co-fund-phase2",
+   "name": "北京集成电路装备产业投资并购二期基金(有限合伙)",
+   "type": "institution",
+   "status": "current",
+   "cluster": "bfhc-fund",
+   "importance": "3",
+   "summary": "2024-12设立注册资本31亿，华创创投持10%以上份额",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "装备二期基金"
+  },
+  {
+   "id": "co-nuohua",
+   "name": "北京诺华资本投资管理有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "bfhc-fund",
+   "importance": "2",
+   "summary": "装备一期/二期基金管理人",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "诺华资本"
+  },
+  {
+   "id": "co-nuohe",
+   "name": "北京诺合键维设备有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "bfhc-sub",
+   "importance": "2",
+   "summary": "混合键合/三维集成设备，2026-10从装备二期基金收购100%",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "诺合键维"
+  },
+  {
+   "id": "co-bj-fei",
+   "name": "北京飞行博达电子有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "bfhc-sub",
+   "importance": "2",
+   "summary": "100%全资，同一控制下合并，注册资本17.37亿",
+   "aliases": [],
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "飞行博达"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-bfhc-1",
+   "from": "gov-bj-sasac",
+   "to": "co-bj-capital",
+   "type": "ownership",
+   "label": "北京市国资委100%持北京国资运营",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bfhc-2",
+   "from": "co-bj-capital",
+   "to": "co-bj-elec",
+   "type": "ownership",
+   "label": "北京国资运营100%持北京电控",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bfhc-3",
+   "from": "co-bj-elec",
+   "to": "co-qixing",
+   "type": "ownership",
+   "label": "北京电控100%持七星集团",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bfhc-4",
+   "from": "co-qixing",
+   "to": "co-bfhc",
+   "type": "ownership",
+   "label": "七星集团持33.15%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 33.15
+  },
+  {
+   "id": "r-bfhc-5",
+   "from": "co-bj-elec",
+   "to": "co-bfhc",
+   "type": "ownership",
+   "label": "北京电控直接持7.30%，合计控制40.51%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 7.3,
+   "detail": "2025-12转让前直接7.31%+间接33.20%=40.51%"
+  },
+  {
+   "id": "r-bfhc-6",
+   "from": "co-bj-elec",
+   "to": "co-bfhc",
+   "type": "ownership",
+   "label": "北京电控合计控制40.51%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 40.51
+  },
+  {
+   "id": "r-bfhc-7",
+   "from": "co-nfii",
+   "to": "co-bfhc",
+   "type": "ownership",
+   "label": "大基金一期持4.10%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 4.1
+  },
+  {
+   "id": "r-bfhc-8",
+   "from": "co-guoxin",
+   "to": "co-bfhc",
+   "type": "ownership",
+   "label": "国新投资持3.15%（2025-12受让2%）",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 3.15
+  },
+  {
+   "id": "r-bfhc-9",
+   "from": "co-hkscc",
+   "to": "co-bfhc",
+   "type": "ownership",
+   "label": "陆股通持10.32%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 10.32
+  },
+  {
+   "id": "r-bfhc-10",
+   "from": "co-bfhc",
+   "to": "co-bfhc-micro",
+   "type": "ownership",
+   "label": "100%持北方华创微电子",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bfhc-11",
+   "from": "co-bfhc",
+   "to": "co-huachuang-cap",
+   "type": "ownership",
+   "label": "100%持华创创投",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bfhc-12",
+   "from": "co-bfhc",
+   "to": "co-xinyuanwei",
+   "type": "investment",
+   "label": "持芯源微17.87%并取得控制权",
+   "date": "2025-06-23",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 17.87,
+   "detail": "31.35亿元两次协议受让3596.47万股，提名4非独立董事+1独立董事席位过半数"
+  },
+  {
+   "id": "r-bfhc-13",
+   "from": "co-bfhc",
+   "to": "co-fund-phase1",
+   "type": "investment",
+   "label": "参与设立20亿装备一期基金",
+   "date": "2020-10-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bfhc-14",
+   "from": "co-huachuang-cap",
+   "to": "co-fund-phase2",
+   "type": "investment",
+   "label": "参与设立装备二期基金(31亿)持10%以上份额",
+   "date": "2024-12-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 10.0
+  },
+  {
+   "id": "r-bfhc-15",
+   "from": "co-nuohua",
+   "to": "co-fund-phase1",
+   "type": "partnership",
+   "label": "诺华资本管理装备一期基金",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bfhc-16",
+   "from": "co-nuohua",
+   "to": "co-fund-phase2",
+   "type": "partnership",
+   "label": "诺华资本管理装备二期基金",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bfhc-17",
+   "from": "co-fund-phase2",
+   "to": "co-nuohe",
+   "type": "ownership",
+   "label": "装备二期基金持诺合键维100%（2026-10转让给北方华创微电子）",
+   "date": "2026-10-01",
+   "status": "historical",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bfhc-18",
+   "from": "co-bfhc-micro",
+   "to": "co-nuohe",
+   "type": "investment",
+   "label": "4.05亿元收购诺合键维100%",
+   "date": "2026-10-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-bfhc-19",
+   "from": "co-bfhc",
+   "to": "co-bj-fei",
+   "type": "ownership",
+   "label": "100%持飞行博达",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "percent": 100.0
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-002371-MARKET",
+   "title": "本地行情库 market.duckdb：北方华创 年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-002371-Q3",
+   "title": "北方华创2026Q3股东数据（westock/neodata）",
+   "url": "https://www.cnstock.com/commonDetail/373076",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "中国证券网",
+   "locator": "2026Q3"
+  },
+  {
+   "id": "S-002371-TRANS",
+   "title": "实际控制人协议转让股份提示性公告（北京电控→国新投资2%）",
+   "url": "https://epaper.cs.com.cn/zgzqb/html/2025-12/16/nw.D110000zgzqb_20251216_1-B071.htm",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "北方华创",
+   "locator": "2025-12-15"
+  },
+  {
+   "id": "S-002371-H1",
+   "title": "北方华创2025年半年度报告（子公司/芯源微控制权）",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2025/08/29/1224615664.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "北方华创",
+   "locator": "十、在其他主体中的权益"
+  },
+  {
+   "id": "S-002371-REL",
+   "title": "收购北京诺合键维100%股权暨关联交易公告",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2026/10/16/1225607509.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "北方华创",
+   "locator": "2026-10-15"
+  },
+  {
+   "id": "S-002371-REL2",
+   "title": "诺合键维收购完成工商变更公告",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2026/10/30/1225641392.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "北方华创",
+   "locator": "2026-10-30"
+  },
+  {
+   "id": "S-002371-ACQ",
+   "title": "4.05亿收购诺合键维：北京国资并购基金退出（华盛通）",
+   "url": "https://www.hstong.com/news/detail/26101714444977733",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "华盛通",
+   "locator": "2026-10-17"
+  },
+  {
+   "id": "S-002371-QCC",
+   "title": "企查查工商库交叉验证（get_shareholder_info/get_actual_controller，T+0官方登记口径）",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "publisher": "企查查",
+   "published_at": "2026-12-04",
+   "observed_at": "2026-12-04",
+   "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
+   "locator": ""
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-bfhc-ctrl",
+   "title": "北京市国资委—北京国资运营—北京电控—七星集团控制链，合计40.51%",
+   "text": "北京市国资委经北京国有资本运营公司100%持北京电控；北京电控直接持7.30%+全资子公司七星集团持33.15%=40.51%。2024-01七星集团将33.61%无偿划转给北京电控使控股层级上提；2025-12北京电控协议转让2%给国新投资(426.39元/股、61.75亿元)引入央企资本。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-bfhc",
+    "gov-bj-sasac",
+    "co-bj-elec",
+    "co-qixing"
+   ]
+  },
+  {
+   "id": "f-bfhc-network",
+   "title": "资本网络核心：基金化并购『先养后收』+A吃A控股芯源微",
+   "text": "通过华创创投参与装备一期(20亿)/二期(31亿)基金，诺华资本管理，体外培育后由上市公司收购（2026-10以4.05亿从二期基金收购诺合键维100%）；2025-06以31.35亿现金取得芯源微17.87%并靠董事会席位过半取得控制权，形成002371→688037双层上市结构。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-huachuang-cap",
+    "co-fund-phase2",
+    "co-xinyuanwei"
+   ]
+  },
+  {
+   "id": "f-bfhc-subs",
+   "title": "子公司矩阵与并购拼图",
+   "text": "100%持北方华创微电子(注册资本11.42亿)/七星华创精密/北方华创真空/飞行博达(17.37亿)，71.16%持华丞电子；外延并购包括2018年美国Akrion清洗设备资产、2020年北广科技射频资产、2023年北京丹普镀膜、2025年芯源微涂胶显影。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-bfhc-micro",
+    "co-bj-fei",
+    "co-xinyuanwei"
+   ]
+  },
+  {
+   "id": "f-bfhc-holder",
+   "title": "前十大62.09%，国资+产业资本48.52%，陆股通Q3减1946万股",
+   "text": "2026Q3七星集团33.15%+北京电控7.30%+大基金一期4.10%+国新投资3.15%+大基金二期0.82%=48.52%；陆股通10.32%单季减持1946万股为最大边际减仓，公募基金809家持股环比+1.40pct。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-qixing",
+    "co-nfii",
+    "co-hkscc"
+   ]
+  },
+  {
+   "id": "f-qcc-002371-xverify",
+   "title": "企查查工商库交叉验证一致",
+   "text": "企查查工商库比对：七星华电33.05% vs 档案33.15%（0.1pp时点差）、北京电控直接7.28% vs 7.30%；实控人=北京电子控股有限责任公司（直接7.28%），与'北京电控—七星控制链'结论一致。差异为工商在册快照与公告披露时点差，保留档案值并注记对照。",
+   "sources": [
+    "S-002371-QCC"
+   ],
+   "entity_ids": [
+    "co-bfhc"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2001-09-28",
+   "title": "七星电子设立",
+   "text": "北京电控主导设立，聚焦半导体装备与精密元器件。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-bfhc"
+   ]
+  },
+  {
+   "date": "2010-03-16",
+   "title": "深交所上市",
+   "text": "",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-bfhc"
+   ]
+  },
+  {
+   "date": "2016-01-01",
+   "title": "七星电子收购北方微电子，更名北方华创并引入大基金",
+   "text": "",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-bfhc",
+    "co-nfii"
+   ]
+  },
+  {
+   "date": "2018-01-01",
+   "title": "收购美国Akrion Systems资产",
+   "text": "切入清洗设备，约1500万美元。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-bfhc"
+   ]
+  },
+  {
+   "date": "2020-03-01",
+   "title": "收购北广科技射频应用技术资产",
+   "text": "补强射频电源环节。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-bfhc"
+   ]
+  },
+  {
+   "date": "2020-10-01",
+   "title": "参与设立20亿装备产业投资并购一期基金",
+   "text": "体外培育模式启动。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-fund-phase1"
+   ]
+  },
+  {
+   "date": "2024-01-01",
+   "title": "七星集团33.61%无偿划转给北京电控",
+   "text": "控股股东由七星集团变更为北京电控，实控人不变。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-bj-elec",
+    "co-qixing"
+   ]
+  },
+  {
+   "date": "2024-12-01",
+   "title": "设立装备二期基金(31亿)，华创创投认购5.1亿",
+   "text": "",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-fund-phase2"
+   ]
+  },
+  {
+   "date": "2025-06-23",
+   "title": "31.35亿元控股芯源微17.87%，取得控制权",
+   "text": "A吃A，芯源微实控人变更为北京电控。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-xinyuanwei"
+   ]
+  },
+  {
+   "date": "2025-12-15",
+   "title": "北京电控协议转让2%给国新投资",
+   "text": "426.39元/股、总价61.75亿元，『资本合作带动产业赋能』。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-bj-elec",
+    "co-guoxin"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "title": "4.05亿收购诺合键维100%完成工商变更",
+   "text": "从装备二期基金收购，构成关联交易，赵晋荣回避表决。",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ],
+   "entity_ids": [
+    "co-nuohe"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "实际控制人",
+   "value": "北京市国资委→北京电控合计40.51%",
+   "detail": "公司公告2025-12",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ]
+  },
+  {
+   "label": "第一大股东",
+   "value": "七星集团33.15%",
+   "detail": "2026Q3",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ]
+  },
+  {
+   "label": "控股芯源微",
+   "value": "17.87%（董事会席位过半）",
+   "detail": "2025-06-23",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ]
+  },
+  {
+   "label": "前十大合计",
+   "value": "62.09%",
+   "detail": "2026Q3",
+   "sources": [
+    "S-002371-MARKET",
+    "S-002371-Q3",
+    "S-002371-TRANS",
+    "S-002371-H1",
+    "S-002371-REL",
+    "S-002371-REL2",
+    "S-002371-ACQ"
+   ]
+  }
+ ]
+}

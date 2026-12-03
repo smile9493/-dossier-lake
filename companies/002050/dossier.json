@@ -1,0 +1,1432 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "三花智控 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（华夏新能源车ETF权重6.20%）",
+  "root_id": "co-sanhua",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "张道才/张亚波/张少波父子三人一致行动，经三花控股22.54%+三花绿能15.79%+张亚波0.70%合计控制约39%；2025-06 H股上市募资91.77亿港元引入GIC/Schroders等长钱，A股侧机器人ETF为边际定价力量；低杠杆高现金支撑2-4亿回购。",
+  "core_ids": [
+   "co-sanhua",
+   "co-sh-hold",
+   "p-zhangyb"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-sanhua",
+   "name": "浙江三花智能控制股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "全球最大制冷空调控制元器件制造商，A+H双上市(002050.SZ/02050.HK)",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "三花智控"
+  },
+  {
+   "id": "p-zhangdc",
+   "name": "张道才",
+   "type": "person",
+   "status": "current",
+   "cluster": "sh-family",
+   "importance": "5",
+   "summary": "创始人，三花控股董事局主席，张亚波/张少波之父",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "张道才"
+  },
+  {
+   "id": "p-zhangyb",
+   "name": "张亚波",
+   "type": "person",
+   "status": "current",
+   "cluster": "sh-family",
+   "importance": "5",
+   "summary": "实控人之一，董事长兼CEO；实益持三花控股11.78%",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "张亚波"
+  },
+  {
+   "id": "p-zhangsb",
+   "name": "张少波",
+   "type": "person",
+   "status": "current",
+   "cluster": "sh-family",
+   "importance": "4",
+   "summary": "实控人之一，非执行董事；实益持三花控股10.04%",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "张少波"
+  },
+  {
+   "id": "p-yuqing",
+   "name": "俞青娟",
+   "type": "person",
+   "status": "current",
+   "cluster": "sh-family",
+   "importance": "2",
+   "summary": "张道才配偶，持新昌华清6%",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "俞青娟"
+  },
+  {
+   "id": "co-sh-hold",
+   "name": "三花控股集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-family",
+   "importance": "5",
+   "summary": "控股股东，持三花智控22.54%；张氏家族控制",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "三花控股"
+  },
+  {
+   "id": "co-sh-qinghua",
+   "name": "新昌华清投资有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-family",
+   "importance": "3",
+   "summary": "持三花控股28.77%，张道才51%/俞青娟6%/张亚波22%/张少波21%",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "新昌华清"
+  },
+  {
+   "id": "co-sh-huaxin",
+   "name": "新昌华新实业有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-family",
+   "importance": "2",
+   "summary": "持三花控股12.35%，张亚波持38.84%",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "新昌华新"
+  },
+  {
+   "id": "co-sh-huateng",
+   "name": "浙江华腾实业有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-family",
+   "importance": "2",
+   "summary": "持三花控股9.04%，张少波持45.45%",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "浙江华腾"
+  },
+  {
+   "id": "co-sh-green",
+   "name": "浙江三花绿能实业集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-family",
+   "importance": "5",
+   "summary": "持股平台，持三花智控15.79%；三花控股持46.22%+福讯28.20%",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "三花绿能"
+  },
+  {
+   "id": "co-fuxun",
+   "name": "福讯有限公司（香港）",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-family",
+   "importance": "2",
+   "summary": "三花控股经好易得国际全资拥有，持三花绿能28.20%",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "福讯"
+  },
+  {
+   "id": "co-hkscc-nom",
+   "name": "HKSCC NOMINEES LIMITED",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-public",
+   "importance": "3",
+   "summary": "H股名义持有人11.32%，分散国际投资者集合",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算代理人"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-public",
+   "importance": "2",
+   "summary": "深股通持1.93%，2026Q3减持848万股",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-robot-etf",
+   "name": "华夏中证机器人ETF等机器人主题ETF",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-public",
+   "importance": "3",
+   "summary": "华夏0.95%+天弘0.33%+易方达国证机器人0.30%，主题增量资金",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "机器人ETF"
+  },
+  {
+   "id": "co-nssf",
+   "name": "全国社保基金一零四组合",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-public",
+   "importance": "2",
+   "summary": "持0.50%",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "社保104组合"
+  },
+  {
+   "id": "co-bg",
+   "name": "Baillie Gifford & Co",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-public",
+   "importance": "2",
+   "summary": "H股投资经理口径7.07%（2025年报）",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "Baillie Gifford"
+  },
+  {
+   "id": "co-gic",
+   "name": "GIC Private Limited",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sh-public",
+   "importance": "2",
+   "summary": "H股投资经理口径6.72%（2025年报）",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "新加坡GIC"
+  },
+  {
+   "id": "co-sh-usa",
+   "name": "三花国际有限公司(美国)等27家参控股公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "sh-sub",
+   "importance": "2",
+   "summary": "全球48工厂13海外(美/波/墨/土/奥/越/泰/印)",
+   "aliases": [],
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "海外制造平台"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-sh-1",
+   "from": "p-zhangdc",
+   "to": "p-zhangyb",
+   "type": "partnership",
+   "label": "父子关系，一致行动人",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ]
+  },
+  {
+   "id": "r-sh-2",
+   "from": "p-zhangdc",
+   "to": "p-zhangsb",
+   "type": "partnership",
+   "label": "父子关系，一致行动人",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ]
+  },
+  {
+   "id": "r-sh-3",
+   "from": "p-zhangdc",
+   "to": "co-sh-qinghua",
+   "type": "ownership",
+   "label": "张道才持新昌华清51%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 51.0
+  },
+  {
+   "id": "r-sh-4",
+   "from": "p-zhangyb",
+   "to": "co-sh-qinghua",
+   "type": "ownership",
+   "label": "张亚波持新昌华清22%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 22.0
+  },
+  {
+   "id": "r-sh-5",
+   "from": "p-zhangsb",
+   "to": "co-sh-qinghua",
+   "type": "ownership",
+   "label": "张少波持新昌华清21%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 21.0
+  },
+  {
+   "id": "r-sh-6",
+   "from": "p-yuqing",
+   "to": "co-sh-qinghua",
+   "type": "ownership",
+   "label": "俞青娟持新昌华清6%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 6.0
+  },
+  {
+   "id": "r-sh-7",
+   "from": "co-sh-qinghua",
+   "to": "co-sh-hold",
+   "type": "ownership",
+   "label": "新昌华清持三花控股28.77%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 28.77
+  },
+  {
+   "id": "r-sh-8",
+   "from": "p-zhangyb",
+   "to": "co-sh-hold",
+   "type": "ownership",
+   "label": "张亚波直接持三花控股11.78%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 11.78
+  },
+  {
+   "id": "r-sh-9",
+   "from": "p-zhangsb",
+   "to": "co-sh-hold",
+   "type": "ownership",
+   "label": "张少波直接持三花控股10.04%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 10.04
+  },
+  {
+   "id": "r-sh-10",
+   "from": "p-zhangyb",
+   "to": "co-sh-huaxin",
+   "type": "ownership",
+   "label": "张亚波持新昌华新38.84%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 38.84
+  },
+  {
+   "id": "r-sh-11",
+   "from": "co-sh-huaxin",
+   "to": "co-sh-hold",
+   "type": "ownership",
+   "label": "新昌华新持三花控股12.35%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 12.35
+  },
+  {
+   "id": "r-sh-12",
+   "from": "p-zhangsb",
+   "to": "co-sh-huateng",
+   "type": "ownership",
+   "label": "张少波持浙江华腾45.45%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 45.45
+  },
+  {
+   "id": "r-sh-13",
+   "from": "co-sh-huateng",
+   "to": "co-sh-hold",
+   "type": "ownership",
+   "label": "浙江华腾持三花控股9.04%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 9.04
+  },
+  {
+   "id": "r-sh-14",
+   "from": "co-sh-hold",
+   "to": "co-sanhua",
+   "type": "ownership",
+   "label": "三花控股持三花智控22.54%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 22.54
+  },
+  {
+   "id": "r-sh-15",
+   "from": "co-sh-hold",
+   "to": "co-sh-green",
+   "type": "ownership",
+   "label": "三花控股持三花绿能46.22%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 46.22
+  },
+  {
+   "id": "r-sh-16",
+   "from": "co-sh-hold",
+   "to": "co-fuxun",
+   "type": "ownership",
+   "label": "三花控股经好易得国际全资持福讯",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-sh-17",
+   "from": "co-fuxun",
+   "to": "co-sh-green",
+   "type": "ownership",
+   "label": "福讯持三花绿能28.20%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 28.2
+  },
+  {
+   "id": "r-sh-18",
+   "from": "co-sh-green",
+   "to": "co-sanhua",
+   "type": "ownership",
+   "label": "三花绿能持三花智控15.79%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 15.79
+  },
+  {
+   "id": "r-sh-19",
+   "from": "p-zhangyb",
+   "to": "co-sanhua",
+   "type": "ownership",
+   "label": "张亚波直接持0.70%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 0.7
+  },
+  {
+   "id": "r-sh-20",
+   "from": "p-zhangyb",
+   "to": "co-sanhua",
+   "type": "ownership",
+   "label": "张氏父子三人+两平台合计控制约39.03%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 39.03,
+   "detail": "三花控股22.54%+三花绿能15.79%+张亚波0.70%"
+  },
+  {
+   "id": "r-sh-21",
+   "from": "co-hkscc-nom",
+   "to": "co-sanhua",
+   "type": "ownership",
+   "label": "H名义持有人11.32%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 11.32
+  },
+  {
+   "id": "r-sh-22",
+   "from": "co-hkscc",
+   "to": "co-sanhua",
+   "type": "ownership",
+   "label": "深股通持1.93%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 1.93
+  },
+  {
+   "id": "r-sh-23",
+   "from": "co-robot-etf",
+   "to": "co-sanhua",
+   "type": "ownership",
+   "label": "机器人主题ETF合计约1.58%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 1.58
+  },
+  {
+   "id": "r-sh-24",
+   "from": "co-nssf",
+   "to": "co-sanhua",
+   "type": "ownership",
+   "label": "社保104组合持0.50%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 0.5
+  },
+  {
+   "id": "r-sh-25",
+   "from": "co-bg",
+   "to": "co-sanhua",
+   "type": "ownership",
+   "label": "Baillie Gifford投资经理口径持H股7.07%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 7.07
+  },
+  {
+   "id": "r-sh-26",
+   "from": "co-gic",
+   "to": "co-sanhua",
+   "type": "ownership",
+   "label": "GIC投资经理口径持H股6.72%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 6.72
+  },
+  {
+   "id": "r-sh-27",
+   "from": "co-sanhua",
+   "to": "co-sh-usa",
+   "type": "investment",
+   "label": "参控股27家，海外13工厂",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "percent": 100.0
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-002050-MARKET",
+   "title": "本地行情库 market.duckdb：三花智控 年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-002050-H1",
+   "title": "三花智控2026年中期报告（港交所·家族穿透结构）",
+   "url": "https://file.finance.qq.com/finance/hk/pdf/20260923/HKEX-EPS_20260923_12342794_0.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "三花智控",
+   "locator": "企業管治及其他資料"
+  },
+  {
+   "id": "S-002050-AR",
+   "title": "三花智控2025年度报告（港交所·主要股东权益）",
+   "url": "https://file.finance.qq.com/finance/hk/pdf/20260424/HKEX-EPS_20260424_12121241_0.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "三花智控",
+   "locator": "董事會報告"
+  },
+  {
+   "id": "S-002050-H",
+   "title": "H股挂牌上市公告（发行4.14亿股/22.53港元）",
+   "url": "https://static.cninfo.com.cn/finalpage/2025-06-24/1223957613.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "三花智控",
+   "locator": "2025-06-23"
+  },
+  {
+   "id": "S-002050-GREEN",
+   "title": "超额配售权悉数行使公告（控制方比例降至39.57%）",
+   "url": "https://www.zjshc.com/upload/img/2025-07/6880dae7c0f02.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "三花智控",
+   "locator": "2025-07-23"
+  },
+  {
+   "id": "S-002050-BUY",
+   "title": "控股股东提议回购A股公告（2-4亿元）",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2026/07/21/1225433784.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "三花智控",
+   "locator": "2026-07-20"
+  },
+  {
+   "id": "S-002050-BUY2",
+   "title": "回购进展：累计回购625.74万股成交2.23亿元",
+   "url": "https://leidacj.com/article/184201",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "雷达财经",
+   "locator": "2026-11-06"
+  },
+  {
+   "id": "S-002050-IPO",
+   "title": "港股IPO引入Schroders/GIC/景林等基石投资者",
+   "url": "https://finance.sina.com.cn/stock/relnews/cn/2025-06-23/doc-infazrrn9617720.shtml",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "新浪财经",
+   "locator": "2025-06-23"
+  },
+  {
+   "id": "S-002050-QCC",
+   "title": "企查查工商库交叉验证（get_shareholder_info/get_actual_controller，T+0官方登记口径）",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "publisher": "企查查",
+   "published_at": "2026-12-04",
+   "observed_at": "2026-12-04",
+   "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
+   "locator": ""
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-sh-ctrl",
+   "title": "张道才/张亚波/张少波父子三人一致行动，经三花控股+三花绿能控制约39%",
+   "text": "创始人张道才2014年交棒长子张亚波；三花控股由新昌华清28.77%/张亚波11.78%/张少波10.04%/新昌华新12.35%/浙江华腾9.04%构成，三花绿能由三花控股46.22%+福讯28.20%持有。控股股东+三花绿能+张亚波合计39.03%（H股上市前44.90%被动稀释）。穿透后张亚波8.51%/张少波6.89%/张道才4.94%。",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "co-sanhua",
+    "p-zhangdc",
+    "p-zhangyb",
+    "co-sh-hold"
+   ]
+  },
+  {
+   "id": "f-sh-h",
+   "title": "2025-06 H股上市募资净额91.77亿港元，引入GIC/Schroders等17家基石",
+   "text": "H股发行4.14亿股@22.53港元，公开发售超购747.92倍，为2025年港股制造业最大IPO之一；基石5.62亿美元含Schroders/GIC/景林/钟鼎/Mirae/工银理财/中邮理财/泰康/Jane Street/3W；2025-07超额配售权行使后再发6215.69万股，总股本增至42.09亿股，控制方比例降至39.57%。",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "co-sanhua",
+    "co-gic",
+    "co-bg"
+   ]
+  },
+  {
+   "id": "f-sh-green",
+   "title": "三花绿能20.5亿可交债换股+2025年减持7838万股，控制方比例持续摊薄",
+   "text": "2023-04发行『23绿能EB』20.5亿元3年期，2025-02~06累计换股1042.3万股；2025年三花绿能减持7838.28万股（H股上市+可交债换股+主动减持综合结果）。",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "co-sh-green",
+    "co-sh-hold"
+   ]
+  },
+  {
+   "id": "f-sh-theme",
+   "title": "资本网络公众圈：机器人ETF为最活跃增量资金，H股国际长钱为底仓",
+   "text": "2026Q3华夏中证机器人ETF0.95%+天弘0.33%+易方达国证机器人0.30%；H股Baillie Gifford投资经理口径7.07%、GIC6.72%。沪深300ETF 2026年以来大幅减仓（华泰柏瑞单季减1889万股）。",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "co-robot-etf",
+    "co-bg",
+    "co-gic"
+   ]
+  },
+  {
+   "id": "f-sh-buy",
+   "title": "低杠杆高现金支撑控股股东提议2-4亿回购，2026-11累计回购2.23亿",
+   "text": "资产负债率52.36%(2021)→35.15%(2025)→35.29%(2026Q3)，货币资金136.27亿完全覆盖有息负债39.33亿；2026-07-20三花控股提议回购2-4亿元，截至11-05累计回购625.74万股(0.1487%)成交2.23亿元。",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "co-sh-hold",
+    "co-sanhua"
+   ]
+  },
+  {
+   "id": "f-qcc-002050-xverify",
+   "title": "企查查工商库交叉验证一致",
+   "text": "企查查工商库逐值精确一致：三花控股22.5400%、三花绿能15.7900%、HKSCC NOMINEES 11.3200%、张亚波0.7000%；张氏系合计39.03%=22.54+15.79+0.70复核成立。另注：QCC受益股份口径张亚波8.5541%/张少波6.924%/张道才5.0309%，为穿透稀释后AML口径，与档案直接持股合计39.03%并存不冲突。",
+   "sources": [
+    "S-002050-QCC"
+   ],
+   "entity_ids": [
+    "co-sanhua"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "1984-01-01",
+   "title": "张道才从新昌制冷配件厂起家",
+   "text": "",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "p-zhangdc"
+   ]
+  },
+  {
+   "date": "2005-06-07",
+   "title": "A股深交所上市",
+   "text": "",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "co-sanhua"
+   ]
+  },
+  {
+   "date": "2014-01-01",
+   "title": "张道才交棒长子张亚波",
+   "text": "",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "p-zhangdc",
+    "p-zhangyb"
+   ]
+  },
+  {
+   "date": "2023-04-27",
+   "title": "三花绿能发行20.5亿元可交换债『23绿能EB』",
+   "text": "",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "co-sh-green"
+   ]
+  },
+  {
+   "date": "2025-06-23",
+   "title": "H股港交所主板上市，募资净额91.77亿港元",
+   "text": "发行4.14亿股@22.53港元，公开发售超购747.92倍。",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "co-sanhua"
+   ]
+  },
+  {
+   "date": "2025-07-23",
+   "title": "超额配售权悉数行使，控制方比例降至39.57%",
+   "text": "再发6215.69万股，总股本增至42.09亿股。",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "co-sh-hold"
+   ]
+  },
+  {
+   "date": "2026-03-31",
+   "title": "实控人及高管减持完毕",
+   "text": "张亚波减持975.6万股，王大勇等4人合计减26.02万股。",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "p-zhangyb"
+   ]
+  },
+  {
+   "date": "2026-07-20",
+   "title": "控股股东提议回购2-4亿元",
+   "text": "价格上限60元/股，用于股权激励/员工持股。",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "co-sh-hold"
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "title": "累计回购625.74万股成交2.23亿元",
+   "text": "",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ],
+   "entity_ids": [
+    "co-sanhua"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "实际控制人",
+   "value": "张道才/张亚波/张少波父子三人",
+   "detail": "一致行动人",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ]
+  },
+  {
+   "label": "控股方合计",
+   "value": "约39.03%",
+   "detail": "三花控股22.54%+三花绿能15.79%+张亚波0.70%",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ]
+  },
+  {
+   "label": "H股IPO募资",
+   "value": "91.77亿港元(净额)",
+   "detail": "2025-06-23",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ]
+  },
+  {
+   "label": "资产负债率",
+   "value": "35.29%",
+   "detail": "2026Q3，货币资金136亿覆盖有息负债39亿",
+   "sources": [
+    "S-002050-MARKET",
+    "S-002050-H1",
+    "S-002050-AR",
+    "S-002050-H",
+    "S-002050-GREEN",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-IPO"
+   ]
+  }
+ ]
+}

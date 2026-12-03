@@ -1,0 +1,986 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国船舶 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（国泰军工ETF权重5.42%）",
+  "root_id": "co-cs",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "国资委—中国船舶集团—中船工业集团26.68%控股，五家一致行动人合计约47.93%；2025-09换股吸收合并中国重工(发行30.53亿股)成A股中船系唯一船舶总装平台，解决同业竞争；国风投/信达/国新宏盛/国调基金构成国家队财务持股群。",
+  "core_ids": [
+   "co-cs",
+   "gov-sasac",
+   "co-csg"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cs",
+   "name": "中国船舶工业股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "全球最大船舶总装上市平台(600150.SH)，吸收合并中国重工后总股本75.26亿股",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中国船舶"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "5",
+   "summary": "最终控制人",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "co-csg",
+   "name": "中国船舶集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "5",
+   "summary": "实际控制人，100%持中船工业集团与中船重工集团",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中国船舶集团"
+  },
+  {
+   "id": "co-csig",
+   "name": "中国船舶工业集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "5",
+   "summary": "控股股东，持26.68%",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中船工业集团"
+  },
+  {
+   "id": "co-csri",
+   "name": "中国船舶重工集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "4",
+   "summary": "第二大股东持14.01%，原中国重工控股股东",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中船重工集团"
+  },
+  {
+   "id": "co-dlship",
+   "name": "大连船舶投资控股有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "3",
+   "summary": "一致行动人持3.48%",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "大船投资"
+  },
+  {
+   "id": "co-csdef",
+   "name": "中船海洋与防务装备股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "3",
+   "summary": "600685.SH，一致行动人持2.89%",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中船防务"
+  },
+  {
+   "id": "co-wuhan",
+   "name": "武汉武船投资控股有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "2",
+   "summary": "一致行动人持0.87%",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "武船投资"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "3",
+   "summary": "陆股通持3.18%，第一大非国有股东",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-riskfund",
+   "name": "中国国有资本风险投资基金股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "2",
+   "summary": "中国国新体系持2.28%",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国风投基金"
+  },
+  {
+   "id": "co-cinda",
+   "name": "中国信达资产管理股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "2",
+   "summary": "四大AMC之一，债转股持股1.55%",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中国信达"
+  },
+  {
+   "id": "co-guoxin-hs",
+   "name": "国新宏盛投资(北京)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "2",
+   "summary": "中国国新体系，2026Q3新进持0.87%",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国新宏盛"
+  },
+  {
+   "id": "co-reformfund",
+   "name": "中国国有企业结构调整基金股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cs-sh",
+   "importance": "2",
+   "summary": "中国诚通体系持0.65%",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国调基金"
+  },
+  {
+   "id": "co-cs-fin",
+   "name": "中船财务有限责任公司/中国船舶工业贸易等集团内金融贸易平台",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cs-related",
+   "importance": "2",
+   "summary": "关联交易网络：金融服务协议+国际贸易(含香港/BVI)",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中船财务/贸易"
+  },
+  {
+   "id": "co-cs-yards",
+   "name": "青岛北海造船/渤海造船/广船国际/江南造船等兄弟船厂",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cs-related",
+   "importance": "2",
+   "summary": "同一控制下关联方，物资采购/贸易/设计/研究院网络",
+   "aliases": [],
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中船系船厂"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-cs-1",
+   "from": "gov-sasac",
+   "to": "co-csg",
+   "type": "ownership",
+   "label": "国资委持中国船舶集团100%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cs-2",
+   "from": "co-csg",
+   "to": "co-csig",
+   "type": "ownership",
+   "label": "中国船舶集团100%持中船工业集团",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cs-3",
+   "from": "co-csg",
+   "to": "co-csri",
+   "type": "ownership",
+   "label": "中国船舶集团100%持中船重工集团",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cs-4",
+   "from": "co-csig",
+   "to": "co-cs",
+   "type": "ownership",
+   "label": "中船工业集团持26.68%控股股东",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 26.68
+  },
+  {
+   "id": "r-cs-5",
+   "from": "co-csri",
+   "to": "co-cs",
+   "type": "ownership",
+   "label": "中船重工集团持14.01%第二大股东",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 14.01
+  },
+  {
+   "id": "r-cs-6",
+   "from": "co-dlship",
+   "to": "co-cs",
+   "type": "ownership",
+   "label": "大船投资一致行动人持3.48%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 3.48
+  },
+  {
+   "id": "r-cs-7",
+   "from": "co-csdef",
+   "to": "co-cs",
+   "type": "ownership",
+   "label": "中船防务一致行动人持2.89%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 2.89
+  },
+  {
+   "id": "r-cs-8",
+   "from": "co-wuhan",
+   "to": "co-cs",
+   "type": "ownership",
+   "label": "武船投资一致行动人持0.87%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 0.87
+  },
+  {
+   "id": "r-cs-9",
+   "from": "co-csig",
+   "to": "co-cs",
+   "type": "ownership",
+   "label": "中船系一致行动人合计约47.93%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 47.93,
+   "detail": "三季报口径(第1/2/3/5/9名一致行动)，重组报告书曾预测49.29%"
+  },
+  {
+   "id": "r-cs-10",
+   "from": "co-hkscc",
+   "to": "co-cs",
+   "type": "ownership",
+   "label": "陆股通持3.18%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 3.18
+  },
+  {
+   "id": "r-cs-11",
+   "from": "co-riskfund",
+   "to": "co-cs",
+   "type": "ownership",
+   "label": "国风投基金持2.28%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 2.28
+  },
+  {
+   "id": "r-cs-12",
+   "from": "co-cinda",
+   "to": "co-cs",
+   "type": "ownership",
+   "label": "中国信达债转股持1.55%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 1.55
+  },
+  {
+   "id": "r-cs-13",
+   "from": "co-guoxin-hs",
+   "to": "co-cs",
+   "type": "ownership",
+   "label": "国新宏盛新进持0.87%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 0.87
+  },
+  {
+   "id": "r-cs-14",
+   "from": "co-reformfund",
+   "to": "co-cs",
+   "type": "ownership",
+   "label": "国调基金持0.65%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 0.65
+  },
+  {
+   "id": "r-cs-15",
+   "from": "co-csg",
+   "to": "co-cs-yards",
+   "type": "partnership",
+   "label": "集团控制兄弟船厂/配套/科研院所",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cs-16",
+   "from": "co-csg",
+   "to": "co-cs-fin",
+   "type": "partnership",
+   "label": "集团财务公司与贸易平台",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "percent": 100.0
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-600150-MARKET",
+   "title": "本地行情库 market.duckdb：中国船舶 年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-600150-Q3",
+   "title": "中国船舶2026年第三季度报告",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2026/10/31/1225647448.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "中国船舶",
+   "locator": "二、股东信息"
+  },
+  {
+   "id": "S-600150-NEWSQ3",
+   "title": "中国船舶2026Q3主要股东（中国金融信息网）",
+   "url": "https://www.cnfin.com/announ/detail/index.html?dannoun=lcdetail&id=846693780288",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "中国船舶",
+   "locator": "一致行动人说明"
+  },
+  {
+   "id": "S-600150-MERGE",
+   "title": "千亿元资产重组催生全球最大造船上市公司",
+   "url": "https://www.financialnews.com.cn/2025-07/08/content_428839.html",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "金融时报",
+   "locator": "换股吸收合并中国重工"
+  },
+  {
+   "id": "S-600150-AR",
+   "title": "中国船舶2024年年度报告（关联方清单）",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2025/04/30/1223419094.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "中国船舶",
+   "locator": "其他关联方情况"
+  },
+  {
+   "id": "S-600150-DEEP",
+   "title": "中国船舶深度研究：全球造船龙头资产整合",
+   "url": "https://stockfinance.sina.cn/stock/go.php/paper/reportid/844695890599/index.phtml",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "新浪财经",
+   "locator": "2026"
+  },
+  {
+   "id": "S-600150-QCC",
+   "title": "企查查工商库交叉验证（get_shareholder_info/get_actual_controller，T+0官方登记口径）",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "publisher": "企查查",
+   "published_at": "2026-12-04",
+   "observed_at": "2026-12-04",
+   "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
+   "locator": ""
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-cs-ctrl",
+   "title": "国资委—中国船舶集团—两家中船集团合计控制约47.93%，央企绝对控股",
+   "text": "控股股东中船工业集团26.68%，第二大股东中船重工集团14.01%(原中国重工控股股东换股转入)，加大船投资3.48%/中船防务2.89%/武船投资0.87%五家一致行动人合计约47.93%；全流通无质押，控制权近三年未变。",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-cs",
+    "gov-sasac",
+    "co-csg",
+    "co-csig"
+   ]
+  },
+  {
+   "id": "f-cs-merge",
+   "title": "2025-09换股吸收合并中国重工，总股本扩至75.26亿股成唯一总装平台",
+   "text": "换股比例1:0.1339，发行30.53亿股，2025-09-16完成换股上市，中国重工终止上市并纳入合并；解决同业竞争，从『双子星』变『一舰』，实控人/最终控制人均不变。2025营收1519.78亿、归母净利78.48亿(+86%)。",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-cs",
+    "co-csri"
+   ]
+  },
+  {
+   "id": "f-cs-funds",
+   "title": "国家队+债转股股东群：国风投2.28%+信达1.55%+国新宏盛0.87%+国调0.65%",
+   "text": "四大国有资本运作主体同时位列前十，均为财务性持股无表决权特别安排，构成国有股东+国资基金双层稳定结构。",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-riskfund",
+    "co-cinda",
+    "co-guoxin-hs"
+   ]
+  },
+  {
+   "id": "f-cs-network",
+   "title": "中船系关联生态：集团内船厂/配套/贸易/财务公司网络",
+   "text": "受同一控制的兄弟船厂(北海/渤海/广船/江南等)、配套(重工齿轮箱/华渝电气/火炬能源)、贸易(含香港/BVI平台)、中船财务(资金归集金融服务协议)、科研院所构成庞大关联交易网。集团另有中船防务600685/中国海防600764/中船科技600072等平台，中国船舶是唯一总装整合平台。",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-cs-yards",
+    "co-cs-fin",
+    "co-csdef"
+   ]
+  },
+  {
+   "id": "f-cs-holder",
+   "title": "筹码连续四季集中：股东户数81.45万→55.50万户",
+   "text": "2025-12至2026-09股东户数从81.45万户降至55.50万户(单季-9.59%)，人均持股9240→13560股；陆股通3.18%稳定，公募279只合计2.95亿股环比+0.40pct。",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-hkscc",
+    "co-cs"
+   ]
+  },
+  {
+   "id": "f-qcc-600150-xverify",
+   "title": "企查查工商库交叉验证一致",
+   "text": "企查查工商库逐值精确一致：中船工业集团26.68%、中船重工集团14.01%、大船投资3.48%、中船海防2.89%、武船控股0.87%；中船系合计47.93%=26.68+14.01+3.48+2.89+0.87复核成立。实控人=中国船舶集团有限公司，与档案一致。",
+   "sources": [
+    "S-600150-QCC"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "1998-05-20",
+   "title": "沪东重机上市",
+   "text": "",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ]
+  },
+  {
+   "date": "2007-01-01",
+   "title": "重大资产重组更名中国船舶",
+   "text": "",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ]
+  },
+  {
+   "date": "2020-01-01",
+   "title": "注入江南造船/广船国际，营收跃升552.44亿",
+   "text": "",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ]
+  },
+  {
+   "date": "2025-01-07",
+   "title": "国资委等原则同意换股吸收合并中国重工方案",
+   "text": "",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-cs",
+    "co-csri"
+   ]
+  },
+  {
+   "date": "2025-09-16",
+   "title": "换股完成，新增30.53亿股上市，中国重工终止上市",
+   "text": "总股本由44.72亿增至75.26亿股。",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ]
+  },
+  {
+   "date": "2026-08-26",
+   "title": "完成注册资本工商变更登记",
+   "text": "",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "国新宏盛新进前十，股东户数降至55.50万户",
+   "text": "",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-guoxin-hs"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "最终控制人",
+   "value": "国务院国资委",
+   "detail": "经中国船舶集团",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "中船工业集团26.68%",
+   "detail": "一致行动人合计约47.93%",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ]
+  },
+  {
+   "label": "总股本",
+   "value": "75.26亿股",
+   "detail": "2025-09换股吸收合并中国重工后",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ]
+  },
+  {
+   "label": "2025营收/归母净利",
+   "value": "1519.78亿/78.48亿(+86%)",
+   "detail": "吸收合并追溯调整",
+   "sources": [
+    "S-600150-MARKET",
+    "S-600150-Q3",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ]
+  }
+ ]
+}

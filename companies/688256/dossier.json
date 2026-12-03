@@ -1,0 +1,981 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "寒武纪 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（国联安半导体ETF权重5.63%）",
+  "root_id": "co-cambricon",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "陈天石以第一大股东28.32%+艾溪合伙GP支配7.26%合计35.58%表决权控盘，不靠AB股；中科院计算所经中科算源持15.56%参股不控股；全国十余家全资子公司+行歌科技(智驾)+三叶虫创投构筑生态，陆股通Q3减持至3.18%。",
+  "core_ids": [
+   "co-cambricon",
+   "p-chentianshi",
+   "co-zksy"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cambricon",
+   "name": "中科寒武纪科技股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "国产AI芯片龙头(688256.SH)，陈天石个人控盘35.6%表决权",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "寒武纪"
+  },
+  {
+   "id": "p-chentianshi",
+   "name": "陈天石",
+   "type": "person",
+   "status": "current",
+   "cluster": "cam-person",
+   "importance": "5",
+   "summary": "创始人/控股股东/实控人，直接28.32%+经艾溪合伙7.26%合计35.58%表决权",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "陈天石"
+  },
+  {
+   "id": "co-aixi",
+   "name": "北京艾溪科技中心(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cam-sh",
+   "importance": "4",
+   "summary": "核心员工持股平台7.26%，陈天石任执行事务合伙人及实控人",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "艾溪合伙"
+  },
+  {
+   "id": "co-aijiaxi",
+   "name": "北京艾加溪科技中心(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cam-sh",
+   "importance": "2",
+   "summary": "另一员工持股平台1.06%",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "艾加溪合伙"
+  },
+  {
+   "id": "co-zksy",
+   "name": "北京中科算源资产管理有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cam-sh",
+   "importance": "5",
+   "summary": "第二大股东15.56%，中科院计算所100%全资，创始股东战略背书",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中科算源"
+  },
+  {
+   "id": "co-cas",
+   "name": "中国科学院计算技术研究所",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cam-sh",
+   "importance": "3",
+   "summary": "中科算源100%股东，技术孵化方",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中科院计算所"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cam-sh",
+   "importance": "3",
+   "summary": "陆股通持3.18%，2026Q3减持202.67万股",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-kc50",
+   "name": "华夏上证科创板50ETF等指数基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cam-sh",
+   "importance": "3",
+   "summary": "华夏科创50 1.43%+嘉实芯片0.73%+易方达科创50 0.65%，被动增持",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "科创50/芯片ETF"
+  },
+  {
+   "id": "p-zhangwei",
+   "name": "张炜",
+   "type": "person",
+   "status": "current",
+   "cluster": "cam-sh",
+   "importance": "2",
+   "summary": "自然人股东1.18%（2026Q2新进）",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "张炜"
+  },
+  {
+   "id": "co-sh-subs",
+   "name": "上海/安徽/雄安/苏州/西安/香港/南京/昆山/台州寒武纪等全资子公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cam-sub",
+   "importance": "3",
+   "summary": "全国性地域与技术布局，对子公司投资账面原值39.38亿",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "寒武纪子公司体系"
+  },
+  {
+   "id": "co-xingge",
+   "name": "寒武纪行歌(南京)科技有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cam-sub",
+   "importance": "3",
+   "summary": "控股子公司，智能驾驶芯片业务",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "行歌科技"
+  },
+  {
+   "id": "co-sanyechong",
+   "name": "南京三叶虫创业投资合伙企业(有限合伙)",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cam-inv",
+   "importance": "3",
+   "summary": "LP出资2.98亿(已投2.04亿/68.35%)，控制该基金，已投22个项目",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "三叶虫创投"
+  },
+  {
+   "id": "co-zksuanwang",
+   "name": "中科算网科技有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cam-inv",
+   "importance": "2",
+   "summary": "参股公司，2024年增资3000万构成关联交易",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中科算网"
+  },
+  {
+   "id": "co-jiadao",
+   "name": "台州嘉道智能壹号私募股权投资基金",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cam-inv",
+   "importance": "2",
+   "summary": "产业基金载体",
+   "aliases": [],
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "嘉道投资"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-cam-1",
+   "from": "p-chentianshi",
+   "to": "co-cambricon",
+   "type": "ownership",
+   "label": "陈天石直接持28.32%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 28.32
+  },
+  {
+   "id": "r-cam-2",
+   "from": "p-chentianshi",
+   "to": "co-aixi",
+   "type": "partnership",
+   "label": "陈天石为艾溪合伙执行事务合伙人及实控人",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cam-3",
+   "from": "co-aixi",
+   "to": "co-cambricon",
+   "type": "ownership",
+   "label": "艾溪合伙持7.26%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 7.26
+  },
+  {
+   "id": "r-cam-4",
+   "from": "p-chentianshi",
+   "to": "co-cambricon",
+   "type": "ownership",
+   "label": "合计控制35.58%表决权（无AB股/特别表决权）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 35.58,
+   "detail": "直接28.32%+艾溪7.26%，超过1/3特别决议否决权"
+  },
+  {
+   "id": "r-cam-5",
+   "from": "co-aijiaxi",
+   "to": "co-cambricon",
+   "type": "ownership",
+   "label": "艾加溪合伙持1.06%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 1.06
+  },
+  {
+   "id": "r-cam-6",
+   "from": "co-cas",
+   "to": "co-zksy",
+   "type": "ownership",
+   "label": "中科院计算所100%持中科算源",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cam-7",
+   "from": "co-zksy",
+   "to": "co-cambricon",
+   "type": "ownership",
+   "label": "中科算源持15.56%第二大股东",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 15.56
+  },
+  {
+   "id": "r-cam-8",
+   "from": "co-hkscc",
+   "to": "co-cambricon",
+   "type": "ownership",
+   "label": "陆股通持3.18%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 3.18
+  },
+  {
+   "id": "r-cam-9",
+   "from": "co-kc50",
+   "to": "co-cambricon",
+   "type": "ownership",
+   "label": "科创50/芯片ETF合计约2.81%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 2.81
+  },
+  {
+   "id": "r-cam-10",
+   "from": "p-zhangwei",
+   "to": "co-cambricon",
+   "type": "ownership",
+   "label": "自然人持1.18%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 1.18
+  },
+  {
+   "id": "r-cam-11",
+   "from": "co-cambricon",
+   "to": "co-sh-subs",
+   "type": "investment",
+   "label": "全资子公司网络",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cam-12",
+   "from": "co-cambricon",
+   "to": "co-xingge",
+   "type": "investment",
+   "label": "控股行歌科技(智能驾驶芯片)",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cam-13",
+   "from": "co-cambricon",
+   "to": "co-sanyechong",
+   "type": "investment",
+   "label": "LP出资三叶虫创投68.35%，控制该基金",
+   "date": "2021-10-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 68.35,
+   "detail": "拟投2.98亿，已投2.04亿，已投22个项目"
+  },
+  {
+   "id": "r-cam-14",
+   "from": "co-cambricon",
+   "to": "co-zksuanwang",
+   "type": "investment",
+   "label": "参股中科算网，增资3000万(关联交易)",
+   "date": "2024-01-01",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cam-15",
+   "from": "co-cambricon",
+   "to": "co-jiadao",
+   "type": "investment",
+   "label": "参股嘉道投资产业基金",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "percent": 100.0
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-688256-MARKET",
+   "title": "本地行情库 market.duckdb：寒武纪 年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-688256-AR",
+   "title": "寒武纪2024年年度报告（控股股东及实际控制人）",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2025/04/19/1223155683.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "寒武纪",
+   "locator": "四、控股股东及实际控制人情况"
+  },
+  {
+   "id": "S-688256-H1",
+   "title": "寒武纪2026年半年度报告（子公司/对外投资）",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2026/08/08/1225464969.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "寒武纪",
+   "locator": "第三节/第八节"
+  },
+  {
+   "id": "S-688256-2025H1",
+   "title": "寒武纪2025年半年度报告（释义：子公司与基金全称）",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2025/08/27/1224586025.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "寒武纪",
+   "locator": "第一节释义"
+  },
+  {
+   "id": "S-688256-Q3",
+   "title": "寒武纪2026Q3股东数据（三季报）",
+   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026102321404197aa0d46",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "每日经济新闻",
+   "locator": "2026-10-23"
+  },
+  {
+   "id": "S-688256-KY",
+   "title": "开源证券寒武纪首次覆盖报告（股权结构图）",
+   "url": "https://m.hibor.com.cn/wap_detail.aspx?id=f807796291745ab7970f2b2b6d73de45",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "开源证券",
+   "locator": "2026-11-19"
+  },
+  {
+   "id": "S-688256-IPO",
+   "title": "寒武纪IPO股权深度分析（国资分散持股格局）",
+   "url": "https://ima.qq.com/wiki/?shareId=bc1a637efe3b68a9dc8a57139292fbae4fc100ce2a1c0bb4c3f61ac2d91aa3a0",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "券商研报汇编",
+   "locator": "发行前股权"
+  },
+  {
+   "id": "S-688256-QCC",
+   "title": "企查查工商库交叉验证（get_shareholder_info/get_actual_controller，T+0官方登记口径）",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "publisher": "企查查",
+   "published_at": "2026-12-04",
+   "observed_at": "2026-12-04",
+   "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
+   "locator": ""
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-cam-ctrl",
+   "title": "陈天石以『第一大股东+员工平台GP』双重身份控制35.6%表决权，不靠AB股",
+   "text": "直接持股28.32%+担任艾溪合伙执行事务合伙人支配7.26%=35.58%表决权；超过1/3即具特别决议(修改章程/增减资/合并分立/股权激励)否决权，其余股东均5%以下无抗衡联合体。IPO前合计控制41.71%，上市摊薄后降至35%但控制力未变。无一致行动协议、无特别表决权(科创企业同股同权)。",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "entity_ids": [
+    "co-cambricon",
+    "p-chentianshi",
+    "co-aixi"
+   ]
+  },
+  {
+   "id": "f-cam-zksy",
+   "title": "国资护航：中科院计算所经中科算源持15.56%，参股不控股",
+   "text": "中科算源为中科院计算所100%全资国有独资平台，2016年与陈天石共同出资创立寒武纪，现为第二大股东，定位技术研发/产业资源战略背书、不参与日常经营。招股书穿透国资背景合计约32.8%分散于十余主体(中科院系19.79%+国投系7.35%+国新系2.86%+国调/金石/中金2.83%)，从未形成联合体。",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "entity_ids": [
+    "co-zksy",
+    "co-cas"
+   ]
+  },
+  {
+   "id": "f-cam-subs",
+   "title": "全国十余家全资子公司+行歌科技(智驾)+三叶虫创投产业基金",
+   "text": "全资子公司覆盖上海/安徽/雄安/苏州/西安/香港/南京/昆山/台州，二级子公司上海埃迪卡拉→上海硅算；控股行歌科技做智能驾驶芯片。以LP身份出资三叶虫创投2.98亿(已投2.04亿/68.35%并控制，已投22个项目)。2026H1对子公司投资账面原值39.38亿(减值2.80亿)，对外股权投资2.15亿。",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "entity_ids": [
+    "co-sh-subs",
+    "co-xingge",
+    "co-sanyechong"
+   ]
+  },
+  {
+   "id": "f-cam-flow",
+   "title": "陆股通Q3减持至3.18%，科创50/芯片ETF被动增持形成方向背离",
+   "text": "陆股通从2026Q2的2201.8万股(3.50%)降至Q3的1999.14万股(3.18%)；同期华夏科创50ETF增491.52万股、嘉实芯片ETF增114.76万股、易方达科创50增166.33万股。股东户数单季增23.57%至7.2万户，高位筹码分散化。",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "entity_ids": [
+    "co-hkscc",
+    "co-kc50"
+   ]
+  },
+  {
+   "id": "f-qcc-688256-xverify",
+   "title": "企查查工商库交叉验证一致",
+   "text": "企查查工商库逐值精确一致：陈天石28.32%、中科算源15.56%、艾溪合伙7.26%；表决权35.58%=28.32+7.26复核成立。另注：QCC受益股份口径陈天石29.0317%（不含员工平台表决权归集），与档案表决权口径方向一致、非冲突。",
+   "sources": [
+    "S-688256-QCC"
+   ],
+   "entity_ids": [
+    "co-cambricon"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2016-03-15",
+   "title": "陈天石与中科算源共同出资创立寒武纪",
+   "text": "",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "entity_ids": [
+    "p-chentianshi",
+    "co-zksy"
+   ]
+  },
+  {
+   "date": "2020-07-20",
+   "title": "科创板上市（发行价64.39元）",
+   "text": "",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "entity_ids": [
+    "co-cambricon"
+   ]
+  },
+  {
+   "date": "2021-10-01",
+   "title": "签署三叶虫创投基金投资协议",
+   "text": "拟投2.98亿，助力公司生态建设。",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "entity_ids": [
+    "co-sanyechong"
+   ]
+  },
+  {
+   "date": "2024-01-01",
+   "title": "向参股公司中科算网增资3000万元（关联交易）",
+   "text": "",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "entity_ids": [
+    "co-zksuanwang"
+   ]
+  },
+  {
+   "date": "2026-05-21",
+   "title": "陈天石送转增持5857万股至1.781亿股",
+   "text": "系股本转增而非增持。",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "entity_ids": [
+    "p-chentianshi"
+   ]
+  },
+  {
+   "date": "2026-08-18",
+   "title": "6名高管获授2026限制性股票（授予价49.40元）",
+   "text": "",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "entity_ids": [
+    "p-chentianshi"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "陆股通减持至3.18%，股东户数增至7.2万户",
+   "text": "",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ],
+   "entity_ids": [
+    "co-hkscc"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "实际控制人",
+   "value": "陈天石（35.58%表决权）",
+   "detail": "直接28.32%+艾溪合伙7.26%",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ]
+  },
+  {
+   "label": "第二大股东",
+   "value": "中科院计算所系中科算源15.56%",
+   "detail": "创始股东战略背书",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ]
+  },
+  {
+   "label": "控制权特征",
+   "value": "无AB股/无特别表决权",
+   "detail": "超1/3特别决议否决权",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ]
+  },
+  {
+   "label": "2026Q3股东户数",
+   "value": "72,004户(环比+23.57%)",
+   "detail": "高位筹码分散",
+   "sources": [
+    "S-688256-MARKET",
+    "S-688256-AR",
+    "S-688256-H1",
+    "S-688256-2025H1",
+    "S-688256-Q3",
+    "S-688256-KY",
+    "S-688256-IPO"
+   ]
+  }
+ ]
+}

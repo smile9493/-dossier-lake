@@ -1,0 +1,1254 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "长江电力 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（广发电力ETF权重10.02%）",
+  "root_id": "co-cypd",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "国资委—三峡集团(100%)—长江电力(约53.2%)央企绝对控股；参股国投电力17.39%/湖北能源30.42%/川投能源9.94%等构成电力资本网，2026前三季投资净收益39.67亿元占利润总额12.4%，是集团85%净利润来源。",
+  "core_ids": [
+   "co-cypd",
+   "gov-sasac",
+   "co-ctg"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cypd",
+   "name": "中国长江电力股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "全球最大水电上市公司，三峡集团控股旗舰(600900.SH)",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "长江电力"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cypd-sh",
+   "importance": "5",
+   "summary": "三峡集团控股股东及实控人，持股100%",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "co-ctg",
+   "name": "中国长江三峡集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cypd-sh",
+   "importance": "5",
+   "summary": "直接持长江电力43.46%，与一致行动人合计约53.2%，控股股东",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "三峡集团"
+  },
+  {
+   "id": "co-ctgeco",
+   "name": "长江生态环保集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cypd-sh",
+   "importance": "3",
+   "summary": "三峡集团全资子公司，持长江电力4.00%",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "长江生态环保"
+  },
+  {
+   "id": "co-ctg-con",
+   "name": "中国三峡建工(集团)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cypd-sh",
+   "importance": "3",
+   "summary": "三峡集团全资子公司，持长江电力3.60%",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "三峡建工"
+  },
+  {
+   "id": "co-ctg-ind",
+   "name": "长江三峡集团实业发展(北京)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cypd-sh",
+   "importance": "2",
+   "summary": "三峡集团全资子公司，持长江电力1.86%",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "三峡实业发展"
+  },
+  {
+   "id": "co-sc-energy",
+   "name": "四川省能源投资集团有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cypd-sh",
+   "importance": "3",
+   "summary": "四川地方国企，持长江电力3.75%（溪洛渡/向家坝收购对价股）",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "川能投"
+  },
+  {
+   "id": "co-yn-energy",
+   "name": "云南省能源集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cypd-sh",
+   "importance": "2",
+   "summary": "云南地方国企，持长江电力2.28%",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "云南能投"
+  },
+  {
+   "id": "co-pingan-life",
+   "name": "中国平安人寿保险股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cypd-sh",
+   "importance": "2",
+   "summary": "持长江电力4.04%，保险资金",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "平安人寿"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cypd-sh",
+   "importance": "3",
+   "summary": "陆股通持长江电力4.90%，2026Q3增持6924万股",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-sdg",
+   "name": "国投电力控股股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cypd-inv",
+   "importance": "4",
+   "summary": "长江电力权益法参股17.39%（直接13.05%+间接4.34%），派1名董事",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国投电力"
+  },
+  {
+   "id": "co-hbny",
+   "name": "湖北能源集团股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cypd-inv",
+   "importance": "4",
+   "summary": "长江电力参股30.42%（三峡集团另直接控股51%）",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "湖北能源"
+  },
+  {
+   "id": "co-ctny",
+   "name": "四川川投能源股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cypd-inv",
+   "importance": "3",
+   "summary": "长江电力参股9.94%，派1名董事",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "川投能源"
+  },
+  {
+   "id": "co-glgd",
+   "name": "广西桂冠电力股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cypd-inv",
+   "importance": "3",
+   "summary": "长江电力参股13.02%，派1名董事",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "桂冠电力"
+  },
+  {
+   "id": "co-gzdev",
+   "name": "广州发展集团股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cypd-inv",
+   "importance": "2",
+   "summary": "长江电力参股15.52%",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "广州发展"
+  },
+  {
+   "id": "co-shenergy",
+   "name": "申能股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cypd-inv",
+   "importance": "2",
+   "summary": "长江电力参股11.59%",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "申能股份"
+  },
+  {
+   "id": "co-sxwater",
+   "name": "重庆三峡水利电力(集团)股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cypd-inv",
+   "importance": "2",
+   "summary": "长江电力参股21.99%",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "三峡水利"
+  },
+  {
+   "id": "co-sxfin",
+   "name": "三峡财务有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cypd-inv",
+   "importance": "2",
+   "summary": "长江电力参股19.35%，集团财务公司",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "三峡财务"
+  },
+  {
+   "id": "co-dhins",
+   "name": "鼎和财产保险股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cypd-inv",
+   "importance": "2",
+   "summary": "长江电力参股15%，保险牌照",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "鼎和财险"
+  },
+  {
+   "id": "co-qh-energy",
+   "name": "三峡集团青海能源投资有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cypd-inv",
+   "importance": "2",
+   "summary": "2026-09新设注册资本10亿，三峡能源34%+长江三峡投资33%+长江电力33%",
+   "aliases": [],
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "青海能源投资"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-cypd-1",
+   "from": "gov-sasac",
+   "to": "co-ctg",
+   "type": "ownership",
+   "label": "国资委持三峡集团100%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cypd-2",
+   "from": "co-ctg",
+   "to": "co-cypd",
+   "type": "ownership",
+   "label": "三峡集团直接持长江电力43.46%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 43.46
+  },
+  {
+   "id": "r-cypd-3",
+   "from": "co-ctgeco",
+   "to": "co-cypd",
+   "type": "ownership",
+   "label": "长江生态环保持4.00%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 4.0
+  },
+  {
+   "id": "r-cypd-4",
+   "from": "co-ctg-con",
+   "to": "co-cypd",
+   "type": "ownership",
+   "label": "三峡建工持3.60%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 3.6
+  },
+  {
+   "id": "r-cypd-5",
+   "from": "co-ctg-ind",
+   "to": "co-cypd",
+   "type": "ownership",
+   "label": "三峡实业发展持1.86%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 1.86
+  },
+  {
+   "id": "r-cypd-6",
+   "from": "co-ctg",
+   "to": "co-cypd",
+   "type": "ownership",
+   "label": "三峡集团及一致行动人合计约53.2%（增持后53.23%）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 53.23,
+   "detail": "43.46%直接+4.00%+3.60%+1.86%间接；2025-08至2026-08增持1.62亿股44.99亿元"
+  },
+  {
+   "id": "r-cypd-7",
+   "from": "co-ctg",
+   "to": "co-ctgeco",
+   "type": "ownership",
+   "label": "三峡集团100%持长江生态环保",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cypd-8",
+   "from": "co-ctg",
+   "to": "co-ctg-con",
+   "type": "ownership",
+   "label": "三峡集团100%持三峡建工",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-cypd-9",
+   "from": "co-sc-energy",
+   "to": "co-cypd",
+   "type": "ownership",
+   "label": "川能投持3.75%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 3.75
+  },
+  {
+   "id": "r-cypd-10",
+   "from": "co-yn-energy",
+   "to": "co-cypd",
+   "type": "ownership",
+   "label": "云南能投持2.28%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 2.28
+  },
+  {
+   "id": "r-cypd-11",
+   "from": "co-pingan-life",
+   "to": "co-cypd",
+   "type": "ownership",
+   "label": "平安人寿持4.04%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 4.04
+  },
+  {
+   "id": "r-cypd-12",
+   "from": "co-hkscc",
+   "to": "co-cypd",
+   "type": "ownership",
+   "label": "港结算(陆股通)持4.90%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 4.9
+  },
+  {
+   "id": "r-cypd-13",
+   "from": "co-cypd",
+   "to": "co-sdg",
+   "type": "investment",
+   "label": "参股国投电力17.39%（权益法）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 17.39
+  },
+  {
+   "id": "r-cypd-14",
+   "from": "co-cypd",
+   "to": "co-hbny",
+   "type": "investment",
+   "label": "参股湖北能源30.42%（权益法）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 30.42
+  },
+  {
+   "id": "r-cypd-15",
+   "from": "co-cypd",
+   "to": "co-ctny",
+   "type": "investment",
+   "label": "参股川投能源9.94%（权益法）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 9.94
+  },
+  {
+   "id": "r-cypd-16",
+   "from": "co-cypd",
+   "to": "co-glgd",
+   "type": "investment",
+   "label": "参股桂冠电力13.02%（权益法）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 13.02
+  },
+  {
+   "id": "r-cypd-17",
+   "from": "co-cypd",
+   "to": "co-gzdev",
+   "type": "investment",
+   "label": "参股广州发展15.52%（权益法）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 15.52
+  },
+  {
+   "id": "r-cypd-18",
+   "from": "co-cypd",
+   "to": "co-shenergy",
+   "type": "investment",
+   "label": "参股申能股份11.59%（权益法）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 11.59
+  },
+  {
+   "id": "r-cypd-19",
+   "from": "co-cypd",
+   "to": "co-sxwater",
+   "type": "investment",
+   "label": "参股三峡水利21.99%（权益法）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 21.99
+  },
+  {
+   "id": "r-cypd-20",
+   "from": "co-cypd",
+   "to": "co-sxfin",
+   "type": "investment",
+   "label": "参股三峡财务19.35%（权益法）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 19.35
+  },
+  {
+   "id": "r-cypd-21",
+   "from": "co-cypd",
+   "to": "co-dhins",
+   "type": "investment",
+   "label": "参股鼎和财险15%（权益法）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 15.0
+  },
+  {
+   "id": "r-cypd-22",
+   "from": "co-cypd",
+   "to": "co-qh-energy",
+   "type": "investment",
+   "label": "与三峡能源/长江三峡投资共设青海能源投资33%",
+   "date": "2026-09-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "percent": 33.0
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-600900-MARKET",
+   "title": "本地行情库 market.duckdb：长江电力 年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-600900-Q3",
+   "title": "长江电力2026年三季报（六库联调发电量利润双创新高）",
+   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261031000216a6e594d7",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "每日经济新闻",
+   "locator": "三季报/控股股东增持"
+  },
+  {
+   "id": "S-600900-H1",
+   "title": "长江电力2025年半年度报告（合营联营企业持股表）",
+   "url": "https://file.finance.qq.com/finance/hs/pdf/2025/08/30/1224627986.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "长江电力",
+   "locator": "154/196页 持股表"
+  },
+  {
+   "id": "S-600900-RATING",
+   "title": "中国长江三峡集团2026年科创债信用评级报告",
+   "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-07-01/245477_20260701_18EX.pdf",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "中诚信国际",
+   "locator": "产权结构/主要子公司表"
+  },
+  {
+   "id": "S-600900-TRACK",
+   "title": "长江电力2026年度跟踪评级报告",
+   "url": "https://www.sse.com.cn/disclosure/bond/announcement/corporate/c/new/2026-06-25/120303_20260625_RDBH.pdf",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "中诚信国际",
+   "locator": "附二 股权结构图"
+  },
+  {
+   "id": "S-600900-NEWS",
+   "title": "三峡集团增持湖北能源至51%",
+   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026111721004394d52b65",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "观点网",
+   "locator": "2026-11-17"
+  },
+  {
+   "id": "S-600900-QH",
+   "title": "长江电力等成立三峡集团青海能源投资(注册资本10亿)",
+   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20260922155547b6357ce8",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "天眼查",
+   "locator": "2026-09"
+  },
+  {
+   "id": "S-600900-QCC",
+   "title": "企查查工商库交叉验证（get_shareholder_info/get_actual_controller，T+0官方登记口径）",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "publisher": "企查查",
+   "published_at": "2026-12-04",
+   "observed_at": "2026-12-04",
+   "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
+   "locator": ""
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-cypd-ctrl",
+   "title": "国资委—三峡集团—长江电力三层央企绝对控股",
+   "text": "国资委持三峡集团100%，三峡集团直接持长江电力43.46%，加长江生态环保4.00%/三峡建工3.60%/实业发展1.86%共约53.2%；2025-08至2026-08三峡集团增持1.62亿股44.99亿元。公司2025-10完成同一控制下企业合并。",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "entity_ids": [
+    "co-cypd",
+    "gov-sasac",
+    "co-ctg"
+   ]
+  },
+  {
+   "id": "f-cypd-inv",
+   "title": "电力资本网：参股十余家水电/电网/金融机构，投资净收益占利润总额12.4%",
+   "text": "权益法参股国投电力17.39%、湖北能源30.42%、川投能源9.94%、桂冠电力13.02%、广州发展15.52%、申能股份11.59%、三峡水利21.99%、三峡财务19.35%、鼎和财险15%。2026前三季投资净收益39.67亿元，占利润总额319.23亿元的12.4%；应收股利国投电力6.35亿、申能2.55亿、川投1.94亿。",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "entity_ids": [
+    "co-sdg",
+    "co-hbny",
+    "co-sxfin"
+   ]
+  },
+  {
+   "id": "f-cypd-group",
+   "title": "三峡集团三大上市平台：长江电力贡献85%净利润",
+   "text": "2025年三峡集团持长江电力53.24%、三峡能源53.34%、湖北能源50.80%；三家净利润349.49/41.23/20.28亿元，长江电力占三家合计的85%。湖北能源为集团直接控股+长江电力参股30.42%的三级嵌套。",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "entity_ids": [
+    "co-cypd",
+    "co-ctg",
+    "co-hbny"
+   ]
+  },
+  {
+   "id": "f-cypd-holder",
+   "title": "股东高度分散化外的机构底仓：险资5.54%+陆股通4.90%",
+   "text": "2026Q3前十大合计71%；平安人寿4.04%+中国人寿1.50%险资合计5.54%（中国人寿Q3减持5008万股），陆股通增持6924万股至4.90%；被动指数基金（沪深300/上证50ETF）为主要流通持仓。股东户数63.1万户环比-18.58%。",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "entity_ids": [
+    "co-pingan-life",
+    "co-hkscc"
+   ]
+  },
+  {
+   "id": "f-qcc-600900-xverify",
+   "title": "企查查工商库交叉验证一致",
+   "text": "企查查+同花顺双源交叉验证：档案值43.46%与同花顺十大股东2026-09-30报告期精确一致（持股10,632,839,698股），其余九家股东逐值一致（港结算4.9/平安人寿4.04/生态环保4.0/川能投3.75/三峡建工3.6/云能2.28/三峡实业1.86/云能水电1.63/人寿1.5）；企查查在册快照43.18%（2026-10-30）为更晚时点，属报告期差异而非错误。国资委受益终值52.7297%，控制链方向一致。",
+   "sources": [
+    "S-600900-QCC"
+   ],
+   "entity_ids": [
+    "co-cypd"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2003-11-01",
+   "title": "长江电力在上交所上市",
+   "text": "全球最大水电上市公司，运营三峡/葛洲坝电站。",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "entity_ids": [
+    "co-cypd"
+   ]
+  },
+  {
+   "date": "2016-01-01",
+   "title": "收购溪洛渡/向家坝电站，引入川能投/云南能投作为交易对手",
+   "text": "四川能投、云南能源成为主要股东，带资源换股权烙印。",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "entity_ids": [
+    "co-sc-energy",
+    "co-yn-energy"
+   ]
+  },
+  {
+   "date": "2023-01-01",
+   "title": "收购乌东德/白鹤滩电站",
+   "text": "完成六库联调资产整合。",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "entity_ids": [
+    "co-cypd"
+   ]
+  },
+  {
+   "date": "2025-08-23",
+   "title": "三峡集团启动增持计划",
+   "text": "至2026-08-22累计增持1.62亿股、44.99亿元，持股升至53.23%。",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "entity_ids": [
+    "co-ctg"
+   ]
+  },
+  {
+   "date": "2025-10-01",
+   "title": "完成同一控制下企业合并",
+   "text": "对比较期财务数据追溯调整。",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "entity_ids": [
+    "co-cypd"
+   ]
+  },
+  {
+   "date": "2026-09-01",
+   "title": "参设三峡集团青海能源投资",
+   "text": "注册资本10亿，三峡能源34%/长江三峡投资33%/长江电力33%。",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "entity_ids": [
+    "co-qh-energy"
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "title": "三峡集团增持湖北能源至51%",
+   "text": "2026-11-03起6个月内增持4-8亿元，11-17累计增持1397.98万股。",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ],
+   "entity_ids": [
+    "co-ctg",
+    "co-hbny"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "实控人",
+   "value": "国务院国资委→三峡集团100%",
+   "detail": "中诚信评级报告2026-03/06",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ]
+  },
+  {
+   "label": "控股股东持股",
+   "value": "三峡集团系约53.2%",
+   "detail": "直接43.46%+一致行动人",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ]
+  },
+  {
+   "label": "参股金融/水电",
+   "value": "国投17.39%/湖北能源30.42%",
+   "detail": "2025半年报 权益法",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ]
+  },
+  {
+   "label": "投资净收益",
+   "value": "39.67亿元(占利润总额12.4%)",
+   "detail": "2026前三季度",
+   "sources": [
+    "S-600900-MARKET",
+    "S-600900-Q3",
+    "S-600900-H1",
+    "S-600900-RATING",
+    "S-600900-TRACK",
+    "S-600900-NEWS",
+    "S-600900-QH"
+   ]
+  }
+ ]
+}

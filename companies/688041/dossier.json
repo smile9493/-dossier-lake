@@ -1,0 +1,1295 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "海光信息 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（国联安半导体ETF权重5.89%）",
+  "root_id": "co-hygw",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "法律上无控股股东无实控人：中科曙光27.96%(自身亦无实控人，中科院计算所控制链已断)、成都国资三家一致行动17%、创始团队与员工平台16.40%制度性制衡；2025-05吸并中科曙光1159.67亿于2025-12终止，2026转向参股中科星云做生态外延。",
+  "core_ids": [
+   "co-hygw",
+   "co-sugon",
+   "co-hft"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-hygw",
+   "name": "海光信息技术股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "国产高端CPU/DCU龙头(688041.SH)，无控股股东无实控人",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "海光信息"
+  },
+  {
+   "id": "co-sugon",
+   "name": "曙光信息产业股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "5",
+   "summary": "603019.SH，第一大股东持27.96%，自身亦无实控人",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中科曙光"
+  },
+  {
+   "id": "co-hft",
+   "name": "天津海富天鼎科技合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "4",
+   "summary": "创始团队持股平台10.81%，实控人聂华",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "海富天鼎"
+  },
+  {
+   "id": "co-kshanhai",
+   "name": "昆山翰海",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "3",
+   "summary": "海富天鼎执行事务合伙人，聂华持80%",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "昆山翰海"
+  },
+  {
+   "id": "p-niehua",
+   "name": "聂华",
+   "type": "person",
+   "status": "current",
+   "cluster": "hg-person",
+   "importance": "3",
+   "summary": "海富天鼎实控人，中科院背景，中科可控董事长",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "聂华"
+  },
+  {
+   "id": "co-lanhai",
+   "name": "成都蓝海轻舟企业管理合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "4",
+   "summary": "员工持股平台5.59%，沙超群等高管激励权益",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "蓝海轻舟"
+  },
+  {
+   "id": "p-shachaoqun",
+   "name": "沙超群",
+   "type": "person",
+   "status": "current",
+   "cluster": "hg-person",
+   "importance": "3",
+   "summary": "海光信息董事/总经理/法定代表人",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "沙超群"
+  },
+  {
+   "id": "p-lijun",
+   "name": "历军",
+   "type": "person",
+   "status": "current",
+   "cluster": "hg-person",
+   "importance": "3",
+   "summary": "海光信息董事长兼中科曙光董事长/总经理",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "历军"
+  },
+  {
+   "id": "co-cd-cy",
+   "name": "成都产业投资集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "4",
+   "summary": "成都国资一致行动人，持7.21%",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "成都产投"
+  },
+  {
+   "id": "co-cd-gt",
+   "name": "成都高新投资集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "3",
+   "summary": "成都国资一致行动人，持5.92%",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "成都高投"
+  },
+  {
+   "id": "co-cd-jc",
+   "name": "成都高新集萃科技有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "3",
+   "summary": "成都国资一致行动人，持3.87%",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "成都集萃"
+  },
+  {
+   "id": "p-lijinyang",
+   "name": "李金阳",
+   "type": "person",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "2",
+   "summary": "自然人股东持2.83%",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "李金阳"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "2",
+   "summary": "陆股通持2.73%（2026-11-04口径）",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-kc50",
+   "name": "华夏上证科创板50ETF",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "2",
+   "summary": "被动指数基金持2.33%（2026-11-04口径）",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "科创50ETF"
+  },
+  {
+   "id": "co-guoxin",
+   "name": "国新投资有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "2",
+   "summary": "中国国新旗下央企资本持0.91%",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国新投资"
+  },
+  {
+   "id": "co-zksy",
+   "name": "北京中科算源资产管理有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "3",
+   "summary": "中科院计算所100%全资，中科曙光第一大股东14.68%",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中科算源"
+  },
+  {
+   "id": "co-cas",
+   "name": "中国科学院计算技术研究所",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hg-sh",
+   "importance": "2",
+   "summary": "中科算源唯一股东；在海光层面已无控制权链",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中科院计算所"
+  },
+  {
+   "id": "co-zhongke-xy",
+   "name": "中科星云（太空算力）",
+   "type": "institution",
+   "status": "current",
+   "cluster": "hg-inv",
+   "importance": "2",
+   "summary": "2026新设注册资本15亿，海光/中科曙光各出资0.7亿持4.67%",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中科星云"
+  },
+  {
+   "id": "co-hg-subs",
+   "name": "海光微电子/成都海光集成电路/海光云芯等子公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "hg-sub",
+   "importance": "2",
+   "summary": "全资及控股子公司网络(杭州/成都/上海/苏州)",
+   "aliases": [],
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "海光子公司"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-hg-1",
+   "from": "co-sugon",
+   "to": "co-hygw",
+   "type": "ownership",
+   "label": "中科曙光持27.96%第一大股东",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 27.96
+  },
+  {
+   "id": "r-hg-2",
+   "from": "co-hft",
+   "to": "co-hygw",
+   "type": "ownership",
+   "label": "海富天鼎持10.81%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 10.81
+  },
+  {
+   "id": "r-hg-3",
+   "from": "co-kshanhai",
+   "to": "co-hft",
+   "type": "partnership",
+   "label": "昆山翰海为海富天鼎执行事务合伙人",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-hg-4",
+   "from": "p-niehua",
+   "to": "co-kshanhai",
+   "type": "ownership",
+   "label": "聂华持昆山翰海80%，海富天鼎实控人",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 80.0
+  },
+  {
+   "id": "r-hg-5",
+   "from": "co-lanhai",
+   "to": "co-hygw",
+   "type": "ownership",
+   "label": "员工持股平台持5.59%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 5.59
+  },
+  {
+   "id": "r-hg-6",
+   "from": "co-cd-cy",
+   "to": "co-hygw",
+   "type": "ownership",
+   "label": "成都产投持7.21%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 7.21
+  },
+  {
+   "id": "r-hg-7",
+   "from": "co-cd-gt",
+   "to": "co-hygw",
+   "type": "ownership",
+   "label": "成都高投持5.92%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 5.92
+  },
+  {
+   "id": "r-hg-8",
+   "from": "co-cd-jc",
+   "to": "co-hygw",
+   "type": "ownership",
+   "label": "成都集萃持3.87%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 3.87
+  },
+  {
+   "id": "r-hg-9",
+   "from": "co-cd-cy",
+   "to": "co-cd-gt",
+   "type": "partnership",
+   "label": "成都国资三家一致行动人",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 100.0,
+   "detail": "成都产投+成都高投+成都集萃合计17.00%"
+  },
+  {
+   "id": "r-hg-10",
+   "from": "p-lijinyang",
+   "to": "co-hygw",
+   "type": "ownership",
+   "label": "自然人持2.83%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 2.83
+  },
+  {
+   "id": "r-hg-11",
+   "from": "co-hkscc",
+   "to": "co-hygw",
+   "type": "ownership",
+   "label": "陆股通持2.73%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 2.73
+  },
+  {
+   "id": "r-hg-12",
+   "from": "co-kc50",
+   "to": "co-hygw",
+   "type": "ownership",
+   "label": "科创50ETF持2.33%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 2.33
+  },
+  {
+   "id": "r-hg-13",
+   "from": "co-guoxin",
+   "to": "co-hygw",
+   "type": "ownership",
+   "label": "国新投资持0.91%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 0.91
+  },
+  {
+   "id": "r-hg-14",
+   "from": "co-cas",
+   "to": "co-zksy",
+   "type": "ownership",
+   "label": "中科院计算所100%持中科算源",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-hg-15",
+   "from": "co-zksy",
+   "to": "co-sugon",
+   "type": "ownership",
+   "label": "中科算源持中科曙光14.68%（第一大股东）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 14.68
+  },
+  {
+   "id": "r-hg-16",
+   "from": "p-lijun",
+   "to": "co-hygw",
+   "type": "employment",
+   "label": "历军兼任海光与中科曙光董事长",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-hg-17",
+   "from": "co-hygw",
+   "to": "co-zhongke-xy",
+   "type": "investment",
+   "label": "出资0.7亿参股中科星云4.67%",
+   "date": "2026-01-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 4.67
+  },
+  {
+   "id": "r-hg-18",
+   "from": "co-sugon",
+   "to": "co-zhongke-xy",
+   "type": "investment",
+   "label": "中科曙光出资0.7亿参股4.67%",
+   "date": "2026-01-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 4.67
+  },
+  {
+   "id": "r-hg-19",
+   "from": "co-hygw",
+   "to": "co-hg-subs",
+   "type": "investment",
+   "label": "全资及控股子公司网络",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-hg-20",
+   "from": "p-shachaoqun",
+   "to": "co-hygw",
+   "type": "employment",
+   "label": "沙超群任海光信息董事/总经理/法定代表人",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "percent": 100.0
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-688041-MARKET",
+   "title": "本地行情库 market.duckdb：海光信息 年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-688041-BUY",
+   "title": "回购事项前十名股东公告（2026-11-04口径）",
+   "url": "https://www.cnfin.com/announ/detail/index.html?dannoun=stibdetail&id=847557084509",
+   "kind": "official",
+   "observed_at": "2026-12-04",
+   "publisher": "海光信息",
+   "locator": "2026-11-10"
+  },
+  {
+   "id": "S-688041-HOLD",
+   "title": "海光信息股东与机构持仓（2026Q3）",
+   "url": "https://www.cnfin.com/announ/detail/index.html?dannoun=stibdetail&id=847557084509",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "neodata",
+   "locator": "2026-09-30"
+  },
+  {
+   "id": "S-688041-STOP",
+   "title": "海光信息吸并中科曙光重大资产重组终止",
+   "url": "https://webapp.feheadline.com/news/10565387/13094?ukey=f5ac803f67d1fdef3d4b3bbb4a37c6cc",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "央广网/财经头条",
+   "locator": "2025-12-09"
+  },
+  {
+   "id": "S-688041-MERGE",
+   "title": "海光+中科曙光算力航母董事席位分析",
+   "url": "https://www.stcn.com/article/detail/1961073.html",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "证券时报",
+   "locator": "换股比例1:0.5525"
+  },
+  {
+   "id": "S-688041-IPO",
+   "title": "海光信息科创板IPO获受理（招股书股东结构）",
+   "url": "https://news.cnstock.com/kcb,tt-202111-4779644.htm",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "中国证券网",
+   "locator": "2021-11"
+  },
+  {
+   "id": "S-688041-SUAN",
+   "title": "中科曙光控制权变更为无控股股东无实控人",
+   "url": "https://www.egsea.com/news/search.html?keyword=中科算源",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "证券时报e公司",
+   "locator": "2025-04-14"
+  },
+  {
+   "id": "S-688041-ZGS",
+   "title": "中科曙光三季报：持海光27.96%权益法核算",
+   "url": "https://new.qq.com/rain/a/20261028A07PVU00",
+   "kind": "media",
+   "observed_at": "2026-12-04",
+   "publisher": "21世纪经济报道",
+   "locator": "2026-10-28"
+  },
+  {
+   "id": "S-688041-QCC",
+   "title": "企查查工商库交叉验证（get_shareholder_info/get_actual_controller，T+0官方登记口径）",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "publisher": "企查查",
+   "published_at": "2026-12-04",
+   "observed_at": "2026-12-04",
+   "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
+   "locator": ""
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-hg-ctrl",
+   "title": "法律上无控股股东无实控人，四股力量制度性拆散",
+   "text": "中科曙光27.96%、成都国资三家一致行动17.00%、海富天鼎10.81%+蓝海轻舟5.59%(创始团队与员工平台合计16.40%)、市场化资金；前六大合计61.36%，任何一方单独不过30%，重大决策需他方默许。IPO时各方承诺36个月内不谋求控制权。",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-hygw",
+    "co-sugon",
+    "co-hft",
+    "co-cd-cy"
+   ]
+  },
+  {
+   "id": "f-hg-sugon",
+   "title": "第一大股东中科曙光自身亦无实控人，中科院计算所控制链已断裂",
+   "text": "中科曙光原控股股东中科算源(中科院计算所100%)持股降至14.68%，2025-04-14起变更为无控股股东无实控人；不存在『计算所→中科算源→中科曙光→海光』纵向控制链。历军一人兼两家公司董事长构成影子影响力，中科曙光以权益法核算海光27.96%(长期股权投资账面99.89亿，投资收益6.92亿约占其归母净利40%)。",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-sugon",
+    "co-zksy",
+    "co-cas",
+    "p-lijun"
+   ]
+  },
+  {
+   "id": "f-hg-cd",
+   "title": "成都国资17%：产业换股权的地方政府筹码",
+   "text": "成都产投7.21%+成都高投5.92%+成都集萃3.87%=17.00%为最大一致行动团；因海光子公司(成都海光集成电路/微电子)及后道产线/人才体系落址成都，属产业落地对价而非财务投资，更可能长期战略持有。",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-cd-cy",
+    "co-cd-gt",
+    "co-cd-jc"
+   ]
+  },
+  {
+   "id": "f-hg-merge",
+   "title": "2025-05吸并中科曙光(1159.67亿)于2025-12终止",
+   "text": "换股比例1:0.5525，海光换股价143.46元/曙光79.26元，为重组新规后首单A股上市公司间吸并；若完成将形成中科院系20.6%+成都国资15.91%+员工持股5.7%新结构。2025-12-09因『市场环境变化』终止（股价大幅波动），中科曙光当日一字跌停。",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-hygw",
+    "co-sugon"
+   ]
+  },
+  {
+   "id": "f-hg-kj",
+   "title": "2026新动作：参股中科星云(太空算力)4.67%，生态链外延不下并表",
+   "text": "中科星云注册资本15亿由16家主体发起，海光/中科曙光各出资0.7亿持4.67%，曙光数创1.33%，另有中科星图/星图测控/中科卫星等中科系主体，构成芯片—整机—星载—应用全链条尝试。",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-hygw",
+    "co-sugon",
+    "co-zhongke-xy"
+   ]
+  },
+  {
+   "id": "f-qcc-688041-xverify",
+   "title": "企查查工商库交叉验证一致",
+   "text": "企查查工商库逐值精确一致：中科曙光27.96%、天津海富天鼎10.81%；成都产投7.21%+高新投5.92%+高新集萃3.87%合计恰17.00%（蓝海轻舟为员工平台单列）。get_actual_controller无记录，与'法律上无控股股东'一致。",
+   "sources": [
+    "S-688041-QCC"
+   ],
+   "entity_ids": [
+    "co-hygw"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2014-10-24",
+   "title": "海光信息成立（天津）",
+   "text": "",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-hygw"
+   ]
+  },
+  {
+   "date": "2022-08-12",
+   "title": "科创板上市",
+   "text": "无控股股东无实际控制人作为风险项单列。",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-hygw"
+   ]
+  },
+  {
+   "date": "2025-04-01",
+   "title": "李国杰/孟宪棠因年龄辞任中科曙光/海光董事长",
+   "text": "历军接任海光董事长。",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "p-lijun"
+   ]
+  },
+  {
+   "date": "2025-04-14",
+   "title": "中科曙光变更为无控股股东无实控人",
+   "text": "中科算源持股降至14.68%。",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-sugon",
+    "co-zksy"
+   ]
+  },
+  {
+   "date": "2025-05-25",
+   "title": "披露海光吸并中科曙光方案（换股1:0.5525，1159.67亿）",
+   "text": "",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-hygw",
+    "co-sugon"
+   ]
+  },
+  {
+   "date": "2025-12-09",
+   "title": "双方公告终止吸并重组",
+   "text": "称市场环境较筹划之初发生较大变化。",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-hygw"
+   ]
+  },
+  {
+   "date": "2026-01-01",
+   "title": "参股中科星云(太空算力)4.67%",
+   "text": "注册资本15亿，16家主体共同发起。",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-zhongke-xy"
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "title": "董事会通过集中竞价回购方案",
+   "text": "公告披露最新前十股东名单。",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ],
+   "entity_ids": [
+    "co-hygw"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "治理结构",
+   "value": "无控股股东、无实际控制人",
+   "detail": "IPO承诺36个月不谋求控制权",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ]
+  },
+  {
+   "label": "第一大股东",
+   "value": "中科曙光27.96%",
+   "detail": "自身亦无实控人",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ]
+  },
+  {
+   "label": "成都国资一致行动",
+   "value": "17.00%",
+   "detail": "产投7.21+高投5.92+集萃3.87",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ]
+  },
+  {
+   "label": "吸并中科曙光",
+   "value": "1159.67亿，2025-12终止",
+   "detail": "换股比例1:0.5525",
+   "sources": [
+    "S-688041-MARKET",
+    "S-688041-BUY",
+    "S-688041-HOLD",
+    "S-688041-STOP",
+    "S-688041-MERGE",
+    "S-688041-IPO",
+    "S-688041-SUAN",
+    "S-688041-ZGS"
+   ]
+  }
+ ]
+}
