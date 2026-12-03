@@ -164,6 +164,72 @@ def search(query: str, kind: str = "", company: str = "", k: int = 8, rerank: bo
 
 
 @mcp.tool()
+def search_by_company(query: str, k: int = 5, per_company: int = 2) -> dict:
+    """公司级检索：按公司聚合而非文本块混排。回答"哪几家公司与 query 最相关"，
+    每家返回最佳证据 + 命中块数。用于多公司库（如"参股券商"同时命中雅戈尔/吉林敖东）时区分。
+    k=返回公司数；per_company=每家公司附证据条数。"""
+    k = max(1, min(k, 20))
+    pool = max(k * 6, 30)
+    fts_rows = _fts_chunks(query, "", [], pool)
+    fts_ids = [r[0] for r in fts_rows]
+    vec_rows, vec_ids, used_vec = [], [], False
+    if _has_vectors():
+        try:
+            from embed_client import EmbedClient
+            qv = EmbedClient().embed_query(query)
+            vec_rows = _vec_chunks(qv, "", [], pool)
+            vec_ids = [r[0] for r in vec_rows]
+            used_vec = True
+        except Exception:
+            used_vec = False
+    order = sorted(_rrf([fts_ids, vec_ids]), key=_rrf([fts_ids, vec_ids]).get, reverse=True)[:pool] \
+        if used_vec else fts_ids[:pool]
+    rowmap = {}
+    for r in fts_rows + vec_rows:
+        rowmap.setdefault(r[0], r)
+    cand = [(cid, rowmap[cid]) for cid in order if cid in rowmap]
+
+    # rerank 全部候选，得到 chunk 级分数
+    scored = []
+    mode = "hybrid" if used_vec else "fts"
+    if cand:
+        try:
+            from embed_client import RerankClient
+            rc = RerankClient()
+            rr = rc.rerank(query, [r[4] for _, r in cand], top_n=len(cand))
+            scored = [(item["score"], cand[item["index"]][0], cand[item["index"]][1]) for item in rr]
+            mode += "+rerank"
+        except Exception:
+            scored = [(0.0, cid, r) for cid, r in cand]
+    else:
+        scored = [(0.0, cid, r) for cid, r in cand]
+
+    # 按公司聚合：最佳分 + 命中块数 + 每司 top 证据
+    from collections import defaultdict
+    agg = defaultdict(lambda: {"best": 0.0, "hits": 0, "evidence": [], "title": ""})
+    for score, cid, r in scored:
+        cc = r[1]
+        a = agg[cc]
+        a["hits"] += 1
+        if score > a["best"]:
+            a["best"] = score
+        a["evidence"].append({"score": round(score, 4), "kind": r[2], "text": r[4][:200]})
+    # 取每家最高分的 per_company 条证据
+    companies = []
+    for cc, a in sorted(agg.items(), key=lambda x: -x[1]["best"])[:k]:
+        ev = sorted(a["evidence"], key=lambda x: -x["score"])[:per_company]
+        title = con().execute("SELECT title FROM documents WHERE company_code=?", [cc]).fetchone()
+        companies.append({
+            "company_code": cc,
+            "title": title[0] if title else cc,
+            "best_score": round(a["best"], 4),
+            "matched_chunks": a["hits"],
+            "evidence": ev,
+        })
+    return {"query": query, "mode": mode, "company_count": len(companies), "companies": companies}
+
+
+@mcp.tool()
 def get_company(code: str) -> dict:
     """按 6 位代码取一家公司的完整结构化档案（摘要/核心问题/判断/关键关系/指标）。"""
     code_like = f"{code}%"
