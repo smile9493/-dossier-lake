@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "浙能集团 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心·省属能源平台）",
+  "root_id": "co-znjt",
+  "as_of": "2026-12-04",
+  "summary": "浙江省国资委90%+省财政厅10%(经财开→浙财社保)的浙江最大省属能源平台；持浙商财险12%并列股东。",
+  "core_ids": [
+   "co-znjt",
+   "gov-zj-sasac"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-znjt",
+   "name": "浙江省能源集团有限公司",
+   "short_name": "浙能集团",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "浙江最大省属能源平台(火电/核电/新能源)",
+   "aliases": [],
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zj-sasac",
+   "name": "浙江省人民政府国有资产监督管理委员会",
+   "short_name": "浙江省国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "znjt-sh",
+   "importance": 4,
+   "summary": "持90%",
+   "aliases": [],
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zj-finance",
+   "name": "浙江省财政厅",
+   "short_name": "浙江省财政厅",
+   "type": "investor",
+   "status": "current",
+   "cluster": "znjt-sh",
+   "importance": 3,
+   "summary": "经财开→浙财社保持10%",
+   "aliases": [],
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjcaikai",
+   "name": "浙江省财开集团有限公司",
+   "short_name": "浙江财开",
+   "type": "investor",
+   "status": "current",
+   "cluster": "znjt-sh",
+   "importance": 3,
+   "summary": "省财政100%持有",
+   "aliases": [],
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjsshebao",
+   "name": "浙江省浙财社保股权管理有限公司",
+   "short_name": "浙财社保",
+   "type": "investor",
+   "status": "current",
+   "cluster": "znjt-sh",
+   "importance": 3,
+   "summary": "财开100%持(2025-10-31新设)",
+   "aliases": [],
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zs-ins",
+   "name": "浙商财产保险股份有限公司",
+   "short_name": "浙商财险",
+   "type": "institution",
+   "status": "current",
+   "cluster": "znjt-invest",
+   "importance": 3,
+   "summary": "持12%并列股东",
+   "aliases": [],
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-n1",
+   "from": "gov-zj-sasac",
+   "to": "co-znjt",
+   "type": "ownership",
+   "label": "省国资委持90%",
+   "percent": 90.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n2",
+   "from": "gov-zj-finance",
+   "to": "inv-zjcaikai",
+   "type": "ownership",
+   "label": "省财政厅100%持财开",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n3",
+   "from": "inv-zjcaikai",
+   "to": "inv-zjsshebao",
+   "type": "ownership",
+   "label": "财开100%持浙财社保",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n4",
+   "from": "inv-zjsshebao",
+   "to": "co-znjt",
+   "type": "ownership",
+   "label": "浙财社保持浙能10%",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n5",
+   "from": "co-znjt",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "持浙商财险12%",
+   "percent": 12.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-ZNJT-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-zn-structure",
+   "title": "省国资委90%+省财政厅10%的浙江最大省属能源平台",
+   "text": "浙能集团与浙江交投同构：省国资委90%直持+省财政厅10%(经财开→浙财社保2025-10新设平台)；持浙商财险12%为并列股东。",
+   "sources": [
+    "S-ZNJT-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-znjt",
+    "gov-zj-sasac",
+    "co-zs-ins"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}
