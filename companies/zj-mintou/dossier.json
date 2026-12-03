@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "浙民投 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心·浙江民企联合体）",
+  "root_id": "co-zj-mintou",
+  "as_of": "2026-12-04",
+  "summary": "正泰40%+8家浙江民企各10%联合设立的浙江最大民营投资平台；南存辉17.30%/仇建平8.56%/郑坚江8.5%穿透。",
+  "core_ids": [
+   "co-zj-mintou",
+   "co-zhengtai-zm"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-zj-mintou",
+   "name": "浙江民营企业联合投资股份有限公司",
+   "short_name": "浙民投",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "浙江最大民营联合投资平台(正泰40%+8家民企各10%)",
+   "aliases": [],
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zhengtai-zm",
+   "name": "正泰集团股份有限公司",
+   "short_name": "正泰集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zm-sh",
+   "importance": 4,
+   "summary": "第一大股东40%",
+   "aliases": [],
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-nancunhui-zm",
+   "name": "南存辉",
+   "short_name": "南存辉",
+   "type": "person",
+   "status": "current",
+   "cluster": "zm-sh",
+   "importance": 3,
+   "summary": "经正泰40%+直持12.49%合计17.30%",
+   "aliases": [],
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wf",
+   "name": "万丰奥特控股集团有限公司",
+   "short_name": "万丰奥特",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zm-sh",
+   "importance": 3,
+   "summary": "持10%",
+   "aliases": [],
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ax",
+   "name": "奥克斯集团有限公司",
+   "short_name": "奥克斯",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zm-sh",
+   "importance": 3,
+   "summary": "持10%",
+   "aliases": [],
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jx",
+   "name": "巨星控股集团有限公司",
+   "short_name": "巨星控股",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zm-sh",
+   "importance": 3,
+   "summary": "持10%",
+   "aliases": [],
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wl",
+   "name": "卧龙控股集团有限公司",
+   "short_name": "卧龙控股",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zm-sh",
+   "importance": 3,
+   "summary": "持10%",
+   "aliases": [],
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sa",
+   "name": "圣奥集团有限公司",
+   "short_name": "圣奥集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zm-sh",
+   "importance": 2,
+   "summary": "持10%",
+   "aliases": [],
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hzjj",
+   "name": "杭州锦江集团有限公司",
+   "short_name": "杭州锦江",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zm-sh",
+   "importance": 2,
+   "summary": "持10%",
+   "aliases": [],
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-qiujp",
+   "name": "仇建平",
+   "short_name": "仇建平",
+   "type": "person",
+   "status": "current",
+   "cluster": "zm-sh",
+   "importance": 2,
+   "summary": "经巨星控股85.6%持8.56%",
+   "aliases": [],
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-zhengjj",
+   "name": "郑坚江",
+   "short_name": "郑坚江",
+   "type": "person",
+   "status": "current",
+   "cluster": "zm-sh",
+   "importance": 2,
+   "summary": "经奥克斯85%持8.5%",
+   "aliases": [],
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-z1",
+   "from": "co-zhengtai-zm",
+   "to": "co-zj-mintou",
+   "type": "ownership",
+   "label": "正泰持40%",
+   "percent": 40.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z2",
+   "from": "person-nancunhui-zm",
+   "to": "co-zhengtai-zm",
+   "type": "ownership",
+   "label": "南存辉经正泰",
+   "percent": 99.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z3",
+   "from": "person-nancunhui-zm",
+   "to": "co-zj-mintou",
+   "type": "ownership",
+   "label": "南存辉穿透17.30%",
+   "percent": 17.3005,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z4",
+   "from": "co-wf",
+   "to": "co-zj-mintou",
+   "type": "ownership",
+   "label": "万丰奥特持10%",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z5",
+   "from": "co-ax",
+   "to": "co-zj-mintou",
+   "type": "ownership",
+   "label": "奥克斯持10%",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z6",
+   "from": "co-jx",
+   "to": "co-zj-mintou",
+   "type": "ownership",
+   "label": "巨星控股持10%",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z7",
+   "from": "co-wl",
+   "to": "co-zj-mintou",
+   "type": "ownership",
+   "label": "卧龙控股持10%",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z8",
+   "from": "co-sa",
+   "to": "co-zj-mintou",
+   "type": "ownership",
+   "label": "圣奥持10%",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z9",
+   "from": "co-hzjj",
+   "to": "co-zj-mintou",
+   "type": "ownership",
+   "label": "杭州锦江持10%",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z10",
+   "from": "person-qiujp",
+   "to": "co-jx",
+   "type": "ownership",
+   "label": "仇建平持巨星85.6%",
+   "percent": 85.6,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z11",
+   "from": "person-qiujp",
+   "to": "co-zj-mintou",
+   "type": "ownership",
+   "label": "仇建平穿透8.56%",
+   "percent": 8.56,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z12",
+   "from": "person-zhengjj",
+   "to": "co-ax",
+   "type": "ownership",
+   "label": "郑坚江持奥克斯85%",
+   "percent": 85.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z13",
+   "from": "person-zhengjj",
+   "to": "co-zj-mintou",
+   "type": "ownership",
+   "label": "郑坚江穿透8.5%",
+   "percent": 8.5,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-ZJ-MINTOU-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-zm-structure",
+   "title": "正泰40%+8家浙江民企各10%的联合投资平台",
+   "text": "浙民投(浙江民营企业联合投资股份有限公司)由正泰集团40%+万丰奥特/奥克斯/巨星控股/卧龙控股/圣奥/杭州锦江各10%+南存辉17.30%(经正泰)联合设立，注册资本50亿全部实缴。仇建平8.56%(经巨星)、郑坚江8.5%(经奥克斯)穿透。",
+   "sources": [
+    "S-ZJ-MINTOU-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-zhengtai-zm",
+    "co-wf",
+    "co-ax",
+    "co-jx"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}
