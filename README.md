@@ -53,6 +53,7 @@ bootstrap 会：检查依赖与模型 → 临时起 TEI 把 `companies/*/dossier
 | `docker-compose.yml` | 单容器编排（8080/8081/8790/8800；默认不占 GPU） |
 | `docker-compose.gpu.yml` | GPU 加速覆盖（与上文件叠加） |
 | `scripts/bootstrap.py` | 全新克隆一键首跑（建库→起容器→健康检查） |
+| `scripts/verify_mcp.py` | MCP 部署自检（鉴权 401 + 握手/工具/检索） |
 | `skills/` | 配套调查技能包（安装方式与数据源开通清单） |
 | `deploy/tei-gpu/` | 特殊架构备用：自编译 GPU TEI（官方镜像已覆盖，通常不需要） |
 | `.github/workflows/build-tei-gpu.yml` | GHCR 自动构建 sm_89 TEI（备用） |
@@ -150,15 +151,31 @@ py -3 eval_recall.py --db research.duckdb --k 5 --modes fts,vec,hybrid,rerank   
 
 结论：向量召回覆盖 FTS 漏检；RRF 融合提升排序；reranker 把 gold 全部排到首位（MRR=1.0）。纯向量对"泛化主题查询"会因长文本块占优而排序偏差（如"参股券商投资收益"top2 被更长的块吸走），reranker 可纠正。
 
-MCP 客户端接入示例（以 dsh 的 cordis.patch.yml 为例）：
+### MCP 访问与鉴权（服务器部署）
+
+- 地址：`http://<server>:8790/mcp`（streamable-http）。TLS/域名由部署方的反代层负责，本仓库不内置。
+- 鉴权：`.env` 设 `MCP_AUTH_TOKENS="alice:<token>,bob:<token>"`（生成：`py -3 -c "import secrets; print(secrets.token_hex(32))"`）。
+  未设置=不鉴权，**仅限内网**；对外部署必须设置。服务端只存 sha256 哈希，常量时间比较。
+- 客户端示例（需支持自定义 header）：
 
 ```yaml
 - id: mcp-research
   name: '@deepseek-ai/dsh-mcp-client'
   config:
     serverName: research
-    url: http://<nas-ip>:8790/mcp
+    url: https://mcp.example.com/mcp
+    headers:
+      Authorization: Bearer <token>
 ```
+
+- 部署自检（要求：无 token 401 + 握手/工具/检索全通）：
+
+```bash
+py -3 scripts/verify_mcp.py --url https://mcp.example.com/mcp --token <token> --query 宁波银行
+```
+
+- 反代要点：streamable-http 要关闭响应缓冲、放宽读超时（Caddy 用 `flush_interval -1` + `read_timeout 15m`）；
+  TEI 的 8080/8081 不对外；给 MCP/浏览页加限流与访问日志。
 
 ## 四、实测坑（必读）
 

@@ -18,11 +18,17 @@
 启动：
   py -3 research_mcp.py --db research.duckdb --host 0.0.0.0 --port 8790
 环境：
-  RESEARCH_DB  默认 research.duckdb
+  RESEARCH_DB     默认 research.duckdb
+  MCP_AUTH_TOKENS 可选，Bearer 鉴权：'token' 或 'name:token,name2:token2'，逗号分隔多客户端；
+                  未设置=不鉴权（仅限内网）。服务端只存 sha256 哈希，常量时间比较。
+  MCP_PUBLIC_URL  可选，本服务的对外完整地址（默认 http://127.0.0.1:8790/mcp）。
+                  启用鉴权时令牌绑定该地址（resource），部署到域名后必须改成公网 https 地址。
 """
 from __future__ import annotations
 
 import argparse
+import hashlib
+import hmac
 import json
 import os
 import threading
@@ -31,10 +37,44 @@ import urllib.request
 from pathlib import Path
 
 import duckdb
+from mcp.server.auth.provider import AccessToken, TokenVerifier
+from mcp.server.auth.settings import AuthSettings
 from mcp.server.mcpserver import MCPServer
 
 DB_PATH = os.environ.get("RESEARCH_DB", "research.duckdb")
-mcp = MCPServer(name="research", instructions="A股公司调查档案库只读检索（事实层+FTS+向量）")
+
+
+def _auth_config():
+    raw = os.environ.get("MCP_AUTH_TOKENS", "").strip()
+    if not raw:
+        return None, None
+    public_url = os.environ.get("MCP_PUBLIC_URL", "http://127.0.0.1:8790/mcp").rstrip("/")
+    entries: dict[str, str] = {}
+    for item in raw.split(","):
+        item = item.strip()
+        if not item:
+            continue
+        name, sep, token = item.partition(":")
+        if not sep:
+            name, token = "default", item
+        entries[hashlib.sha256(token.encode()).hexdigest()] = name
+
+    class _HashTokenVerifier(TokenVerifier):
+        async def verify_token(self, token: str) -> AccessToken | None:
+            th = hashlib.sha256(token.encode()).hexdigest()
+            for h, name in entries.items():
+                if hmac.compare_digest(h, th):
+                    return AccessToken(token=token, client_id=name, scopes=["read"],
+                                       resource=public_url)
+            return None
+
+    settings = AuthSettings(issuer_url=public_url, resource_server_url=public_url)
+    return _HashTokenVerifier(), settings
+
+
+_verifier, _auth = _auth_config()
+mcp = MCPServer(name="research", instructions="A股公司调查档案库只读检索（事实层+FTS+向量）",
+                token_verifier=_verifier, auth=_auth)
 
 _local = threading.local()
 
