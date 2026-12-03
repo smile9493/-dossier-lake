@@ -258,6 +258,9 @@ def sync_chunks(con, dossier: dict, code: str, ec: EmbedClient | None) -> dict:
         except TeiError as e:
             _log(con, code, "backfill", "error", str(e)[:200])
 
+    if ec is not None:
+        n_missing = con.execute("SELECT count(*) FROM chunks WHERE company_code=? AND embedding IS NULL", [code]).fetchone()[0]
+        stats["vector_ok"] = (n_missing == 0)
     status = "done" if stats["vector_ok"] else ("partial" if ec else "no_embed")
     con.execute("UPDATE documents SET embed_status=? WHERE company_code=?", [status, code])
     return stats
