@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "首誉光控 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心·光大系资管平台）",
+  "root_id": "co-shouyu",
+  "as_of": "2026-12-04",
+  "summary": "中邮创业51%+光大系49%双GP结构；光大集团穿透24.37%(经港主体多层嵌套)；持光际尚嘉52.01%→银联商务9.34%",
+  "core_ids": [
+   "co-shouyu",
+   "co-zhongyou",
+   "co-guangda-kv"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-shouyu",
+   "name": "首誉光控资产管理有限公司",
+   "short_name": "首誉光控",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 4,
+   "summary": "光大系+中邮系合资资管(持光际尚嘉52.01%→银联商务9.34%)",
+   "aliases": [],
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zhongyou",
+   "name": "中邮创业基金管理股份有限公司",
+   "short_name": "中邮创业",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sy-sh",
+   "importance": 3,
+   "summary": "持51%(首创证券46.37%持中邮)",
+   "aliases": [],
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-guangda-kv",
+   "name": "光大控股创业投资(深圳)有限公司",
+   "short_name": "光大创投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sy-sh",
+   "importance": 3,
+   "summary": "持49%(光大系,经宜兴光控→重庆光控)",
+   "aliases": [],
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-guangda-hold",
+   "name": "中国光大控股有限公司",
+   "short_name": "光大控股",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sy-sh",
+   "importance": 3,
+   "summary": "持49%(经光大集团(港)→Datten→Honorich→光大控股→创投→宜兴光控→重庆光控)",
+   "aliases": [],
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cq-guangkong",
+   "name": "重庆光控企业管理咨询有限公司",
+   "short_name": "重庆光控",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sy-sh",
+   "importance": 2,
+   "summary": "持49%(宜兴光控100%持)",
+   "aliases": [],
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yixing-guangkong",
+   "name": "宜兴光控投资有限公司",
+   "short_name": "宜兴光控",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sy-sh",
+   "importance": 2,
+   "summary": "持49%(光大创投100%持)",
+   "aliases": [],
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-guangda-group",
+   "name": "中国光大集团股份公司",
+   "short_name": "光大集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sy-sh",
+   "importance": 3,
+   "summary": "穿透24.37%(经光大集团(港)→Datten→Honorich→光大控股→创投→宜兴光控→重庆光控→49%)",
+   "aliases": [],
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-shouchuang",
+   "name": "首创证券股份有限公司",
+   "short_name": "首创证券",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sy-sh",
+   "importance": 3,
+   "summary": "经中邮创业46.37%→51%持首誉23.65%",
+   "aliases": [],
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-upms",
+   "name": "银联商务支付股份有限公司",
+   "short_name": "银联商务",
+   "type": "institution",
+   "status": "current",
+   "cluster": "sy-invest",
+   "importance": 4,
+   "summary": "首誉光控持光际尚嘉→银联商务9.34%",
+   "aliases": [],
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-guangji",
+   "name": "光际尚嘉咨询(北京)有限公司",
+   "short_name": "光际尚嘉",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sy-invest",
+   "importance": 3,
+   "summary": "首誉光控持52.01%→光际尚嘉持银联商务9.34%",
+   "aliases": [],
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-s1",
+   "from": "co-zhongyou",
+   "to": "co-shouyu",
+   "type": "ownership",
+   "label": "中邮创业持51%",
+   "percent": 51.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s2",
+   "from": "co-guangda-kv",
+   "to": "co-shouyu",
+   "type": "ownership",
+   "label": "光大创投持49%",
+   "percent": 49.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s3",
+   "from": "co-guangda-hold",
+   "to": "co-guangda-kv",
+   "type": "ownership",
+   "label": "光大控股100%持创投",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s4",
+   "from": "co-yixing-guangkong",
+   "to": "co-guangda-kv",
+   "type": "ownership",
+   "label": "光大创投100%持宜兴光控",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s5",
+   "from": "co-cq-guangkong",
+   "to": "co-yixing-guangkong",
+   "type": "ownership",
+   "label": "宜兴光控100%持重庆光控",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s6",
+   "from": "co-guangda-kv",
+   "to": "co-cq-guangkong",
+   "type": "ownership",
+   "label": "重庆光控持49%",
+   "percent": 49.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s7",
+   "from": "co-guangda-group",
+   "to": "co-guangda-hold",
+   "type": "ownership",
+   "label": "光大集团持光大控股(经港主体)",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s8",
+   "from": "co-guangda-group",
+   "to": "co-shouyu",
+   "type": "ownership",
+   "label": "光大集团穿透24.37%",
+   "percent": 24.3726,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s9",
+   "from": "co-shouchuang",
+   "to": "co-zhongyou",
+   "type": "ownership",
+   "label": "首创证券持中邮46.37%",
+   "percent": 46.37,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s10",
+   "from": "co-shouchuang",
+   "to": "co-shouyu",
+   "type": "ownership",
+   "label": "首创证券穿透23.65%",
+   "percent": 23.6487,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s11",
+   "from": "co-shouyu",
+   "to": "co-guangji",
+   "type": "ownership",
+   "label": "首誉光控持光际尚嘉52.01%",
+   "percent": 52.0144,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s12",
+   "from": "co-guangji",
+   "to": "co-upms",
+   "type": "ownership",
+   "label": "光际尚嘉持银联商务9.34%",
+   "percent": 9.3413,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-SHOUYU-KUAICHA",
+   "title": "快查 持股穿透(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-sy-structure",
+   "title": "中邮创业51%+光大系49%双GP结构,光大集团穿透24.37%",
+   "text": "首誉光控由中邮创业基金51%(首创证券46.37%持中邮)+光大系49%(光大集团→光大控股→创投→宜兴光控→重庆光控)合资设立；光大集团穿透24.37%(经光大集团(港)→Datten→Honorich多层嵌套)；首创证券穿透23.65%。首誉光控持光际尚嘉52.01%→银联商务9.34%。",
+   "sources": [
+    "S-SHOUYU-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-zhongyou",
+    "co-guangda-kv",
+    "co-guangda-group"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}
