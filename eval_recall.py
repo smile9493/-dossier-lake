@@ -21,7 +21,7 @@ import sys
 
 import duckdb
 
-from embed_client import EmbedClient, TeiError
+from embed_client import EmbedClient, RerankClient, TeiError
 
 # 评测集：query + 判定 gold 的规则（kind 限定 + 必须含的关键词）
 # gold 判定：chunk.kind in kinds 且 text 含任一 must 关键词
@@ -107,14 +107,14 @@ def run(db, k, modes):
 
     results = {}
     for mode in modes:
-        if mode in ("vec", "hybrid") and not has_vec:
+        if mode in ("vec", "hybrid", "rerank") and not has_vec:
             continue
         hits, mrrs = [], []
         for item in EVAL_SET:
             q = item["q"]
-            fts_ids = _fts_ids(con, q, k) if mode in ("fts", "hybrid") else []
+            fts_ids = _fts_ids(con, q, k) if mode in ("fts", "hybrid", "rerank") else []
             vec_ids = []
-            if mode in ("vec", "hybrid") and has_vec:
+            if mode in ("vec", "hybrid", "rerank") and has_vec:
                 try:
                     qv = ec.embed_query(q)
                     vec_ids = _vec_ids(con, qv, k)
@@ -124,8 +124,26 @@ def run(db, k, modes):
                 order = fts_ids
             elif mode == "vec":
                 order = vec_ids
-            else:
+            elif mode == "hybrid":
                 order = _rrf([fts_ids, vec_ids])[:k]
+            else:  # rerank：扩大召回池→RRF→精排取k
+                pool = max(k * 3, 20)
+                fts_p = _fts_ids(con, q, pool)
+                vec_p = []
+                if has_vec:
+                    try:
+                        qv_p = ec.embed_query(q)
+                        vec_p = _vec_ids(con, qv_p, pool)
+                    except TeiError:
+                        vec_p = vec_ids
+                cand = _rrf([fts_p, vec_p])[:pool]
+                try:
+                    rc = RerankClient()
+                    texts = [meta.get(cid, ("", ""))[1] for cid in cand]
+                    rr = rc.rerank(q, texts, top_n=k)
+                    order = [cand[it["index"]] for it in rr]
+                except TeiError:
+                    order = cand[:k]
             # 计算 gold 是否命中 + 最佳 rank
             gold_pos = None
             for pos, cid in enumerate(order):
@@ -148,7 +166,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default="research.duckdb")
     ap.add_argument("--k", type=int, default=5)
-    ap.add_argument("--modes", default="fts,vec,hybrid")
+    ap.add_argument("--modes", default="fts,vec,hybrid,rerank")
     args = ap.parse_args()
     modes = args.modes.split(",")
     res, has_vec = run(args.db, args.k, modes)

@@ -101,9 +101,10 @@ def _rrf(rank_lists: list[list[str]], k_const: int = 60) -> dict[str, float]:
 
 
 @mcp.tool()
-def search(query: str, kind: str = "", company: str = "", k: int = 8) -> dict:
+def search(query: str, kind: str = "", company: str = "", k: int = 8, rerank: bool = True) -> dict:
     """检索公司调查档案。query 自然语言或关键词；kind 限定块类型
-    (summary/finding/question/entity_summary/section)；company 限定 6 位代码。"""
+    (summary/finding/question/entity_summary/section)；company 限定 6 位代码。
+    rerank=True 时对候选做 bge-reranker 精排（需 :8081 服务），失败自动降级为 RRF。"""
     k = max(1, min(k, 50))
     where, params = "", []
     if kind:
@@ -111,7 +112,9 @@ def search(query: str, kind: str = "", company: str = "", k: int = 8) -> dict:
     if company:
         where += " AND company_code LIKE ?"; params.append(f"{company}%")
 
-    fts_rows = _fts_chunks(query, where, params, k)
+    # 召回阶段：扩大候选池（向量/RRF 各取 max(k*3,20)），供精排
+    pool = max(k * 3, 20)
+    fts_rows = _fts_chunks(query, where, params, pool)
     fts_ids = [r[0] for r in fts_rows]
     vec_rows, vec_ids = [], []
     used_vec = False
@@ -119,7 +122,7 @@ def search(query: str, kind: str = "", company: str = "", k: int = 8) -> dict:
         try:
             from embed_client import EmbedClient
             qv = EmbedClient().embed_query(query)
-            vec_rows = _vec_chunks(qv, where, params, k)
+            vec_rows = _vec_chunks(qv, where, params, pool)
             vec_ids = [r[0] for r in vec_rows]
             used_vec = True
         except Exception:
@@ -128,22 +131,36 @@ def search(query: str, kind: str = "", company: str = "", k: int = 8) -> dict:
     # 融合：有向量则 RRF，否则纯 FTS
     if used_vec:
         scores = _rrf([fts_ids, vec_ids])
-        order = sorted(scores, key=scores.get, reverse=True)[:k]
+        order = sorted(scores, key=scores.get, reverse=True)[:pool]
     else:
-        order = fts_ids[:k]
+        order = fts_ids[:pool]
 
     rowmap = {}
     for r in fts_rows + vec_rows:
         rowmap.setdefault(r[0], r)
-    results = []
-    for cid in order:
-        r = rowmap.get(cid)
-        if not r:
-            continue
-        results.append({"chunk_id": r[0], "company_code": r[1], "kind": r[2],
-                        "entity_id": r[3], "text": r[4]})
-    return {"query": query, "mode": "hybrid" if used_vec else "fts", "count": len(results),
-            "results": results}
+    cand = [(cid, rowmap[cid]) for cid in order if cid in rowmap]
+
+    # 精排阶段：bge-reranker 对候选重打分；失败降级为原序
+    mode = "hybrid" if used_vec else "fts"
+    if rerank and cand:
+        try:
+            from embed_client import RerankClient
+            rc = RerankClient()
+            texts = [r[4] for _, r in cand]
+            rr = rc.rerank(query, texts, top_n=k)
+            reranked = []
+            for item in rr:
+                cid, r = cand[item["index"]]
+                reranked.append({"chunk_id": cid, "company_code": r[1], "kind": r[2],
+                                 "entity_id": r[3], "text": r[4], "score": round(item["score"], 4)})
+            mode += "+rerank"
+            return {"query": query, "mode": mode, "count": len(reranked), "results": reranked}
+        except Exception:
+            pass  # 降级
+
+    results = [{"chunk_id": cid, "company_code": r[1], "kind": r[2],
+                "entity_id": r[3], "text": r[4]} for cid, r in cand[:k]]
+    return {"query": query, "mode": mode, "count": len(results), "results": results}
 
 
 @mcp.tool()

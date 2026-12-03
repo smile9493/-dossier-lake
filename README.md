@@ -43,58 +43,49 @@ py -3 -m pip install -r requirements.txt   # duckdb jieba mcp[cli] pytest
 
 ## 一、起 embedding / rerank 服务（TEI，Rust）
 
-### 为什么自编译
+### 直接用官方预编译镜像（免自编译）
 
-官方预编译镜像只有 `turing`(sm_75) / `hopper`(sm_90)；本机 **RTX 4060 Ti 是 Ada(sm_89)**，
-两者都不匹配，会报 `Runtime compute cap 89 is not compatible with compile time compute cap 75/90`。
-TEI 的 `Dockerfile-cuda` 支持 `sm_80..89` 分支（nvprune 保留 sm_80+sm_89），自编译即可。
+**关键：TEI 官方镜像的 tag 就是显卡 compute cap 数字**，无需自己编译。
 
-### 方式 A：拉 GHCR 现成镜像（推荐，免编译）
+| 显卡 | compute cap | 镜像 tag |
+|---|---|---|
+| RTX 4060Ti / 4090（Ada） | **89** | `:89-1.8` |
+| RTX 3090 / A10 / A40（Ampere） | 86 | `:86-1.8` |
+| A100 | 80 | `:80-1.8` |
+| H100（Hopper） | 90 | `:90-1.8` |
+| T4（Turing） | 75 | `:75-1.8` |
 
 ```bash
-docker pull ghcr.io/smile9493/dossier-lake-tei:1.8.0-cu122-sm89
+docker pull ghcr.io/huggingface/text-embeddings-inference:89-1.8   # 本机 4060Ti=sm_89
 ```
 
-### 方式 B：本地自编译（约 10–20 分钟）
+> 早期误用 `turing`/`hopper` 标签（=sm_75/sm_90）才报 "compute cap 89 not compatible"，
+> 其实官方早就有 `89` 标签。`deploy/tei-gpu/` 的自编译脚本已不再需要，仅留作特殊架构备用。
+
+### 启动（docker compose 一把起，推荐）
 
 ```bash
-cd deploy/tei-gpu
-CUDA_COMPUTE_CAP=89 IMAGE=ghcr.io/smile9493/dossier-lake-tei ./build.sh
-```
-
-### 方式 C：从 HF 备份恢复 tar
-
-```bash
-huggingface-cli download smile9493/dossier-lake-tei-images \
-  dossier-lake-tei-1.8.0-cu122-sm89.tar.gz --repo-type dataset --local-dir .
-gunzip -c dossier-lake-tei-1.8.0-cu122-sm89.tar.gz | docker load
-```
-
-### 启动（docker compose 一把起）
-
-```bash
-cp .env.example .env      # 填 TEI_IMAGE
+cp .env.example .env      # 填 TEI_IMAGE（默认 89-1.8）与本地模型目录
 docker compose up -d
-docker compose logs -f tei-embed     # 首次会拉 bge-m3(~2.3G)
+docker compose logs -f tei-embed
 ```
 
-或手动：
+模型两种加载方式：
+- **在线拉**：`--model-id BAAI/bge-m3`，容器设 `HF_ENDPOINT`。国内 hf-mirror 常报 `Header etag is missing`。
+- **本地目录（推荐，绕开下载）**：先用 `huggingface-cli download BAAI/bge-m3 --local-dir models/bge-m3-hf`，
+  再 `cp -L models/bge-m3-hf/* models/bge-m3-local/`（HF 缓存是符号链接，`cp -L` 解成真实文件），
+  容器挂 `./models/bge-m3-local:/model:ro` 且 `--model-id /model`。
+
+或手动（Windows Git Bash 注意用 `MSYS_NO_PATHCONV=1` + `cygpath -w` 避免路径被转换）：
 
 ```bash
-# embed :8080
-docker run -d --name tei-embed --gpus all -p 8080:80 -v $PWD/models:/data \
-  -e HF_ENDPOINT=https://hf-mirror.com \
-  ghcr.io/smile9493/dossier-lake-tei:1.8.0-cu122-sm89 \
-  --model-id BAAI/bge-m3 --pooling cls --dtype float16 --max-batch-tokens 8192
-
-# rerank :8081
-docker run -d --name tei-rerank --gpus all -p 8081:80 -v $PWD/models:/data \
-  -e HF_ENDPOINT=https://hf-mirror.com \
-  ghcr.io/smile9493/dossier-lake-tei:1.8.0-cu122-sm89 \
-  --model-id BAAI/bge-reranker-v2-m3 --dtype float16
+docker run -d --name tei-embed --gpus all -p 8080:80 \
+  -v "$(cygpath -w "$PWD/models/bge-m3-local")":/model:ro \
+  ghcr.io/huggingface/text-embeddings-inference:89-1.8 \
+  --model-id /model --pooling cls --dtype float16 --max-batch-tokens 8192
 ```
 
-验证：`py -3 embed_client.py`（应打印 health ok + dims 1024）。
+验证：`py -3 embed_client.py`（应打印 health ok + dims 1024）。embed_client 走 TEI 原生 `/embed` 端点。
 
 ## 二、入库（ETL）
 
@@ -112,9 +103,22 @@ py -3 etl.py --dossier ... --code 600177.SH --db research.duckdb --no-embed
 ## 三、检索服务 + 评测
 
 ```bash
-py -3 research_mcp.py --db research.duckdb --host 0.0.0.0 --port 8790   # /mcp
-py -3 eval_recall.py --db research.duckdb --k 5                          # recall/MRR
+py -3 research_mcp.py --db research.duckdb --host 0.0.0.0 --port 8790   # /mcp（search 默认 rerank）
+py -3 eval_recall.py --db research.duckdb --k 5 --modes fts,vec,hybrid,rerank   # recall/MRR
 ```
+
+`search` 采用「向量+FTS 召回候选池 → RRF 融合 → bge-reranker 精排」；rerank 服务不可用时自动降级为 RRF。
+
+**实测（雅戈尔+吉林敖东两档，14 条网络/纵向查询，k=5）：**
+
+| 模式 | recall@5 | MRR |
+|---|---|---|
+| fts | 0.929 | 0.871 |
+| vec (bge-m3) | 1.000 | 0.917 |
+| hybrid (RRF) | 1.000 | 0.943 |
+| **rerank** | **1.000** | **1.000** |
+
+结论：向量召回覆盖 FTS 漏检；RRF 融合提升排序；reranker 把 gold 全部排到首位（MRR=1.0）。纯向量对"泛化主题查询"会因长文本块占优而排序偏差（如"参股券商投资收益"top2 被更长的块吸走），reranker 可纠正。
 
 dsh 接入（cordis.patch.yml 加一段，仿 mcp-gupiao-core）：
 

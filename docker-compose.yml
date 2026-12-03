@@ -1,7 +1,7 @@
 # dossier-lake 本地/GPU 机一键编排
 #
 # 三条链路：
-#   tei-embed   :8080  bge-m3 向量（自编译 sm_89 镜像）
+#   tei-embed   :8080  bge-m3 向量（官方 sm_89 预编译镜像，免自编译）
 #   tei-rerank  :8081  bge-reranker-v2-m3 精排
 #   research-mcp:8790  只读检索 MCP（挂载同一份 DuckDB）
 #
@@ -11,23 +11,28 @@
 #   docker compose logs -f tei-embed
 #
 # 说明：
-#   - models 目录同时给 TEI 下载模型缓存（HF 布局），首次启动会拉取 bge-m3(~2.3G)。
+#   - TEI 官方镜像 tag = 显卡 compute cap：4060Ti/4090(Ada)=89、3090(Ampere)=86、A100=80、H100=90。
+#     无需自编译；例如 89-1.8 即 sm_89 版。
+#   - 模型默认从 HF 拉取；国内若遇 "Header etag is missing"（hf-mirror 缺 etag），
+#     改用本地模型目录挂载：把 TEI_MODEL_DIR 指向含 config.json/pytorch_model.bin 的目录，
+#     容器内 --model-id /model。首次用 huggingface-cli 下载后 cp -L 解软链（HF 缓存是符号链接）。
 #   - research.duckdb 以只读挂载进 mcp，事实层由宿主机 etl.py 写入。
 name: dossier-lake
 
 services:
   tei-embed:
-    image: ${TEI_IMAGE:-ghcr.io/smile9493/dossier-lake-tei:1.8.0-cu122-sm89}
+    image: ${TEI_IMAGE:-ghcr.io/huggingface/text-embeddings-inference:89-1.8}
     container_name: dossier-tei-embed
     restart: unless-stopped
     ports:
       - "8080:80"
     volumes:
       - ./models:/data
+      - ${TEI_MODEL_DIR:-./models/bge-m3-local}:/model:ro
     environment:
       HF_ENDPOINT: ${HF_ENDPOINT:-https://hf-mirror.com}
     command: >
-      --model-id BAAI/bge-m3
+      --model-id /model
       --pooling cls
       --dtype float16
       --max-batch-tokens 8192
@@ -45,17 +50,18 @@ services:
       retries: 20
 
   tei-rerank:
-    image: ${TEI_IMAGE:-ghcr.io/smile9493/dossier-lake-tei:1.8.0-cu122-sm89}
+    image: ${TEI_IMAGE:-ghcr.io/huggingface/text-embeddings-inference:89-1.8}
     container_name: dossier-tei-rerank
     restart: unless-stopped
     ports:
       - "8081:80"
     volumes:
       - ./models:/data
+      - ${TEI_RERANK_MODEL_DIR:-./models/bge-reranker-local}:/model:ro
     environment:
       HF_ENDPOINT: ${HF_ENDPOINT:-https://hf-mirror.com}
     command: >
-      --model-id BAAI/bge-reranker-v2-m3
+      --model-id /model
       --dtype float16
     deploy:
       resources:

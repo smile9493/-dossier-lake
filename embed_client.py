@@ -72,21 +72,22 @@ class EmbedClient:
 
     # ---- low level ----
     def _embed_batch(self, texts: list[str]) -> list[list[float]]:
+        # TEI 原生 /embed：{"inputs":[...]} → [[...],[...]]；兼容单条字符串
         payload = {"inputs": texts, "truncate": True}
-        if self.model:
-            payload["model"] = self.model
         last_err = None
         for attempt in range(self.retries):
             try:
-                resp = _post_json(f"{self.base_url}/v1/embeddings", payload, self.timeout)
-                # TEI 兼容 OpenAI：{"data":[{"embedding":[...]}, ...]}
-                data = resp.get("data")
-                if data is None:
-                    # 某些 TEI 版本直接返回 [[...],[...]]
-                    data = [{"embedding": v} for v in resp] if isinstance(resp, list) else None
-                if not data or len(data) != len(texts):
-                    raise TeiError(f"返回条数不符: 期望 {len(texts)} 实际 {0 if not data else len(data)}")
-                vecs = [d["embedding"] for d in data]
+                resp = _post_json(f"{self.base_url}/embed", payload, self.timeout)
+                # 原生返回 [[...],[...]]；单条文本可能返回 [[...]] 或 [...]
+                if isinstance(resp, list):
+                    if resp and isinstance(resp[0], (int, float)):
+                        vecs = [resp]              # 单条 → [[...]]
+                    else:
+                        vecs = resp
+                else:
+                    vecs = None
+                if vecs is None or len(vecs) != len(texts):
+                    raise TeiError(f"返回条数不符: 期望 {len(texts)} 实际 {0 if not vecs else len(vecs)}")
                 if self.dim is not None:
                     for v in vecs:
                         if len(v) != self.dim:
@@ -149,19 +150,24 @@ class RerankClient:
 
     def rerank(self, query: str, documents: list[str], top_n: int | None = None,
                return_documents: bool = False) -> list[dict]:
-        """返回 [{"index":i, "score":s, "document":...}]，按 score 降序。"""
-        payload = {"query": query, "documents": documents, "raw_scores": False}
+        """返回 [{"index":i, "score":s}]，按 score 降序（TEI 原生 /rerank）。"""
+        payload = {"query": query, "texts": documents, "raw_scores": False}
         if self.model:
             payload["model"] = self.model
         if top_n:
             payload["top_n"] = top_n
         if return_documents:
-            payload["return_documents"] = True
+            payload["return_text"] = True
         last_err = None
         for attempt in range(self.retries):
             try:
                 resp = _post_json(f"{self.base_url}/rerank", payload, self.timeout)
-                return resp.get("results", [])
+                # TEI 原生返回 list[{"index","score"}]；部分版本 {"results":[...]}
+                out = resp.get("results", []) if isinstance(resp, dict) else resp
+                # TEI 1.8 的 top_n 字段可能被忽略，客户端兜底截断
+                if top_n:
+                    out = out[:top_n]
+                return out
             except TeiError as e:
                 last_err = e
                 if attempt < self.retries - 1:
