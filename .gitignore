@@ -24,3 +24,16 @@ research.duckdb.bak*
 *.local.*
 data-sources.local.md
 dist/
+
+# 会话/工作台工具产物
+.workbuddy/
+
+# 零散构建库快照
+research.build*
+
+# 挖掘原始抓取（审计只留 mine.jsonl，原始 dump 不入库）
+data/mine/*/raw/
+docs/ETF成分股全量_2026-12-04.csv
+
+# 行情原始抓取 dump（data/mine 根目录零散件）
+data/mine/_*_market.json
