@@ -1,0 +1,562 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "坤能智慧 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（雅戈尔关联扩散圆心·非上市）",
+  "root_id": "co-kunneng",
+  "as_of": "2026-12-04",
+  "summary": "宁波国资(开投能源33.62%)+雅戈尔(29.81%)双主，员工平台19.99%；全国新能源项目SPV网络+2026年氢能新布局。",
+  "core_ids": [
+   "co-kunneng",
+   "inv-kn-energy",
+   "co-youngor"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-kunneng",
+   "name": "坤能智慧能源服务集团股份有限公司",
+   "short_name": "坤能智慧",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "综合能源服务集团（光伏/储能/绿电项目开发），成立于2018-08",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-kn-energy",
+   "name": "宁波开投能源集团有限公司",
+   "short_name": "宁波开投能源",
+   "type": "investor",
+   "status": "current",
+   "cluster": "kunneng-sh",
+   "importance": 4,
+   "summary": "第一大股东33.62%，宁波国资平台（宁波开投100%持有）",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-kn-nbkt",
+   "name": "宁波开发投资集团有限公司",
+   "short_name": "宁波开投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "kunneng-sh",
+   "importance": 3,
+   "summary": "宁波国资委40.59%持有，100%持股开投能源",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-youngor",
+   "name": "雅戈尔时尚股份有限公司",
+   "short_name": "雅戈尔",
+   "type": "investor",
+   "status": "current",
+   "cluster": "kunneng-sh",
+   "importance": 4,
+   "summary": "第二大股东29.81%，雅戈尔系能源布局",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-kn-kewoprui",
+   "name": "宁波科沃普瑞股权投资管理合伙企业(有限合伙)",
+   "short_name": "科沃普瑞",
+   "type": "investor",
+   "status": "current",
+   "cluster": "kunneng-sh",
+   "importance": 3,
+   "summary": "员工/管理层持股平台，持19.99%",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-kn-zhongmao",
+   "name": "宁波众茂集团有限责任公司",
+   "short_name": "众茂集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "kunneng-sh",
+   "importance": 3,
+   "summary": "镇海民营，经玖鸿实业100%持16.58%",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-kn-jiuhong",
+   "name": "宁波镇海玖鸿实业投资有限公司",
+   "short_name": "玖鸿实业",
+   "type": "investor",
+   "status": "current",
+   "cluster": "kunneng-sh",
+   "importance": 2,
+   "summary": "舟山九鸿99%持有，100%持众茂",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zj-finance",
+   "name": "浙江省财政厅",
+   "short_name": "浙江省财政厅",
+   "type": "investor",
+   "status": "current",
+   "cluster": "kunneng-sh",
+   "importance": 2,
+   "summary": "经财开→浙财社保59.41%→宁波开投→开投能源穿透19.98%",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kn-zhoukun",
+   "name": "株洲鑫坤新能源开发有限公司",
+   "short_name": "株洲鑫坤",
+   "type": "company",
+   "status": "current",
+   "cluster": "kunneng-proj",
+   "importance": 2,
+   "summary": "80.01%控股，湖南新能源开发",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kn-yuzhou",
+   "name": "湖南湘核智慧能源有限公司",
+   "short_name": "湘核智慧",
+   "type": "company",
+   "status": "current",
+   "cluster": "kunneng-proj",
+   "importance": 2,
+   "summary": "35%参股，湖南太阳能/风电",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kn-h2",
+   "name": "辰坤清氢(上海)绿色能源有限公司",
+   "short_name": "辰坤清氢",
+   "type": "company",
+   "status": "current",
+   "cluster": "kunneng-new",
+   "importance": 2,
+   "summary": "2026-07新设，90%控股加氢/氢能项目",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kn-h2b",
+   "name": "氢坤绿色能源(上海)有限公司",
+   "short_name": "氢坤绿能",
+   "type": "company",
+   "status": "current",
+   "cluster": "kunneng-new",
+   "importance": 2,
+   "summary": "2026-01新设，45%参股氢能平台",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kn-jx",
+   "name": "浙江江坤新能源科技有限公司",
+   "short_name": "江坤新能源",
+   "type": "company",
+   "status": "current",
+   "cluster": "kunneng-proj",
+   "importance": 2,
+   "summary": "全资储能/太阳能服务",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kn-ningxia",
+   "name": "宁夏裕泰坤能能源科技有限公司",
+   "short_name": "宁夏裕泰坤能",
+   "type": "company",
+   "status": "current",
+   "cluster": "kunneng-proj",
+   "importance": 2,
+   "summary": "全资5000万，宁夏发电/光伏",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kn-dingbian",
+   "name": "定边县甬坤能源科技有限公司",
+   "short_name": "定边甬坤",
+   "type": "company",
+   "status": "current",
+   "cluster": "kunneng-proj",
+   "importance": 2,
+   "summary": "全资5000万，陕西定边风电/光伏",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kn-saltpool",
+   "name": "盐池县盐坤能源科技有限公司",
+   "short_name": "盐池盐坤",
+   "type": "company",
+   "status": "current",
+   "cluster": "kunneng-proj",
+   "importance": 2,
+   "summary": "全资5000万，宁夏盐池新能源",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kn-f1",
+   "name": "宁波新坤企业管理有限公司",
+   "short_name": "新坤企管",
+   "type": "company",
+   "status": "current",
+   "cluster": "kunneng-manage",
+   "importance": 2,
+   "summary": "全资企管平台",
+   "aliases": [],
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-k-1",
+   "from": "co-youngor",
+   "to": "co-kunneng",
+   "type": "ownership",
+   "label": "雅戈尔29.81%第二大股东",
+   "percent": 29.8078,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-2",
+   "from": "inv-kn-nbkt",
+   "to": "inv-kn-energy",
+   "type": "ownership",
+   "label": "宁波开投100%持开投能源",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-3",
+   "from": "inv-kn-energy",
+   "to": "co-kunneng",
+   "type": "ownership",
+   "label": "开投能源33.62%第一大股东",
+   "percent": 33.6246,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-4",
+   "from": "inv-kn-kewoprui",
+   "to": "co-kunneng",
+   "type": "ownership",
+   "label": "员工平台19.99%",
+   "percent": 19.9916,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-5",
+   "from": "inv-kn-jiuhong",
+   "to": "inv-kn-zhongmao",
+   "type": "ownership",
+   "label": "玖鸿100%持众茂",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-6",
+   "from": "inv-kn-zhongmao",
+   "to": "co-kunneng",
+   "type": "ownership",
+   "label": "众茂16.58%",
+   "percent": 16.576,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-7",
+   "from": "gov-zj-finance",
+   "to": "co-kunneng",
+   "type": "ownership",
+   "label": "省财政穿透19.98%",
+   "percent": 19.9756,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-s0",
+   "from": "co-kunneng",
+   "to": "co-kn-zhoukun",
+   "type": "investment",
+   "label": "持股80.01%",
+   "percent": 80.01,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-s1",
+   "from": "co-kunneng",
+   "to": "co-kn-yuzhou",
+   "type": "investment",
+   "label": "持股35.00%",
+   "percent": 35.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-s2",
+   "from": "co-kunneng",
+   "to": "co-kn-h2",
+   "type": "investment",
+   "label": "持股90.00%",
+   "percent": 90.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-s3",
+   "from": "co-kunneng",
+   "to": "co-kn-h2b",
+   "type": "investment",
+   "label": "持股45.00%",
+   "percent": 45.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-s4",
+   "from": "co-kunneng",
+   "to": "co-kn-jx",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-s5",
+   "from": "co-kunneng",
+   "to": "co-kn-ningxia",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-s6",
+   "from": "co-kunneng",
+   "to": "co-kn-dingbian",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-s7",
+   "from": "co-kunneng",
+   "to": "co-kn-saltpool",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-k-s8",
+   "from": "co-kunneng",
+   "to": "co-kn-f1",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUNNENG-KUAICHA",
+   "title": "快查企业数据引擎 持股穿透+对外投资(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-kunneng-structure",
+   "title": "双主股权：宁波国资(开投能源33.62%)+雅戈尔(29.81%)+员工平台(19.99%)",
+   "text": "宁波开投能源系宁波开投100%全资、宁波国资委40.59%穿透；雅戈尔时尚29.81%第二大股东，共同构成国资+民企双主；科沃普瑞员工平台19.99%、镇海众茂系16.58%；省财政穿透19.98%。",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "entity_ids": [
+    "inv-kn-energy",
+    "co-youngor",
+    "inv-kn-kewoprui"
+   ]
+  },
+  {
+   "id": "f-kunneng-portfolio",
+   "title": "全国新能源SPV+2026氢能新平台：光伏/风电项目公司网络",
+   "text": "对外投资28条以各地项目公司为主：宁夏裕泰坤能/盐池盐坤/定边甬坤(各5000万)、株洲鑫坤80.01%、湘核智慧35%、江坤全资等；2026年新设辰坤清氢(90%)、氢坤绿能(45%)切入氢能赛道。",
+   "sources": [
+    "S-KUNNENG-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-kn-h2",
+    "co-kn-zhoukun",
+    "co-kn-ningxia"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

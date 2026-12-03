@@ -1,0 +1,1079 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "珠海格力电器 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（雅戈尔关联扩散圆心）",
+  "root_id": "co-gree",
+  "as_of": "2026-12-04",
+  "summary": "高瓴系第一大股东(明骏15.35%→博韬→天晟→RSV)、京海互联(经销商)7.83%、格力集团(国资)3.46%的股权结构；对外投资101条聚焦智能制造/新能源/供应链。",
+  "core_ids": [
+   "co-gree",
+   "inv-mingjun",
+   "inv-jinghai"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-gree",
+   "name": "珠海格力电器股份有限公司",
+   "short_name": "格力电器",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "空调/家电龙头上市公司(000651.SZ)，董明珠任董事长",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-mingjun",
+   "name": "珠海明骏投资合伙企业(有限合伙)",
+   "short_name": "珠海明骏",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gree-sh",
+   "importance": 4,
+   "summary": "第一大股东15.35%，高瓴系收购格力15%股权的承接平台(2019混改)",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-botao",
+   "name": "珠海博韬至恒企业管理咨询中心(有限合伙)",
+   "short_name": "博韬至恒",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gree-sh",
+   "importance": 3,
+   "summary": "持珠海明骏77.07%，高瓴系上层",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-tiansheng",
+   "name": "珠海高瓴天晟股权投资基金合伙企业(有限合伙)",
+   "short_name": "高瓴天晟",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gree-sh",
+   "importance": 3,
+   "summary": "持博韬至恒99.99%，高瓴系上层",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-tianhe",
+   "name": "珠海高瓴天合股权投资管理中心(有限合伙)",
+   "short_name": "高瓴天合",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gree-sh",
+   "importance": 3,
+   "summary": "持高瓴天晟30.55%，高瓴系管理平台",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-rsv",
+   "name": "RSV HK Holdings Limited",
+   "short_name": "RSV HK",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gree-sh",
+   "importance": 2,
+   "summary": "境外高瓴主体，持高瓴天晟69.44%",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-jinghai",
+   "name": "京海互联网科技发展有限公司",
+   "short_name": "京海互联",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gree-sh",
+   "importance": 3,
+   "summary": "格力全国经销商联盟持股平台，持7.83%",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-gree-group",
+   "name": "珠海格力集团有限公司",
+   "short_name": "格力集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gree-sh",
+   "importance": 3,
+   "summary": "珠海国资平台，持3.46%(混改后已让出第一大股东)",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zh-capex",
+   "name": "珠海市湾区资本投资运营有限公司",
+   "short_name": "湾区资本",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gree-sh",
+   "importance": 2,
+   "summary": "珠海市国资委100%持有，持格力集团91.38%",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zh-sasac",
+   "name": "珠海市人民政府国有资产监督管理委员会",
+   "short_name": "珠海市国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gree-sh",
+   "importance": 3,
+   "summary": "终极实控人(经湾区资本91.38%→格力集团3.46%)",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree-jigong",
+   "name": "珠海市格力技工学校有限公司",
+   "short_name": "格力技工学校",
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "2026-08新设营利性民办技工院校，全资",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree-material",
+   "name": "珠海横琴格力材料供应有限公司",
+   "short_name": "横琴材料",
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "全资金属/塑料材料供应平台",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree-sh-tech",
+   "name": "上海格力科技管理有限公司",
+   "short_name": "上海格力科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "60%持股科技管理/投资平台",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree-carbon",
+   "name": "格力临碳源(上海)技术有限公司",
+   "short_name": "格力临碳源",
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "40%持股光伏/储能技术服务",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree-digit",
+   "name": "珠海格力数字科技有限公司",
+   "short_name": "格力数科",
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "全资数字科技/直播销售平台",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree-prefab",
+   "name": "珠海格力预制菜装备科技发展有限公司",
+   "short_name": "格力预制菜装备",
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "全资预制菜智能装备,含制冷/物流/包装",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree-electronics",
+   "name": "珠海格力电子元器件有限公司",
+   "short_name": "格力电子元器件",
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "全资电子元器件制造",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree-mingruida",
+   "name": "珠海明睿达供应链科技有限公司",
+   "short_name": "明睿达供应链",
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "70%持股供应链/物流科技",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree-changsha",
+   "name": "长沙晶弘电器有限公司",
+   "short_name": "长沙晶弘",
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "全资冰箱/冷链制造基地",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree-lingyi",
+   "name": "格力电器(临沂)有限公司",
+   "short_name": "格力临沂",
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 3,
+   "summary": "全资临沂基地,注册资本6亿,2021年新建",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-youngor",
+   "name": "雅戈尔时尚股份有限公司",
+   "short_name": "雅戈尔",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gree-invest",
+   "importance": 2,
+   "summary": "经宁波雅戈尔服饰持格力1.65%",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree-dunan",
+   "name": "浙江盾安人工环境股份有限公司",
+   "short_name": null,
+   "type": "institution",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "制冷元器件龙头，参股38.14%（格力系第二股东）",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股38.14%"
+    }
+   ]
+  },
+  {
+   "id": "co-gree-sanan",
+   "name": "三安光电股份有限公司",
+   "short_name": null,
+   "type": "institution",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "LED/化合物半导体，参股2.07%（格力战略入股）",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股2.07%"
+    }
+   ]
+  },
+  {
+   "id": "co-gree-wentai",
+   "name": "闻泰科技股份有限公司",
+   "short_name": null,
+   "type": "institution",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "安世半导体母公司，参股1.47%",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股1.47%"
+    }
+   ]
+  },
+  {
+   "id": "co-gree-finance",
+   "name": "珠海格力集团财务有限责任公司",
+   "short_name": null,
+   "type": "institution",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 3,
+   "summary": "集团财务公司（注册资本30亿）",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股99.54%"
+    }
+   ]
+  },
+  {
+   "id": "co-gree-ronglin",
+   "name": "珠海融林股权投资合伙企业(有限合伙)",
+   "short_name": null,
+   "type": "investor",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 3,
+   "summary": "投资平台，认缴23.17亿",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股91.27%"
+    }
+   ]
+  },
+  {
+   "id": "co-gree-green",
+   "name": "珠海格力绿控科技有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 3,
+   "summary": "5.5亿注册资本，绿控/变频控制器",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-gree-xinyuan",
+   "name": "珠海新元半导体有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 3,
+   "summary": "半导体封测/芯片，全资",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-gree-zhineng",
+   "name": "珠海格力智能装备有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 3,
+   "summary": "智能装备（工业机器人）",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股100.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-gree-energy",
+   "name": "国创能源互联网创新中心(广东)有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 3,
+   "summary": "能源互联网（与国创中心共建）",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股75.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-gree-hn-rongzi",
+   "name": "河南豫泽融资租赁有限公司",
+   "short_name": null,
+   "type": "institution",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "融资租赁，参股25%",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股25.00%"
+    }
+   ]
+  },
+  {
+   "id": "co-gree-hn-guoxin",
+   "name": "湖南国芯半导体科技有限公司",
+   "short_name": null,
+   "type": "company",
+   "status": "current",
+   "cluster": "gree-sub",
+   "importance": 2,
+   "summary": "半导体（与国芯合作）",
+   "aliases": [],
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "快查 持股10.00%"
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-g-1",
+   "from": "gov-zh-sasac",
+   "to": "inv-zh-capex",
+   "type": "ownership",
+   "label": "市国资委100%持湾区资本",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-2",
+   "from": "inv-zh-capex",
+   "to": "inv-gree-group",
+   "type": "ownership",
+   "label": "湾区资本持格力集团91.38%",
+   "percent": 91.38,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-3",
+   "from": "inv-gree-group",
+   "to": "co-gree",
+   "type": "investment",
+   "label": "格力集团持3.46%",
+   "percent": 3.46,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-4",
+   "from": "inv-mingjun",
+   "to": "co-gree",
+   "type": "ownership",
+   "label": "第一大股东(非控股)",
+   "percent": 15.35,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-5",
+   "from": "inv-botao",
+   "to": "inv-mingjun",
+   "type": "ownership",
+   "label": "博韬至恒持明骏77.07%",
+   "percent": 77.0736,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-6",
+   "from": "inv-tiansheng",
+   "to": "inv-botao",
+   "type": "ownership",
+   "label": "高瓴天晟持博韬至恒99.99%",
+   "percent": 99.9943,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-7",
+   "from": "inv-tianhe",
+   "to": "inv-tiansheng",
+   "type": "ownership",
+   "label": "高瓴天合持天晟30.55%",
+   "percent": 30.5547,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-8",
+   "from": "inv-rsv",
+   "to": "inv-tiansheng",
+   "type": "ownership",
+   "label": "RSV HK持天晟69.44%",
+   "percent": 69.4425,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-9",
+   "from": "inv-jinghai",
+   "to": "co-gree",
+   "type": "ownership",
+   "label": "经销商联盟持7.83%",
+   "percent": 7.83,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-10",
+   "from": "co-youngor",
+   "to": "co-gree",
+   "type": "investment",
+   "label": "雅戈尔经服饰公司持1.65%",
+   "percent": 1.65,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-sub0",
+   "from": "co-gree",
+   "to": "co-gree-jigong",
+   "type": "ownership",
+   "label": "持股100.0%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-sub1",
+   "from": "co-gree",
+   "to": "co-gree-material",
+   "type": "ownership",
+   "label": "持股100.0%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-sub2",
+   "from": "co-gree",
+   "to": "co-gree-sh-tech",
+   "type": "investment",
+   "label": "持股60.0%",
+   "percent": 60.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-sub3",
+   "from": "co-gree",
+   "to": "co-gree-carbon",
+   "type": "investment",
+   "label": "持股40.0%",
+   "percent": 40.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-sub4",
+   "from": "co-gree",
+   "to": "co-gree-digit",
+   "type": "ownership",
+   "label": "持股100.0%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-sub5",
+   "from": "co-gree",
+   "to": "co-gree-prefab",
+   "type": "ownership",
+   "label": "持股100.0%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-sub6",
+   "from": "co-gree",
+   "to": "co-gree-electronics",
+   "type": "ownership",
+   "label": "持股100.0%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-sub7",
+   "from": "co-gree",
+   "to": "co-gree-mingruida",
+   "type": "investment",
+   "label": "持股70.0%",
+   "percent": 70.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-sub8",
+   "from": "co-gree",
+   "to": "co-gree-changsha",
+   "type": "ownership",
+   "label": "持股100.0%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g-sub9",
+   "from": "co-gree",
+   "to": "co-gree-lingyi",
+   "type": "ownership",
+   "label": "持股100.0%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-g101-co-gree-dunan",
+   "from": "co-gree",
+   "to": "co-gree-dunan",
+   "type": "investment",
+   "label": "持股38.14%",
+   "percent": 38.14,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  },
+  {
+   "id": "r-g101-co-gree-sanan",
+   "from": "co-gree",
+   "to": "co-gree-sanan",
+   "type": "investment",
+   "label": "持股2.07%",
+   "percent": 2.07,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  },
+  {
+   "id": "r-g101-co-gree-wentai",
+   "from": "co-gree",
+   "to": "co-gree-wentai",
+   "type": "investment",
+   "label": "持股1.47%",
+   "percent": 1.47,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  },
+  {
+   "id": "r-g101-co-gree-finance",
+   "from": "co-gree",
+   "to": "co-gree-finance",
+   "type": "investment",
+   "label": "持股99.54%",
+   "percent": 99.54,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  },
+  {
+   "id": "r-g101-co-gree-ronglin",
+   "from": "co-gree",
+   "to": "co-gree-ronglin",
+   "type": "investment",
+   "label": "持股91.27%",
+   "percent": 91.27,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  },
+  {
+   "id": "r-g101-co-gree-green",
+   "from": "co-gree",
+   "to": "co-gree-green",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  },
+  {
+   "id": "r-g101-co-gree-xinyuan",
+   "from": "co-gree",
+   "to": "co-gree-xinyuan",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  },
+  {
+   "id": "r-g101-co-gree-zhineng",
+   "from": "co-gree",
+   "to": "co-gree-zhineng",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  },
+  {
+   "id": "r-g101-co-gree-energy",
+   "from": "co-gree",
+   "to": "co-gree-energy",
+   "type": "investment",
+   "label": "持股75.00%",
+   "percent": 75.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  },
+  {
+   "id": "r-g101-co-gree-hn-rongzi",
+   "from": "co-gree",
+   "to": "co-gree-hn-rongzi",
+   "type": "investment",
+   "label": "持股25.00%",
+   "percent": 25.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  },
+  {
+   "id": "r-g101-co-gree-hn-guoxin",
+   "from": "co-gree",
+   "to": "co-gree-hn-guoxin",
+   "type": "investment",
+   "label": "持股10.00%",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-GREE-KUAICHA",
+   "title": "快查企业数据引擎 持股穿透+对外投资p1(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-GREE-KUAICHA-101",
+   "title": "快查 对外投资全量101条精选(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-gree-mixed",
+   "title": "2019混改后无控股股东：高瓴系≈19%、国资缩至3.46%",
+   "text": "珠海明骏(高瓴系)15.35%为第一大股东，京海互联(经销商)7.83%，格力集团(国资)混改后仅3.46%；高瓴系经 RSV HK→高瓴天晟99.99%→博韬至恒77.07%→明骏15.35% 层层穿透。公司无控股股东，珠海市国资委为穿透实控。",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "entity_ids": [
+    "inv-mingjun",
+    "inv-botao",
+    "inv-tiansheng",
+    "inv-gree-group"
+   ]
+  },
+  {
+   "id": "f-gree-new",
+   "title": "2021-26新产业布局：智能制造基地+预制菜+材料+数科",
+   "text": "格力临沂基地6亿(2021)、长沙晶弘冰箱冷链(2021)、预制菜装备(2022-12)、电子元器件(2022)、明睿达供应链(2021)、格力数科(2022)、横琴材料(2024)、格力技工学校(2026-08)。对外投资合计101条。",
+   "sources": [
+    "S-GREE-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-gree-lingyi",
+    "co-gree-prefab",
+    "co-gree-digit",
+    "co-gree-jigong"
+   ]
+  },
+  {
+   "id": "f-gree-invest",
+   "title": "股权投资版图：盾安38.14%/三安2.07%/闻泰1.47%+财务公司+智能装备",
+   "text": "全量101条对外投资：全资/控股88家（格力绿控5.5亿、新元半导体、智能装备、联云、预制菜装备、能源环境等），少数股权13项含盾安环境38.14%（制冷器件）、三安光电2.07%、闻泰科技1.47%、河南豫泽租赁25%、湖南国芯10%；金融平台格力财务公司99.54%（30亿）+融林投资91.27%（23.17亿）。",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "entity_ids": [
+    "co-gree-dunan",
+    "co-gree-sanan",
+    "co-gree-wentai",
+    "co-gree-finance"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

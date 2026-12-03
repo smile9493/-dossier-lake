@@ -1,0 +1,548 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "宁波银行 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（雅戈尔关联扩散圆心）",
+  "root_id": "co-nbcb",
+  "as_of": "2026-12-04",
+  "summary": "宁波国资(开投18.74%)+新加坡华侨银行OCBC(18.69%)+浙江省财政系(11.14%)+雅戈尔系(10%)的四角制衡股权结构；四金融牌照子公司+银联/东海银行参股。",
+  "core_ids": [
+   "co-nbcb",
+   "inv-nbing",
+   "inv-ocbc"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-nbcb",
+   "name": "宁波银行股份有限公司",
+   "short_name": "宁波银行",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "头部城商行上市公司(002142.SZ)，A股城商行龙头",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-nbing",
+   "name": "宁波开发投资集团有限公司",
+   "short_name": "宁波开投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbcb-sh",
+   "importance": 4,
+   "summary": "第一大股东18.74%，宁波国资平台(宁波国资委40.59%持有)",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-ocbc",
+   "name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED",
+   "short_name": "华侨银行OCBC",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbcb-sh",
+   "importance": 4,
+   "summary": "第二大股东18.69%，新加坡淡马锡旗下银行",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjfinance",
+   "name": "浙江省财开集团有限公司",
+   "short_name": "浙江财开",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbcb-sh",
+   "importance": 3,
+   "summary": "浙江省财政厅100%持有，间接持11.14%",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjshebao",
+   "name": "浙江省浙财社保股权管理有限公司",
+   "short_name": "浙财社保",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbcb-sh",
+   "importance": 2,
+   "summary": "浙江财开100%持有，2025-10新设，经宁波开投59.41%",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zj-finance",
+   "name": "浙江省财政厅",
+   "short_name": "浙江省财政厅",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbcb-sh",
+   "importance": 3,
+   "summary": "终极实控(经财开100%→浙财社保→开投)",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-youngor",
+   "name": "雅戈尔时尚股份有限公司",
+   "short_name": "雅戈尔",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbcb-sh",
+   "importance": 4,
+   "summary": "第三大股东10%，权益法核算，长期战略持股",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-nb-sasac",
+   "name": "宁波市人民政府国有资产监督管理委员会",
+   "short_name": "宁波市国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbcb-sh",
+   "importance": 3,
+   "summary": "合计口径8.80%(经开投7.61%+轨道1.07%+宁兴0.12%)",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-ningxing",
+   "name": "宁兴集团(宁波)有限公司",
+   "short_name": "宁兴集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbcb-sh",
+   "importance": 2,
+   "summary": "宁波通商控股94.48%持有，经宁兴资管间接持股",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ningyin-lc",
+   "name": "宁银理财有限责任公司",
+   "short_name": "宁银理财",
+   "type": "institution",
+   "status": "current",
+   "cluster": "nbcb-sub",
+   "importance": 3,
+   "summary": "全资理财子公司，注册资本15亿",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ningyin-xj",
+   "name": "浙江宁银消费金融股份有限公司",
+   "short_name": "宁银消金",
+   "type": "institution",
+   "status": "current",
+   "cluster": "nbcb-sub",
+   "importance": 3,
+   "summary": "94.17%持股消金，注册资本36亿",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yongying-zl",
+   "name": "永赢金融租赁有限公司",
+   "short_name": "永赢租赁",
+   "type": "institution",
+   "status": "current",
+   "cluster": "nbcb-sub",
+   "importance": 3,
+   "summary": "全资金融租赁，注册资本70亿",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yongying-jj",
+   "name": "永赢基金管理有限公司",
+   "short_name": "永赢基金",
+   "type": "institution",
+   "status": "current",
+   "cluster": "nbcb-sub",
+   "importance": 3,
+   "summary": "71.49%控股公募基金，注册资本9亿",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yongying-hk",
+   "name": "永赢国际资产管理有限公司",
+   "short_name": "永赢国际(香港)",
+   "type": "institution",
+   "status": "current",
+   "cluster": "nbcb-sub",
+   "importance": 2,
+   "summary": "71.49%香港资管平台",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-unionpay-nb",
+   "name": "中国银联股份有限公司",
+   "short_name": "中国银联",
+   "type": "institution",
+   "status": "current",
+   "cluster": "nbcb-invest",
+   "importance": 2,
+   "summary": "参股0.49%银行卡清算",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-donghai",
+   "name": "宁波东海银行股份有限公司",
+   "short_name": "宁波东海银行",
+   "type": "institution",
+   "status": "current",
+   "cluster": "nbcb-invest",
+   "importance": 2,
+   "summary": "参股4.99%城商行",
+   "aliases": [],
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-n-1",
+   "from": "gov-zj-finance",
+   "to": "inv-zjfinance",
+   "type": "ownership",
+   "label": "省财政厅100%持财开",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-2",
+   "from": "inv-zjfinance",
+   "to": "inv-zjshebao",
+   "type": "ownership",
+   "label": "财开100%持浙财社保",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-3",
+   "from": "inv-zjshebao",
+   "to": "inv-nbing",
+   "type": "ownership",
+   "label": "浙财社保经开投59.41%",
+   "percent": 59.4078,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-4",
+   "from": "gov-nb-sasac",
+   "to": "inv-nbing",
+   "type": "ownership",
+   "label": "宁波国资委持开投40.59%",
+   "percent": 40.59,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-5",
+   "from": "inv-nbing",
+   "to": "co-nbcb",
+   "type": "ownership",
+   "label": "第一大股东",
+   "percent": 18.74,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-6",
+   "from": "inv-ocbc",
+   "to": "co-nbcb",
+   "type": "ownership",
+   "label": "第二大股东",
+   "percent": 18.69,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-7",
+   "from": "co-youngor",
+   "to": "co-nbcb",
+   "type": "ownership",
+   "label": "第三大股东，长期战略持股",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-8",
+   "from": "gov-zj-finance",
+   "to": "co-nbcb",
+   "type": "ownership",
+   "label": "省财政系合计11.14%",
+   "percent": 11.1401,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-9",
+   "from": "gov-nb-sasac",
+   "to": "co-nbcb",
+   "type": "ownership",
+   "label": "市国资合计8.80%",
+   "percent": 8.8037,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-sub0",
+   "from": "co-nbcb",
+   "to": "co-ningyin-lc",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-sub1",
+   "from": "co-nbcb",
+   "to": "co-ningyin-xj",
+   "type": "investment",
+   "label": "持股94.1700%",
+   "percent": 94.17,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-sub2",
+   "from": "co-nbcb",
+   "to": "co-yongying-zl",
+   "type": "ownership",
+   "label": "持股100.0000%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-sub3",
+   "from": "co-nbcb",
+   "to": "co-yongying-jj",
+   "type": "investment",
+   "label": "持股71.4900%",
+   "percent": 71.49,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-sub4",
+   "from": "co-nbcb",
+   "to": "co-yongying-hk",
+   "type": "investment",
+   "label": "持股71.4900%",
+   "percent": 71.49,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-sub5",
+   "from": "co-nbcb",
+   "to": "co-unionpay-nb",
+   "type": "investment",
+   "label": "持股0.4924%",
+   "percent": 0.4924,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-sub6",
+   "from": "co-nbcb",
+   "to": "co-donghai",
+   "type": "investment",
+   "label": "持股4.9900%",
+   "percent": 4.99,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-NBCB-KUAICHA",
+   "title": "快查企业数据引擎 持股穿透+对外投资(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-nbcb-structure",
+   "title": "三方制衡股权：宁波国资18.74%+OCBC 18.69%+浙财政系11.14%+雅戈尔10%",
+   "text": "宁波开投(宁波国资)18.74%与华侨银行OCBC 18.69%差距仅0.05个百分点；浙江省财政厅经财开→浙财社保→开投穿透11.14%；雅戈尔时尚10%为第三大股东。外资+地方国资+民企三方制衡。",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "entity_ids": [
+    "inv-nbing",
+    "inv-ocbc",
+    "inv-zjfinance",
+    "co-youngor"
+   ]
+  },
+  {
+   "id": "f-nbcb-sub",
+   "title": "四金融牌照子公司：理财/消金/租赁/基金",
+   "text": "宁银理财(15亿全资)、宁银消金(36亿,94.17%)、永赢租赁(70亿全资)、永赢基金(9亿,71.49%)+永赢国际(香港71.49%)；参股中国银联0.49%、宁波东海银行4.99%。",
+   "sources": [
+    "S-NBCB-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-ningyin-lc",
+    "co-ningyin-xj",
+    "co-yongying-zl",
+    "co-yongying-jj"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

@@ -1,0 +1,528 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "浙商财险 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（雅戈尔关联扩散圆心·非上市）",
+  "root_id": "co-zs-ins",
+  "as_of": "2026-12-04",
+  "summary": "浙江省国资主导(交投系60.1%+浙能12%)、雅戈尔12.6%与正泰9.9%为民营股东的混合股权结构；资本运用聚焦鼎晖/建发等多GP股权基金",
+  "core_ids": [
+   "co-zs-ins",
+   "inv-zjjt",
+   "co-youngor"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-zs-ins",
+   "name": "浙商财产保险股份有限公司",
+   "short_name": "浙商财险",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "浙江本土财险公司，注册资本50亿(2022增资后)",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zj-sasac",
+   "name": "浙江省人民政府国有资产监督管理委员会",
+   "short_name": "浙江省国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-sh",
+   "importance": 4,
+   "summary": "实际控制人(省内国资合计64.89%)",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjjt",
+   "name": "浙江省交通投资集团有限公司",
+   "short_name": "浙江交投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-sh",
+   "importance": 4,
+   "summary": "第一大股东60.1%，省属交通基建集团(省国资委90%持有)",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjcom",
+   "name": "浙江省商业集团有限公司",
+   "short_name": "浙江商业集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-sh",
+   "importance": 3,
+   "summary": "交投100%持有，直接持15.3%+经国大4.8%=20.1%",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjenergy",
+   "name": "浙江省能源集团有限公司",
+   "short_name": "浙能集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-sh",
+   "importance": 3,
+   "summary": "省属能源，持12.0%",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjjs",
+   "name": "浙江省经济建设投资有限公司",
+   "short_name": "浙江经建投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-sh",
+   "importance": 2,
+   "summary": "交投100%持有，持10.0%",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjguoda",
+   "name": "浙江国大集团有限责任公司",
+   "short_name": "国大集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-sh",
+   "importance": 2,
+   "summary": "浙江商业集团100%持有，持4.8%",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-youngor",
+   "name": "雅戈尔时尚股份有限公司",
+   "short_name": "雅戈尔",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-sh",
+   "importance": 4,
+   "summary": "第一大民营股东12.6%",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-chint",
+   "name": "正泰集团股份有限公司",
+   "short_name": "正泰集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-sh",
+   "importance": 3,
+   "summary": "民营股东，持9.9%",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zj-finance",
+   "name": "浙江省财政厅",
+   "short_name": "浙江省财政厅",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-sh",
+   "importance": 2,
+   "summary": "经财开→浙财社保穿透7.21%",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zs-fund",
+   "name": "扬州中晖鑫汇股权投资合伙企业(有限合伙)",
+   "short_name": "中晖鑫汇基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-invest",
+   "importance": 2,
+   "summary": "90.43%私募基金LP",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zs-fund2",
+   "name": "杭州臻宏股权投资合伙企业(有限合伙)",
+   "short_name": "臻宏基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-invest",
+   "importance": 2,
+   "summary": "50%基金LP(浙江金毅资管GP)",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zs-fund3",
+   "name": "福州鼎晖稳致股权投资基金合伙企业(有限合伙)",
+   "short_name": "鼎晖稳致基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zsins-invest",
+   "importance": 2,
+   "summary": "3.55%鼎晖系基金LP",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zs-xcc",
+   "name": "深圳中小财联投资有限责任公司",
+   "short_name": "中小财联",
+   "type": "institution",
+   "status": "current",
+   "cluster": "zsins-invest",
+   "importance": 2,
+   "summary": "2.5%财险同业投资平台",
+   "aliases": [],
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-z-1",
+   "from": "gov-zj-sasac",
+   "to": "inv-zjjt",
+   "type": "ownership",
+   "label": "省国资委90%持交投",
+   "percent": 90.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-2",
+   "from": "inv-zjjt",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "交投直持30%",
+   "percent": 30.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-3",
+   "from": "inv-zjjt",
+   "to": "inv-zjcom",
+   "type": "ownership",
+   "label": "交投100%持商业",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-4",
+   "from": "inv-zjcom",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "商业集团直持15.3%",
+   "percent": 15.3,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-5",
+   "from": "inv-zjcom",
+   "to": "inv-zjguoda",
+   "type": "ownership",
+   "label": "商业100%持国大",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-6",
+   "from": "inv-zjguoda",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "国大持4.8%",
+   "percent": 4.8,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-7",
+   "from": "inv-zjjt",
+   "to": "inv-zjjs",
+   "type": "ownership",
+   "label": "交投100%持经建投",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-8",
+   "from": "inv-zjjs",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "经建投持10%",
+   "percent": 10.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-9",
+   "from": "inv-zjenergy",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "浙能持12%",
+   "percent": 12.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-10",
+   "from": "gov-zj-sasac",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "国资穿透合计64.89%",
+   "percent": 64.89,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-11",
+   "from": "co-youngor",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "第一大民营股东",
+   "percent": 12.6,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-12",
+   "from": "inv-chint",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "民营股东",
+   "percent": 9.9,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-13",
+   "from": "gov-zj-finance",
+   "to": "co-zs-ins",
+   "type": "ownership",
+   "label": "省财政穿透7.21%(经浙财社保)",
+   "percent": 7.21,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-14",
+   "from": "co-zs-ins",
+   "to": "co-zs-fund",
+   "type": "investment",
+   "label": "基金LP",
+   "percent": 90.4331,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-15",
+   "from": "co-zs-ins",
+   "to": "co-zs-fund2",
+   "type": "investment",
+   "label": "基金LP",
+   "percent": 50.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-16",
+   "from": "co-zs-ins",
+   "to": "co-zs-fund3",
+   "type": "investment",
+   "label": "基金LP",
+   "percent": 3.5527,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-17",
+   "from": "co-zs-ins",
+   "to": "co-zs-xcc",
+   "type": "investment",
+   "label": "同业平台",
+   "percent": 2.5,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-ZSINS-KUAICHA",
+   "title": "快查企业数据引擎 持股穿透+对外投资(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-zsins-structure",
+   "title": "浙江省国资主导：交投系60.1%+浙能12%，雅戈尔12.6%为最大民营股东",
+   "text": "浙江交投(省国资委90%)合计60.1%(直持30%+商业15.3%+经建投10%+国大4.8%)，浙能12%；雅戈尔时尚12.6%为第一大民营股东，正泰集团9.9%紧随。浙江国资+双民企(雅戈尔/正泰)的混合结构。",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "entity_ids": [
+    "inv-zjjt",
+    "co-youngor",
+    "inv-chint"
+   ]
+  },
+  {
+   "id": "f-zsins-funds",
+   "title": "资金运用以股权基金LP为主：鼎晖/建发/中晖多GP",
+   "text": "对外投资11条中10条为私募股权基金LP(中晖鑫汇90.43%、臻宏50%、南京稳致19.59%、厦门洛祺19.16%、丽水联瑞13.99%、建发恒稳贰/叁号、鼎晖稳致等)，GP覆盖鼎晖/厦门建发/中晖宁基/浙江金毅等；另参股同业平台中小财联2.5%。",
+   "sources": [
+    "S-ZSINS-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-zs-fund",
+    "co-zs-fund2",
+    "co-zs-fund3"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

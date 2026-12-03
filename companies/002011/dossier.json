@@ -1,0 +1,532 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "盾安环境 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（格力关联扩散圆心）",
+  "root_id": "co-dunan",
+  "as_of": "2026-12-04",
+  "summary": "格力38.14%控股、紫金6.33%战略的交叉持股枢纽；制冷元器件+新能源汽车热管理双主业，供应链网络覆盖大创/传感/芜湖中元/南昌中昊。",
+  "core_ids": [
+   "co-dunan",
+   "co-gree",
+   "co-zijin-invest"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-dunan",
+   "name": "浙江盾安人工环境股份有限公司",
+   "short_name": "盾安环境",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "制冷元器件/汽车热管理上市公司(002011.SZ)，2022格力入主",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree",
+   "name": "珠海格力电器股份有限公司",
+   "short_name": "格力电器",
+   "type": "investor",
+   "status": "current",
+   "cluster": "dunan-sh",
+   "importance": 5,
+   "summary": "第一大股东38.14%，2022年完成控制权收购",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zijin-invest",
+   "name": "紫金矿业投资(上海)有限公司",
+   "short_name": "紫金投资(上海)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "dunan-sh",
+   "importance": 3,
+   "summary": "紫金系战略股东6.33%，2022年同步入局",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zijin",
+   "name": "紫金矿业集团股份有限公司",
+   "short_name": "紫金矿业",
+   "type": "investor",
+   "status": "current",
+   "cluster": "dunan-sh",
+   "importance": 3,
+   "summary": "经紫金投资(上海)100%间接持6.33%",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-mingjun",
+   "name": "珠海明骏投资合伙企业(有限合伙)",
+   "short_name": "珠海明骏",
+   "type": "investor",
+   "status": "current",
+   "cluster": "dunan-sh",
+   "importance": 2,
+   "summary": "高瓴系经格力穿透5.85%",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-jinghai",
+   "name": "京海互联网科技发展有限公司",
+   "short_name": "京海互联",
+   "type": "investor",
+   "status": "current",
+   "cluster": "dunan-sh",
+   "importance": 2,
+   "summary": "格力经销商联盟经格力穿透2.99%",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hkscc-dn",
+   "name": "香港中央结算有限公司",
+   "short_name": "港股通",
+   "type": "institution",
+   "status": "current",
+   "cluster": "dunan-sh",
+   "importance": 2,
+   "summary": "港股通合计3.98%(直持2.33%+经格力1.24%+经紫金0.40%)",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-da-create",
+   "name": "上海大创汽车技术有限公司",
+   "short_name": "上海大创",
+   "type": "company",
+   "status": "current",
+   "cluster": "dunan-sub",
+   "importance": 3,
+   "summary": "65.95%控股，新能源汽车热管理部件",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-auto-tm",
+   "name": "盾安汽车热管理科技有限公司",
+   "short_name": "盾安汽车热管理",
+   "type": "company",
+   "status": "current",
+   "cluster": "dunan-sub",
+   "importance": 3,
+   "summary": "全资3亿，汽车热系统/压缩机/膨胀阀",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sensor",
+   "name": "盾安传感科技有限公司",
+   "short_name": "盾安传感",
+   "type": "company",
+   "status": "current",
+   "cluster": "dunan-sub",
+   "importance": 3,
+   "summary": "53.82%控股，传感器/芯片/半导体模块",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-dunan-tech",
+   "name": "盾安环境技术有限公司",
+   "short_name": "盾安技术",
+   "type": "company",
+   "status": "current",
+   "cluster": "dunan-sub",
+   "importance": 2,
+   "summary": "全资1亿，研发/系统集成/光伏",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wuhu",
+   "name": "盾安(芜湖)中元自控有限公司",
+   "short_name": "芜湖中元自控",
+   "type": "company",
+   "status": "current",
+   "cluster": "dunan-sub",
+   "importance": 2,
+   "summary": "全资1亿，制冷自控元件制造基地",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nanchang",
+   "name": "南昌中昊机械有限公司",
+   "short_name": "南昌中昊",
+   "type": "company",
+   "status": "current",
+   "cluster": "dunan-sub",
+   "importance": 2,
+   "summary": "全资3000万，制冷用压缩机/配件",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jieneng",
+   "name": "浙江盾安节能科技有限公司",
+   "short_name": "盾安节能",
+   "type": "company",
+   "status": "current",
+   "cluster": "dunan-sub",
+   "importance": 2,
+   "summary": "全资1亿，节能技术/合同能源管理",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-coldchain",
+   "name": "浙江盾安冷链系统有限公司",
+   "short_name": "盾安冷链",
+   "type": "company",
+   "status": "current",
+   "cluster": "dunan-sub",
+   "importance": 2,
+   "summary": "70%控股冷链设备",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ligao",
+   "name": "珠海励高精工制造有限公司",
+   "short_name": "励高精工",
+   "type": "company",
+   "status": "current",
+   "cluster": "dunan-sub",
+   "importance": 2,
+   "summary": "全资3000万，制冷设备/汽车零部件制造",
+   "aliases": [],
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-d-1",
+   "from": "co-gree",
+   "to": "co-dunan",
+   "type": "ownership",
+   "label": "第一大股东/控股",
+   "percent": 38.14,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-2",
+   "from": "co-zijin",
+   "to": "co-zijin-invest",
+   "type": "ownership",
+   "label": "紫金矿业100%持上海投资平台",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-3",
+   "from": "co-zijin-invest",
+   "to": "co-dunan",
+   "type": "ownership",
+   "label": "紫金系战略持股",
+   "percent": 6.33,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-4",
+   "from": "inv-mingjun",
+   "to": "co-gree",
+   "type": "ownership",
+   "label": "高瓴系第一大股东(格力)",
+   "percent": 15.35,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-5",
+   "from": "inv-jinghai",
+   "to": "co-gree",
+   "type": "ownership",
+   "label": "经销商联盟(格力)",
+   "percent": 7.83,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-6",
+   "from": "inv-hkscc-dn",
+   "to": "co-dunan",
+   "type": "investment",
+   "label": "港股通持仓",
+   "percent": 3.9835,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-s0",
+   "from": "co-dunan",
+   "to": "co-da-create",
+   "type": "investment",
+   "label": "持股65.95%",
+   "percent": 65.9477,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-s1",
+   "from": "co-dunan",
+   "to": "co-auto-tm",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-s2",
+   "from": "co-dunan",
+   "to": "co-sensor",
+   "type": "investment",
+   "label": "持股53.82%",
+   "percent": 53.82,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-s3",
+   "from": "co-dunan",
+   "to": "co-dunan-tech",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-s4",
+   "from": "co-dunan",
+   "to": "co-wuhu",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-s5",
+   "from": "co-dunan",
+   "to": "co-nanchang",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-s6",
+   "from": "co-dunan",
+   "to": "co-jieneng",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-s7",
+   "from": "co-dunan",
+   "to": "co-coldchain",
+   "type": "investment",
+   "label": "持股70.00%",
+   "percent": 70.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-d-s8",
+   "from": "co-dunan",
+   "to": "co-ligao",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-DUNAN-KUAICHA",
+   "title": "快查企业数据引擎 持股穿透+对外投资(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-dunan-structure",
+   "title": "格力38.14%控股+紫金6.33%战略——双重产业资本交叉",
+   "text": "2022年格力通过受让盾安集团股份取得38.14%控制权，紫金矿业经上海平台同步入股6.33%；盾安成为格力零部件供应链核心+紫金新能源产业关联的双重枢纽。高瓴系(经格力5.85%)、京海互联(经格力2.99%)均通达。",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-gree",
+    "co-zijin-invest",
+    "co-dunan"
+   ]
+  },
+  {
+   "id": "f-dunan-business",
+   "title": "制冷元器件+汽车热管理双主业：上海大创65.95%/盾安汽车热管理3亿基地",
+   "text": "主业转型后聚焦：盾安汽车热管理(3亿全资)覆盖压缩机/膨胀阀/电子水泵，上海大创(65.95%)加持新能源汽车热管理人；传感(53.82%)、芜湖中元/南昌中昊(制冷自控件/压缩机)、冷链70%、节能全资。合计26条对外投资。",
+   "sources": [
+    "S-DUNAN-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-auto-tm",
+    "co-da-create",
+    "co-sensor"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}
