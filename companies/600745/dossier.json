@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "闻泰科技 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-wentai",
+  "as_of": "2026-12-04",
+  "summary": "张学政14.38%控股(经闻天下科技集团)+昆明/合肥双城国资参与；半导体投资平台128.6亿+光学模组30亿+2026能源/半导体新布局。",
+  "core_ids": [
+   "co-wentai",
+   "person-zhang",
+   "co-wentianxia"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-wentai",
+   "name": "闻泰科技股份有限公司",
+   "short_name": "闻泰科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "ODM龙头/安世半导体母公司(600745.SH)",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-zhang",
+   "name": "张学政",
+   "short_name": "张学政",
+   "type": "person",
+   "status": "current",
+   "cluster": "wentai-sh",
+   "importance": 5,
+   "summary": "创始人/实控人14.38%(直持2.84%+经闻天下科技集团99%→11.66%)",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wentianxia",
+   "name": "闻天下科技集团有限公司",
+   "short_name": "闻天下科技",
+   "type": "investor",
+   "status": "current",
+   "cluster": "wentai-sh",
+   "importance": 3,
+   "summary": "张学政99%持有，拉萨注册港澳台投资企业持11.66%",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-km-gov",
+   "name": "昆明市人民政府国有资产监督管理委员会",
+   "short_name": "昆明国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "wentai-sh",
+   "importance": 3,
+   "summary": "穿透昆明国资3.87%(经昆明产投/滇域)",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hf-gov",
+   "name": "合肥市人民政府国有资产监督管理委员会",
+   "short_name": "合肥国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "wentai-sh",
+   "importance": 3,
+   "summary": "穿透合肥国资3.60%(经合肥建投/芯屏基金)",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree",
+   "name": "格力电器",
+   "short_name": "格力电器",
+   "type": "investor",
+   "status": "current",
+   "cluster": "wentai-sh",
+   "importance": 2,
+   "summary": "战略入股1.47%",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wt-zhongwen",
+   "name": "合肥中闻金泰半导体投资有限公司",
+   "short_name": "中闻金泰半导体",
+   "type": "institution",
+   "status": "current",
+   "cluster": "wentai-sub",
+   "importance": 4,
+   "summary": "54.51%控股，注册资本128.6亿半导体项目投资平台",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wt-delta",
+   "name": "珠海得尔塔科技有限公司",
+   "short_name": "得尔塔科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "wentai-sub",
+   "importance": 3,
+   "summary": "70%控股，30亿光学模组/摄像头",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wt-am",
+   "name": "上海中闻金泰资产管理有限公司",
+   "short_name": "中闻金泰资管",
+   "type": "institution",
+   "status": "current",
+   "cluster": "wentai-sub",
+   "importance": 2,
+   "summary": "100%/5.08亿资产管理平台",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wt-wuxi",
+   "name": "闻泰科技(无锡)有限公司",
+   "short_name": "闻泰无锡",
+   "type": "company",
+   "status": "current",
+   "cluster": "wentai-sub",
+   "importance": 2,
+   "summary": "100%/5亿，ODM制造基地",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wt-kunming",
+   "name": "昆明闻泰通讯有限公司",
+   "short_name": "昆明闻泰",
+   "type": "company",
+   "status": "current",
+   "cluster": "wentai-sub",
+   "importance": 2,
+   "summary": "100%/1亿，昆明通讯基地(国资关联)",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wt-ai",
+   "name": "合肥闻泰人工智能研究院有限公司",
+   "short_name": "闻泰AI研究院",
+   "type": "company",
+   "status": "current",
+   "cluster": "wentai-sub",
+   "importance": 2,
+   "summary": "100%/800万，AI研究院",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wt-energy",
+   "name": "闻泰(上海)能源科技有限责任公司",
+   "short_name": "闻泰能源",
+   "type": "company",
+   "status": "current",
+   "cluster": "wentai-sub",
+   "importance": 2,
+   "summary": "2026-04新设5亿，能源/光伏/储能",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-wt-semi",
+   "name": "闻世芯(上海)半导体有限责任公司",
+   "short_name": "闻世芯半导体",
+   "type": "company",
+   "status": "current",
+   "cluster": "wentai-sub",
+   "importance": 2,
+   "summary": "2026-04新设5亿，半导体器件",
+   "aliases": [],
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-w1",
+   "from": "person-zhang",
+   "to": "co-wentianxia",
+   "type": "ownership",
+   "label": "张学政持闻天下科技99%",
+   "percent": 99.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w2",
+   "from": "person-zhang",
+   "to": "co-wentai",
+   "type": "ownership",
+   "label": "实控人穿透",
+   "percent": 14.3834,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w3",
+   "from": "co-wentianxia",
+   "to": "co-wentai",
+   "type": "ownership",
+   "label": "闻天下科技持11.66%",
+   "percent": 11.66,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w4",
+   "from": "inv-km-gov",
+   "to": "co-wentai",
+   "type": "ownership",
+   "label": "昆明国资穿透",
+   "percent": 3.8739,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w5",
+   "from": "inv-hf-gov",
+   "to": "co-wentai",
+   "type": "ownership",
+   "label": "合肥国资穿透",
+   "percent": 3.598,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w6",
+   "from": "co-gree",
+   "to": "co-wentai",
+   "type": "investment",
+   "label": "格力战略入股",
+   "percent": 1.47,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w-sub0",
+   "from": "co-wentai",
+   "to": "co-wt-zhongwen",
+   "type": "investment",
+   "label": "持股54.51%",
+   "percent": 54.5101,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w-sub1",
+   "from": "co-wentai",
+   "to": "co-wt-delta",
+   "type": "investment",
+   "label": "持股70.00%",
+   "percent": 70.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w-sub2",
+   "from": "co-wentai",
+   "to": "co-wt-am",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w-sub3",
+   "from": "co-wentai",
+   "to": "co-wt-wuxi",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w-sub4",
+   "from": "co-wentai",
+   "to": "co-wt-kunming",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w-sub5",
+   "from": "co-wentai",
+   "to": "co-wt-ai",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w-sub6",
+   "from": "co-wentai",
+   "to": "co-wt-energy",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-w-sub7",
+   "from": "co-wentai",
+   "to": "co-wt-semi",
+   "type": "ownership",
+   "label": "持股100.00%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-WENTAI-KUAICHA",
+   "title": "快查 持股穿透+对外投资(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-wentai-structure",
+   "title": "张学政14.38%控股(经闻天下科技集团99%)+昆明/合肥双城国资",
+   "text": "张学政直持2.84%+经闻天下科技集团(99%)持11.66%合计14.38%实控；昆明国资基金4.25%+合肥国资基金3.60%双城国资参与；格力电器1.47%战略入股。",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "entity_ids": [
+    "person-zhang",
+    "co-wentianxia",
+    "inv-km-gov"
+   ]
+  },
+  {
+   "id": "f-wentai-semi",
+   "title": "半导体平台128.6亿+光学模组30亿+2026能源/半导体新布局",
+   "text": "合肥中闻金泰半导体投资(54.51%/128.6亿注册资本)为最大资本平台；珠海得尔塔70%(30亿光学)；无锡/昆明ODM基地；2026-04新设闻泰能源+闻世芯半导体切入新赛道。",
+   "sources": [
+    "S-WENTAI-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-wt-zhongwen",
+    "co-wt-delta",
+    "co-wt-energy"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

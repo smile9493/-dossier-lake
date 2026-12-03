@@ -1,0 +1,592 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "三安光电 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-sanan",
+  "as_of": "2026-12-04",
+  "summary": "林秀成家族(经三安集团59.68%→厦门三安电子22.84%)控股，长沙国资基金群约15%深度参与；四大半导体制造基地(泉州/湖南SiC/湖北Mini-LED)。",
+  "core_ids": [
+   "co-sanan",
+   "co-xm-sanan",
+   "person-lin"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-sanan",
+   "name": "三安光电股份有限公司",
+   "short_name": "三安光电",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "LED/化合物半导体龙头上市公司(600703.SH)",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-xm-sanan",
+   "name": "厦门三安电子有限公司",
+   "short_name": "厦门三安电子",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sanan-sh",
+   "importance": 4,
+   "summary": "第一大股东22.84%(直持22.65%+经集团0.19%)",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-fj-sanan",
+   "name": "福建三安集团有限公司",
+   "short_name": "福建三安集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sanan-sh",
+   "importance": 3,
+   "summary": "家族集团15.59%(直持3.66%+经厦门三安电子11.93%)",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-lin",
+   "name": "林秀成",
+   "short_name": "林秀成",
+   "type": "person",
+   "status": "current",
+   "cluster": "sanan-sh",
+   "importance": 4,
+   "summary": "创始人/实控人，经三安集团59.68%→厦门三安电子22.65%→三安光电",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-cs-gaoxin",
+   "name": "长沙先导高芯投资合伙企业(有限合伙)",
+   "short_name": "先导高芯",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sanan-sh",
+   "importance": 3,
+   "summary": "长沙国资基金5.74%",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-cs-gov",
+   "name": "长沙市人民政府国有资产监督管理委员会",
+   "short_name": "长沙国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sanan-sh",
+   "importance": 3,
+   "summary": "穿透长沙国资5.72%(经建芯/长高基金等)",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-cs-cd",
+   "name": "长沙城市发展集团有限公司",
+   "short_name": "长沙城发",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sanan-sh",
+   "importance": 3,
+   "summary": "穿透长沙国资5.31%(经先导投资控股)",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-cq-gaoyong",
+   "name": "重庆高永企业管理合伙企业(有限合伙)",
+   "short_name": "重庆高永",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sanan-sh",
+   "importance": 2,
+   "summary": "产业资本5.28%(经厦门三安电子23.13%)",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gree",
+   "name": "格力电器",
+   "short_name": "格力电器",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sanan-sh",
+   "importance": 2,
+   "summary": "战略入股2.07%",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanan-quanzhou",
+   "name": "泉州三安半导体科技有限公司",
+   "short_name": "泉州三安半导体",
+   "type": "company",
+   "status": "current",
+   "cluster": "sanan-sub",
+   "importance": 3,
+   "summary": "100%/50亿，泉州集成电路制造基地",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanan-hunan",
+   "name": "湖南三安半导体有限责任公司",
+   "short_name": "湖南三安半导体",
+   "type": "company",
+   "status": "current",
+   "cluster": "sanan-sub",
+   "importance": 3,
+   "summary": "100%/45亿，长沙碳化硅(SiC)基地",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanan-hubei",
+   "name": "湖北三安光电有限公司",
+   "short_name": "湖北三安光电",
+   "type": "company",
+   "status": "current",
+   "cluster": "sanan-sub",
+   "importance": 3,
+   "summary": "100%/33亿，湖北Mini-LED基地",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanan-xiamen",
+   "name": "厦门市三安半导体科技有限公司",
+   "short_name": "厦门三安半导体",
+   "type": "company",
+   "status": "current",
+   "cluster": "sanan-sub",
+   "importance": 2,
+   "summary": "100%/1亿，厦门半导体基地",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanan-bj",
+   "name": "北京三安光电有限公司",
+   "short_name": "北京三安光电",
+   "type": "company",
+   "status": "current",
+   "cluster": "sanan-sub",
+   "importance": 2,
+   "summary": "100%/1000万，北京销售技术平台",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanan-yinze",
+   "name": "福建银泽新材料科技有限公司",
+   "short_name": "银泽新材料",
+   "type": "company",
+   "status": "current",
+   "cluster": "sanan-sub",
+   "importance": 2,
+   "summary": "100%/5000万，贵金属新材料(2025-04)",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanan-sh",
+   "name": "上海三安亮锐企业管理有限公司",
+   "short_name": "三安亮锐",
+   "type": "company",
+   "status": "current",
+   "cluster": "sanan-sub",
+   "importance": 2,
+   "summary": "100%/1亿，上海企管平台(2026-01)",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanan-anxin",
+   "name": "福建省安芯投资管理有限责任公司",
+   "short_name": "安芯投资",
+   "type": "institution",
+   "status": "current",
+   "cluster": "sanan-invest",
+   "importance": 2,
+   "summary": "40%参股半导体投资管理",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanan-changjiang",
+   "name": "长江产业投资私募基金管理有限公司",
+   "short_name": "长江产业基金",
+   "type": "institution",
+   "status": "current",
+   "cluster": "sanan-invest",
+   "importance": 2,
+   "summary": "7.57%参股湖北国资基金",
+   "aliases": [],
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-s1",
+   "from": "person-lin",
+   "to": "co-fj-sanan",
+   "type": "ownership",
+   "label": "林秀成持三安集团59.68%",
+   "percent": 59.6775,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s2",
+   "from": "co-fj-sanan",
+   "to": "co-xm-sanan",
+   "type": "ownership",
+   "label": "三安集团持厦门三安电子52.69%",
+   "percent": 52.6854,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s3",
+   "from": "co-xm-sanan",
+   "to": "co-sanan",
+   "type": "ownership",
+   "label": "第一大股东",
+   "percent": 22.8422,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s4",
+   "from": "co-fj-sanan",
+   "to": "co-sanan",
+   "type": "ownership",
+   "label": "家族集团合计",
+   "percent": 15.5932,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s5",
+   "from": "person-lin",
+   "to": "co-sanan",
+   "type": "ownership",
+   "label": "实控人穿透",
+   "percent": 9.3057,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s6",
+   "from": "inv-cs-gaoxin",
+   "to": "co-sanan",
+   "type": "investment",
+   "label": "长沙国资基金",
+   "percent": 5.74,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s7",
+   "from": "inv-cs-gov",
+   "to": "co-sanan",
+   "type": "ownership",
+   "label": "长沙国资穿透",
+   "percent": 5.7162,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s8",
+   "from": "co-gree",
+   "to": "co-sanan",
+   "type": "investment",
+   "label": "格力战略入股",
+   "percent": 2.07,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s-sub0",
+   "from": "co-sanan",
+   "to": "co-sanan-quanzhou",
+   "type": "ownership",
+   "label": "全资制造基地",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s-sub1",
+   "from": "co-sanan",
+   "to": "co-sanan-hunan",
+   "type": "ownership",
+   "label": "全资制造基地",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s-sub2",
+   "from": "co-sanan",
+   "to": "co-sanan-hubei",
+   "type": "ownership",
+   "label": "全资制造基地",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s-sub3",
+   "from": "co-sanan",
+   "to": "co-sanan-xiamen",
+   "type": "ownership",
+   "label": "全资制造基地",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s-sub4",
+   "from": "co-sanan",
+   "to": "co-sanan-bj",
+   "type": "ownership",
+   "label": "全资制造基地",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s-sub5",
+   "from": "co-sanan",
+   "to": "co-sanan-yinze",
+   "type": "ownership",
+   "label": "全资制造基地",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s-sub6",
+   "from": "co-sanan",
+   "to": "co-sanan-sh",
+   "type": "ownership",
+   "label": "全资制造基地",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s-a1",
+   "from": "co-sanan",
+   "to": "co-sanan-anxin",
+   "type": "investment",
+   "label": "参股安芯投资",
+   "percent": 40.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-s-a2",
+   "from": "co-sanan",
+   "to": "co-sanan-changjiang",
+   "type": "investment",
+   "label": "参股长江产业基金",
+   "percent": 7.5658,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-SANAN-KUAICHA",
+   "title": "快查 持股穿透+对外投资(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-sanan-structure",
+   "title": "林秀成家族控股+长沙国资基金群深度参与",
+   "text": "林秀成经三安集团59.68%→厦门三安电子22.84%为第一大股东；长沙国资体系(先导高芯5.74%+建芯4.64%+长高3.85%+城发5.31%等)合计约15%深度绑定化合物半导体产业；格力电器2.07%战略入股。",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "entity_ids": [
+    "person-lin",
+    "co-xm-sanan",
+    "inv-cs-gaoxin"
+   ]
+  },
+  {
+   "id": "f-sanan-bases",
+   "title": "四大半导体制造基地：泉州50亿/湖南45亿SiC/湖北33亿Mini-LED",
+   "text": "对外投资33条以制造基地为主：泉州三安半导体(50亿IC)、湖南三安半导体(45亿碳化硅)、湖北三安(33亿Mini-LED)、厦门/北京基地+安芯投资40%+长江产业基金7.57%。",
+   "sources": [
+    "S-SANAN-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-sanan-quanzhou",
+    "co-sanan-hunan",
+    "co-sanan-hubei"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

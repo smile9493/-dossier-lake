@@ -1,0 +1,589 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "正泰集团 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-zhengtai",
+  "as_of": "2026-12-04",
+  "summary": "南存辉家族43.25%控股+管理层自然人约30%；股权基金矩阵(锡泰65亿+闻昊/正昊各20.5亿)+数智科技区域公司+参股浙商财险。",
+  "core_ids": [
+   "co-zhengtai",
+   "person-nancunhui",
+   "co-huitai-mgmt"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-zhengtai",
+   "name": "正泰集团股份有限公司",
+   "short_name": "正泰集团",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "民营电气龙头(乐清)，浙商财险9.9%股东",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-nancunhui",
+   "name": "南存辉",
+   "short_name": "南存辉",
+   "type": "person",
+   "status": "current",
+   "cluster": "zhengtai-sh",
+   "importance": 5,
+   "summary": "创始人/实控人43.25%(直持31.23%+辉泰系)",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-huitai-mgmt",
+   "name": "温州辉泰投资管理有限公司",
+   "short_name": "辉泰投资管理",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zhengtai-sh",
+   "importance": 3,
+   "summary": "南存辉99%持12.14%",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-huitai-fund",
+   "name": "温州辉泰投资合伙企业(有限合伙)",
+   "short_name": "辉泰投资合伙",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zhengtai-sh",
+   "importance": 3,
+   "summary": "南存辉99%持12.02%",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-zhuxm",
+   "name": "朱信敏",
+   "short_name": "朱信敏",
+   "type": "person",
+   "status": "current",
+   "cluster": "zhengtai-sh",
+   "importance": 3,
+   "summary": "联合创始人9.13%",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-wubingchi",
+   "name": "吴炳池",
+   "short_name": "吴炳池",
+   "type": "person",
+   "status": "current",
+   "cluster": "zhengtai-sh",
+   "importance": 2,
+   "summary": "高管6.09%",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-liliming",
+   "name": "林黎明",
+   "short_name": "林黎明",
+   "type": "person",
+   "status": "current",
+   "cluster": "zhengtai-sh",
+   "importance": 2,
+   "summary": "高管6.09%",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-huanglizhong",
+   "name": "黄李忠",
+   "short_name": "黄李忠",
+   "type": "person",
+   "status": "current",
+   "cluster": "zhengtai-sh",
+   "importance": 2,
+   "summary": "自然人3.04%",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zt-shuzhi",
+   "name": "杭州正泰数智科技有限公司",
+   "short_name": "正泰数智(杭州)",
+   "type": "company",
+   "status": "current",
+   "cluster": "zhengtai-sub",
+   "importance": 2,
+   "summary": "51%数智科技区域公司",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zt-henan",
+   "name": "陕西正泰数智科技有限公司",
+   "short_name": "正泰数智(陕西)",
+   "type": "company",
+   "status": "current",
+   "cluster": "zhengtai-sub",
+   "importance": 2,
+   "summary": "51%数智科技区域公司",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zt-shandong",
+   "name": "山东正泰数智科技有限公司",
+   "short_name": "正泰数智(山东)",
+   "type": "company",
+   "status": "current",
+   "cluster": "zhengtai-sub",
+   "importance": 2,
+   "summary": "51%数智科技区域公司",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zt-taihe",
+   "name": "浙江泰合电力发展有限公司",
+   "short_name": "泰合电力",
+   "type": "company",
+   "status": "current",
+   "cluster": "zhengtai-sub",
+   "importance": 2,
+   "summary": "100%/2亿电力",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zt-taihang",
+   "name": "天津泰昊能源科技有限公司",
+   "short_name": "泰昊能源",
+   "type": "company",
+   "status": "current",
+   "cluster": "zhengtai-sub",
+   "importance": 2,
+   "summary": "100%/1亿能源",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zt-xitai",
+   "name": "杭州锡泰股权投资合伙企业(有限合伙)",
+   "short_name": "锡泰基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zhengtai-fund",
+   "importance": 3,
+   "summary": "100%/65亿股权基金",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zt-wenhao",
+   "name": "杭州闻昊股权投资合伙企业(有限合伙)",
+   "short_name": "闻昊基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zhengtai-fund",
+   "importance": 3,
+   "summary": "99.95%/20.5亿股权基金",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zt-zhenghao",
+   "name": "杭州正昊股权投资合伙企业(有限合伙)",
+   "short_name": "正昊基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zhengtai-fund",
+   "importance": 3,
+   "summary": "99.95%/20.5亿股权基金",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zs-ins",
+   "name": "浙商财产保险股份有限公司",
+   "short_name": "浙商财险",
+   "type": "institution",
+   "status": "current",
+   "cluster": "zhengtai-invest",
+   "importance": 3,
+   "summary": "参股9.9%(民企第二)",
+   "aliases": [],
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-z1",
+   "from": "person-nancunhui",
+   "to": "co-huitai-mgmt",
+   "type": "ownership",
+   "label": "南存辉持辉泰管理99%",
+   "percent": 99.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z2",
+   "from": "person-nancunhui",
+   "to": "co-huitai-fund",
+   "type": "ownership",
+   "label": "南存辉持辉泰合伙99%",
+   "percent": 99.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z3",
+   "from": "co-huitai-mgmt",
+   "to": "co-zhengtai",
+   "type": "ownership",
+   "label": "辉泰管理持12.14%",
+   "percent": 12.1394,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z4",
+   "from": "co-huitai-fund",
+   "to": "co-zhengtai",
+   "type": "ownership",
+   "label": "辉泰合伙持12.02%",
+   "percent": 12.018,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z5",
+   "from": "person-nancunhui",
+   "to": "co-zhengtai",
+   "type": "ownership",
+   "label": "实控人穿透",
+   "percent": 43.2513,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z6",
+   "from": "person-zhuxm",
+   "to": "co-zhengtai",
+   "type": "ownership",
+   "label": "朱信敏",
+   "percent": 9.1328,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z7",
+   "from": "person-wubingchi",
+   "to": "co-zhengtai",
+   "type": "ownership",
+   "label": "吴炳池",
+   "percent": 6.0885,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z8",
+   "from": "person-liliming",
+   "to": "co-zhengtai",
+   "type": "ownership",
+   "label": "林黎明",
+   "percent": 6.0885,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z9",
+   "from": "person-huanglizhong",
+   "to": "co-zhengtai",
+   "type": "ownership",
+   "label": "黄李忠",
+   "percent": 3.0443,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-s0",
+   "from": "co-zhengtai",
+   "to": "co-zt-shuzhi",
+   "type": "investment",
+   "label": "持股51.0%",
+   "percent": 51.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-s1",
+   "from": "co-zhengtai",
+   "to": "co-zt-henan",
+   "type": "investment",
+   "label": "持股51.0%",
+   "percent": 51.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-s2",
+   "from": "co-zhengtai",
+   "to": "co-zt-shandong",
+   "type": "investment",
+   "label": "持股51.0%",
+   "percent": 51.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-s3",
+   "from": "co-zhengtai",
+   "to": "co-zt-taihe",
+   "type": "ownership",
+   "label": "持股100.0%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-s4",
+   "from": "co-zhengtai",
+   "to": "co-zt-taihang",
+   "type": "ownership",
+   "label": "持股100.0%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-f1",
+   "from": "co-zhengtai",
+   "to": "co-zt-xitai",
+   "type": "ownership",
+   "label": "锡泰基金",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-f2",
+   "from": "co-zhengtai",
+   "to": "co-zt-wenhao",
+   "type": "ownership",
+   "label": "闻昊基金",
+   "percent": 99.9512,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-f3",
+   "from": "co-zhengtai",
+   "to": "co-zt-zhenghao",
+   "type": "ownership",
+   "label": "正昊基金",
+   "percent": 99.9512,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-z-ins",
+   "from": "co-zhengtai",
+   "to": "co-zs-ins",
+   "type": "investment",
+   "label": "参股浙商财险",
+   "percent": 9.9,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-ZHENGTAI-KUAICHA",
+   "title": "快查 持股穿透+对外投资(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-zt-structure",
+   "title": "南存辉家族43.25%控股+管理层自然人合计约30%",
+   "text": "南存辉直持31.23%+经辉泰投资管理12.14%+经辉泰投资合伙12.02%合计43.25%；朱信敏9.13%、吴炳池/林黎明各6.09%、黄李忠3.04%等管理层自然人合计约30%；正泰为乐清民营电气龙头，参股浙商财险9.9%。",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "entity_ids": [
+    "person-nancunhui",
+    "person-zhuxm"
+   ]
+  },
+  {
+   "id": "f-zt-funds",
+   "title": "股权投资基金矩阵：锡泰65亿+闻昊/正昊各20.5亿",
+   "text": "对外投资53条：数智科技区域公司(杭州/陕西/山东各51%)、泰合电力2亿、泰昊能源1亿；股权基金矩阵锡泰65亿+闻昊20.5亿+正昊20.5亿+浙民投乐泰25%。",
+   "sources": [
+    "S-ZHENGTAI-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-zt-xitai",
+    "co-zt-wenhao",
+    "co-zt-zhenghao"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

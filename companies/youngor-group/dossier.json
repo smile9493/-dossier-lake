@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "雅戈尔集团本级 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-youngor-group",
+  "as_of": "2026-12-04",
+  "summary": "李如成51%+李寒窮49%家族控股的雅戈尔系顶层；四级控制链(家族→集团→控股→上市公司)；核电跨界8.57%+银泰私有化74亿。",
+  "core_ids": [
+   "co-youngor-group",
+   "person-li-rucheng",
+   "co-holding"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-youngor-group",
+   "name": "雅戈尔集团有限公司",
+   "short_name": "雅戈尔集团",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "雅戈尔系顶层控股平台，李如成51%+李寒穷49%",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-li-rucheng",
+   "name": "李如成",
+   "short_name": "李如成",
+   "type": "person",
+   "status": "current",
+   "cluster": "yg-sh",
+   "importance": 5,
+   "summary": "创始人/实控人51%",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-li-hanqiong",
+   "name": "李寒窮",
+   "short_name": "李寒窮",
+   "type": "person",
+   "status": "current",
+   "cluster": "yg-sh",
+   "importance": 5,
+   "summary": "女儿/总裁49%",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-holding",
+   "name": "宁波雅戈尔控股有限公司",
+   "short_name": "雅戈尔控股",
+   "type": "investor",
+   "status": "current",
+   "cluster": "yg-sh",
+   "importance": 4,
+   "summary": "100%持有，经控股持雅戈尔时尚40.59%",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-youngor",
+   "name": "雅戈尔时尚股份有限公司",
+   "short_name": "雅戈尔时尚",
+   "type": "institution",
+   "status": "current",
+   "cluster": "yg-sh",
+   "importance": 5,
+   "summary": "上市公司600177.SH，集团直持0.86%",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cnnc-xs",
+   "name": "中核(象山)核能有限公司",
+   "short_name": "中核象山核能",
+   "type": "company",
+   "status": "current",
+   "cluster": "yg-invest",
+   "importance": 4,
+   "summary": "8.57%核电跨界(金七门项目第三大股东)",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hongyi",
+   "name": "宁波弘颐商业管理有限公司",
+   "short_name": "弘颐商业",
+   "type": "company",
+   "status": "current",
+   "cluster": "yg-invest",
+   "importance": 3,
+   "summary": "50%商业地产平台(1亿)",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sh-tech",
+   "name": "上海雅戈尔科技有限公司",
+   "short_name": "上海雅戈尔科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "yg-invest",
+   "importance": 2,
+   "summary": "100%科技/投资平台(1亿)",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanya",
+   "name": "三亚雅戈尔贸易有限公司",
+   "short_name": "三亚雅戈尔贸易",
+   "type": "company",
+   "status": "current",
+   "cluster": "yg-invest",
+   "importance": 2,
+   "summary": "100%贸易平台",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yueyin",
+   "name": "宁波悦鄞产业投资有限公司",
+   "short_name": "悦鄞产投",
+   "type": "company",
+   "status": "current",
+   "cluster": "yg-invest",
+   "importance": 2,
+   "summary": "13.33%产业投资",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-yahong",
+   "name": "上海雅弘股权投资基金中心(有限合伙)",
+   "short_name": "雅弘基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "yg-fund",
+   "importance": 3,
+   "summary": "73.5%PE基金(雅弘投资GP)",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-fusheng",
+   "name": "宁波富盛投资有限公司",
+   "short_name": "富盛投资",
+   "type": "investor",
+   "status": "current",
+   "cluster": "yg-invest",
+   "importance": 2,
+   "summary": "100%投资平台(3亿)",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yintai",
+   "name": "银泰商业(集团)有限公司",
+   "short_name": "银泰商业",
+   "type": "company",
+   "status": "current",
+   "cluster": "yg-acq",
+   "importance": 4,
+   "summary": "2024-12雅戈尔系74亿收购100%股权(私有化)",
+   "aliases": [],
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-y1",
+   "from": "person-li-rucheng",
+   "to": "co-youngor-group",
+   "type": "ownership",
+   "label": "李如成51%",
+   "percent": 51.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y2",
+   "from": "person-li-hanqiong",
+   "to": "co-youngor-group",
+   "type": "ownership",
+   "label": "李寒窮49%",
+   "percent": 49.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y3",
+   "from": "co-youngor-group",
+   "to": "co-holding",
+   "type": "ownership",
+   "label": "集团100%持控股公司",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y4",
+   "from": "co-holding",
+   "to": "co-youngor",
+   "type": "ownership",
+   "label": "控股持上市公司40.59%",
+   "percent": 40.5922,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y5",
+   "from": "co-youngor-group",
+   "to": "co-youngor",
+   "type": "investment",
+   "label": "集团直持0.86%",
+   "percent": 0.86,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y6",
+   "from": "co-youngor-group",
+   "to": "co-cnnc-xs",
+   "type": "investment",
+   "label": "核电跨界",
+   "percent": 8.5686,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y7",
+   "from": "co-youngor-group",
+   "to": "co-hongyi",
+   "type": "investment",
+   "label": "弘颐商业",
+   "percent": 50.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y8",
+   "from": "co-youngor-group",
+   "to": "co-sh-tech",
+   "type": "ownership",
+   "label": "上海科技",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y9",
+   "from": "co-youngor-group",
+   "to": "co-sanya",
+   "type": "ownership",
+   "label": "三亚贸易",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y10",
+   "from": "co-youngor-group",
+   "to": "co-yueyin",
+   "type": "investment",
+   "label": "悦鄞产投",
+   "percent": 13.3333,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y11",
+   "from": "co-youngor-group",
+   "to": "inv-yahong",
+   "type": "ownership",
+   "label": "雅弘基金",
+   "percent": 73.5,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y12",
+   "from": "co-youngor-group",
+   "to": "co-fusheng",
+   "type": "ownership",
+   "label": "富盛投资",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-y13",
+   "from": "co-youngor-group",
+   "to": "co-yintai",
+   "type": "ownership",
+   "label": "雅戈尔系74亿收购100%股权(私有化)",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-YOUNGOR-GROUP-KUAICHA",
+   "title": "快查 持股穿透+对外投资(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-yg-structure",
+   "title": "李如成51%+李寒窮49%家族控股，集团本级直持上市公司0.86%",
+   "text": "雅戈尔集团本级股权100%家族持有；经宁波雅戈尔控股持上市公司40.59%+集团本级直持0.86%，构成「家族→集团→控股→上市公司」四级控制链。",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-youngor-group",
+    "person-li-rucheng",
+    "co-holding"
+   ]
+  },
+  {
+   "id": "f-yg-new",
+   "title": "集团本级新布局：核电跨界8.57%+弘颐商业50%+雅弘基金73.5%",
+   "text": "集团本级对外投资11条：中核(象山)核能8.57%(2026-01跨界核电)、弘颐商业50%(1亿)、上海雅戈尔科技100%、三亚贸易100%、悦鄞产投13.33%、雅弘基金73.5%、富盛投资100%(3亿)。",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-cnnc-xs",
+    "co-hongyi",
+    "inv-yahong"
+   ]
+  },
+  {
+   "id": "f-yg-yintai",
+   "title": "银泰商业私有化：雅戈尔系74亿收购100%股权",
+   "text": "2024-12-17阿里港交所公告，雅戈尔集团+银泰管理层财团受让银泰商业100%股权(约74亿元)，私有化后无公开股权结构。上市公司雅戈尔时尚未涉入。",
+   "sources": [
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-yintai"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

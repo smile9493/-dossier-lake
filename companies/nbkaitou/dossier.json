@@ -1,0 +1,501 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "宁波开投 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（扩散圆心）",
+  "root_id": "co-nbkaitou",
+  "as_of": "2026-12-04",
+  "summary": "浙江省财政厅59.41%+宁波国资委40.59%双国资平台；持宁波银行18.74%第一大股东、坤能33.62%，自建物产/商业航天/私募基金矩阵。",
+  "core_ids": [
+   "co-nbkaitou",
+   "gov-zj-finance",
+   "gov-nb-sasac"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-nbkaitou",
+   "name": "宁波开发投资集团有限公司",
+   "short_name": "宁波开投",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "宁波国资平台，宁波银行18.74%/坤能33.62%第一大股东",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-zj-finance",
+   "name": "浙江省财政厅",
+   "short_name": "浙江省财政厅",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbkaitou-sh",
+   "importance": 4,
+   "summary": "第一大股东59.41%(经财开→浙财社保)",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjcaikai",
+   "name": "浙江省财开集团有限公司",
+   "short_name": "浙江财开",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbkaitou-sh",
+   "importance": 3,
+   "summary": "省财政100%持有",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-zjsshebao",
+   "name": "浙江省浙财社保股权管理有限公司",
+   "short_name": "浙财社保",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbkaitou-sh",
+   "importance": 3,
+   "summary": "财开100%持59.41%(2025-10新设)",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-nb-sasac",
+   "name": "宁波市人民政府国有资产监督管理委员会",
+   "short_name": "宁波市国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbkaitou-sh",
+   "importance": 4,
+   "summary": "第二大股东40.59%",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nb-wuzi",
+   "name": "宁波物产集团有限公司",
+   "short_name": "宁波物产",
+   "type": "company",
+   "status": "current",
+   "cluster": "nbkaitou-sub",
+   "importance": 3,
+   "summary": "100%/20亿贸易平台",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nb-aerospace",
+   "name": "宁波商业航天开发有限公司",
+   "short_name": "宁波商业航天",
+   "type": "company",
+   "status": "current",
+   "cluster": "nbkaitou-sub",
+   "importance": 3,
+   "summary": "50%/10亿商业航天(2026-01)",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nb-kfms",
+   "name": "宁波凯峰物产有限公司",
+   "short_name": "凯峰物产",
+   "type": "company",
+   "status": "current",
+   "cluster": "nbkaitou-sub",
+   "importance": 2,
+   "summary": "48%大宗商品贸易",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nb-nanhuan",
+   "name": "宁波南寰绿能建设开发有限责任公司",
+   "short_name": "南寰绿能",
+   "type": "company",
+   "status": "current",
+   "cluster": "nbkaitou-sub",
+   "importance": 2,
+   "summary": "25%绿色能源建设",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nb-jintong",
+   "name": "宁波金通甬投投资有限公司",
+   "short_name": "金通甬投",
+   "type": "investor",
+   "status": "current",
+   "cluster": "nbkaitou-sub",
+   "importance": 2,
+   "summary": "19.8%投资平台",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nb-priv",
+   "name": "宁波开投私募基金管理有限公司",
+   "short_name": "开投私募",
+   "type": "institution",
+   "status": "current",
+   "cluster": "nbkaitou-sub",
+   "importance": 2,
+   "summary": "100%/1亿私募基金管理",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nb-kaifa",
+   "name": "宁波开海自有资金投资发展有限公司",
+   "short_name": "开海自有投资",
+   "type": "company",
+   "status": "current",
+   "cluster": "nbkaitou-sub",
+   "importance": 2,
+   "summary": "60%自有资金投资",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nb-ty",
+   "name": "宁波体育发展有限公司",
+   "short_name": "宁波体育",
+   "type": "company",
+   "status": "current",
+   "cluster": "nbkaitou-sub",
+   "importance": 2,
+   "summary": "80%/8000万体育(2026-08)",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-nbcb",
+   "name": "宁波银行股份有限公司",
+   "short_name": "宁波银行",
+   "type": "institution",
+   "status": "current",
+   "cluster": "nbkaitou-invest",
+   "importance": 4,
+   "summary": "持股18.74%第一大股东",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kunneng",
+   "name": "坤能智慧能源服务集团股份有限公司",
+   "short_name": "坤能智慧",
+   "type": "institution",
+   "status": "current",
+   "cluster": "nbkaitou-invest",
+   "importance": 3,
+   "summary": "经开投能源持33.62%第一大股东",
+   "aliases": [],
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-n1",
+   "from": "gov-zj-finance",
+   "to": "inv-zjcaikai",
+   "type": "ownership",
+   "label": "省财政厅100%持财开",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n2",
+   "from": "inv-zjcaikai",
+   "to": "inv-zjsshebao",
+   "type": "ownership",
+   "label": "财开100%持浙财社保",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n3",
+   "from": "inv-zjsshebao",
+   "to": "co-nbkaitou",
+   "type": "ownership",
+   "label": "浙财社保持59.41%",
+   "percent": 59.4078,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n4",
+   "from": "gov-nb-sasac",
+   "to": "co-nbkaitou",
+   "type": "ownership",
+   "label": "宁波国资委持40.59%",
+   "percent": 40.5922,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-s0",
+   "from": "co-nbkaitou",
+   "to": "co-nb-wuzi",
+   "type": "ownership",
+   "label": "持股100.0%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-s1",
+   "from": "co-nbkaitou",
+   "to": "co-nb-aerospace",
+   "type": "investment",
+   "label": "持股50.0%",
+   "percent": 50.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-s2",
+   "from": "co-nbkaitou",
+   "to": "co-nb-kfms",
+   "type": "investment",
+   "label": "持股48.0%",
+   "percent": 48.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-s3",
+   "from": "co-nbkaitou",
+   "to": "co-nb-nanhuan",
+   "type": "investment",
+   "label": "持股25.0%",
+   "percent": 25.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-s4",
+   "from": "co-nbkaitou",
+   "to": "co-nb-jintong",
+   "type": "investment",
+   "label": "持股19.8%",
+   "percent": 19.8,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-s5",
+   "from": "co-nbkaitou",
+   "to": "co-nb-priv",
+   "type": "ownership",
+   "label": "持股100.0%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-s6",
+   "from": "co-nbkaitou",
+   "to": "co-nb-kaifa",
+   "type": "investment",
+   "label": "持股60.0%",
+   "percent": 60.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-s7",
+   "from": "co-nbkaitou",
+   "to": "co-nb-ty",
+   "type": "investment",
+   "label": "持股80.0%",
+   "percent": 80.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-nbcb",
+   "from": "co-nbkaitou",
+   "to": "co-nbcb",
+   "type": "ownership",
+   "label": "持宁波银行第一大股东",
+   "percent": 18.74,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-n-kn",
+   "from": "co-nbkaitou",
+   "to": "co-kunneng",
+   "type": "ownership",
+   "label": "经开投能源持坤能33.62%",
+   "percent": 33.6246,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-NBKAITOU-KUAICHA",
+   "title": "快查 持股穿透+对外投资(2026-12-04)",
+   "url": "open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-nb-structure",
+   "title": "浙江省财政厅59.41%+宁波国资委40.59%双国资结构",
+   "text": "宁波开投由浙江省财政厅(经财开→浙财社保59.41%)与宁波市国资委40.59%共同持有，是浙江省财政资本下渗宁波地方国资的枢纽平台。",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "entity_ids": [
+    "gov-zj-finance",
+    "gov-nb-sasac"
+   ]
+  },
+  {
+   "id": "f-nb-portfolio",
+   "title": "宁波银行18.74%+坤能33.62%+商业航天10亿+物产20亿",
+   "text": "对外投资71条：持宁波银行18.74%(第一大股东)、经开投能源持坤能33.62%；自建宁波物产(20亿)/商业航天(10亿,2026-01)/凯峰物产48%/开投私募等。",
+   "sources": [
+    "S-NBKAITOU-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-nbcb",
+    "co-nb-aerospace",
+    "co-nb-wuzi"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}
