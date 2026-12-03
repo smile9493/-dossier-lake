@@ -1,21 +1,22 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""bootstrap.py — 全新克隆一键首跑。
+"""bootstrap.py — 全新克隆一键首跑（宿主模式 / Docker 模式）。
 
 流程：检查依赖与模型 →（缺库时）临时起 TEI 建 research.duckdb（embedding 失败自动降级纯 FTS）
      → 构建并启动单容器（自动检测 GPU，无 GPU 用 cpu 镜像 + float32）→ 健康检查 → 打印入口。
 
 用法：
-  py -3 scripts/bootstrap.py                 # 一键首跑
-  py -3 scripts/bootstrap.py --rebuild       # 强制重建数据库
-  py -3 scripts/bootstrap.py --no-embed      # 跳过向量化（纯 FTS）
-  py -3 scripts/bootstrap.py --no-up         # 只建库，不启动容器
-  py -3 scripts/bootstrap.py --download-models  # 缺模型时用 huggingface_hub 自动下载（需 HF 网络/镜像）
+  py -3 scripts/bootstrap.py                  # 宿主模式：需 pip install -r requirements.txt
+  py -3 scripts/bootstrap.py --docker         # Docker 模式：宿主只需 python3(标准库)+docker CLI，
+                                              # 模型下载与建库都在容器里跑（服务器部署推荐）
+  py -3 scripts/bootstrap.py --rebuild        # 强制重建数据库
+  py -3 scripts/bootstrap.py --no-embed       # 跳过向量化（纯 FTS）
+  py -3 scripts/bootstrap.py --no-up          # 只建库，不启动容器
+  py -3 scripts/bootstrap.py --download-models  # 缺模型时自动下载（需 HF 网络/镜像）
 """
 from __future__ import annotations
 
 import argparse
-import json
 import os
 import shutil
 import subprocess
@@ -40,7 +41,7 @@ def cfg(key: str, default: str = "") -> str:
 
 
 def run(cmd: list[str], **kw) -> subprocess.CompletedProcess:
-    print("+", " ".join(cmd))
+    print("+", " ".join(cmd), flush=True)
     return subprocess.run(cmd, text=True, **kw)
 
 
@@ -68,6 +69,15 @@ def check_model(path: Path, name: str) -> bool:
         print(f"[缺模型] {name}: {path}（需要 config.json + model.safetensors/pytorch_model.bin）")
         return False
     return True
+
+
+def download_models_docker() -> bool:
+    cmd = ["docker", "run", "--rm", "-v", f"{ROOT.as_posix()}:/work", "-w", "/work"]
+    if cfg("HF_ENDPOINT"):
+        cmd += ["-e", f"HF_ENDPOINT={cfg('HF_ENDPOINT')}"]
+    cmd += ["python:3.12-slim", "sh", "-c",
+            "pip install -q --progress-bar off huggingface_hub && python scripts/download_models.py"]
+    return run(cmd).returncode == 0
 
 
 def download_models(repos: dict[str, Path]) -> bool:
@@ -125,62 +135,71 @@ def start_temp_tei(image: str, model_dir: Path, gpu: bool, args: str) -> tuple[s
     return name, ""
 
 
-def build_db(embed: bool) -> bool:
-    db = ROOT / cfg("RESEARCH_DB", "research.duckdb")
-    dossiers = sorted((ROOT / "companies").glob("*/dossier.json"))
-    if not dossiers:
-        print("[!] companies/*/dossier.json 不存在，无可入库数据")
-        return False
+def build_db_host(embed: bool) -> bool:
     os.environ.setdefault("PYTHONPATH", str(ROOT))
     sys.path.insert(0, str(ROOT))
-    import etl  # 放在 TEI_URL 设置之后导入，确保 embed_client 读到正确地址
+    import etl
 
     ok = True
-    for d in dossiers:
+    for d in sorted((ROOT / "companies").glob("*/dossier.json")):
         code = code_of(d.parent.name)
         try:
-            etl.run(d, code, db, embed, None)
+            etl.run(d, code, ROOT / cfg("RESEARCH_DB", "research.duckdb"), embed, None)
         except Exception as e:
             print(f"[!] {code} 入库失败: {e}")
             ok = False
     return ok
 
 
+def build_db_docker(image: str, embed: bool, tei_url: str) -> bool:
+    cmd = ["docker", "run", "--rm", "--network", "host",
+           "-v", f"{ROOT.as_posix()}:/work", "-w", "/work",
+           "--entrypoint", "python", image,
+           "scripts/build_db.py", "--db", "research.duckdb"]
+    if embed:
+        cmd += ["--embed", "--tei-url", tei_url]
+    return run(cmd).returncode == 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--docker", action="store_true",
+                    help="宿主不装任何 Python 依赖：模型下载/建库全在容器里跑（服务器部署推荐）")
     ap.add_argument("--rebuild", action="store_true", help="强制重建数据库")
     ap.add_argument("--no-embed", action="store_true", help="跳过向量化（纯 FTS）")
     ap.add_argument("--no-up", action="store_true", help="只建库，不启动容器")
     ap.add_argument("--download-models", action="store_true", help="缺模型时自动下载")
     args = ap.parse_args()
 
-    try:
-        import duckdb  # noqa: F401
-        import jieba  # noqa: F401
-    except ImportError:
-        print("[!] 依赖缺失：py -3 -m pip install -r requirements.txt")
-        return 1
+    if args.docker:
+        if shutil.which("docker") is None:
+            print("[!] 未找到 docker CLI")
+            return 1
+    else:
+        try:
+            import duckdb  # noqa: F401
+            import jieba  # noqa: F401
+        except ImportError:
+            print("[!] 依赖缺失：py -3 -m pip install -r requirements.txt（或改用 --docker）")
+            return 1
 
     embed_dir = ROOT / cfg("TEI_MODEL_DIR", "./models/bge-m3-local")
     rerank_dir = ROOT / cfg("TEI_RERANK_MODEL_DIR", "./models/bge-reranker-local")
-    embed_dir, rerank_dir = Path(embed_dir), Path(rerank_dir)
     models_ok = check_model(embed_dir, "embed") & check_model(rerank_dir, "rerank")
     if not models_ok:
         if args.download_models:
             embed_dir.mkdir(parents=True, exist_ok=True)
             rerank_dir.mkdir(parents=True, exist_ok=True)
-            ok = download_models({"BAAI/bge-m3": embed_dir,
-                                  "BAAI/bge-reranker-v2-m3": rerank_dir})
-            models_ok = ok and check_model(embed_dir, "embed") and check_model(rerank_dir, "rerank")
+            if args.docker:
+                models_ok = download_models_docker()
+            else:
+                models_ok = download_models({"BAAI/bge-m3": embed_dir,
+                                             "BAAI/bge-reranker-v2-m3": rerank_dir})
+            models_ok = models_ok and check_model(embed_dir, "embed") and check_model(rerank_dir, "rerank")
         if not models_ok:
             print("""
-请先准备模型（约 4.5GB），任选其一：
-  A. 自动下载：py -3 scripts/bootstrap.py --download-models   （需 HF 网络/镜像）
-  B. 手动：
-     py -3 -m pip install huggingface_hub
-     $env:HF_ENDPOINT="https://hf-mirror.com"   # 国内镜像
-     python -c "from huggingface_hub import snapshot_download as s; s('BAAI/bge-m3', local_dir='models/bge-m3-hf'); s('BAAI/bge-reranker-v2-m3', local_dir='models/bge-reranker-v2-m3-hf')"
-     然后把文件复制/解软链到 models/bge-m3-local 与 models/bge-reranker-local
+请先准备模型（约 4.6GB）：
+  py -3 scripts/bootstrap.py --docker --download-models   # Docker 模式，自动下载
 """)
             return 1
 
@@ -190,28 +209,38 @@ def main() -> int:
     dtype = "float16" if gpu else "float32"
     embed_args = f"--pooling cls --dtype {dtype} --max-batch-tokens {8192 if gpu else 4096} --tokenization-workers 2"
     rerank_args = f"--dtype {dtype} --tokenization-workers 2"
-    print(f"[环境] gpu={gpu} image={tei_image} dtype={dtype}")
+    print(f"[环境] docker_mode={args.docker} gpu={gpu} image={tei_image} dtype={dtype}")
 
+    image = cfg("DOSSIER_IMAGE", "dossier-lake:local")
     db = ROOT / cfg("RESEARCH_DB", "research.duckdb")
     need_db = args.rebuild or not db.exists()
+    if need_db and args.docker:
+        print("[建库] 构建镜像 ...")
+        if run(["docker", "compose", "-f", "docker-compose.yml", "build"], cwd=ROOT).returncode != 0:
+            return 1
+
     if need_db and args.no_embed:
         print("[建库] 跳过向量化（--no-embed）")
-        if not build_db(False):
+        ok = build_db_docker(image, False, "") if args.docker else build_db_host(False)
+        if not ok:
             return 1
     elif need_db:
         print("[建库] 启动临时 TEI 计算向量 ...")
         started = start_temp_tei(tei_image, embed_dir, gpu, embed_args)
         try:
             if started and started[1]:
-                os.environ["TEI_EMBED_URL"] = started[1]
-                if not build_db(True):
+                ok = (build_db_docker(image, True, started[1]) if args.docker
+                      else (os.environ.__setitem__("TEI_EMBED_URL", started[1]) or build_db_host(True)))
+                if not ok:
                     print("[建库] 带向量入库失败，回退为纯 FTS 重建 ...")
                     db.unlink(missing_ok=True)
-                    if not build_db(False):
+                    ok = build_db_docker(image, False, "") if args.docker else build_db_host(False)
+                    if not ok:
                         return 1
             else:
-                print("[建库] TEI 不可用，降级为纯 FTS（检索可用，向量召回稍后可用 etl 补齐）")
-                if not build_db(False):
+                print("[建库] TEI 不可用，降级为纯 FTS（向量稍后可用 etl 补齐）")
+                ok = build_db_docker(image, False, "") if args.docker else build_db_host(False)
+                if not ok:
                     return 1
         finally:
             if started:
