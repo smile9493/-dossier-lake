@@ -12,8 +12,18 @@ ARG TEI_IMAGE=ghcr.io/huggingface/text-embeddings-inference:89-1.8
 
 FROM ${TEI_IMAGE} AS tei
 
+# GPU 版 router 全静态；CPU 版动态链接 libiomp5.so 且绝对路径加载 /usr/local/libfakeintel.so，
+# 必须一并搬进最终镜像（ldd 自动发现非系统库；系统库用基础层自带的）。
+RUN mkdir -p /tei-root/opt/tei-libs /tei-root/usr/local \
+ && ldd /usr/local/bin/text-embeddings-router \
+   | awk '/=> \/.*\.so/ && !/libstdc\+\+|libssl|libcrypto|libgcc_s|libm\.so|libc\.so/ {print $3}' \
+   | sort -u | xargs -r -I{} cp {} /tei-root/opt/tei-libs/ \
+ && cp /usr/local/libfakeintel.so /tei-root/usr/local/ 2>/dev/null || true
+
 FROM python:3.12-slim
 
+COPY --from=tei /tei-root/ /
+ENV LD_LIBRARY_PATH=/opt/tei-libs
 COPY --from=tei /usr/local/bin/text-embeddings-router /usr/local/bin/text-embeddings-router
 
 WORKDIR /app

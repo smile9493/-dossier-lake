@@ -124,14 +124,15 @@ def start_temp_tei(image: str, model_dir: Path, gpu: bool, args: str) -> tuple[s
         print("[!] 无法获取临时 TEI 端口")
         return None
     base = f"http://127.0.0.1:{port}"
-    for _ in range(80):
+    for i in range(200):
         try:
             urllib.request.urlopen(base + "/health", timeout=3)
-            print(f"[TEI] 就绪 {base}")
+            print(f"[TEI] 就绪 {base}（{i * 3}s）")
             return name, base
         except Exception:
             time.sleep(3)
-    print("[!] 临时 TEI 未在超时内就绪")
+    print("[!] 临时 TEI 未在超时内就绪，容器日志：")
+    subprocess.run(["docker", "logs", "--tail", "15", name], text=True)
     return name, ""
 
 

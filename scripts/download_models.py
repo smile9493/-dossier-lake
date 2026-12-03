@@ -47,6 +47,7 @@ def main() -> int:
             if f.is_file() and ".cache" not in f.parts and f.name in PATTERNS:
                 shutil.copy2(f, d / f.name)
                 n += 1
+        shutil.rmtree(tmp, ignore_errors=True)
         print(f"[done] {repo}: {n} files -> {d}", flush=True)
     ok = all(have_weights(ROOT / dest) for _, dest in JOBS)
     print("ALL_MODELS_OK" if ok else "MODELS_INCOMPLETE", flush=True)
