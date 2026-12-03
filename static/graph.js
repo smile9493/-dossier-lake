@@ -627,21 +627,8 @@
             state.pathStart = null;
             var purl = '/api/graph/path?from=' + encodeURIComponent(a.id) + '&to=' + encodeURIComponent(b.id) +
               (companyCode ? '&company=' + encodeURIComponent(companyCode) : '');
-            fetch(purl).then(function (r) { return r.json(); }).then(function (res) {
-              if (res.found) {
-                var pn = {}, pe = {};
-                res.node_ids.forEach(function (id) { pn[id] = true; });
-                res.edge_ids.forEach(function (id) { pe[id] = true; });
-                state.pathNodes = pn; state.pathEdges = pe;
-                state.pathInfo = '路径：' + a.name + ' ⇄ ' + b.name + '（' + res.hops + ' 跳' +
-                  (res.effective_percent != null ? ' · 累计穿透约 ' + res.effective_percent + '%' : '') + ' · 点空白处清除）';
-              } else {
-                state.pathNodes = null; state.pathEdges = null;
-                state.pathInfo = '未找到 ' + a.name + ' 与 ' + b.name + ' 之间的 6 跳内路径';
-              }
-              updateHint(state.pathInfo);
-              draw();
-            });
+            fetch(purl).then(function (r) { return r.json(); })
+              .then(function (res) { showPath(res, a.name, b.name); });
           }
           return;
         }
@@ -675,34 +662,148 @@
       else window.location.href = '/entity?name=' + encodeURIComponent(hn.name);
     });
 
+    // 通用并图：把后端返回的节点/边并入画布（声明缺失节点缺失边缺省的合并逻辑）
+    function mergeGraphData(nodes, edges, anchor) {
+      var addedN = 0, addedE = 0;
+      var edgeIds = {};
+      state.edges.forEach(function (e) { edgeIds[e.id] = true; });
+      var baseX = anchor ? anchor.x : 0;
+      var baseY = anchor ? anchor.y : 0;
+      (nodes || []).forEach(function (nd, i) {
+        if (!state.nodeById[nd.id]) {
+          var a = 2 * Math.PI * i / Math.max((nodes || []).length, 1);
+          nd.x = baseX + 130 * Math.cos(a);
+          nd.y = baseY + 130 * Math.sin(a);
+          nd._i = state.nodes.length;
+          state.nodes.push(nd);
+          state.nodeById[nd.id] = nd;
+          addedN++;
+        }
+      });
+      (edges || []).forEach(function (ed) {
+        if (!edgeIds[ed.id] && state.nodeById[ed.source] && state.nodeById[ed.target]) {
+          state.edges.push(ed);
+          edgeIds[ed.id] = true;
+          addedE++;
+        }
+      });
+      if (addedN || addedE) computeCurveOffsets();
+      return { addedN: addedN, addedE: addedE };
+    }
+
+    function showPath(res, aName, bName) {
+      if (!res || !res.found) {
+        state.pathNodes = null; state.pathEdges = null;
+        state.pathInfo = '未找到 ' + aName + ' 与 ' + bName + ' 之间的 6 跳内路径';
+        updateHint(state.pathInfo);
+        draw();
+        return false;
+      }
+      mergeGraphData(res.nodes, res.edges, state.nodeById[res.node_ids[0]] || null);
+      var pn = {}, pe = {};
+      res.node_ids.forEach(function (id) { pn[id] = true; });
+      (res.edge_ids || []).forEach(function (id) { pe[id] = true; });
+      state.pathNodes = pn; state.pathEdges = pe;
+      state.pathInfo = '路径：' + aName + ' ⇄ ' + bName + '（' + res.hops + ' 跳' +
+        (res.effective_percent != null ? ' · 累计穿透约 ' + res.effective_percent + '%' : '') + ' · 点空白处清除）';
+      updateHint(state.pathInfo);
+      draw();
+      return true;
+    }
+
+    // 显式查关系栏：主体 A ⇄ 主体 B（自动解析简称、并图缺失节点、高亮全路径）
+    var pfWrap = panel.querySelector('.net-pathfinder');
+    if (pfWrap) {
+      var pfA = pfWrap.querySelector('.pf-a');
+      var pfB = pfWrap.querySelector('.pf-b');
+      var pfGo = pfWrap.querySelector('.pf-go');
+      var pfStatus = pfWrap.querySelector('.pf-status');
+      var setPfStatus = function (t) { if (pfStatus) pfStatus.textContent = t; };
+      var resolveName = function (raw) {
+        return fetch('/api/graph/resolve?q=' + encodeURIComponent(raw))
+          .then(function (r) { return r.json(); })
+          .then(function (res) {
+            if (res.found && res.candidates && res.candidates.length) return res.candidates[0].name;
+            return null;
+          });
+      };
+      var centerOn = function (n) {
+        if (!n) return;
+        state.scale = Math.max(state.scale, 1.05);
+        state.tx = state.w / 2 - n.x * state.scale;
+        state.ty = state.h / 2 - n.y * state.scale;
+        draw();
+      };
+      var runPathfinder = function () {
+        var aRaw = (pfA && pfA.value || '').trim();
+        var bRaw = (pfB && pfB.value || '').trim();
+        if (!aRaw || !bRaw) { setPfStatus('请输入两个主体名'); return; }
+        setPfStatus('解析主体中…');
+        Promise.all([resolveName(aRaw), resolveName(bRaw)]).then(function (names) {
+          var aName = names[0], bName = names[1];
+          if (!aName || !bName) {
+            var miss = [];
+            if (!aName) miss.push('「' + aRaw + '」');
+            if (!bName) miss.push('「' + bRaw + '」');
+            setPfStatus('未匹配到 ' + miss.join('、') + '，换个名称试试');
+            return;
+          }
+          setPfStatus('A=' + aName + ' · B=' + bName + '，计算路径…');
+          var purl = '/api/graph/path?from=' + encodeURIComponent('ent:' + aName) +
+            '&to=' + encodeURIComponent('ent:' + bName);
+          return fetch(purl).then(function (r) { return r.json(); }).then(function (res) {
+            var ok = showPath(res, aName, bName);
+            if (ok) {
+              centerOn(state.nodeById['ent:' + aName]);
+              setPfStatus('已找到 ' + res.hops + ' 跳路径' +
+                (res.effective_percent != null ? ' · 穿透约 ' + res.effective_percent + '%' : ''));
+            } else {
+              setPfStatus('6 跳内未连通');
+            }
+          });
+        }).catch(function () { setPfStatus('路径计算失败，请重试'); });
+      };
+      if (pfGo) pfGo.addEventListener('click', runPathfinder);
+      [pfA, pfB].forEach(function (inp) {
+        if (inp) inp.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') { e.preventDefault(); runPathfinder(); }
+        });
+      });
+    }
+
+    // data-focus 深链：/atlas?focus=主体名 → 加载后自动搜索定位
+    var focusName = (panel.getAttribute('data-focus') || '').trim();
+    var focusApplied = false;
+    function applyFocus() {
+      if (!focusName || focusApplied || !state.nodes.length) return;
+      var target = state.nodeById['ent:' + focusName] ||
+        state.nodes.find(function (n) { return n.name === focusName; }) ||
+        (focusName.length >= 4 ? state.nodes.find(function (n) {
+          return n.name.indexOf(focusName) !== -1 || focusName.indexOf(n.name) !== -1;
+        }) : null);
+      if (!target) return;
+      focusApplied = true;
+      state.searchKw = target.name;
+      if (searchInput) searchInput.value = target.name;
+      state.scale = Math.max(state.scale, 1.05);
+      state.tx = state.w / 2 - target.x * state.scale;
+      state.ty = state.h / 2 - target.y * state.scale;
+      if (!state.pathNodes) {
+        state.pathInfo = '已聚焦：' + target.name + ' · 双击异步展开全库邻居';
+        updateHint(state.pathInfo);
+      }
+      draw();
+    }
+
     function expandNode(hn) {
       updateHint('正在从全库展开 ' + hn.name + ' 的跨公司关联…');
       fetch('/api/graph/expand?name=' + encodeURIComponent(hn.name))
         .then(function (r) { return r.json(); })
         .then(function (data) {
-          var addedN = 0, addedE = 0;
-          var edgeIds = {};
-          state.edges.forEach(function (e) { edgeIds[e.id] = true; });
-          (data.nodes || []).forEach(function (nd, i) {
-            if (!state.nodeById[nd.id]) {
-              var a = 2 * Math.PI * i / Math.max(data.nodes.length, 1);
-              nd.x = hn.x + 120 * Math.cos(a);
-              nd.y = hn.y + 120 * Math.sin(a);
-              nd._i = state.nodes.length;
-              state.nodes.push(nd);
-              state.nodeById[nd.id] = nd;
-              addedN++;
-            }
-          });
-          (data.edges || []).forEach(function (ed) {
-            if (!edgeIds[ed.id] && state.nodeById[ed.source] && state.nodeById[ed.target]) {
-              state.edges.push(ed);
-              edgeIds[ed.id] = true;
-              addedE++;
-            }
-          });
-          computeCurveOffsets();
-          updateHint(addedN || addedE ? ('已展开 +' + addedN + ' 个主体、+' + addedE + ' 条关联') : (hn.name + ' 的全部关联已在画布中'));
+          var st2 = mergeGraphData(data.nodes, data.edges, hn);
+          updateHint(st2.addedN || st2.addedE
+            ? ('已展开 +' + st2.addedN + ' 个主体、+' + st2.addedE + ' 条关联')
+            : (hn.name + ' 的全部关联已在画布中'));
           draw();
         });
     }
@@ -849,6 +950,7 @@
             st.total_companies + ' 家公司 · ' + st.total_entities + ' 主体 · 跨公司桥梁 ' + st.bridges + ' 个）';
         }
         applyLayout(state.layout);
+        applyFocus();
       }).catch(function () {
         if (statusEl) statusEl.textContent = '图谱数据加载失败';
       });

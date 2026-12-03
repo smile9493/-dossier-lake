@@ -747,3 +747,43 @@ main section:last-of-type { border-bottom: 0; }
   .section { border-bottom: 0; padding: 22px 0; break-inside: avoid; }
   .judgment { background: #eef3e8; color: #28472f; border: 1px solid #cfddc6; }
 }
+
+/* ── 双轨徽章（上市 / 圆心 / 枢纽） ─────────────────────────── */
+.type-tag.track-listed { color: var(--teal); border-color: color-mix(in srgb, var(--teal) 45%, var(--line)); background: color-mix(in srgb, var(--teal) 9%, var(--surface)); }
+.type-tag.track-circle { color: var(--amber); border-color: color-mix(in srgb, var(--amber) 45%, var(--line)); background: color-mix(in srgb, var(--amber) 10%, var(--surface)); }
+.type-tag.track-bridge { color: var(--ink); border-color: color-mix(in srgb, var(--amber) 60%, var(--line)); background: color-mix(in srgb, var(--amber) 18%, var(--surface)); }
+.type-tag.hub-built { color: var(--teal); border-color: color-mix(in srgb, var(--teal) 45%, var(--line)); }
+.type-tag.hub-edge { color: #ffffff; background: var(--amber); border-color: var(--amber); }
+html[data-theme="obsidian"] .type-tag.hub-edge { color: #071b14; }
+#co-track-pills { margin: -4px 0 12px; }
+
+/* ── 资本枢纽榜 / 扩散雷达 ─────────────────────────────────── */
+.hub-table td { vertical-align: middle; }
+.hub-rank { color: var(--muted); font-family: var(--mono); font-size: 11px; }
+.hub-bar { display: inline-block; width: 72px; height: 7px; border-radius: 999px; background: var(--hover-bg); overflow: hidden; vertical-align: middle; margin-right: 7px; }
+.hub-bar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--teal), var(--amber)); }
+.hub-ops { font-size: 11.5px; color: var(--muted); }
+.doc-chip { display: inline-block; padding: 1px 7px; margin: 2px 4px 2px 0; border-radius: 5px; border: 1px solid var(--line); background: var(--surface-alt); font-family: var(--mono); font-size: 10.5px; color: var(--teal); }
+.doc-chip:hover { border-color: var(--teal); text-decoration: none; }
+.doc-chip.more { color: var(--muted); }
+#hub-kind-pills { margin: 0 0 10px; }
+
+/* ── 图谱「查关系」栏 ──────────────────────────────────────── */
+.net-pathfinder { justify-content: flex-start; gap: 8px; border-bottom-style: dashed; }
+.net-pathfinder .pf-label { font-size: 11px; color: var(--teal); font-weight: 650; letter-spacing: 1px; }
+.net-pathfinder .pf-arrow { color: var(--amber); font-weight: 700; }
+.pf-input { width: 168px; max-width: 100%; border: 1px solid var(--line); background: var(--surface-alt); padding: 5px 10px; border-radius: 7px; font-size: 11.5px; color: var(--ink); }
+.pf-input:focus-visible { outline: 2px solid var(--teal); outline-offset: 1px; }
+.pf-go { border: 1px solid var(--teal); background: var(--teal); color: #ffffff; border-radius: 7px; padding: 5px 13px; font-size: 11.5px; font-weight: 600; cursor: pointer; }
+.pf-go:hover { filter: brightness(.94); }
+.pf-status { font-size: 11px; color: var(--muted); font-family: var(--mono); }
+
+/* ── 主体反查：跨档案合并视图 ──────────────────────────────── */
+.entity-merged-svg { margin: 14px 0; }
+.entity-merged-svg svg { display: block; width: 100%; height: auto; }
+.entity-group { margin: 14px 0; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.entity-group-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+.entity-group-head .co-code { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.entity-rel-line { font-size: 12.5px; line-height: 1.9; color: var(--text); }
+.entity-rel-line b { font-family: var(--mono); color: var(--teal); }
+.entity-cands { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }

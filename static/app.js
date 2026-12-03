@@ -425,20 +425,51 @@
     });
   }
 
-  /* ── 6. 公司清单即时过滤 + 多公司勾选对比栏 ─────────────────── */
+  /* ── 6. 公司清单即时过滤（关键词 + 双轨/桥梁胶囊）+ 多公司勾选对比栏 ── */
   var cf = document.getElementById('co-filter');
   if (cf) {
     var rows = Array.prototype.slice.call(document.querySelectorAll('#co-table tbody tr'));
     var cnt = document.getElementById('co-filter-count');
-    cf.addEventListener('input', function () {
+    var coTrack = 'all';
+    var applyCoFilter = function () {
       var kw = cf.value.trim().toLowerCase();
       var shown = 0;
       rows.forEach(function (tr) {
-        var ok = !kw || tr.textContent.toLowerCase().indexOf(kw) !== -1;
+        var okKw = !kw || tr.textContent.toLowerCase().indexOf(kw) !== -1;
+        var okTrack = coTrack === 'all' ||
+          (coTrack === 'bridge' ? tr.getAttribute('data-bridge') === '1'
+                                : tr.getAttribute('data-kind') === coTrack);
+        var ok = okKw && okTrack;
         tr.style.display = ok ? '' : 'none';
         if (ok) shown++;
       });
-      if (cnt) cnt.textContent = kw ? ('筛选命中 ' + shown + ' / ' + rows.length + ' 家') : '';
+      if (cnt) cnt.textContent = (kw || coTrack !== 'all') ? ('筛选命中 ' + shown + ' / ' + rows.length + ' 家') : '';
+    };
+    cf.addEventListener('input', applyCoFilter);
+    var trackBtns = Array.prototype.slice.call(document.querySelectorAll('#co-track-pills [data-track]'));
+    trackBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        trackBtns.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        coTrack = btn.getAttribute('data-track');
+        applyCoFilter();
+      });
+    });
+  }
+
+  /* ── 6.5 枢纽榜扩散雷达类型过滤 ─────────────────────────────── */
+  var hubPills = Array.prototype.slice.call(document.querySelectorAll('#hub-kind-pills [data-hub-filter]'));
+  if (hubPills.length) {
+    var radarRows = Array.prototype.slice.call(document.querySelectorAll('#radar-table tbody tr'));
+    hubPills.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        hubPills.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        var k = btn.getAttribute('data-hub-filter');
+        radarRows.forEach(function (tr) {
+          tr.style.display = (k === 'all' || tr.getAttribute('data-hub-kind') === k) ? '' : 'none';
+        });
+      });
     });
   }
   var chks = Array.prototype.slice.call(document.querySelectorAll('.compare-chk'));
@@ -506,6 +537,7 @@
     html.push('<div class="cmd-group">视图与导航</div>');
     [
       { label: '档案湖全景图谱（Atlas）', sub: '/atlas', url: '/atlas' },
+      { label: '资本枢纽榜（跨档桥梁 / 扩散雷达）', sub: '/hubs', url: '/hubs' },
       { label: '跨公司主体反查', sub: '/entity', url: '/entity' },
       { label: '返回公司清单', sub: '/', url: '/' }
     ].forEach(function (n) {

@@ -6,8 +6,9 @@
   /                 公司清单（筛选 + 勾选对比）+ 检索工作台（块检索 / 按公司聚合 / 带引用问答）
   /company/{code}   公司档案（摘要/指标/判断/事实核验台/交互关系网络/问答/时间线/关系明细/来源/相似公司）
   /atlas            档案湖全景图谱（跨公司星座图，支持按公司筛选与缩放拖拽）
+  /hubs             资本枢纽榜（跨档桥梁排行 + 扩散雷达 + ETF 待挖队列）
   /compare?codes=   多公司并排对比台（2~3 家公司摘要/指标/规模条/核心判断）
-  /entity?name=     主体反查（跨公司 1 跳星图 + 明细）
+  /entity?name=     主体反查（精确命中=跨档案合并星图+关系总账；否则模糊匹配）
   /config           配置自检（服务状态 + 新用户配置指引）
   /api/quick        Cmd+K 命令面板轻量索引接口
   /static/*         静态资源（report.css / app.js）
@@ -227,6 +228,7 @@ def _layout(title: str, body: str, sidebar: str, extra_scripts: str = "") -> HTM
 <button type="button" class="cmd-trigger" data-open-cmd><span>快速检索 / 切换主题…</span><span class="kbd">⌘K</span></button>
 <a class="quiet" href="/">公司清单</a>
 <a class="quiet" href="/atlas">全景图谱</a>
+<a class="quiet" href="/hubs">资本枢纽榜</a>
 <a class="quiet" href="/compare">公司对比</a>
 <a class="quiet" href="/entity">主体反查</a>
 <button class="quiet" onclick="window.print()">打印 ↗</button>
@@ -277,17 +279,131 @@ def _company_counts() -> dict[str, tuple[int, int, int]]:
     return out
 
 
+def _doc_kind(company_code: str) -> tuple[str, str]:
+    """双轨类型：上市（.SH/.SZ）与非上市资本圆心（构建时目录名.BJ）。"""
+    code = str(company_code or "")
+    if code.endswith(".SH") or code.endswith(".SZ"):
+        return ("listed", "上市")
+    return ("circle", "圆心")
+
+
+def _self_entity_names(con) -> dict[str, str]:
+    """每份档案的根主体名：优先 company 类型，取度数最大、名称最长者。"""
+    deg: dict[tuple[str, str], int] = {}
+    for cc, f, t in con.execute(
+            "SELECT company_code, from_id, to_id FROM relationships").fetchall():
+        if f:
+            deg[(cc, f)] = deg.get((cc, f), 0) + 1
+        if t:
+            deg[(cc, t)] = deg.get((cc, t), 0) + 1
+    best: dict[str, tuple[int, int, int, str]] = {}
+    for cc, eid, name, typ in con.execute(
+            "SELECT company_code, entity_id, name, type FROM entities").fetchall():
+        nm = name or ""
+        pri = 1 if (typ or "") == "company" else 0
+        cand = (pri, deg.get((cc, eid), 0), len(nm), nm)
+        if cc not in best or cand > best[cc]:
+            best[cc] = cand
+    return {cc: v[3] for cc, v in best.items()}
+
+
+def _is_built_name(name: str, built_names: set[str]) -> bool:
+    """判定主体名是否属于已建档公司（含简称/全名双向包含，避开 <4 字的噪声）。"""
+    if not name:
+        return False
+    if name in built_names:
+        return True
+    for sn in built_names:
+        if len(name) >= 4 and name in sn:
+            return True
+        if len(sn) >= 4 and sn in name:
+            return True
+    return False
+
+
+def _hub_data() -> dict:
+    """跨档案枢纽统计：documents>=2 的主体按跨档数/连接度排序，区分已建档与待挖。"""
+    con = rm.con()
+    cov_rows = con.execute(
+        "SELECT name, min(type) AS type, count(DISTINCT company_code) AS docs "
+        "FROM entities WHERE name IS NOT NULL AND name <> '' "
+        "GROUP BY name HAVING docs >= 2").fetchall()
+    deg = dict(con.execute(
+        "SELECT e.name, count(DISTINCT e.company_code || ':' || CAST(r.rel_id AS VARCHAR)) "
+        "FROM entities e JOIN relationships r "
+        "ON r.company_code = e.company_code "
+        "AND (r.from_id = e.entity_id OR r.to_id = e.entity_id) "
+        "GROUP BY e.name").fetchall())
+    codes: dict[str, list[str]] = {}
+    for name, cc in con.execute(
+            "SELECT name, company_code FROM entities GROUP BY name, company_code"
+    ).fetchall():
+        codes.setdefault(name, []).append(cc)
+    self_names = _self_entity_names(con)
+    built_names = {n for n in self_names.values() if n}
+    cov = {r[0]: r[2] for r in cov_rows}
+    bridges, radar = [], []
+    for name, typ, docs in cov_rows:
+        item = {
+            "name": name,
+            "type": typ or "",
+            "docs": int(docs),
+            "deg": int(deg.get(name, 0)),
+            "codes": sorted(codes.get(name, [])),
+            "built": _is_built_name(name, built_names),
+        }
+        bridges.append(item)
+        if not item["built"]:
+            radar.append(item)
+    bridges.sort(key=lambda x: (-x["docs"], -x["deg"], x["name"]))
+    radar.sort(key=lambda x: (-x["docs"], -x["deg"], x["name"]))
+    return {"bridges": bridges, "radar": radar,
+            "self_names": self_names, "cov": cov}
+
+
+def _etf_pending(k: int = 8) -> list[dict]:
+    """data/mine/etf_pending.json 中的待挖 ETF 成分股（按权重去重取前 k）。"""
+    try:
+        arr = _json.loads((HERE / "data" / "mine" / "etf_pending.json").read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    best: dict[str, dict] = {}
+    for it in arr if isinstance(arr, list) else []:
+        code = str(it.get("stock_ts_code") or "").strip()
+        if not code:
+            continue
+        try:
+            w = float(it.get("weight_pct") or 0)
+        except (TypeError, ValueError):
+            w = 0.0
+        cur = best.get(code)
+        if cur is None or w > cur["weight"]:
+            best[code] = {"code": code, "name": str(it.get("stock_name") or ""),
+                          "weight": w, "etf": str(it.get("etf_name") or "")}
+    return sorted(best.values(), key=lambda x: -x["weight"])[:k]
+
+
 def _company_table(lst: dict) -> str:
     counts = _company_counts()
+    try:
+        hub = _hub_data()
+        cov, self_names = hub["cov"], hub["self_names"]
+    except Exception:
+        cov, self_names = {}, {}
     rows = []
     for c in lst.get("companies", []):
         cc = c["code"]
         short = cc.split(".")[0]
         ec, rc, sc = counts.get(cc, (0, 0, 0))
+        kind, kind_label = _doc_kind(cc)
+        is_bridge = cov.get(self_names.get(cc, ""), 0) >= 2
+        badge = (f'<span class="type-tag track-{kind}">{kind_label}</span>'
+                 + ('<span class="type-tag track-bridge">枢纽</span>' if is_bridge else ""))
         rows.append(
-            f'<tr><td class="nowrap"><input type="checkbox" class="compare-chk" value="{E(short)}" aria-label="勾选对比 {E(cc)}"></td>'
+            f'<tr data-kind="{kind}" data-bridge="{1 if is_bridge else 0}">'
+            f'<td class="nowrap"><input type="checkbox" class="compare-chk" value="{E(short)}" aria-label="勾选对比 {E(cc)}"></td>'
             f'<td class="nowrap">{_co_link(cc)}</td>'
-            f'<td>{_co_link(cc, c["title"])}</td>'
+            f'<td>{_co_link(cc, c["title"])} {badge}</td>'
             f'<td class="num nowrap">{ec}</td>'
             f'<td class="num nowrap">{rc}</td>'
             f'<td class="num nowrap">{sc}</td>'
@@ -295,6 +411,14 @@ def _company_table(lst: dict) -> str:
         )
     if not rows:
         return '<p class="muted">尚无建档公司。</p>'
+    track_pills = (
+        '<div class="filter-pills track-pills" id="co-track-pills">'
+        '<button type="button" class="active" data-track="all">全部</button>'
+        '<button type="button" data-track="listed">上市公司</button>'
+        '<button type="button" data-track="circle">资本圆心</button>'
+        '<button type="button" data-track="bridge">桥梁枢纽</button>'
+        '</div>'
+    )
     return (
         '<div class="table-toolbar">'
         '<div class="table-filter">'
@@ -303,6 +427,7 @@ def _company_table(lst: dict) -> str:
         '<div class="compare-bar" id="compare-bar"><span id="compare-count">已选 2 家</span>'
         '<a class="primary" id="compare-go" href="/compare" style="padding:5px 12px;font-size:11.5px">并排对比 ↗</a></div>'
         '</div>'
+        f'{track_pills}'
         '<div class="table-scroll"><table id="co-table"><thead>'
         '<tr><th>对比</th><th>代码</th><th>档案标题</th><th>主体</th><th>关系</th><th>来源</th><th>as_of</th></tr>'
         f'</thead><tbody>{"".join(rows)}</tbody></table></div>'
@@ -417,6 +542,7 @@ def _home_side(active_path: str) -> str:
     entries = [
         ("公司清单", "/", active_path == "/"),
         ("全景图谱", "/atlas", active_path == "/atlas"),
+        ("资本枢纽榜", "/hubs", active_path == "/hubs"),
         ("公司对比", "/compare", active_path == "/compare"),
         ("主体反查", "/entity", active_path == "/entity"),
         ("配置自检", "/config", active_path == "/config"),
@@ -465,6 +591,7 @@ def home(request):
 {_search_form()}
 <div class="hero-actions">
   <a class="primary" href="/atlas">进入全景图谱 <span>→</span></a>
+  <a class="secondary" href="/hubs">资本枢纽榜</a>
   <a class="secondary" href="/compare">多公司对比</a>
   <a class="secondary" href="/entity">主体反查</a>
 </div>
@@ -475,6 +602,153 @@ def home(request):
 {_company_table(lst)}
 </section>"""
     return _layout("公司清单", body, _home_side("/"))
+
+
+def hubs(request):
+    """资本枢纽榜：跨档案桥梁主体排行 + 扩散雷达（未建档高价值边界主体）+ ETF 待挖队列。"""
+    side = _home_side("/hubs")
+    try:
+        data = _hub_data()
+    except Exception as e:
+        body = (f'<section class="section hero"><div class="eyebrow">网络红利</div><h1>资本枢纽榜</h1>'
+                f'<p class="hero-subtitle">统计失败：{E(str(e))}</p></section>')
+        return _layout("资本枢纽榜", body, side)
+    bridges, radar, self_names = data["bridges"], data["radar"], data["self_names"]
+    doc_title: dict[str, str] = {}
+    try:
+        for cc, t in rm.con().execute("SELECT company_code, title FROM documents").fetchall():
+            doc_title[cc] = t or cc
+    except Exception:
+        pass
+
+    def _hub_doc(name: str) -> str:
+        for cc, sn in self_names.items():
+            if sn == name:
+                return cc
+            if len(name) >= 4 and (name in sn or (len(sn) >= 4 and sn in name)):
+                return cc
+        return ""
+
+    def _chips(codes: list[str], limit: int = 8) -> str:
+        parts = []
+        for cc in codes[:limit]:
+            short = cc.split(".")[0]
+            parts.append(
+                f'<a class="doc-chip" href="/company/{quote(short, safe="")}" '
+                f'title="{E(doc_title.get(cc, cc))}">{E(short)}</a>')
+        if len(codes) > limit:
+            parts.append(f'<span class="doc-chip more">+{len(codes) - limit}</span>')
+        return "".join(parts)
+
+    def _status_html(h: dict) -> str:
+        if h["built"]:
+            hcc = _hub_doc(h["name"])
+            kind, kind_lbl = _doc_kind(hcc) if hcc else ("", "")
+            track = f' <span class="type-tag track-{kind}">{kind_lbl}</span>' if kind else ""
+            return f'<span class="type-tag hub-built">已建档</span>{track}'
+        return '<span class="type-tag hub-edge">待挖</span>'
+
+    def _ops_html(name: str) -> str:
+        return (f'<span class="hub-ops">{_entity_link(name, "反查")}'
+                f' · <a href="/atlas?focus={quote(name, safe="")}">图谱</a></span>')
+
+    max_docs = bridges[0]["docs"] if bridges else 1
+    rows1 = []
+    for i, h in enumerate(bridges[:60], 1):
+        pct = round(100 * h["docs"] / max_docs)
+        rows1.append(
+            f'<tr data-hub-kind="{E(h["type"] or "other")}">'
+            f'<td class="hub-rank num">{_pad(i)}</td>'
+            f'<td>{_entity_link(h["name"])}</td>'
+            f'<td><span class="type-tag">{E(_TYPE_LABEL.get(h["type"], h["type"] or "其他"))}</span></td>'
+            f'<td class="nowrap">{_status_html(h)}</td>'
+            f'<td class="nowrap"><span class="hub-bar"><i style="width:{pct}%"></i></span> <b class="num">{h["docs"]}</b></td>'
+            f'<td class="num">{h["deg"]}</td>'
+            f'<td>{_chips(h["codes"])}</td>'
+            f'<td class="nowrap">{_ops_html(h["name"])}</td></tr>')
+    table1 = (
+        '<div class="table-scroll"><table class="hub-table"><thead><tr>'
+        '<th>#</th><th>主体</th><th>类型</th><th>状态</th><th>跨档</th><th>连接度</th><th>覆盖档案</th><th>操作</th>'
+        f'</tr></thead><tbody>{"".join(rows1)}</tbody></table></div>'
+    ) if rows1 else '<p class="muted">尚无跨档主体（每份档案至少需要与另一份共享主体）。</p>'
+    more1 = (f'<p class="muted">显示前 60 / 共 {len(bridges)} 个跨档主体；完整明细可直接查 DuckDB 或使用块检索。</p>'
+             if len(bridges) > 60 else "")
+
+    grp_of = {"institution": "org", "investor": "org", "company": "company", "person": "person"}
+    rows2 = []
+    for i, h in enumerate(radar[:80], 1):
+        rows2.append(
+            f'<tr data-hub-kind="{grp_of.get(h["type"], "other")}">'
+            f'<td class="hub-rank num">{_pad(i)}</td>'
+            f'<td>{_entity_link(h["name"])}</td>'
+            f'<td><span class="type-tag">{E(_TYPE_LABEL.get(h["type"], h["type"] or "其他"))}</span></td>'
+            f'<td><span class="hub-bar"><i style="width:{round(100 * h["docs"] / max_docs)}%"></i></span> <b class="num">{h["docs"]}</b></td>'
+            f'<td class="num">{h["deg"]}</td>'
+            f'<td>{_chips(h["codes"])}</td>'
+            f'<td class="nowrap"><span class="hub-ops">{_entity_link(h["name"], "反查")}'
+            f' · <a href="/atlas?focus={quote(h["name"], safe="")}">图谱</a>'
+            f' · <a href="/?q={quote(h["name"], safe="")}">检索</a></span></td></tr>')
+    radar_pills = (
+        '<div class="filter-pills" id="hub-kind-pills">'
+        '<button type="button" class="active" data-hub-filter="all">全部</button>'
+        '<button type="button" data-hub-filter="org">机构与投资方</button>'
+        '<button type="button" data-hub-filter="company">公司</button>'
+        '<button type="button" data-hub-filter="person">人物</button>'
+        '</div>'
+    )
+    table2 = (radar_pills +
+              '<div class="table-scroll"><table class="hub-table" id="radar-table"><thead><tr>'
+              '<th>#</th><th>主体</th><th>类型</th><th>被指向档案</th><th>连接度</th><th>覆盖档案</th><th>操作</th>'
+              f'</tr></thead><tbody>{"".join(rows2)}</tbody></table></div>'
+              ) if rows2 else '<p class="muted">没有未建档的跨档主体——所有高频边界都已建档。</p>'
+    more2 = (f'<p class="muted">显示前 80 / 共 {len(radar)} 个边界主体 · 判定口径：同名主体跨 ≥2 档出现且不属于任何已建档公司；各简称变体会以全名单独成行，下一轮挖完即并入。</p>'
+             if len(radar) > 0 else "")
+
+    etf = _etf_pending(8)
+    etf_rows = "".join(
+        f'<tr><td>{_co_link(e["code"], e["name"] or e["code"])}</td>'
+        f'<td class="muted">{E(e["etf"])}</td>'
+        f'<td class="num">{e["weight"]:.2f}%</td>'
+        f'<td><a href="/?q={quote(e["name"] or e["code"], safe="")}">检索</a>'
+        f' · <a href="/atlas?focus={quote(e["name"] or e["code"], safe="")}">图谱</a></td></tr>'
+        for e in etf)
+    etf_sec = (
+        '<section class="section last"><div class="section-head"><div><span class="eyebrow">待挖队列</span>'
+        '<h2>ETF 成分股候挖</h2></div><p>来自 data/mine/etf_pending.json · 按最新权重去重</p></div>'
+        '<div class="table-scroll"><table><thead><tr><th>股票</th><th>所属 ETF</th><th>权重</th><th>操作</th></tr></thead>'
+        f'<tbody>{etf_rows}</tbody></table></div></section>'
+    ) if etf_rows else ""
+
+    stats = _stat_html([
+        (len(bridges), "个跨档主体"),
+        (len(bridges) - len(radar), "个已建档枢纽"),
+        (len(radar), "个待挖边界主体"),
+        (bridges[0]["docs"] if bridges else 0, "最高跨档数"),
+    ])
+    body = f"""<section class="section hero">
+<div class="eyebrow">网络红利 <span>{date.today().isoformat()}</span></div>
+<h1>资本枢纽榜</h1>
+<p class="hero-subtitle">跨档案出现 ≥2 次的主体按跨档数与连接度排行——它们是档案湖从"单司报告集"长成"资本网络"的桥梁。点主体进合并视图，「图谱」直达全景图聚焦。</p>
+<div class="hero-actions">
+  <a class="primary" href="/atlas">进入全景图谱 <span>→</span></a>
+  <a class="secondary" href="/">公司清单</a>
+</div>
+{stats}
+</section>
+<section class="section">
+<div class="section-head"><div><span class="eyebrow">跨档枢纽</span><h2>已涌现的网络桥梁</h2></div>
+<p>跨档 = 出现的档案数 · 连接度 = 参与的关系边（全库去重）</p></div>
+{table1}
+{more1}
+</section>
+<section class="section">
+<div class="section-head"><div><span class="eyebrow">扩散雷达</span><h2>下一轮圆心候选</h2></div>
+<p>频繁被已建档公司指向、但自身尚未独立建档的边界主体</p></div>
+{table2}
+{more2}
+</section>
+{etf_sec}"""
+    return _layout("资本枢纽榜", body, side)
 
 
 def _network_panel(cc: str) -> str:
@@ -856,6 +1130,7 @@ def company(request):
 
 def atlas(request):
     """档案湖全景图谱：面向万级公司的按需子图 Canvas 2D 视图 + 跨公司桥梁主体合并 + 双击动态展开。"""
+    focus = (request.query_params.get("focus") or "").strip()
     total_cos = _scalar("SELECT count(*) FROM documents")
     total_ents = _scalar("SELECT count(*) FROM entities")
     legend = "".join(
@@ -864,6 +1139,7 @@ def atlas(request):
     )
     panel = (
         '<div class="network-panel graph-canvas-panel" data-scope="atlas" '
+        f'data-focus="{E(focus)}" '
         'data-default-layout="radial" data-graph-url="/api/graph/atlas?limit=300">'
         '<div class="net-toolbar">'
         '<div class="net-filters">'
@@ -886,10 +1162,18 @@ def atlas(request):
         '<div class="net-filters net-co-filters"></div>'
         '<span class="net-status-text">正在加载全景图谱…</span>'
         '</div>'
+        '<div class="net-subbar net-pathfinder">'
+        '<span class="pf-label">查关系</span>'
+        '<input type="search" class="pf-input pf-a" placeholder="主体 A（如 雅戈尔）" aria-label="路径起点主体">'
+        '<span class="pf-arrow">⇄</span>'
+        '<input type="search" class="pf-input pf-b" placeholder="主体 B（如 浙江省财政厅）" aria-label="路径终点主体">'
+        '<button type="button" class="pf-go">追踪路径</button>'
+        '<span class="pf-status"></span>'
+        '</div>'
         '<div class="canvas-stage tall"><canvas aria-label="档案湖全景图谱"></canvas></div>'
         f'<div class="net-legend">{legend}'
         '<span><i style="background:var(--amber)"></i>琥珀外环=跨公司桥梁主体</span></div>'
-        '<div class="net-hint"><span>单击节点/连线开抽屉 · 双击任意节点异步展开全库 1 跳邻居 · Shift+点击两点算跨公司传导路径</span>'
+        '<div class="net-hint"><span>单击节点/连线开抽屉 · 双击任意节点异步展开全库 1 跳邻居 · Shift+点击两点算跨公司传导路径 · 顶栏「查关系」自动并图</span>'
         '<span class="net-hover-info"></span></div></div>'
     )
     body = f"""<section class="section hero">
@@ -987,6 +1271,113 @@ def compare(request):
     return _layout("多公司对比", body, _home_side("/compare"))
 
 
+def _entity_merged_data(con, name: str) -> dict:
+    """聚合某主体在全库的关系：邻居（分持股方向）、按司分组的关系总账。"""
+    rows = con.execute(
+        "SELECT r.company_code, r.type, r.label, r.percent, r.date, r.status, "
+        "ef.name AS fn, et.name AS tn, ef.type AS ft, et.type AS tt "
+        "FROM relationships r "
+        "JOIN entities ef ON ef.company_code = r.company_code AND ef.entity_id = r.from_id "
+        "JOIN entities et ON et.company_code = r.company_code AND et.entity_id = r.to_id "
+        "WHERE ef.name = ? OR et.name = ? "
+        "ORDER BY r.company_code, r.rel_id", [name, name]).fetchall()
+    nb: dict[tuple[str, str], dict] = {}
+    groups: dict[str, list[dict]] = {}
+    codes: set[str] = set()
+    for cc, typ, lab, pct, dt, st, fn, tn, ft, tt in rows:
+        codes.add(cc)
+        direction = "out" if fn == name else ("in" if tn == name else "other")
+        other = tn if fn == name else fn
+        other_type = tt if fn == name else ft
+        key = (other, direction)
+        e = nb.setdefault(key, {"name": other, "dir": direction, "type": other_type or "",
+                                "pcts": [], "codes": set()})
+        if pct is not None:
+            try:
+                e["pcts"].append(float(pct))
+            except (TypeError, ValueError):
+                pass
+        e["codes"].add(cc)
+        groups.setdefault(cc, []).append({
+            "from": fn, "to": tn, "type": typ or "other",
+            "label": lab or "", "percent": pct, "date": dt, "status": st or "",
+        })
+    neighbors = []
+    for (other, _d), e in nb.items():
+        neighbors.append({
+            "name": other, "dir": e["dir"], "type": e["type"],
+            "pct": max(e["pcts"]) if e["pcts"] else None,
+            "codes": sorted(e["codes"]),
+        })
+    neighbors.sort(key=lambda x: (0 if x["dir"] != "other" else 1, -(x["pct"] or 0)))
+    return {"name": name, "rows": len(rows), "codes": sorted(codes),
+            "neighbors": neighbors, "groups": groups}
+
+
+def _entity_merged_svg(name: str, neighbors: list[dict]) -> str:
+    """跨档案合并星图：左列=持股来源（他人→主体），右列=对外持股（主体→他人）。"""
+    left = [n for n in neighbors if n["dir"] == "in"]
+    right = [n for n in neighbors if n["dir"] == "out"]
+    if not left and not right:
+        return ""
+    W = 960.0
+    rows = max(len(left), len(right), 1)
+    H = max(300.0, 110.0 + rows * 44.0)
+    cx, cy = W / 2, H / 2 + 14
+    parts = [
+        '<text x="170" y="30" text-anchor="middle" font-size="11" fill="var(--muted)">持股来源 → 本主体</text>',
+        f'<text x="{W - 170:.0f}" y="30" text-anchor="middle" font-size="11" fill="var(--muted)">本主体 → 对外持股</text>',
+    ]
+
+    def _pct_lbl(p) -> str:
+        if p is None:
+            return ""
+        return (f"{p:.2f}".rstrip("0").rstrip(".")) + "%"
+
+    def place(nodes: list[dict], side: str) -> None:
+        for k, n in enumerate(nodes):
+            y = 84.0 + (k + 0.5) * ((H - 130.0) / max(len(nodes), 1))
+            x = 170.0 if side == "in" else W - 170.0
+            color = _TYPE_VAR.get(n["type"], "var(--net-institution)")
+            tip = (n["name"] + f"（{_TYPE_LABEL.get(n['type'], n['type'] or '主体')}）"
+                   + f" · 跨 {len(n['codes'])} 档 · " + (_pct_lbl(n["pct"]) or "比例未披露"))
+            short = n["name"] if len(n["name"]) <= 17 else n["name"][:17] + "…"
+            anchor = "end" if side == "in" else "start"
+            tx = x - 13 if side == "in" else x + 13
+            pct_lbl = _pct_lbl(n["pct"])
+            mid_x = (cx + x) / 2
+            mid_y = (cy + y) / 2
+            if pct_lbl:
+                parts.append(
+                    f'<text x="{mid_x:.1f}" y="{mid_y - 4:.1f}" text-anchor="middle" '
+                    f'font-size="10.5" fill="var(--teal)" font-weight="600">{E(pct_lbl)}</text>')
+            parts.append(
+                f'<line class="net-edge" x1="{cx:.1f}" y1="{cy:.1f}" x2="{x:.1f}" y2="{y:.1f}" '
+                f'stroke-width="1.6" opacity="0.55"></line>')
+            parts.append(
+                f'<a class="net-node" data-tip="{E(tip)}" href="/entity?name={quote(n["name"], safe="")}">'
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7.5" fill="{color}"><title>{E(tip)}</title></circle>'
+                f'<text x="{tx:.1f}" y="{y + 4:.1f}" text-anchor="{anchor}" font-size="11.5">{E(short)}</text>'
+                f'<text x="{tx:.1f}" y="{y + 17:.1f}" text-anchor="{anchor}" font-size="9.5" '
+                f'fill="var(--muted)">{E(n["codes"][0].split(".")[0] + (" +%d" % (len(n["codes"]) - 1) if len(n["codes"]) > 1 else ""))}</text></a>')
+
+    place(left, "in")
+    place(right, "out")
+    center_lbl = name if len(name) <= 16 else name[:16] + "…"
+    parts.append(
+        f'<g class="net-node" data-tip="{E(name)}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="13" '
+        f'fill="var(--net-company)" stroke="var(--paper)" stroke-width="3"></circle>'
+        f'<text x="{cx:.1f}" y="{cy + 30:.1f}" text-anchor="middle" font-size="12" font-weight="600">'
+        f'{E(center_lbl)}</text></g>')
+    return (
+        '<div class="network-panel entity-merged-svg"><div class="net-stage">'
+        f'<svg viewBox="0 0 {int(W)} {int(H)}" role="img" aria-label="主体跨档案合并星图">'
+        f'<g class="net-viewport"><g>{"".join(parts)}</g></g></svg></div>'
+        '<div class="net-hint"><span>左＝向本主体持股的来源主体，右＝本主体对外持股 · 点周边主体继续反查</span>'
+        '<span class="net-hover-info"></span></div></div>'
+    )
+
+
 def entity(request):
     name = (request.query_params.get("name") or "").strip()
     ent_form = (
@@ -997,8 +1388,80 @@ def entity(request):
     side = _home_side("/entity")
     if not name:
         body = (f'<section class="section hero"><div class="eyebrow">主体反查</div><h1>跨公司主体反查</h1>'
-                f'<p class="hero-subtitle">按主体名称模糊匹配，汇总其在全库所有公司档案中的关联记录。</p>{ent_form}</section>')
+                f'<p class="hero-subtitle">按主体名称模糊匹配，汇总其在全库所有公司档案中的关联记录；精确命中时升级为跨档案合并视图。</p>{ent_form}</section>')
         return _layout("主体反查", body, side)
+    merged = None
+    try:
+        exact = rm.con().execute(
+            "SELECT company_code, entity_id, name, type, summary FROM entities WHERE name = ? LIMIT 200",
+            [name]).fetchall()
+        if exact:
+            merged = _entity_merged_data(rm.con(), name)
+            merged["records"] = [
+                {"company_code": cc, "entity_id": eid, "name": nm, "type": t, "summary": s or ""}
+                for cc, eid, nm, t, s in exact]
+    except Exception:
+        merged = None
+
+    if merged is not None and merged["rows"] > 0:
+        docs_n = len(merged["codes"])
+        n_in = sum(1 for n in merged["neighbors"] if n["dir"] == "in")
+        n_out = sum(1 for n in merged["neighbors"] if n["dir"] == "out")
+        svg = _entity_merged_svg(name, merged["neighbors"])
+        doc_title: dict[str, str] = {}
+        try:
+            for cc, t in rm.con().execute(
+                    "SELECT company_code, title FROM documents").fetchall():
+                doc_title[cc] = t or cc
+        except Exception:
+            pass
+        group_cards = []
+        for cc in sorted(merged["groups"]):
+            rels = merged["groups"][cc]
+            lines = []
+            for rel in rels:
+                pct_lbl = ""
+                if rel["percent"] is not None:
+                    try:
+                        pct_txt = (f"{float(rel['percent']):.2f}").rstrip("0").rstrip(".")
+                        pct_lbl = f"<b>{pct_txt}%</b> "
+                    except (TypeError, ValueError):
+                        pct_lbl = ""
+                lines.append(
+                    f'<div class="entity-rel-line">{pct_lbl}{_entity_link(rel["from"])} → {_entity_link(rel["to"])} '
+                    f'<span class="type-tag">{E(_REL_LABEL.get(rel["type"], rel["type"]))}</span>'
+                    + (f' {E(rel["label"])}' if rel["label"] else "")
+                    + (f' <span class="muted">{_fmt(rel["date"])}</span>' if rel["date"] else "")
+                    + "</div>")
+            group_cards.append(
+                f'<div class="entity-group"><div class="entity-group-head">'
+                f'{_co_link(cc)}<span class="co-code">{E(doc_title.get(cc, cc))}</span>'
+                f'<span class="muted">{len(rels)} 条关系</span></div>{"".join(lines)}</div>')
+        rec_rows = "".join(
+            f'<tr><td class="nowrap">{_co_link(r["company_code"])}</td>'
+            f'<td><span class="type-tag">{E(_TYPE_LABEL.get(r["type"], r["type"]))}</span></td>'
+            f'<td>{_fmt(r["summary"])}</td></tr>'
+            for r in merged["records"])
+        stats = _stat_html([
+            (docs_n, "份档案"),
+            (merged["rows"], "条跨档关系"),
+            (n_in + n_out, "个持股邻居"),
+            (len(merged["neighbors"]) - n_in - n_out, "个其他关联主体"),
+        ])
+        body = f"""<section class="section hero">
+<div class="eyebrow">主体反查 · 合并视图 <span>{date.today().isoformat()}</span></div>
+<h1>{E(name)}</h1>
+<p class="hero-subtitle">该主体在全库 {docs_n} 份档案中精确命中，以下为跨档案合并后的关系总账与星图。</p>
+{ent_form}
+{stats}
+</section>
+<section class="section"><div class="section-head"><div><span class="eyebrow">跨档案合并星图</span><h2>持股来源与对外持股</h2></div>
+<p>比例取该方向的最大披露值 · 悬停看档数与备注</p></div>{svg if svg else '<p class="muted">该主体暂无带方向的持股关系（仅出现于其他关系类型）。</p>'}</section>
+<section class="section"><div class="section-head"><div><span class="eyebrow">关系总账</span><h2>按公司档案分组</h2></div></div>{"".join(group_cards)}</section>
+<section class="section last"><div class="section-head"><div><span class="eyebrow">原始记录</span><h2>各档案中的实体条目</h2></div></div>
+<div class="table-scroll"><table><thead><tr><th>公司</th><th>类型</th><th>摘要</th></tr></thead><tbody>{rec_rows}</tbody></table></div></section>"""
+        return _layout(f"主体：{name}", body, side)
+
     try:
         res = rm.get_entity(name)
     except Exception as e:
@@ -1006,6 +1469,12 @@ def entity(request):
         return _layout("查询失败", body, side)
     records = res.get("results", [])
     ego_html = _entity_ego_svg(name, records)
+    cand_names = sorted({str(r.get("name") or "") for r in records if r.get("name")})
+    cands_html = ""
+    if cand_names:
+        cands_html = ('<div class="entity-cands">' + "".join(
+            f'<a class="type-tag" href="/entity?name={quote(n, safe="")}">{E(n)}</a>'
+            for n in cand_names[:12]) + '</div><p class="muted">点候选全名进入跨档案合并视图（精确命中）。</p>')
     rows = "".join(
         f'<tr><td class="nowrap">{_co_link(r.get("company_code", ""))}</td>'
         f'<td>{_entity_link(r.get("name", ""))}</td>'
@@ -1021,8 +1490,9 @@ def entity(request):
     body = f"""<section class="section hero">
 <div class="eyebrow">主体反查 <span>{date.today().isoformat()}</span></div>
 <h1>{E(name)}</h1>
-<p class="hero-subtitle">命中 {res.get("count", 0)} 条跨公司记录</p>
+<p class="hero-subtitle">模糊命中 {res.get("count", 0)} 条跨公司记录——输入完整名称可进入跨档案合并视图。</p>
 {ent_form}
+{cands_html}
 </section>
 {ego_sec}
 <section class="section last"><div class="section-head"><div><span class="eyebrow">明细</span><h2>关联记录</h2></div></div>{table}</section>"""
@@ -1365,8 +1835,30 @@ async def api_graph_expand(request):
         return JSONResponse({"error": str(e), "nodes": [], "edges": []}, status_code=500)
 
 
+async def api_graph_resolve(request):
+    """主体名 → 全库同名主体候选（精确命中优先，再按跨档数与名称长度）。"""
+    q = (request.query_params.get("q") or "").strip()
+    if not q:
+        return JSONResponse({"found": False, "candidates": []})
+    try:
+        rows = rm.con().execute(
+            "SELECT name, min(type) AS type, count(DISTINCT company_code) AS docs "
+            "FROM entities WHERE name LIKE ? GROUP BY name "
+            "ORDER BY CASE WHEN name = ? THEN 0 WHEN name LIKE ? THEN 1 ELSE 2 END, "
+            "docs DESC, length(name) ASC LIMIT 8",
+            [f"%{q}%", q, f"{q}%"]).fetchall()
+    except Exception as e:
+        return JSONResponse({"found": False, "error": str(e), "candidates": []}, status_code=500)
+    return JSONResponse({
+        "found": bool(rows),
+        "candidates": [{"name": n, "type": t or "",
+                        "type_label": _TYPE_LABEL.get(t or "", t or ""),
+                        "docs": int(d)} for n, t, d in rows],
+    })
+
+
 async def api_graph_path(request):
-    """后端 BFS 计算两点间最短关联路径（支持股权穿透比例乘积计算）。"""
+    """后端 BFS 计算两点间最短关联路径（支持穿透比例乘积），返回节点/边明细供前端并图高亮。"""
     src = (request.query_params.get("from") or "").strip()
     dst = (request.query_params.get("to") or "").strip()
     cc = (request.query_params.get("company") or "").strip()
@@ -1411,7 +1903,8 @@ async def api_graph_path(request):
                 if nxt in visited:
                     continue
                 nn = pnodes + [nxt]
-                ne = pedges + [{"id": ek, "type": typ, "label": lab, "percent": pct}]
+                ne = pedges + [{"id": ek, "source": cur, "target": nxt,
+                                "type": typ, "label": lab, "percent": pct}]
                 if nxt == dst:
                     pcts = [e["percent"] for e in ne if e["percent"] is not None]
                     eff = None
@@ -1420,11 +1913,39 @@ async def api_graph_path(request):
                         for p in pcts:
                             prod *= float(p) / 100.0
                         eff = round(prod * 100.0, 2)
+                    if cc:
+                        eids = [i for i in nn]
+                        nodes_out = []
+                        if eids:
+                            marks = ",".join("?" * len(eids))
+                            rows = con.execute(
+                                f"SELECT entity_id, name, type, summary FROM entities "
+                                f"WHERE company_code=? AND entity_id IN ({marks})", [cc] + eids,
+                            ).fetchall()
+                            emap = {str(e): {"id": str(e), "name": nm or str(e),
+                                             "type": typ2 or "other",
+                                             "type_label": _TYPE_LABEL.get(typ2 or "", typ2 or ""),
+                                             "summary": (sm or "")[:180]}
+                                    for e, nm, typ2, sm in rows}
+                            nodes_out = [emap.get(i, {"id": i, "name": i, "type": "other"}) for i in eids]
+                    else:
+                        names = [i.split("ent:", 1)[1] if i.startswith("ent:") else i for i in nn]
+                        marks = ",".join("?" * len(names))
+                        rows = con.execute(
+                            f"SELECT name, min(type) AS t, count(DISTINCT company_code) AS d "
+                            f"FROM entities WHERE name IN ({marks}) GROUP BY name", names,
+                        ).fetchall()
+                        nmap = {n: {"id": f"ent:{n}", "name": n, "type": t or "other",
+                                    "type_label": _TYPE_LABEL.get(t or "", t or ""),
+                                    "docs": int(d)} for n, t, d in rows}
+                        nodes_out = [nmap.get(i, {"id": i, "name": i, "type": "other"}) for i in nn]
                     return JSONResponse({
                         "found": True,
                         "hops": len(ne),
                         "node_ids": nn,
                         "edge_ids": [e["id"] for e in ne],
+                        "nodes": nodes_out,
+                        "edges": ne,
                         "effective_percent": eff,
                     })
                 visited.add(nxt)
@@ -1674,6 +2195,7 @@ routes = [
     Route("/", home),
     Route("/company/{code}", company),
     Route("/atlas", atlas),
+    Route("/hubs", hubs),
     Route("/compare", compare),
     Route("/entity", entity),
     Route("/config", config_page),
@@ -1682,6 +2204,7 @@ routes = [
     Route("/api/graph/atlas", api_graph_atlas),
     Route("/api/graph/expand", api_graph_expand),
     Route("/api/graph/path", api_graph_path),
+    Route("/api/graph/resolve", api_graph_resolve),
     Route("/login", login_page, methods=["GET"]),
     Route("/login", login_submit, methods=["POST"]),
     Route("/logout", logout, methods=["GET", "POST"]),
