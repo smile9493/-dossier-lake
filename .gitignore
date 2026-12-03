@@ -16,3 +16,8 @@ companies/*/dossier.backup.json
 companies/*/dossier.bak*.json
 companies/*/dossier.json.specbak
 research.duckdb.bak*
+
+# 本地私有配置/数据（不入库）
+.dossier-lake.local.json
+*.local.*
+data-sources.local.md

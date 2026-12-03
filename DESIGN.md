@@ -1,6 +1,6 @@
 # A股公司调查档案库 · 数据与检索架构设计
 
-> 目标：用 `company-background-investigation` skill 批量调查数百只 A 股并建档，产出一个可被 NAS 上 dsh / gupiao-core 通过 MCP 检索的「事实层 + 全文 + 向量」数据底座。
+> 目标：用 `company-background-investigation` skill 批量调查数百只 A 股并建档，产出一个可被任意 MCP 客户端通过 MCP 检索的「事实层 + 全文 + 向量」数据底座。
 > 版本：v1 设计稿（待评审）｜日期：2026-12-03｜第 0 号样本：雅戈尔 600177
 
 ---
@@ -295,15 +295,15 @@ POST :8081/rerank          {query, documents:[...], top_n} → {results:[{index,
 
 ### 4.3 部署形态
 - **不建新容器（现阶段）**：research-mcp 是一个 Python 进程（FastMCP/stdio 或 SSE），可跑在 NAS 现有任一容器旁，或独立小容器。
-- dsh 接入：在 `cordis.patch.yml` 加一段（仿现有 `mcp-gupiao-core`）：
+- MCP 客户端接入示例（以 dsh 为例）：
   ```yaml
   - id: mcp-research
     name: '@deepseek-ai/dsh-mcp-client'
     config:
       serverName: research
-      url: http://192.168.2.156:<port>/mcp
+      url: http://<your-host>:<port>/mcp
   ```
-- gupiao-core 同理加工具。
+- 其他 MCP 客户端同理加工具。
 
 ---
 
@@ -369,7 +369,7 @@ for code in universe:              # 几百只 A 股
 ## 8. 目录布局（NAS 与本地一致）
 
 ```
-/vol1/docker/dossier-lake/          # NAS 卷（挂给 dsh + research-mcp）
+/path/to/dossier-lake/          # NAS 卷（挂给 dsh + research-mcp）
   db/research.duckdb                    # 事实层 + FTS + 向量（单文件）
   companies/<code>/dossier.json
   companies/<code>/report.html
@@ -378,7 +378,7 @@ for code in universe:              # 几百只 A 股
   logs/ingest_log.jsonl
 ```
 
-- dsh 通过挂载 `/workspace`（已与 gupiao-core 共享）读取 `companies/`。
+- MCP 客户端通过挂载 `/workspace` 读取 `companies/`。
 - research-mcp 读 `db/research.duckdb`（只读连接）。
 
 ---

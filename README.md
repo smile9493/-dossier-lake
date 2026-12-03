@@ -3,7 +3,7 @@
 A股公司调查**档案湖**：`dossier.json` → DuckDB（事实层 + FTS + 向量）→ MCP 检索服务。
 
 > 以 `company-background-investigation` / `capital-network-investigation` skill 的产出为输入，
-> 批量归档数百只 A 股的公司档案，供 NAS 上的 dsh / gupiao-core 通过 MCP 只读检索。
+> 批量归档数百只 A 股的公司档案，供任意 MCP 客户端（如 dsh 等）只读检索。
 > 设计见 [DESIGN.md](DESIGN.md)。
 
 ## 架构（四层解耦）
@@ -120,7 +120,7 @@ py -3 eval_recall.py --db research.duckdb --k 5 --modes fts,vec,hybrid,rerank   
 
 结论：向量召回覆盖 FTS 漏检；RRF 融合提升排序；reranker 把 gold 全部排到首位（MRR=1.0）。纯向量对"泛化主题查询"会因长文本块占优而排序偏差（如"参股券商投资收益"top2 被更长的块吸走），reranker 可纠正。
 
-dsh 接入（cordis.patch.yml 加一段，仿 mcp-gupiao-core）：
+MCP 客户端接入示例（以 dsh 的 cordis.patch.yml 为例）：
 
 ```yaml
 - id: mcp-research
@@ -149,3 +149,17 @@ dsh 接入（cordis.patch.yml 加一段，仿 mcp-gupiao-core）：
 ## License
 
 仅供个人投资研究使用。数据来源以各公司公告/公开报道为准，报告内均标注出处。
+
+
+## 适用范围与兼容性（开源说明）
+
+本项目是**本地参考实现/最小可跑样例**，不是绑定某套私有基础设施的产品。换机器/换环境时按需替换适配器即可：
+
+- **不需要 NAS**：事实层是单文件 DuckDB（`research.duckdb`），任意 Linux/Windows 目录即可；换 Postgres/SQLite 也可（见 `docs/data-sources.md`）。
+- **不需要通达信**：`fetch_market.py` 可对接任意含日线/估值/股东表的数据库；无行情库时仅做「关系拓扑」也成立。
+- **向量可选**：任何 TEI 兼容 `/embed`、`/rerank` 服务可替换；不部署则自动退化为纯 FTS。
+- **LLM 可选**：`answer()` 走 OpenAI 兼容接口；不配则返回「带引用的抽取式证据」，绝不编造。
+- **工商数据可选**：默认给的是「同花顺·快查 MCP」示例，也可换其它登记数据源或手工录入 dossier。
+- **私有地址/路径**：写入 `~/.dossier-lake.local.json` 或环境变量（见 `scripts/ds_config.py`），**不入库**。
+
+> 我们的实现只验证了「本地+DuckDB+TEI+一个工商 MCP」这一条最小链路；更多环境适配属于使用者按上述接口自行替换。

@@ -4,6 +4,9 @@
 
 工具：
   search(query, kind?, company?, k?)    hybrid：FTS ∪ 向量 → RRF 融合（无向量时退化为 FTS）
+  multi_search(query, k)                查询改写(实体+关系类型多路) → 各路 hybrid+rerank → RRF 融合
+  answer(query, k)                      RAG：多路召回→拼上下文→LLM 生成带 [C#] 引用的答案
+                                        （严格只依据档案、禁猜测；未配 LLM 则降级为带引用的抽取式）
   get_company(code)                     该司完整结构化档案
   get_entity(name)                      主体跨记录（按名字模糊）
   list_companies(q?)                    公司清单 + 关键指标
