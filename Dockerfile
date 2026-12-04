@@ -35,7 +35,7 @@ RUN if [ -n "$PIP_INDEX_URL" ]; then \
       pip install --no-cache-dir -r requirements.txt; \
     fi
 
-COPY research_mcp.py embed_client.py web_ui.py /app/
+COPY research_mcp.py etl.py chunk_builder.py validate_dossier.py embed_client.py web_ui.py /app/
 COPY static /app/static
 COPY entrypoint.sh /entrypoint.sh
 RUN chmod +x /entrypoint.sh && mkdir -p /app/db

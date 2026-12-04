@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""research_mcp.py — 只读检索 MCP 服务（DESIGN.md §4）。
+"""research_mcp.py — 检索 + 写路径 MCP 服务（DESIGN.md §4）。
 
-工具：
+工具（检索，只读）：
   search(query, kind?, company?, k?)    hybrid：FTS ∪ 向量 → RRF 融合（无向量时退化为 FTS）
   multi_search(query, k)                查询改写(实体+关系类型多路) → 各路 hybrid+rerank → RRF 融合
   answer(query, k)                      RAG：多路召回→拼上下文→LLM 生成带 [C#] 引用的答案
@@ -12,8 +12,11 @@
   list_companies(q?)                    公司清单 + 关键指标
   similar(code, k)                      相似公司（向量；无向量则不可用）
 
+工具（写，默认关闭，MCP_ENABLE_WRITE=1 开启）：
+  submit_dossier(code, dossier_json)    服务端校验→入库→索引（P6 最小闭环，见 DESIGN.md §4.4/§5.4）
+
 传输：streamable-http，路径 /mcp（与 dsh 现有 mcp-* 一致）。
-数据库只读打开；向量查询在无 embedding 时自动跳过。
+数据库连接：检索线程每线程一个只读连接；写工具独占使用进程内写连接（单写者收敛）。
 
 启动：
   py -3 research_mcp.py --db research.duckdb --host 0.0.0.0 --port 8790
@@ -23,6 +26,7 @@
                   未设置=不鉴权（仅限内网）。服务端只存 sha256 哈希，常量时间比较。
   MCP_PUBLIC_URL  可选，本服务的对外完整地址（默认 http://127.0.0.1:8790/mcp）。
                   启用鉴权时令牌绑定该地址（resource），部署到域名后必须改成公网 https 地址。
+  MCP_ENABLE_WRITE 可选，=1 时注册 submit_dossier 写工具（默认 0 关闭）。
 """
 from __future__ import annotations
 
@@ -41,7 +45,11 @@ from mcp.server.auth.provider import AccessToken, TokenVerifier
 from mcp.server.auth.settings import AuthSettings
 from mcp.server.mcpserver import MCPServer
 
+from etl import ingest_dossier
+from validate_dossier import validate_dossier
+
 DB_PATH = os.environ.get("RESEARCH_DB", "research.duckdb")
+MCP_ENABLE_WRITE = os.environ.get("MCP_ENABLE_WRITE", "0") == "1"
 
 
 def _auth_config():
@@ -463,6 +471,61 @@ def answer(query: str, k: int = 6) -> dict:
     if not ans:
         ans = ("【抽取式·未配置LLM】以下为档案原文证据，未生成推断，请据 [C#] 自行判读：\n" + context)
     return {"query": query, "mode": mode, "answer": ans, "citations": cites, "used_queries": subs}
+
+
+WRITE_LOCK = threading.Lock()
+
+
+def _norm_code(code: str) -> str:
+    """入参 code 规范化为带交易所后缀的 company_code（与 build_db.code_of 同规则）。
+    已是 'XXXX.SH/.SZ/.BJ' 形态原样返回；6 位裸码按首数字补后缀；其他原样放行。"""
+    c = code.strip()
+    if "." in c:
+        return c
+    if len(c) == 6 and c.isdigit():
+        return f"{c}.SH" if c[0] in ("6", "9") else (f"{c}.SZ" if c[0] in ("0", "2", "3") else f"{c}.BJ")
+    return c
+
+
+@mcp.tool()
+def submit_dossier(code: str, dossier_json: str) -> dict:
+    """服务端写入（P6）：校验 dossier → 拆表入库 → 重建 FTS/HNSW 索引。
+    幂等：同 code 重复提交走 INSERT OR REPLACE + 向量增量，无害。
+    code 支持 6 位裸码（自动补 .SH/.SZ/.BJ）或带后缀形态。
+    MCP_ENABLE_WRITE=0（默认）时工具始终在列表可见但调用返回 disabled；
+    =1 时执行写入。返回 ok/errors/warnings/stats。"""
+    if not MCP_ENABLE_WRITE:
+        return {"ok": False, "stage": "disabled", "errors": [{"code": "write_disabled",
+                "path": "$", "message": "MCP_ENABLE_WRITE 未开启，写工具未注册"}]}
+    code = _norm_code(code)
+    try:
+        dossier = json.loads(dossier_json)
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "stage": "parse", "errors": [{"code": "bad_json", "path": "$",
+                "message": f"JSON 解析失败: {exc}"}]}
+    if not isinstance(dossier, dict):
+        return {"ok": False, "stage": "parse", "errors": [{"code": "bad_type", "path": "$",
+                "message": "dossier_json 根必须是对象"}]}
+    report = validate_dossier(dossier, base_dir=".")
+    if not report["ok"]:
+        return {"ok": False, "stage": "validate",
+                "errors": report["errors"], "warnings": report["warnings"],
+                "counts": report["counts"]}
+    try:
+        with WRITE_LOCK:
+            c = duckdb.connect(DB_PATH)
+            try:
+                stats = ingest_dossier(c, dossier, code, do_embed=True)
+            finally:
+                c.close()
+    except Exception as exc:  # noqa: BLE001 —— 透出服务端入库错误，避免无限重试
+        return {"ok": False, "stage": "ingest", "errors": [{"code": "ingest_error", "path": "$",
+                "message": str(exc)[:500]}]}
+    return {"ok": True, "stage": "ingested", "code": code, "stats": stats,
+            "warnings": report["warnings"],
+            "counts": {"entities": len(dossier.get("entities", [])),
+                       "relationships": len(dossier.get("relationships", [])),
+                       "sources": len(dossier.get("sources", []))}}
 
 
 def main():

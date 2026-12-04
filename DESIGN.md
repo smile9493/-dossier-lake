@@ -1,7 +1,8 @@
 # A股公司调查档案库 · 数据与检索架构设计
 
-> 目标：用 `company-background-investigation` skill 批量调查数百只 A 股并建档，产出一个可被任意 MCP 客户端通过 MCP 检索的「事实层 + 全文 + 向量」数据底座。
-> 版本：v1 设计稿（待评审）｜日期：2026-12-03｜第 0 号样本：雅戈尔 600177
+> 目标：用 `company-background-investigation` skill 批量调查数百只 A 股并建档，产出一个可被任意 MCP 客户端通过 MCP 检索的「事实层 + 全文 + 向量」数据底座；v2 扩展为「读写 + 工具聚合 + 单配置开箱」的研究工作台。
+> 版本：v2 设计稿（待评审）｜v1 日期：2026-12-03（第 0 号样本：雅戈尔 600177）｜v2 日期：2026-12-04
+> **v1 → v2 范围变化**：服务层由「只读 5 工具」扩展为「只读检索（保留）× 写路径 `submit_dossier` × 工具聚合代理 render/market/search/enterprise」；新增 §4.5 配置系统（单配置收敛 + `/setup` 页面）；§5 生产层写入路径从「宿主手工 etl」演进为「服务端提交即入库」；§10 新增 P6–P8（见阶段表）。
 
 ---
 
@@ -13,6 +14,8 @@
 4. **hybrid 检索**：先 metadata 过滤，再向量相似；纯向量 top-k 在几百只规模会召回噪声。
 5. **契约先行**：dossier.json 的 schema 一旦冻结，未来从 DuckDB 迁到 Postgres/Qdrant 只是重跑 ETL + 改连接串。
 6. **可重建性**：每个派生索引记录 `model / built_at / source_hash`，换 embedding 模型能精确识别并重建。
+7. **密钥只在服务端**：商业数据源（快查/企查查/搜索引擎/NAS）密钥只存服务器 `.env`，agent 侧永不接触真值——「口令不落盘」纪律的规模化形态。
+8. **工具聚合优先于技能携带**：校验/渲染/取数等确定性能力一律收敛为服务端 MCP 工具，skill 只留方法论——降低 skill 复杂度的唯一手段（v2 §4.4）。
 
 ---
 
@@ -273,7 +276,7 @@ POST :8081/rerank          {query, documents:[...], top_n} → {results:[{index,
 
 ---
 
-## 4. 服务层：research-mcp（只读 MCP server）
+## 4. 服务层：research-mcp（v1 只读 + v2 读写/聚合）
 
 ### 4.1 工具集（5 个，够用不贪多）
 | 工具 | 输入 | 输出 | 走哪条 |
@@ -311,6 +314,62 @@ POST :8081/rerank          {query, documents:[...], top_n} → {results:[{index,
 
 ---
 
+## 4.4 服务层 v2：写路径与工具聚合（待评审）
+
+### 4.4.1 动机：为什么从只读升级
+
+v1 服务层只读，写入靠宿主手工 etl。规模化（640 只清单、多会话并行、多通道数据源）暴露出三类成本：
+
+1. **脚本蔓延**：每个会话各写各的 `_make_*.py` 组装脚本、skill 自带 validate/build_report 重复实现；
+2. **密钥分裂**：快查/企查查/NAS 凭证在 agent 侧各自为政，有的环境有、有的环境没有，口令落盘的诱惑始终存在；
+3. **入库舞蹈**：宿主 etl → 库文件被两个进程碰 → 锁冲突、单文件 bind 容器看不到 WAL、stop/checkpoint/start 流程。
+
+v2 目标：**服务器成为 agent 侧的工具聚合枢纽**——校验/入库/渲染/数据源代理全部收敛进服务层，skill 只留方法论。
+
+### 4.4.2 新增工具（v1 只读 5 工具保留不动）
+
+| 工具 | 方向 | 输入 → 输出 | 说明 |
+|---|---|---|---|
+| `submit_dossier` | 写 | dossier_json → 校验报告 + 入库结果 | 服务端跑 validate_dossier 全套（复用 skill 校验逻辑），通过才入库；DuckDB 单写者在服务进程内串行，宿主不再触碰库文件 |
+| `render_report` | 写 | dossier_json → report.html | 服务端模板渲染（build_report.py 逻辑内嵌），报告挂 :8800 静态路由，agent 不再跑渲染脚本 |
+| `market_query` | 读代理 | symbol/table/区间 → JSON 序列 | 服务端挂 MARKET_DB（本地行情库或 NAS 冷库），agent 零 SSH |
+| `search_web` | 读代理 | query/n → 结果列表 | 可配置搜索引擎聚合（CCTV API 等），key 服务端持有 |
+| `enterprise_query` | 读代理 | 维度 + 企业 → JSON | 快查/企查查代理：key 只存服务器 .env，agent 侧永不接触商业密钥 |
+
+### 4.4.3 设计约束
+
+- **写权分级**：`MCP_AUTH_TOKENS` 拆读写两类 token；公开部署只放开读 token；写 token 仅本机/内网使用。
+- **幂等**：submit_dossier 内部走 etl 的 INSERT OR REPLACE + text_sha 增量，重复提交无害；失败入 ingest_log 并返回可读错误（HTTP 4xx）。
+- **单写者收敛**：服务进程持有库写锁，彻底淘汰「宿主 stop 容器 → 手工 checkpoint → start」流程；v1 §4.3 的 WAL 不可见问题随单写者消失。
+- **离线重建保留**：`scripts/build_db.py` 保留为离线批量重建工具（换 embedding 模型/全量回填用），与在线写路径隔离。
+
+---
+
+## 4.5 配置系统：单配置收敛 + /setup 页面（待评审）
+
+### 4.5.1 现状问题
+
+配置散四处：容器 `.env`、用户级 `~/.dossier-lake.local.json`、环境变量、`MCP_AUTH_TOKENS`。同键多处配（如 MARKET_DB）、密钥跨环境分裂。
+
+### 4.5.2 收敛目标
+
+- **单一 schema 化配置**：键全表以 `skills/*/references/config-registry.md` 为源（键名/默认/机密标记/缺失降级已是现成 schema，新增键只改表）。
+- **解析优先级不变**：环境变量 > 配置文件 > 默认值（ds_config.py 既有实现，只把多源读取收敛到一处）。
+- **载体待拍板**：`dossier-lake.yaml`（结构化、可注释） vs 维持 `.env` + 页面生成器（改动最小）。
+
+### 4.5.3 `/setup` 配置页（web_ui 新增，:8800）
+
+- 表单从 config-registry 生成，分组：服务运行（TEI/端口/token）/ 数据源（MARKET_DB/NAS/快查/企查查/搜索引擎）/ LLM。
+- 机密字段掩码显示、写回只进服务器 `.env`（口令不落盘纪律的规模化形态）。
+- 保存 → 校验 → 重启容器 → 调 /config 体检页绿 = 开箱即用完成。
+- **从零部署路径**（增强 `make bootstrap`）：`git clone → cp 示例配置 → 浏览器打开 /setup 填一张表 → 保存 → 绿`。
+
+### 4.5.4 与工具聚合的耦合
+
+引擎（§4.4）没落地时 /setup 只能配服务运行项；聚合工具每新增一族，config-registry 加一行键、页面自动多一组表单——驾驶舱与引擎同步演进。
+
+---
+
 ## 5. 生产层：批量 runner
 
 ### 5.1 分层采集（控 token 的核心）
@@ -338,6 +397,12 @@ for code in universe:              # 几百只 A 股
 - 单司 LLM ≈ 3–5 万 token（深调）；结构化 ≈ 0。
 - 500 只纯 LLM ≈ 1.5–2.5 亿 token；**分层后**（结构化铺底、LLM 只做叙事）目标压到 **2000–5000 万**。
 - 双轨建议：**全量结构化建档（几百只，近零 token）+ 重点股 LLM 深调**。
+
+### 5.4 写入路径演进（v1 → v2）
+
+- **v1（现状）**：宿主手工跑 `scripts/build_db.py` / `etl.py` → 库文件被宿主与容器两个进程碰 → 锁冲突 + 单文件 bind 容器看不到 WAL → 需 stop/checkpoint/start。
+- **v2（目标）**：写入唯一入口 `submit_dossier`（服务进程内串行单写者）；宿主管线退役；`build_db.py` 保留为离线批量重建工具（换模型/全量回填，与在线写隔离）。
+- **迁移期**：两条路径并存时以 `documents.ingest_log` 互不干扰；v2 上线后新档案一律走 submit_dossier。
 
 ---
 
@@ -380,10 +445,12 @@ for code in universe:              # 几百只 A 股
   companies/<code>/evidence/*.txt|*.md
   manifest.json                         # 每司一行索引（人可读 + 未来检索源）
   logs/ingest_log.jsonl
+  settings/dossier-lake.yaml            # v2 单配置（/setup 生成；密钥仅进 .env）
 ```
 
 - MCP 客户端通过挂载 `/workspace` 读取 `companies/`。
-- research-mcp 读 `db/research.duckdb`（只读连接）。
+- research-mcp 读 `db/research.duckdb`（只读连接）；v2 写路径由服务进程独占写连接（§4.4）。
+- web_ui：:8800 新增 `/setup` 配置页（v2，读 config-registry 生成表单、写配置/`.env`）。
 
 ---
 
@@ -408,6 +475,9 @@ for code in universe:              # 几百只 A 股
 | P3 | research-mcp 5 工具 | dsh 能调 search/get_company |
 | P4 | 批量 runner（10 只 → 几百只） | 断点续跑、幂等、成本达标 |
 | P5 | 全局图消歧 | "李如成控制的公司"查全 |
+| P6 | 写路径：submit_dossier 服务端入库 | 并行会话 12 家档案远程提交 → MCP 立即可查（宿主 etl 退役） |
+| P7 | 工具聚合：render/market/search/enterprise 四代理 | skill 的 scripts/ 退役，SKILL.md 只留方法论 |
+| P8 | 配置系统：单配置 + /setup 页 | 全新 clone → 填一张表 → /config 绿 = 开箱即用 |
 
 ---
 
@@ -451,3 +521,13 @@ for code in universe:              # 几百只 A 股
 3. **embedding 模型**：本地 bge-m3（零成本、需 GPU/CPU 跑）还是 API？
 4. **向量后端**：P2 阶段先 DuckDB-VSS 单轨，还是按 §7 双轨对比？
 5. **服务器**：那台 v4（124.230.24.206）最终承载 DB 还是只承载 research-mcp？（决定 §4.3 部署）
+
+---
+
+## 12. v2 待你拍板的点
+
+6. **写路径权限模型**：`MCP_AUTH_TOKENS` 是否单 token 双接口起步（先不拆读/写，运维简单），等 P6 稳定再分级？
+7. **配置载体**：`dossier-lake.yaml`（结构化、可注释）vs 维持 `.env` + `/setup` 页面生成器（改动最小）？决定 4.5.2 的写回逻辑与机密存储形态。
+8. **搜索引擎代理首期接哪个**：CCTV API（本地已有 key）还是通用 WebSearch 网关？（决定 search_web 的 provider 抽象第一实现）
+9. **企业查询代理的 key 归口**：快查/企查查 key 迁移到服务器 `.env` 的节奏——随 P7 一起搬，还是先在本机 ds_config 里统一收口？
+10. **P6 验收样本**：并行会话 12 家（B 族 3 家已过校验、A 族 9 家需先修为过校验）是否作为 `submit_dossier` 的验收用例？

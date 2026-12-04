@@ -33,7 +33,7 @@ services:
       - ./models:/data
       - ${TEI_MODEL_DIR:-./models/bge-m3-local}:/models/embed:ro
       - ${TEI_RERANK_MODEL_DIR:-./models/bge-reranker-local}:/models/rerank:ro
-      - ${RESEARCH_DB_FILE:-./research.duckdb}:/app/db/research.duckdb:ro
+      - ${RESEARCH_DB_FILE:-./research.duckdb}:/app/db/research.duckdb:rw
     environment:
       HF_ENDPOINT: ${HF_ENDPOINT:-https://hf-mirror.com}
       TEI_RERANK_ENABLED: ${TEI_RERANK_ENABLED:-1}
@@ -41,6 +41,7 @@ services:
       TEI_RERANK_ARGS: ${TEI_RERANK_ARGS:-}
       MCP_AUTH_TOKENS: ${MCP_AUTH_TOKENS:-}
       MCP_PUBLIC_URL: ${MCP_PUBLIC_URL:-http://127.0.0.1:8790/mcp}
+      MCP_ENABLE_WRITE: ${MCP_ENABLE_WRITE:-0}
       LLM_BASE_URL: ${LLM_BASE_URL:-}
       LLM_API_KEY: ${LLM_API_KEY:-}
       LLM_MODEL: ${LLM_MODEL:-}
