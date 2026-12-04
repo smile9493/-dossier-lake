@@ -240,6 +240,79 @@ def gupiao_query(path: str, params: dict | None = None) -> dict:
         return {"ok": False, "error": f"gupiao API 不可达（{base}）: {exc}"[:250]}
 
 
+# ────────────────────────────── 远程 MCP 代理（context7 / deepwiki） ──────────────────────────────
+
+import ssl as _ssl
+_SSL_CTX = _ssl.create_default_context()
+
+
+def _remote_mcp_call(url: str, tool: str, args: dict) -> dict:
+    """最小 MCP-over-HTTP 客户端：initialize → initialized → tools/call，取文本结果。"""
+    def post(method: str, params: dict, sid: str = ""):
+        hd = {"Content-Type": "application/json", "Accept": "application/json, text/event-stream"}
+        if sid:
+            hd["Mcp-Session-Id"] = sid
+        req = urllib.request.Request(
+            url, method="POST",
+            data=json.dumps({"jsonrpc": "2.0", "id": 1, "method": method, "params": params}).encode(),
+            headers=hd)
+        with urllib.request.urlopen(req, timeout=40, context=_SSL_CTX) as r:
+            return r.headers.get("Mcp-Session-Id"), r.read().decode("utf-8", "replace")
+
+    def parse(b: str):
+        t = b.strip()
+        if t.startswith("{"):
+            return json.loads(t)
+        out = []
+        for ln in b.splitlines():
+            if ln.startswith("data:"):
+                try:
+                    out.append(json.loads(ln[5:].strip()))
+                except Exception:
+                    pass
+        return out[-1] if out else None
+
+    try:
+        sid, _ = post("initialize", {"protocolVersion": "2025-03-26", "capabilities": {},
+                                     "clientInfo": {"name": "dossier-lake", "version": "1"}})
+        post("notifications/initialized", {}, sid)
+        _, body = post("tools/call", {"name": tool, "arguments": args}, sid)
+        r = parse(body)
+        if not r:
+            return {"ok": False, "error": "远程 MCP 无响应"}
+        if "error" in r:
+            return {"ok": False, "error": str(r["error"])[:200]}
+        res = r.get("result", {})
+        texts = [c.get("text", "") for c in res.get("content", []) if c.get("type") == "text"]
+        return {"ok": not res.get("isError", False), "text": "\n".join(texts)[:8000]}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": f"远程 MCP 调用失败（{url}）: {exc}"[:250]}
+
+
+def context7_query(tool: str, args_json: str = "{}") -> dict:
+    """Context7 MCP：库/框架文档检索。tool: resolve-library-id / query-docs。"""
+    if tool not in ("resolve-library-id", "query-docs"):
+        return {"ok": False, "error": "tool 须为 resolve-library-id 或 query-docs"}
+    try:
+        args = json.loads(args_json) if args_json else {}
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "error": f"args_json 解析失败: {exc}"}
+    url = (secret("CONTEXT7_URL") or os.environ.get("CONTEXT7_URL") or "https://mcp.context7.com/mcp")
+    return _remote_mcp_call(url, tool, args)
+
+
+def deepwiki_query(tool: str, args_json: str = "{}") -> dict:
+    """DeepWiki MCP：GitHub 仓库 wiki 问答。tool: read_wiki_structure / read_wiki_contents / ask_wiki_question。"""
+    if tool not in ("ask_wiki_question", "read_wiki_contents", "read_wiki_structure"):
+        return {"ok": False, "error": "tool 须为 ask_wiki_question/read_wiki_contents/read_wiki_structure"}
+    try:
+        args = json.loads(args_json) if args_json else {}
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "error": f"args_json 解析失败: {exc}"}
+    url = (secret("DEEPWIKI_URL") or os.environ.get("DEEPWIKI_URL") or "https://mcp.deepwiki.com/mcp")
+    return _remote_mcp_call(url, tool, args)
+
+
 # ────────────────────────────── enterprise_query ──────────────────────────────
 
 
