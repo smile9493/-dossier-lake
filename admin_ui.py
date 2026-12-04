@@ -164,29 +164,35 @@ async def logout(request):
 
 
 async def auth_page(request):
-    """连接器状态总览：每类显示 已连接/未连接/说明 + 操作入口。"""
+    """连接器状态总览：每类显示 已连接/未连接/说明 + 操作入口（页内弹窗多字段）。"""
     rows = []
     dialogs = []
     for p in ac.PROVIDERS:
         configured = p.configured()
         state = "已连接" if configured else "未连接"
         state_cls = "ok" if configured else "off"
-        is_url = p.kind == "url"
-        mask = "" if is_url else p.masked()
-        if p.kind in ("key", "url"):
-            noun = "地址" if is_url else "token"
-            label = f"更换{noun}" if configured else f"填写{noun}"
+        summary = p.summary()
+        if p.fields:
+            label = "修改" if configured else "连接"
             btn = (f'<button class="auth-btn" type="button" '
                    f'onclick="document.getElementById(\'dlg-{p.id}\').showModal()">{label}</button>')
             url_line = (f' · <a href="{E(p.key_url)}" target="_blank" rel="noopener">获取入口</a>'
                         if p.key_url else "")
-            input_type = "text" if is_url else "password"
-            placeholder = "如 http://host.docker.internal:18765" if is_url else "粘贴 token"
+            inputs = []
+            for fld in p.fields:
+                cur = "" if fld.get("secret") else p.current(fld["env"])
+                ph = E(fld["placeholder"])
+                if fld.get("secret") and p.current(fld["env"]):
+                    ph = "已设置，留空保持不变"
+                inputs.append(
+                    f'<label class="auth-field"><span>{E(fld["label"])}</span>'
+                    f'<input type="{fld["type"]}" name="{fld["name"]}" placeholder="{ph}" '
+                    f'value="{E(cur)}" autocomplete="off"></label>')
             dialogs.append(f"""<dialog id="dlg-{p.id}" class="auth-dialog">
   <form method="post" action="/auth/{p.id}/save" class="auth-form">
     <h3>连接 · {E(p.label)}</h3>
     <p class="muted">{E(p.key_hint)}{url_line}</p>
-    <input type="{input_type}" name="token" placeholder="{placeholder}" autocomplete="off" required autofocus>
+    {''.join(inputs)}
     <div class="auth-form-actions">
       <button type="button" class="auth-btn mute" onclick="this.closest('dialog').close()">取消</button>
       <button type="submit" class="auth-btn">保存并连接</button>
@@ -195,18 +201,14 @@ async def auth_page(request):
 </dialog>""")
         else:
             btn = '<span class="auth-btn mute">宿主授权</span>'
-        if is_url and configured:
-            cur = ac.load_env().get(p.token_env) or os.environ.get(p.token_env, "")
-            mask_html = f'<div class="auth-mask">当前 {E(cur)}</div>' if cur else ""
-        else:
-            mask_html = f'<div class="auth-mask">当前 {E(mask)}</div>' if mask else ""
+        mask_html = f'<div class="auth-mask">当前 {E(summary)}</div>' if summary else ""
         rows.append(f"""<tr>
             <td><b>{E(p.label)}</b><div class="auth-hint">{E(p.status_hint)}</div></td>
             <td><span class="auth-state {state_cls}">{state}</span>{mask_html}</td>
             <td>{btn}</td></tr>""")
     err = request.query_params.get("err")
     notice = ('<div class="login-err">内容不能为空。</div>' if err == "empty" else "")
-    inner = f"""{notice}<p class="muted">从零部署时在此逐项连接。token/地址只写服务器 <code>.env</code>，agent 侧不接触真实值。
+    inner = f"""{notice}<p class="muted">从零部署时在此逐项连接。token/地址/凭据只写服务器 <code>.env</code>，agent 侧不接触真实值。
     本管理面（:8801）与展示面（:8800）分离。</p>
     <div class="table-scroll"><table><thead><tr><th>连接器</th><th>状态</th><th>操作</th></tr></thead>
     <tbody>{''.join(rows)}</tbody></table></div>{''.join(dialogs)}"""
@@ -214,16 +216,16 @@ async def auth_page(request):
 
 
 async def auth_save(request):
-    """页内弹窗提交 token → 只写服务器 .env，303 回连接页。"""
+    """页内弹窗提交（多字段）→ 只写服务器 .env，303 回连接页。"""
     pid = request.path_params.get("id", "")
     p = ac.PROVIDER_MAP.get(pid)
-    if not p or p.kind not in ("key", "url"):
+    if not p or not p.fields:
         return HTMLResponse("<p>未知连接器。</p><a href='/auth'>返回</a>", status_code=404)
     form = await request.form()
-    token = str(form.get("token", "")).strip()
-    if not token:
+    values = {fld["name"]: form.get(fld["name"], "") for fld in p.fields}
+    if not any(str(v).strip() for v in values.values()):
         return RedirectResponse("/auth?err=empty", status_code=303)
-    p.save_token(token)
+    p.save(values)
     return RedirectResponse("/auth", status_code=303)
 
 
