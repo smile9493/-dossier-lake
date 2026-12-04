@@ -166,40 +166,57 @@ async def logout(request):
 async def auth_page(request):
     """连接器状态总览：每类显示 已连接/未连接/说明 + 操作入口。"""
     rows = []
+    dialogs = []
     for p in ac.PROVIDERS:
-        state = "已连接" if p.configured() else "未连接"
-        state_cls = "ok" if p.configured() else "off"
-        action = f"/auth/{p.id}/start" if p.kind in ("oauth", "key") else ""
-        action_label = "重新授权" if p.configured() else "连接"
-        btn = (f'<a class="auth-btn" href="{action}">{action_label}</a>' if action else
-               '<span class="auth-btn mute">宿主授权</span>')
+        configured = p.configured()
+        state = "已连接" if configured else "未连接"
+        state_cls = "ok" if configured else "off"
+        mask = p.masked()
+        if p.kind == "key":
+            label = "更换 token" if configured else "填写 token"
+            btn = (f'<button class="auth-btn" type="button" '
+                   f'onclick="document.getElementById(\'dlg-{p.id}\').showModal()">{label}</button>')
+            url_line = (f' · <a href="{E(p.key_url)}" target="_blank" rel="noopener">获取入口</a>'
+                        if p.key_url else "")
+            dialogs.append(f"""<dialog id="dlg-{p.id}" class="auth-dialog">
+  <form method="post" action="/auth/{p.id}/save" class="auth-form">
+    <h3>连接 · {E(p.label)}</h3>
+    <p class="muted">{E(p.key_hint)}{url_line}</p>
+    <input type="password" name="token" placeholder="粘贴 token" autocomplete="off" required autofocus>
+    <div class="auth-form-actions">
+      <button type="button" class="auth-btn mute" onclick="this.closest('dialog').close()">取消</button>
+      <button type="submit" class="auth-btn">保存并连接</button>
+    </div>
+  </form>
+</dialog>""")
+        else:
+            btn = '<span class="auth-btn mute">宿主授权</span>'
+        mask_html = f'<div class="auth-mask">当前 {E(mask)}</div>' if mask else ""
         rows.append(f"""<tr>
             <td><b>{E(p.label)}</b><div class="auth-hint">{E(p.status_hint)}</div></td>
-            <td><span class="auth-state {state_cls}">{state}</span></td>
+            <td><span class="auth-state {state_cls}">{state}</span>{mask_html}</td>
             <td>{btn}</td></tr>""")
-    inner = f"""<p class="muted">从零部署时在此逐项连接。授权回调的凭据只写服务器 <code>.env</code>，agent 侧不接触真实值。
-    本管理面（:8801）与展示面（:8800）分离，此处改动不影响展示。</p>
+    err = request.query_params.get("err")
+    notice = ('<div class="login-err">token 不能为空。</div>' if err == "empty" else "")
+    inner = f"""{notice}<p class="muted">从零部署时在此逐项连接。token 只写服务器 <code>.env</code>，agent 侧不接触真实值。
+    本管理面（:8801）与展示面（:8800）分离。</p>
     <div class="table-scroll"><table><thead><tr><th>连接器</th><th>状态</th><th>操作</th></tr></thead>
-    <tbody>{''.join(rows)}</tbody></table></div>"""
+    <tbody>{''.join(rows)}</tbody></table></div>{''.join(dialogs)}"""
     return _layout("连接器", _card("数据源连接器", inner))
 
 
-async def auth_start(request):
+async def auth_save(request):
+    """页内弹窗提交 token → 只写服务器 .env，303 回连接页。"""
     pid = request.path_params.get("id", "")
     p = ac.PROVIDER_MAP.get(pid)
-    if not p:
+    if not p or p.kind != "key":
         return HTMLResponse("<p>未知连接器。</p><a href='/auth'>返回</a>", status_code=404)
-    return p.start(request)
-
-
-async def auth_callback(request):
-    pid = request.path_params.get("id", "")
-    p = ac.PROVIDER_MAP.get(pid)
-    if not p:
-        return HTMLResponse("<p>未知连接器。</p><a href='/auth'>返回</a>", status_code=404)
-    if request.method == "GET" and p.kind == "key":
-        return p.start(request)
-    return p.callback(request)
+    form = await request.form()
+    token = str(form.get("token", "")).strip()
+    if not token:
+        return RedirectResponse("/auth?err=empty", status_code=303)
+    p.save_token(token)
+    return RedirectResponse("/auth", status_code=303)
 
 
 class AdminAuthMiddleware:
@@ -242,8 +259,7 @@ class AdminAuthMiddleware:
 routes = [
     Route("/", auth_page),
     Route("/auth", auth_page),
-    Route("/auth/{id}/start", auth_start, methods=["GET", "POST"]),
-    Route("/auth/{id}/callback", auth_callback, methods=["GET", "POST"]),
+    Route("/auth/{id}/save", auth_save, methods=["POST"]),
     Route("/login", login_page, methods=["GET"]),
     Route("/login", login_submit, methods=["POST"]),
     Route("/logout", logout, methods=["GET", "POST"]),
