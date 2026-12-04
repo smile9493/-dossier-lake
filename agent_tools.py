@@ -246,10 +246,13 @@ import ssl as _ssl
 _SSL_CTX = _ssl.create_default_context()
 
 
-def _remote_mcp_call(url: str, tool: str, args: dict) -> dict:
-    """最小 MCP-over-HTTP 客户端：initialize → initialized → tools/call，取文本结果。"""
+def _remote_mcp_call(url: str, tool: str | None, args: dict, auth_token: str | None = None) -> dict:
+    """最小 MCP-over-HTTP 客户端：initialize → initialized → tools/call（tool=None 时 tools/list）。
+    auth_token 非空则以 Bearer 鉴权（如爱企查 MCP）。"""
     def post(method: str, params: dict, sid: str = ""):
         hd = {"Content-Type": "application/json", "Accept": "application/json, text/event-stream"}
+        if auth_token:
+            hd["Authorization"] = "Bearer " + auth_token
         if sid:
             hd["Mcp-Session-Id"] = sid
         req = urllib.request.Request(
@@ -276,6 +279,17 @@ def _remote_mcp_call(url: str, tool: str, args: dict) -> dict:
         sid, _ = post("initialize", {"protocolVersion": "2025-03-26", "capabilities": {},
                                      "clientInfo": {"name": "dossier-lake", "version": "1"}})
         post("notifications/initialized", {}, sid)
+        if tool is None:  # 列工具
+            _, body = post("tools/list", {}, sid)
+            r = parse(body)
+            if not r:
+                return {"ok": False, "error": "远程 MCP 无响应"}
+            if "error" in r:
+                return {"ok": False, "error": str(r["error"])[:200]}
+            tools = r.get("result", {}).get("tools", [])
+            return {"ok": True, "count": len(tools),
+                    "tools": [{"name": t.get("name"), "desc": (t.get("description") or "")[:100]}
+                              for t in tools]}
         _, body = post("tools/call", {"name": tool, "arguments": args}, sid)
         r = parse(body)
         if not r:
@@ -311,6 +325,33 @@ def deepwiki_query(tool: str, args_json: str = "{}") -> dict:
         return {"ok": False, "error": f"args_json 解析失败: {exc}"}
     url = (secret("DEEPWIKI_URL") or os.environ.get("DEEPWIKI_URL") or "https://mcp.deepwiki.com/mcp")
     return _remote_mcp_call(url, tool, args)
+
+
+# ────────────────────────────── aqc_query（爱企查企业数据 MCP） ──────────────────────────────
+
+_AQC_SERVERS = {"company", "risk", "ipr", "operation", "executives", "common"}
+
+
+def aqc_query(server: str, tool: str, args_json: str = "{}") -> dict:
+    """爱企查企业数据 MCP（一手商业源，Bearer AQC_API_KEY）。
+    server: company(工商/股东/对外投资) / risk(司法/失信/执行/限高) /
+            ipr(商标/专利/ICP/软著) / operation(品牌/荣誉/许可) /
+            executives(高管个人维度) / common(地区/行业)
+    tool: 该 server 的工具体名；传 "__list__" 列出该 server 全部工具。
+    args_json: 工具参数 JSON。"""
+    key = secret("AQC_API_KEY") or os.environ.get("AQC_API_KEY")
+    if not key:
+        return {"ok": False, "error": "AQC_API_KEY 未配置"}
+    if server not in _AQC_SERVERS:
+        return {"ok": False, "error": "server 须为 " + "/".join(sorted(_AQC_SERVERS))}
+    url = "https://agent.aiqicha.com/mcp/aqc-" + server
+    if tool in ("__list__", "list", ""):
+        return _remote_mcp_call(url, None, {}, auth_token=key)
+    try:
+        args = json.loads(args_json) if args_json else {}
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "error": f"args_json 解析失败: {exc}"}
+    return _remote_mcp_call(url, tool, args, auth_token=key)
 
 
 # ────────────────────────────── cninfo_query（巨潮公告/定期报告） ──────────────────────────────

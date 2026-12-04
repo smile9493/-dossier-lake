@@ -67,6 +67,7 @@ from agent_tools import deepwiki_query as _dwiki
 from agent_tools import cninfo_query as _cninfo
 from agent_tools import sec_edgar as _sec
 from agent_tools import fund_query as _fundq
+from agent_tools import aqc_query as _aqc
 
 DB_PATH = os.environ.get("RESEARCH_DB", "research.duckdb")
 MCP_ENABLE_WRITE = os.environ.get("MCP_ENABLE_WRITE", "0") == "1"
@@ -660,6 +661,11 @@ TOOL_REGISTRY: dict[str, dict] = {
              "desc": "公募基金季报十大重仓股（巨潮一手，PDF 解析）",
              "keywords": ["基金", "重仓", "基金持仓", "十大重仓", "公募", "重仓股", "基金季报"],
              "params": "tool:'search'(args:keyword) | 'holdings'(args:code,org_id)"},
+    "aqc": {"provider": "aiqicha", "fn": _aqc,
+            "desc": "爱企查企业数据 MCP（工商·股东·对外投资·风险司法·知产·高管，一手商业源）",
+            "keywords": ["企业", "工商", "股东", "对外投资", "风险", "司法", "失信", "被执行", "限高",
+                         "商标", "专利", "爱企查", "aqc", "实控人", "高管"],
+            "params": "server:company/risk/ipr/operation/executives/common, tool:工具体名|'__list__'列工具, args_json"},
 }
 
 
