@@ -51,6 +51,7 @@ from agent_tools import enterprise_query as _entq
 from agent_tools import market_query as _mktq
 from agent_tools import render_report_html as _render_html
 from agent_tools import search_web as _search_web
+from agent_tools import tdx_query as _tdxq
 
 DB_PATH = os.environ.get("RESEARCH_DB", "research.duckdb")
 MCP_ENABLE_WRITE = os.environ.get("MCP_ENABLE_WRITE", "0") == "1"
@@ -584,6 +585,22 @@ def enterprise_query(kind: str, search_key: str) -> dict:
     kind: shareholder/invest/controller/basic/risk。
     key 只读服务端环境变量，agent 侧永不接触密钥。未接入时返回未配说明。"""
     return _entq(kind, search_key)
+
+
+@mcp.tool()
+def tdx_query(tool: str, args_json: str = "{}") -> dict:
+    """工具聚合（P7）：tdx-tq 实时行情代理（HTTP bridge，连通达信终端，服务端归口）。
+    tool: market_data（日/分钟K线）/snapshot（实时快照）/sector_list/sector_stocks/
+          stock_list/formula_zb/formula_xg/calendar。
+    args_json: JSON 字符串参数；代码用后缀格式（如 600519.SH）。
+    返回 {ok, result}；bridge 不可达返回 ok:false。"""
+    try:
+        args = json.loads(args_json) if args_json else {}
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "error": f"args_json 解析失败: {exc}"}
+    if not isinstance(args, dict):
+        return {"ok": False, "error": "args_json 根必须是对象"}
+    return _tdxq(tool, args)
 
 
 def main():

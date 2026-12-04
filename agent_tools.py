@@ -156,6 +156,33 @@ def search_web(query: str, n: int = 5) -> dict:
             "results": results}
 
 
+# ────────────────────────────── tdx_query ──────────────────────────────
+
+_TDX_TOOLS = {"market_data", "snapshot", "sector_list", "sector_stocks",
+              "stock_list", "formula_zb", "formula_xg", "calendar"}
+
+
+def tdx_query(tool: str, args: dict | None = None) -> dict:
+    """tdx-tq HTTP bridge 代理（实时行情，宿主通达信终端）。
+    端点由 TDX_BRIDGE_URL 提供（容器内默认 host.docker.internal:18765）。
+    代码格式用后缀（如 600519.SH），与 bridge stock_list 返回一致。"""
+    if tool not in _TDX_TOOLS:
+        return {"ok": False, "error": f"tool 须为 {sorted(_TDX_TOOLS)}"}
+    base = (secret("TDX_BRIDGE_URL") or os.environ.get("TDX_BRIDGE_URL")
+            or "http://127.0.0.1:18765").rstrip("/")
+    req = urllib.request.Request(
+        base + "/tools/" + tool,
+        data=json.dumps(args or {}).encode(),
+        method="POST", headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read().decode("utf-8", "replace"))
+    except Exception as exc:  # noqa: BLE001 —— bridge 不可达时降级提示
+        if tool == "tools":
+            pass
+        return {"ok": False, "error": f"tdx bridge 不可达（{base}）: {exc}"[:300]}
+
+
 # ────────────────────────────── enterprise_query ──────────────────────────────
 
 
