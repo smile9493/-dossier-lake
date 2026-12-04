@@ -105,10 +105,11 @@ _local = threading.local()
 
 
 def con() -> duckdb.DuckDBPyConnection:
-    """每线程一个只读连接（DuckDB 连接非线程安全；MCP 并发请求会跨线程）。"""
+    """每线程一个连接（DuckDB 连接非线程安全；MCP 并发请求会跨线程）。
+    读写连接（与 submit_dossier 同配置，避免同进程只读+读写冲突）。"""
     c = getattr(_local, "con", None)
     if c is None:
-        c = duckdb.connect(DB_PATH, read_only=True)
+        c = duckdb.connect(DB_PATH)
         for ext in ("fts", "vss"):
             try:
                 c.execute(f"LOAD {ext};")
