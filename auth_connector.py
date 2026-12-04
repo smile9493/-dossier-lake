@@ -117,7 +117,19 @@ class QichachaProvider(Provider):
         return True
 
 
-PROVIDERS: list[Provider] = [CctvProvider(), KuaichaProvider(), QichachaProvider()]
+class TdxProvider(Provider):
+    """通达信 tdx-tq：HTTP bridge 地址（宿主通达信终端），非 token。"""
+    id = "tdx"
+    label = "通达信 tdx-tq"
+    kind = "url"
+    status_hint = "A 股实时快照 / K 线 / 板块 / 选股，经宿主 tdx_tq_bridge --http"
+    token_env = "TDX_BRIDGE_URL"
+    key_hint = ("填宿主 tdx bridge 地址；容器内用 http://host.docker.internal:18765 "
+                "（宿主需先跑 tdx_tq_bridge.py --http）")
+    key_url = ""
+
+
+PROVIDERS: list[Provider] = [CctvProvider(), KuaichaProvider(), QichachaProvider(), TdxProvider()]
 PROVIDER_MAP = {p.id: p for p in PROVIDERS}
 
 
