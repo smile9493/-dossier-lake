@@ -183,6 +183,63 @@ def tdx_query(tool: str, args: dict | None = None) -> dict:
         return {"ok": False, "error": f"tdx bridge 不可达（{base}）: {exc}"[:300]}
 
 
+# ────────────────────────────── gupiao_query（NAS 行情 API） ──────────────────────────────
+
+_GUPIAO_TOKEN = {"tok": None, "exp": 0.0}
+
+
+def _gupiao_login(base: str, user: str, pw: str) -> None:
+    data = json.dumps({"username": user, "password": pw}).encode()
+    req = urllib.request.Request(base + "/api/auth/login", data=data, method="POST",
+                                 headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        j = json.loads(r.read().decode("utf-8", "replace"))
+    _GUPIAO_TOKEN["tok"] = j.get("token")
+    _GUPIAO_TOKEN["exp"] = float(j.get("expires_at") or (time.time() + 3600))
+
+
+def gupiao_query(path: str, params: dict | None = None) -> dict:
+    """NAS gupiao-core 行情 API 代理（容器直连，无需搬 30GB 库）。
+    path: 相对路径，如 engine/kline/SH600519、engine/valuation/SH600519、
+          engine/stock/SH600519、data/freshness、data/northbound …
+    仅放行 engine/ 与 data/ 前缀；服务端登录后 Bearer 转发，凭据只在服务端。"""
+    import urllib.parse
+    import urllib.error
+    base = (secret("GUPIAO_BASE_URL") or os.environ.get("GUPIAO_BASE_URL") or "").rstrip("/")
+    if not base:
+        return {"ok": False, "error": "GUPIAO_BASE_URL 未配置（NAS gupiao-core 地址）"}
+    user = secret("GUPIAO_USER") or os.environ.get("GUPIAO_USER") or "admin"
+    pw = secret("GUPIAO_PASS") or os.environ.get("GUPIAO_PASS")
+    if not pw:
+        return {"ok": False, "error": "GUPIAO_PASS 未配置"}
+    path = path.strip().lstrip("/")
+    if not (path.startswith("engine/") or path.startswith("data/")):
+        return {"ok": False, "error": "path 须以 engine/ 或 data/ 开头"}
+    if not _GUPIAO_TOKEN["tok"] or time.time() >= _GUPIAO_TOKEN["exp"] - 30:
+        try:
+            _gupiao_login(base, user, pw)
+        except Exception as exc:  # noqa: BLE001
+            return {"ok": False, "error": f"gupiao 登录失败（{base}）: {exc}"[:250]}
+    url = base + "/api/" + path + ("?" + urllib.parse.urlencode(params or {}) if params else "")
+
+    def _get():
+        req = urllib.request.Request(url, headers={"Authorization": "Bearer " + str(_GUPIAO_TOKEN["tok"])})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read().decode("utf-8", "replace"))
+    try:
+        return _get()
+    except urllib.error.HTTPError as exc:
+        if exc.code == 401:  # 会话过期，重登一次
+            try:
+                _gupiao_login(base, user, pw)
+                return _get()
+            except Exception as exc2:  # noqa: BLE001
+                return {"ok": False, "error": f"gupiao 重登失败: {exc2}"[:200]}
+        return {"ok": False, "error": f"gupiao API HTTP {exc.code}"}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": f"gupiao API 不可达（{base}）: {exc}"[:250]}
+
+
 # ────────────────────────────── enterprise_query ──────────────────────────────
 
 
