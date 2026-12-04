@@ -114,7 +114,7 @@ agent 取数**优先走这一个 MCP 入口**（`http://<host>:8790/mcp`，Beare
 
 | 数据源 tool | 用途（一手源） | 调用示例 |
 |---|---|---|
-| `cninfo` | 巨潮：十大股东 / 北向(香港中央结算) / 股东户数 / 公告关键词检索 | `call("cninfo",'{"tool":"holders","args_json":"{\"code\":\"600519\"}"}')`；`tool` 取 `holders`/`northbound`/`announcements`(带 `keyword`) |
+| `cninfo` | 巨潮：十大股东 / 北向(香港中央结算) / 股东户数 / 公告关键词检索 | `call("cninfo",'{"tool":"holders","args_json":"{\"code\":\"600519\"}"}')`；`tool` 取 `holders`/`northbound`/`announcements`(带 `keyword`)。**本地缓存**：orgId 映射一次性下载(6269档,30天)+holders/northbound 结果缓存24h（`refresh:true` 强刷），不每次爬巨潮（反爬/限速） |
 | `sec_edgar` | 美股/中概：company / filings(20-F等) / facts(us-gaap 财报数值) | `call("sec_edgar",'{"tool":"facts","args_json":"{\"ticker\":\"BABA\",\"tag\":\"Revenues\"}"}')` |
 | `fund` | 公募基金季报十大重仓（`search`→`holdings`） | `search{keyword}` 得 code/org_id → `holdings{code,org_id}` |
 | `tdx_query` | 通达信实时快照/K线/板块/选股（后缀码 600519.SH） | `call("tdx_query",'{"tool":"snapshot","args_json":"{\"stock_code\":\"600519.SH\"}"}')` |
