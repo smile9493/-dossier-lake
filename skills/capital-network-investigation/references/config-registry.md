@@ -43,6 +43,11 @@
 | `RESEARCH_DB_FILE` | 事实层库文件（容器挂到 `/app/db/research.duckdb`） | `./research.duckdb` | 否 | 不存在容器启动即报错 |
 | `DOSSIER_IMAGE` | 构建产物镜像名 | `dossier-lake:local` | 否 | -- |
 | `DOSSIER_LAKE_CONFIG` | 用户配置文件路径覆盖 | `~/.dossier-lake.local.json` | 否 | 默认路径即可 |
+| `TDX_BRIDGE_URL` | 通达信 tdx bridge HTTP 地址（容器内 host.docker.internal:18765） | `http://host.docker.internal:18765` | 否 | tdx_query 不可达，用 MARKET_DB |
+| `GUPIAO_BASE_URL` / `GUPIAO_USER` | NAS gupiao-core 行情 API 基址/账号 | 空 / `admin` | 否 | gupiao_query 未配置 |
+| `GUPIAO_PASS` | gupiao-core 登录密码 | 空 | 是 | 同上 |
+| `AUTH_ENV_FILE` / `AUTH_PUBLIC_URL` | 配置面写 .env 路径 / OAuth 回调对外地址 | `/app/.env` / `http://127.0.0.1:8801` | 否 | 网页授权连接不可用 |
+| `CONTEXT7_URL` / `DEEPWIKI_URL` | 公网 MCP 端点覆盖（默认官方） | `https://mcp.context7.com/mcp` / `https://mcp.deepwiki.com/mcp` | 否 | 用官方默认 |
 
 ## 2. 同花顺·快查（工商/股东数据通道）
 
@@ -97,6 +102,34 @@
 
 > 登记原则：**只登记两 skill 真正用的上、且已在宿主授权的连接器**；未授权/无关的不占位。
 > 从 0 部署：按上表逐行配置，最小可用组合见 §6（无任何 MCP 也能跑，质量降级）。
+
+## 3.6 dossier-lake 服务端聚合 MCP（**单入口 discover/call**）
+
+agent 取数**优先走这一个 MCP 入口**（`http://<host>:8790/mcp`，Bearer = `MCP_AUTH_TOKENS` 冒号后 token），
+服务端已把校验/入库/渲染/数据源全部收敛，skill 只留方法论：
+
+- **核心工具（直连，常驻 tools/list）**：`search` / `multi_search` / `answer` / `get_company` / `get_entity` /
+  `list_companies` / `similar`（数据湖检索）+ `submit_dossier`（校验→入库，需 `MCP_ENABLE_WRITE=1`）。
+- **数据源工具（按需，省 token）**：先 `discover(query)` 按能力找 tool 名+参数签名，再 `call(tool, args_json)` 执行。
+
+| 数据源 tool | 用途（一手源） | 调用示例 |
+|---|---|---|
+| `cninfo` | 巨潮：十大股东 / 北向(香港中央结算) / 股东户数 / 公告关键词检索 | `call("cninfo",'{"tool":"holders","args_json":"{\"code\":\"600519\"}"}')`；`tool` 取 `holders`/`northbound`/`announcements`(带 `keyword`) |
+| `sec_edgar` | 美股/中概：company / filings(20-F等) / facts(us-gaap 财报数值) | `call("sec_edgar",'{"tool":"facts","args_json":"{\"ticker\":\"BABA\",\"tag\":\"Revenues\"}"}')` |
+| `fund` | 公募基金季报十大重仓（`search`→`holdings`） | `search{keyword}` 得 code/org_id → `holdings{code,org_id}` |
+| `tdx_query` | 通达信实时快照/K线/板块/选股（后缀码 600519.SH） | `call("tdx_query",'{"tool":"snapshot","args_json":"{\"stock_code\":\"600519.SH\"}"}')` |
+| `gupiao_query` | NAS 行情 API：历史K线/估值/北向/两融/行业 | `call("gupiao_query",'{"path":"engine/kline/SH600519","params_json":"{\"days\":60}"}')` |
+| `market_query` | 本地行情库（日线/估值/股东持股，离线旁证） | — |
+| `search_web` | CCTV 联网搜索（title/url/snippet） | — |
+| `context7` / `deepwiki` | 库/框架文档 · GitHub 仓库 wiki（公网 MCP） | — |
+| `render_report` | dossier JSON 渲染自包含 report.html | — |
+
+**第二独立源原则（重要）**：快照类数据公告/年报不披露 → 交叉必须换**原始提供方**：
+北向 = 巨潮「香港中央结算」/ 交易所股通（**CCASS 排除沪股通/深股通，不可用**）；股东明细 = 巨潮定期报告；
+工商 = 国家公示系统 gsxt（程序化反爬阻断）。**akshare/东财/同花顺等二次封装不算独立源**。
+
+**服务器边界**：数据湖 + 公网源（CCTV/context7/deepwiki/SEC/巨潮）服务器全通；`tdx_query`（本地通达信）、
+`gupiao_query`（NAS 内网）在服务器需先打通跨网（内网穿透/同步）才可用。
 
 ## 4. 搜索通道（不固定，按宿主能力）
 
