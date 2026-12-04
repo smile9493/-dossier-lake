@@ -752,7 +752,7 @@ def hubs(request):
 
 
 def _network_panel(cc: str) -> str:
-    """单司高性能 Canvas 2D 交互式关系网络容器（数据由 /api/graph/company/{code} 异步提供）。"""
+    """单司出版物级关系网络工作台（左 HiDPI Canvas + 右 300px 常驻详情栏 + 底实时路径链）。"""
     try:
         cnt = rm.con().execute(
             "SELECT count(*) FROM relationships WHERE company_code=?", [cc]
@@ -768,31 +768,40 @@ def _network_panel(cc: str) -> str:
     )
     return (
         f'<div class="network-panel graph-canvas-panel" data-scope="company" '
-        f'data-company-code="{E(cc)}" data-default-layout="hierarchy" '
+        f'data-company-code="{E(cc)}" data-default-layout="force" '
         f'data-graph-url="/api/graph/company/{quote(short, safe="")}">'
         '<div class="net-toolbar">'
-        '<div class="net-filters">'
-        '<button type="button" class="active" data-layout="hierarchy">股权穿透树</button>'
-        '<button type="button" data-layout="force">力导向</button>'
-        '<button type="button" data-layout="radial">星环</button>'
-        '<span style="width:1px;height:16px;background:var(--line);margin:0 4px"></span>'
-        '<button type="button" class="active" data-hops="1">1跳聚焦</button>'
-        '<button type="button" data-hops="2">2跳穿透</button>'
+        '<div class="net-views">'
+        '<button type="button" class="active" data-layout="force">神经网络</button>'
+        '<button type="button" data-layout="hierarchy">股权穿透树</button>'
+        '<button type="button" data-layout="radial">星环视图</button>'
         '</div>'
-        '<div class="net-controls">'
-        '<input type="search" class="net-search-input" placeholder="图内搜索主体定位…">'
-        '<button type="button" data-net-zoom="out" title="缩小">−</button>'
-        '<button type="button" data-net-zoom="reset" title="适应画布">适应</button>'
-        '<button type="button" data-net-zoom="in" title="放大">＋</button>'
-        '<button type="button" data-net-action="fullscreen" title="全屏看图">全屏</button>'
-        '<button type="button" data-net-action="export" title="导出高清 PNG">PNG ↓</button>'
-        '</div></div>'
+        '<div class="net-search-box">'
+        '<input type="search" class="net-search-input" placeholder="搜索主体、人物、机构…">'
+        '<div class="net-search-dd" hidden></div>'
+        '</div>'
+        '<button type="button" class="net-toolbar-btn" data-net-action="export">PNG ↓</button>'
+        '<button type="button" class="net-toolbar-btn" data-net-action="fullscreen">全屏 ↗</button>'
+        '</div>'
         '<div class="net-subbar"><div class="net-filters net-rel-filters"></div></div>'
-        '<div class="canvas-stage"><canvas aria-label="交互式关系网络"></canvas></div>'
+        '<div class="network-main">'
+        '<div class="network-canvas-col">'
         f'<div class="net-legend">{legend}'
-        '<span><i class="legend-edge"></i>实线=控股/投资 · 虚线=家族/任职 · 线宽=持股% · 菱形=机构 · 六边形=投资方</span></div>'
-        '<div class="net-hint"><span>单击节点/连线开右侧抽屉 · 双击跨公司反查 · Shift+点击两点算穿透路径 · 拖拽节点重排</span>'
-        '<span class="net-hover-info"></span></div></div>'
+        '<span><i class="legend-edge"></i>实线=股权/投资 · 虚线=家族/任职 · 线宽=持股%</span></div>'
+        '<div class="canvas-stage">'
+        '<canvas aria-label="交互式关系网络"></canvas>'
+        '<div class="zoom-tools">'
+        '<button type="button" data-net-zoom="in" title="放大">＋</button>'
+        '<button type="button" data-net-zoom="out" title="缩小">−</button>'
+        '<button type="button" data-net-zoom="reset" title="适配画布">适配</button>'
+        '<button type="button" data-net-zoom="root" title="回到中心">中心</button>'
+        '</div>'
+        '<div class="canvas-hint">点节点看右栏与路径 · 点连线查口径 · Shift+点两点算穿透 · 拖拽重排</div>'
+        '</div>'
+        '<div class="network-path"></div>'
+        '</div>'
+        '<aside class="network-inspector" aria-label="主体与关系详情"></aside>'
+        '</div></div>'
     )
 
 
@@ -967,6 +976,156 @@ def _build_dossier_json(cc: str, rels: list[dict]) -> tuple[dict[str, str], str]
     return name_map, script
 
 
+def _render_raw_refs(sids) -> str:
+    if not sids or not isinstance(sids, list):
+        return ""
+    seen, out = set(), []
+    for s in sids:
+        k = str(s or "").strip()
+        if k and k not in seen:
+            seen.add(k)
+            out.append(f'<button type="button" class="source-ref" data-inspect-source="{E(k)}">{E(k)} ↗</button>')
+    return f'<div class="source-refs">{"".join(out)}</div>' if out else ""
+
+
+def _render_raw_entity_links(eids, name_map: dict[str, str], type_map: dict[str, str]) -> str:
+    if not eids or not isinstance(eids, list):
+        return ""
+    seen, out = set(), []
+    for eid in eids:
+        k = str(eid or "").strip()
+        if not k or k in seen or k not in name_map:
+            continue
+        seen.add(k)
+        c = _TYPE_VAR.get(type_map.get(k, ""), "var(--muted)")
+        out.append(
+            f'<button type="button" class="entity-link" data-inspect-entity="{E(k)}">'
+            f'<i class="dot" style="background:{c}"></i>{E(name_map[k])} ↗</button>'
+        )
+    return f'<div class="entity-links">{"".join(out)}</div>' if out else ""
+
+
+def _render_raw_chart(chart: dict) -> str:
+    if not isinstance(chart, dict) or not chart.get("rows"):
+        return ""
+    palette = ["#126c60", "#b77b57", "#7194ad", "#9ca276", "#93809c"]
+    rows = chart.get("rows") or []
+    labels = []
+    max_tot = 1.0
+    for row in rows:
+        tot = 0.0
+        for s in (row.get("segments") or []):
+            try:
+                v = float(s.get("value", 0))
+                if v >= 0:
+                    tot += v
+                    nm = str(s.get("name", ""))
+                    if nm and nm not in labels:
+                        labels.append(nm)
+            except Exception:
+                pass
+        if tot > max_tot:
+            max_tot = tot
+    unit = str(chart.get("unit") or "")
+    legend = "".join(
+        f'<span><i style="background:{palette[i % len(palette)]}"></i>{E(lb)}</span>'
+        for i, lb in enumerate(labels)
+    )
+    bar_rows = []
+    for row in rows:
+        segs = row.get("segments") or []
+        tot = sum(float(s.get("value", 0)) for s in segs if isinstance(s.get("value"), (int, float)) and s.get("value") >= 0)
+        seg_html = []
+        for s in segs:
+            try:
+                v = float(s.get("value", 0))
+            except Exception:
+                continue
+            if v < 0:
+                continue
+            nm = str(s.get("name", ""))
+            ci = labels.index(nm) if nm in labels else 0
+            pct = v / max_tot * 100.0
+            txt = f"{v:g}" if pct > 13 else ""
+            seg_html.append(
+                f'<span class="chart-bar-seg" style="width:{pct:.1f}%;background:{palette[ci % len(palette)]}" '
+                f'title="{E(nm)}：{v:g} {E(unit)}">{E(txt)}</span>'
+            )
+        bar_rows.append(
+            f'<div class="chart-bar-row"><span class="chart-bar-label">{E(str(row.get("label", "")))}</span>'
+            f'<div class="chart-bar-track">{"".join(seg_html)}</div><strong>{tot:g}</strong></div>'
+        )
+    note = f'<p class="muted" style="font-size:11px;margin-top:10px">{E(str(chart.get("note")))}</p>' if chart.get("note") else ""
+    return (
+        f'<figure class="data-chart"><figcaption>{E(str(chart.get("title", "")))}'
+        f'{f"<small>单位：{E(unit)}</small>" if unit else ""}</figcaption>'
+        f'<div class="chart-legend">{legend}</div>{"".join(bar_rows)}{note}'
+        f'{_render_raw_refs(chart.get("sources"))}</figure>'
+    )
+
+
+def _render_raw_table(tbl: dict) -> str:
+    if not isinstance(tbl, dict) or not tbl.get("headers"):
+        return ""
+    ths = "".join(f"<th>{E(str(h))}</th>" for h in tbl.get("headers", []))
+    trs = []
+    for row in (tbl.get("rows") or []):
+        cells = row.get("cells") if isinstance(row, dict) else row
+        if not isinstance(cells, list):
+            continue
+        tds = "".join(f"<td>{E(str(c if c is not None else ''))}</td>" for c in cells)
+        if isinstance(row, dict) and row.get("sources"):
+            tds += f'<td>{_render_raw_refs(row.get("sources"))}</td>'
+        trs.append(f"<tr>{tds}</tr>")
+    return f'<div class="table-scroll"><table><thead><tr>{ths}</tr></thead><tbody>{"".join(trs)}</tbody></table></div>'
+
+
+def _render_raw_sections(raw_sections: list, name_map: dict[str, str], type_map: dict[str, str]) -> tuple[list[tuple[str, str, bool]], str, str]:
+    """将 raw_json.sections 渲染为原作者风格的研报章节、流程轴、堆叠条形图与阅读入口。"""
+    if not raw_sections:
+        return [], "", ""
+    nav_items = []
+    reading_links = []
+    sec_htmls = []
+    for i, sec in enumerate(raw_sections, 1):
+        sid = str(sec.get("id") or f"sec-{i}")
+        title = str(sec.get("title") or f"章节 {i}")
+        kicker = str(sec.get("kicker") or "调查方向")
+        nav_items.append((title, f"#{sid}", False))
+        reading_links.append(f'<a class="reading-entry" href="#{E(sid)}"><span>{_pad(i)}</span>{E(title)}</a>')
+        intro = f'<p class="section-intro">{E(str(sec.get("intro")))}</p>' if sec.get("intro") else ""
+        blocks = []
+        for b in (sec.get("blocks") or []):
+            is_wide = bool(b.get("steps") or b.get("chart") or b.get("table"))
+            bparts = []
+            if b.get("title"):
+                bparts.append(f'<h3>{E(str(b["title"]))}</h3>')
+            if b.get("text"):
+                bparts.append(f'<p>{E(str(b["text"]))}</p>')
+            if b.get("chart"):
+                bparts.append(_render_raw_chart(b["chart"]))
+            if b.get("table"):
+                bparts.append(_render_raw_table(b["table"]))
+            if b.get("steps"):
+                st_items = []
+                for st in b["steps"]:
+                    sh = f'<h4>{E(str(st["title"]))}</h4>' if st.get("title") else ""
+                    sp = f'<p>{E(str(st["text"]))}</p>' if st.get("text") else ""
+                    st_items.append(f'<li>{sh}{sp}{_render_raw_refs(st.get("sources"))}</li>')
+                bparts.append(f'<ol class="steps">{"".join(st_items)}</ol>')
+            bparts.append(_render_raw_entity_links(b.get("entity_ids"), name_map, type_map))
+            bparts.append(_render_raw_refs(b.get("sources")))
+            blocks.append(f'<article class="content-block{" wide" if is_wide else ""}">{"".join(bparts)}</article>')
+        sec_htmls.append(
+            f'<section class="section" id="{E(sid)}">'
+            f'<div class="section-head"><div><span class="eyebrow">{_pad(i)} · {E(kicker)}</span>'
+            f'<h2>{E(title)}</h2></div></div>{intro}'
+            f'<div class="block-grid">{"".join(blocks)}</div></section>'
+        )
+    reading_grid = f'<div class="reading-grid">{"".join(reading_links)}</div>' if reading_links else ""
+    return nav_items, reading_grid, "".join(sec_htmls)
+
+
 def company(request):
     code = request.path_params["code"]
     try:
@@ -980,11 +1139,25 @@ def company(request):
         return _layout("未找到", body, _home_side(""))
 
     cc = d["company_code"]
-    findings = d.get("findings") or []
-    questions = d.get("questions") or []
     rels = d.get("relationships") or []
-    metrics = d.get("metrics") or []
     name_map, dossier_script = _build_dossier_json(cc, rels)
+
+    # 读取 raw_json 恢复原作者研报级富内容（sections / why_it_matters / entity_ids / sources / hero_card）
+    raw_doc: dict = {}
+    type_map: dict[str, str] = {}
+    try:
+        r_row = rm.con().execute("SELECT raw_json FROM documents WHERE company_code=?", [cc]).fetchone()
+        if r_row and r_row[0]:
+            raw_doc = _json.loads(r_row[0])
+        for eid, typ in rm.con().execute("SELECT entity_id, type FROM entities WHERE company_code=?", [cc]).fetchall():
+            type_map[str(eid)] = str(typ or "")
+    except Exception:
+        pass
+
+    raw_meta = raw_doc.get("meta") or {}
+    findings = raw_doc.get("findings") or d.get("findings") or []
+    questions = raw_doc.get("questions") or d.get("questions") or []
+    metrics = raw_doc.get("metrics") or d.get("metrics") or []
 
     def nm_btn(eid) -> str:
         eid_s = str(eid or "")
@@ -1000,26 +1173,26 @@ def company(request):
 
     try:
         srcs = rm.con().execute(
-            "SELECT source_id, title, publisher, kind, published_at, url FROM sources "
+            "SELECT source_id, title, publisher, kind, published_at, url, locator, excerpt FROM sources "
             "WHERE company_code=? ORDER BY source_id", [cc]).fetchall()
     except Exception:
         srcs = []
     net_html = _network_panel(cc)
     claims_html = _claims_html(cc, name_map)
     tl_html = _timeline_html(cc)
+    sec_nav, reading_grid, raw_sections_html = _render_raw_sections(raw_doc.get("sections") or [], name_map, type_map)
     try:
         sim = rm.similar(str(cc).split(".")[0])
     except Exception:
         sim = {"available": False}
     has_sim = bool(sim.get("available") and sim.get("similar"))
 
-    entries = [("概览", "#overview", True)]
-    if findings:
-        entries.append(("关键判断", "#findings", False))
-    if claims_html:
-        entries.append(("事实核验台", "#claims", False))
+    entries = [("公司判断", "#overview", True)]
     if net_html:
         entries.append(("关系网络", "#network", False))
+    entries.extend(sec_nav)
+    if claims_html:
+        entries.append(("事实核验台", "#claims", False))
     if questions:
         entries.append(("核心问答", "#questions", False))
     if tl_html:
@@ -1027,29 +1200,52 @@ def company(request):
     if rels:
         entries.append(("关系明细", "#relations", False))
     if srcs:
-        entries.append(("来源", "#sources", False))
+        entries.append(("资料来源", "#sources", False))
     if has_sim:
         entries.append(("相似公司", "#similar", False))
     if WEB_AUTH_ENABLED:
         entries.append(("退出登录", "/logout", False))
 
-    hero = [f'''<section class="section hero" id="overview">
-<div class="eyebrow">公司画像与关键判断 <span>as of {_fmt(d.get("as_of"))}</span></div>
+    # 首屏右侧主体概览卡（hero-card，吸收原作者首屏视觉重心）
+    root_id = str(raw_meta.get("root_id") or "")
+    root_ent = next((e for e in (raw_doc.get("entities") or []) if str(e.get("id")) == root_id), None)
+    hero_card_html = ""
+    if root_ent:
+        rt = str(root_ent.get("type") or "company")
+        role_html = f'<p>{E(str(root_ent["role"]))}</p>' if root_ent.get("role") else ""
+        hero_card_html = (
+            f'<div class="hero-card">'
+            f'<span class="type-tag"><i class="dot" style="background:{_TYPE_VAR.get(rt, "var(--teal)")}"></i>{E(_TYPE_LABEL.get(rt, rt))}</span>'
+            f'<h3>{E(str(root_ent.get("name") or d.get("title", "")))}</h3>'
+            f'{role_html}'
+            f'{_render_raw_refs(root_ent.get("sources"))}'
+            f'<div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">'
+            f'<button type="button" class="entity-link" data-inspect-entity="{E(root_id)}">完整主体档案 ↗</button>'
+            f'<a class="entity-link" href="/compare?codes={quote(cc.split(".")[0], safe="")}">加入对比 ↗</a></div></div>'
+        )
+
+    subtitle = str(raw_meta.get("subtitle") or f"{cc} · 深度背景调查档案")
+    hero_left = f'''<div>
 <h1>{E(d.get("title", ""))}</h1>
-<p class="hero-subtitle">{E(cc)} · 深度背景调查档案（点击任意实体或来源编号可呼出右侧检查器抽屉）</p>
+<p class="hero-subtitle">{E(subtitle)}</p>
 <div class="hero-actions">
-  <a class="primary" href="#network">交互关系网络 <span>↓</span></a>
-  <a class="secondary" href="#findings">关键判断 ↓</a>
-  <a class="secondary" href="/compare?codes={quote(cc.split(".")[0], safe="")}">加入对比</a>
-</div>''']
+  <a class="primary" href="#network">探索关系网络 <span>↓</span></a>
+  <a class="secondary" href="#questions">核心问答 ↓</a>
+  <a class="secondary" href="/compare?codes={quote(cc.split(".")[0], safe="")}">并排对比</a>
+</div></div>'''
+
+    hero = [f'''<section class="section hero" id="overview">
+<div class="eyebrow">公司画像与关键判断 <span>截至 {_fmt(d.get("as_of"))}</span></div>
+<div class="{"hero-grid" if hero_card_html else ""}">{hero_left}{hero_card_html}</div>''']
 
     if d.get("summary"):
-        hero.append(f'<article class="judgment"><div class="eyebrow">核心摘要</div><p>{E(d["summary"])}</p></article>')
+        hero.append(f'<article class="judgment"><div class="eyebrow">公司判断</div><p>{E(d["summary"])}</p></article>')
     if metrics:
         cells = "".join(
             f'<div class="business-metric"><span>{_fmt(m.get("label"))}</span>'
             f'<strong>{_fmt(m.get("value"))}</strong>'
-            f'{"<small>" + _fmt(m.get("detail")) + "</small>" if m.get("detail") else ""}</div>'
+            f'{"<small>" + _fmt(m.get("detail")) + "</small>" if m.get("detail") else ""}'
+            f'{_render_raw_refs(m.get("sources"))}</div>'
             for m in metrics)
         hero.append(f'<div class="business-metrics">{cells}</div>')
     hero.append(_stat_html([
@@ -1061,29 +1257,51 @@ def company(request):
     if findings:
         items = "".join(
             f'<article class="finding"><span class="item-number">{_pad(i)}</span>'
-            f'<h3>{_fmt(f.get("title"))}</h3><p>{E(f.get("text") or "")}</p></article>'
+            f'<h3>{_fmt(f.get("title"))}</h3><p>{E(f.get("text") or "")}</p>'
+            f'{_render_raw_entity_links(f.get("entity_ids"), name_map, type_map)}'
+            f'{_render_raw_refs(f.get("sources"))}</article>'
             for i, f in enumerate(findings, 1))
         hero.append(f'<div id="findings"></div><div class="findings">{items}</div>')
+    if reading_grid:
+        hero.append(reading_grid)
     hero.append("</section>")
 
     secs = ["".join(hero)]
+    if net_html:
+        secs.append('<section class="section" id="network">'
+                    '<div class="section-head"><div><span class="eyebrow">神经网络式拓扑</span><h2>关系网络</h2></div>'
+                    '<p>左侧探索图谱，右侧常驻详情栏，底部实时展示回到中心主体的传导路径</p></div>' + net_html + "</section>")
+    if raw_sections_html:
+        secs.append(raw_sections_html)
     if claims_html:
         secs.append('<section class="section" id="claims">'
                     '<div class="section-head"><div><span class="eyebrow">可核验主张</span><h2>事实核验台</h2></div>'
                     '<p>区分客观事实（FACT）与分析推断（ANALYSIS），点芯片看原始证据</p></div>'
                     + claims_html + "</section>")
-    if net_html:
-        secs.append('<section class="section" id="network">'
-                    '<div class="section-head"><div><span class="eyebrow">交互式拓扑</span><h2>关系网络</h2></div>'
-                    '<p>支持按关系类型筛选、拖拽重排、滚轮缩放与单击抽屉穿透</p></div>' + net_html + "</section>")
     if questions:
-        items = "".join(
-            f'<details class="question"><summary><span class="item-number">{_pad(i)}</span>'
-            f'{E(q.get("q") or "")}</summary><div class="answer">{E(q.get("a") or "")}</div></details>'
-            for i, q in enumerate(questions, 1))
+        q_items = []
+        for i, q in enumerate(questions, 1):
+            q_txt = q.get("question") or q.get("q") or ""
+            a_txt = q.get("answer") or q.get("a") or ""
+            why = f'<div class="why"><strong>为什么重要</strong>{E(str(q["why_it_matters"]))}</div>' if q.get("why_it_matters") else ""
+            ev_list = ""
+            if q.get("evidence") and isinstance(q["evidence"], list):
+                lis = "".join(
+                    f'<li>{E(str(ev.get("text") or ""))}'
+                    f'{_render_raw_entity_links(ev.get("entity_ids"), name_map, type_map)}'
+                    f'{_render_raw_refs(ev.get("sources"))}</li>'
+                    for ev in q["evidence"] if isinstance(ev, dict)
+                )
+                if lis:
+                    ev_list = f'<ul class="evidence-list">{lis}</ul>'
+            q_items.append(
+                f'<details class="question"{" open" if i == 1 else ""}>'
+                f'<summary><span class="item-number">{_pad(i)}</span><span>{E(str(q_txt))}</span></summary>'
+                f'<div class="answer">{E(str(a_txt))}{_render_raw_refs(q.get("sources"))}{why}{ev_list}</div></details>'
+            )
         secs.append('<section class="section" id="questions">'
-                    '<div class="section-head"><div><span class="eyebrow">核心问题</span><h2>读懂这家公司</h2></div></div>'
-                    f'<div class="questions">{items}</div></section>')
+                    f'<div class="section-head"><div><span class="eyebrow">{len(questions)} 个核心问题</span><h2>读懂这家公司</h2></div></div>'
+                    f'<div class="questions">{"".join(q_items)}</div></section>')
     if tl_html:
         secs.append('<section class="section" id="timeline">'
                     '<div class="section-head"><div><span class="eyebrow">事件与时间</span><h2>时间线</h2></div>'
@@ -1101,20 +1319,27 @@ def company(request):
                     f'<th>标注</th><th>比例</th></tr></thead><tbody>{rows}</tbody></table></div></section>')
     if srcs:
         cards = []
-        for sid, t, pub, kind, pd, u in srcs:
+        for sid, t, pub, kind, pd, u, loc, exc in srcs:
             title = E(t or "")
             if u and str(u).lower().startswith(("http://", "https://")):
                 title = f'<a href="{E(u)}" target="_blank" rel="noopener">{title} ↗</a>'
             meta = "".join(f"<span>{x}</span>" for x in (_fmt(pub), _fmt(kind), _fmt(pd)) if x)
+            loc_html = f'<p class="source-locator">定位：{_fmt(loc)}</p>' if loc else ""
+            exc_html = f'<p class="source-excerpt">{E(str(exc))}</p>' if exc else ""
             cards.append(
                 f'<div class="source-card" id="src-{E(str(sid))}"><div class="source-heading">'
-                f'<button type="button" class="type-tag" data-inspect-source="{E(str(sid))}">{E(str(sid))}</button>'
+                f'<button type="button" class="source-ref" data-inspect-source="{E(str(sid))}">{E(str(sid))} ↗</button>'
                 f'<h3>{title}</h3><span class="type-tag">{_fmt(kind)}</span></div>'
-                f'<div class="source-meta">{meta}</div></div>'
+                f'<div class="source-meta">{meta}</div>{loc_html}{exc_html}</div>'
             )
+        src_tools = (
+            '<div class="source-tools">'
+            '<input id="source-filter" type="search" placeholder="筛选来源标题、发布方、摘录或编号…">'
+            f'<span id="source-filter-count" class="muted">{len(srcs)} 条</span></div>'
+        )
         secs.append('<section class="section" id="sources">'
-                    '<div class="section-head"><div><span class="eyebrow">证据来源</span><h2>来源</h2></div>'
-                    '<p>点击编号可在右侧抽屉查看摘录与定位</p></div>' + "".join(cards) + "</section>")
+                    '<div class="section-head"><div><span class="eyebrow">证据来源</span><h2>资料来源</h2></div>'
+                    '<p>支持实时关键词过滤与原文摘录查阅</p></div>' + src_tools + "".join(cards) + "</section>")
 
     if has_sim:
         links = "".join(
@@ -1129,7 +1354,7 @@ def company(request):
 
 
 def atlas(request):
-    """档案湖全景图谱：面向万级公司的按需子图 Canvas 2D 视图 + 跨公司桥梁主体合并 + 双击动态展开。"""
+    """档案湖全景图谱：面向万级公司的按需子图 Canvas 2D 视图 + 常驻右栏 + 底部路径链。"""
     focus = (request.query_params.get("focus") or "").strip()
     total_cos = _scalar("SELECT count(*) FROM documents")
     total_ents = _scalar("SELECT count(*) FROM entities")
@@ -1142,22 +1367,18 @@ def atlas(request):
         f'data-focus="{E(focus)}" '
         'data-default-layout="radial" data-graph-url="/api/graph/atlas?limit=300">'
         '<div class="net-toolbar">'
-        '<div class="net-filters">'
+        '<div class="net-views">'
         '<button type="button" class="active" data-layout="radial">星环星座</button>'
         '<button type="button" data-layout="force">力导向</button>'
-        '<span style="width:1px;height:16px;background:var(--line);margin:0 4px"></span>'
-        '<button type="button" data-net-action="bridges">仅看跨公司桥梁</button>'
-        '<button type="button" class="active" data-hops="1">1跳</button>'
-        '<button type="button" data-hops="2">2跳</button>'
         '</div>'
-        '<div class="net-controls">'
-        '<input type="search" class="net-search-input" placeholder="图内搜索主体定位…">'
-        '<button type="button" data-net-zoom="out">−</button>'
-        '<button type="button" data-net-zoom="reset">适应</button>'
-        '<button type="button" data-net-zoom="in">＋</button>'
-        '<button type="button" data-net-action="fullscreen">全屏</button>'
-        '<button type="button" data-net-action="export">PNG ↓</button>'
-        '</div></div>'
+        '<button type="button" class="net-toolbar-btn" data-net-action="bridges">仅看跨档桥梁</button>'
+        '<div class="net-search-box">'
+        '<input type="search" class="net-search-input" placeholder="搜索全库主体或公司…">'
+        '<div class="net-search-dd" hidden></div>'
+        '</div>'
+        '<button type="button" class="net-toolbar-btn" data-net-action="export">PNG ↓</button>'
+        '<button type="button" class="net-toolbar-btn" data-net-action="fullscreen">全屏 ↗</button>'
+        '</div>'
         '<div class="net-subbar">'
         '<div class="net-filters net-co-filters"></div>'
         '<span class="net-status-text">正在加载全景图谱…</span>'
@@ -1170,16 +1391,28 @@ def atlas(request):
         '<button type="button" class="pf-go">追踪路径</button>'
         '<span class="pf-status"></span>'
         '</div>'
-        '<div class="canvas-stage tall"><canvas aria-label="档案湖全景图谱"></canvas></div>'
+        '<div class="network-main">'
+        '<div class="network-canvas-col">'
         f'<div class="net-legend">{legend}'
         '<span><i style="background:var(--amber)"></i>琥珀外环=跨公司桥梁主体</span></div>'
-        '<div class="net-hint"><span>单击节点/连线开抽屉 · 双击任意节点异步展开全库 1 跳邻居 · Shift+点击两点算跨公司传导路径 · 顶栏「查关系」自动并图</span>'
-        '<span class="net-hover-info"></span></div></div>'
+        '<div class="canvas-stage tall">'
+        '<canvas aria-label="档案湖全景图谱"></canvas>'
+        '<div class="zoom-tools">'
+        '<button type="button" data-net-zoom="in" title="放大">＋</button>'
+        '<button type="button" data-net-zoom="out" title="缩小">−</button>'
+        '<button type="button" data-net-zoom="reset" title="适配画布">适配</button>'
+        '</div>'
+        '<div class="canvas-hint">单击看右栏 · 双击异步展开全库 1 跳邻居 · Shift+点两点算跨司穿透</div>'
+        '</div>'
+        '<div class="network-path"></div>'
+        '</div>'
+        '<aside class="network-inspector" aria-label="全景主体详情"></aside>'
+        '</div></div>'
     )
     body = f"""<section class="section hero">
 <div class="eyebrow">全局视野 <span>Scalable Atlas · Canvas 2D</span></div>
 <h1>档案湖全景图谱</h1>
-<p class="hero-subtitle">当前全库 {total_cos} 家公司 / {total_ents} 个主体。采用按需子图裁剪 + LOD 分层渲染，支持合并跨公司桥梁主体、双击渐进展开与两点传导路径追踪，面向千/万家公司规模设计。</p>
+<p class="hero-subtitle">当前全库 {total_cos} 份档案 / {total_ents} 个主体。采用按需子图裁剪 + LOD 分层渲染，支持合并跨公司桥梁主体、双击渐进展开与两点传导路径追踪。</p>
 </section>
 <section class="section last">{panel}</section>"""
     return _layout("全景图谱", body, _home_side("/atlas"))
