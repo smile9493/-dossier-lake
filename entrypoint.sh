@@ -8,6 +8,7 @@ set -uo pipefail
 : "${TEI_RERANK_PORT:=8081}"
 : "${MCP_PORT:=8790}"
 : "${WEB_PORT:=8800}"
+: "${ADMIN_PORT:=8801}"
 : "${TEI_RERANK_ENABLED:=1}"
 : "${RESEARCH_DB:=/app/db/research.duckdb}"
 : "${TEI_EMBED_ARGS:=--pooling cls --dtype float16 --max-batch-tokens 8192 --tokenization-workers 2}"
@@ -31,6 +32,8 @@ fi
 python /app/research_mcp.py --db "$RESEARCH_DB" --host 0.0.0.0 --port "$MCP_PORT" &
 PIDS+=($!)
 python /app/web_ui.py --db "$RESEARCH_DB" --host 0.0.0.0 --port "$WEB_PORT" &
+PIDS+=($!)
+python /app/admin_ui.py --host 0.0.0.0 --port "$ADMIN_PORT" &
 PIDS+=($!)
 
 echo "[entrypoint] pids=${PIDS[*]} (rerank=$TEI_RERANK_ENABLED)"
