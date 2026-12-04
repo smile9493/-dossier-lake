@@ -64,6 +64,7 @@ from agent_tools import search_web as _search_web
 from agent_tools import tdx_query as _tdxq
 from agent_tools import context7_query as _ctx7
 from agent_tools import deepwiki_query as _dwiki
+from agent_tools import cninfo_query as _cninfo
 
 DB_PATH = os.environ.get("RESEARCH_DB", "research.duckdb")
 MCP_ENABLE_WRITE = os.environ.get("MCP_ENABLE_WRITE", "0") == "1"
@@ -644,6 +645,10 @@ TOOL_REGISTRY: dict[str, dict] = {
                  "desc": "GitHub 仓库 wiki 问答/结构（DeepWiki MCP，公网）",
                  "keywords": ["仓库", "github", "wiki", "源码", "deepwiki", "代码库", "readme"],
                  "params": "tool:str(read_wiki_structure/read_wiki_contents/ask_wiki_question), args_json:str"},
+    "cninfo": {"provider": "cninfo", "fn": _cninfo,
+               "desc": "巨潮资讯公告/定期报告原文（一手披露源，核十大股东/分红/业绩等明细）",
+               "keywords": ["巨潮", "公告", "定期报告", "年报", "季报", "cninfo", "披露", "十大股东", "分红"],
+               "params": "tool:'announcements', args_json:{code, category?(年报/半年报/一季报/三季报/分红/业绩预告), page?, page_size?}"},
 }
 
 
