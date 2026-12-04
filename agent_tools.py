@@ -411,7 +411,9 @@ def cninfo_query(tool: str, args_json: str = "{}") -> dict:
       announcements: args {code, category?(年报/半年报/一季报/三季报/分红/业绩预告), page?, page_size?}
                      → 公告列表 title/date/pdf_url
       holders:       args {code} → 自动取最新定期报告 PDF，规则解析「前十名股东」→
-                     {report_title, pdf_url, holders:[{name,nature,shares,ratio}]}"""
+                     {report_title, pdf_url, holders:[{name,nature,shares,ratio}]}
+      northbound:    args {code} → 同上解析，取「香港中央结算有限公司」行（=北向持股，
+                     HKSCC 经沪深股通），{report_date, northbound:{shares,ratio}}"""
     try:
         args = json.loads(args_json) if args_json else {}
     except json.JSONDecodeError as exc:
@@ -436,7 +438,7 @@ def cninfo_query(tool: str, args_json: str = "{}") -> dict:
                             "pdf_url": ("https://static.cninfo.com.cn/" + adj) if adj else ""})
             return {"ok": True, "code": c6, "count": len(out), "announcements": out}
 
-        if tool == "holders":
+        if tool in ("holders", "northbound"):
             anns = _cninfo_query(f"{c6},{org}", column, "", 1, 50)
             cands = []
             for a in anns:
@@ -447,9 +449,11 @@ def cninfo_query(tool: str, args_json: str = "{}") -> dict:
             if not cands:
                 return {"ok": False, "error": "未找到该司定期报告"}
             cands.sort(reverse=True)
-            _, a0 = cands[0]
+            ts, a0 = cands[0]
             title = a0.get("announcementTitle", "")
             pdf = "https://static.cninfo.com.cn/" + a0.get("adjunctUrl", "")
+            import datetime as _dt
+            report_date = _dt.datetime.fromtimestamp(ts / 1000).strftime("%Y-%m-%d") if ts else ""
             try:
                 from pypdf import PdfReader
             except Exception:  # noqa: BLE001
@@ -465,10 +469,17 @@ def cninfo_query(tool: str, args_json: str = "{}") -> dict:
                 except OSError:
                     pass
             hs = _parse_holders(text)
-            return {"ok": True, "code": c6, "report_title": title, "pdf_url": pdf,
-                    "count": len(hs), "holders": hs}
+            if tool == "holders":
+                return {"ok": True, "code": c6, "report_title": title, "report_date": report_date,
+                        "pdf_url": pdf, "count": len(hs), "holders": hs}
+            # northbound：巨潮十大股东里的「香港中央结算有限公司」= HKSCC 经沪深股通持有（北向）
+            nb = next((h for h in hs if "香港中央结算" in h["name"]), None)
+            return {"ok": True, "code": c6, "report_title": title, "report_date": report_date,
+                    "pdf_url": pdf, "northbound": nb,
+                    "note": ("香港中央结算=北向持股(HKSCC 经沪深股通)，取自定期报告原文，独立于东财"
+                             if nb else "北向未进入该司前十名股东（占比小或已退出）")}
 
-        return {"ok": False, "error": "tool 须为 announcements 或 holders"}
+        return {"ok": False, "error": "tool 须为 announcements / holders / northbound"}
     except Exception as exc:  # noqa: BLE001
         return {"ok": False, "error": f"cninfo 查询失败: {exc}"[:250]}
 
