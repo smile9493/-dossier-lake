@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""research_mcp.py — 检索 + 写路径 MCP 服务（DESIGN.md §4）。
+"""research_mcp.py — 检索 + 写路径 + 数据源聚合 MCP 服务（DESIGN.md §4）。
 
-工具（检索，只读）：
+**唯一 MCP 入口**：agent 只连本服务（:8790/mcp），所有检索/入库/数据源工具经此出口。
+数据源工具按需暴露（discover/call 元工具），不进 tools/list，省 agent 的 schema token。
+
+工具（核心，直连）：
   search(query, kind?, company?, k?)    hybrid：FTS ∪ 向量 → RRF 融合（无向量时退化为 FTS）
   multi_search(query, k)                查询改写(实体+关系类型多路) → 各路 hybrid+rerank → RRF 融合
   answer(query, k)                      RAG：多路召回→拼上下文→LLM 生成带 [C#] 引用的答案
-                                        （严格只依据档案、禁猜测；未配 LLM 则降级为带引用的抽取式）
   get_company(code)                     该司完整结构化档案
   get_entity(name)                      主体跨记录（按名字模糊）
   list_companies(q?)                    公司清单 + 关键指标
@@ -14,6 +16,12 @@
 
 工具（写，默认关闭，MCP_ENABLE_WRITE=1 开启）：
   submit_dossier(code, dossier_json)    服务端校验→入库→索引（P6 最小闭环，见 DESIGN.md §4.4/§5.4）
+
+工具（数据源聚合，按需）：
+  discover(query)                       按能力发现数据源工具（返回 name/用途/参数签名，不含完整 schema）
+  call(tool, args_json)                 执行 discover 返回的任一数据源工具
+  注册表 TOOL_REGISTRY：search_web(CCTV) / enterprise_query(企查查·快查) /
+    tdx_query(通达信实时) / gupiao_query(NAS 行情 API) / market_query(本地库) / render_report(HTML)
 
 传输：streamable-http，路径 /mcp（与 dsh 现有 mcp-* 一致）。
 数据库连接：检索线程每线程一个只读连接；写工具独占使用进程内写连接（单写者收敛）。
@@ -48,6 +56,7 @@ from mcp.server.mcpserver import MCPServer
 from etl import ingest_dossier
 from validate_dossier import validate_dossier
 from agent_tools import enterprise_query as _entq
+from agent_tools import gupiao_query as _gpq
 from agent_tools import market_query as _mktq
 from agent_tools import render_report_html as _render_html
 from agent_tools import search_web as _search_web
@@ -533,11 +542,8 @@ def submit_dossier(code: str, dossier_json: str) -> dict:
                        "sources": len(dossier.get("sources", []))}}
 
 
-@mcp.tool()
 def render_report(dossier_json: str) -> dict:
-    """工具聚合（P7）：dossier JSON → 自包含 report.html 字符串。
-    复用 company-background 的 report.html/css/js 模板与 validate_dossier 校验；
-    不落盘、直接返回 HTML（agent 自行保存/展示）。失败返回 errors 列表。"""
+    """（内部）dossier JSON → 自包含 report.html。"""
     try:
         dossier = json.loads(dossier_json)
     except json.JSONDecodeError as exc:
@@ -556,44 +562,29 @@ def render_report(dossier_json: str) -> dict:
             return {"ok": False, "errors": [{"code": "render_error", "message": str(exc)[:300]}]}
 
 
-@mcp.tool()
 def market_query(symbol: str, table: str = "daily_bars", start: str = "", end: str = "") -> dict:
-    """工具聚合（P7）：本地行情库只读代理（MARKET_DB，agent 零 SSH）。
-    table: daily_bars（日线）/ valuation_daily（估值）/ stk_holdertrade（股东持股）。
-    symbol 支持 6 位裸码自动补交易所前缀。
-    未配置或失败返回 ok:false + error，不抛给 agent。"""
+    """（内部）本地行情库只读代理（MARKET_DB）。"""
     try:
         return _mktq(symbol, table, start, end)
-    except Exception as exc:  # noqa: BLE001 —— 代理不因单次失败中断
+    except Exception as exc:  # noqa: BLE001
         return {"ok": False, "error": f"market_query 内部错误: {exc}"[:300]}
 
 
-@mcp.tool()
 def search_web(query: str, n: int = 5) -> dict:
-    """工具聚合（P7）：搜索引擎代理（CCTV REST，key 服务端持有）。
-    返回 search 结果（title/url/snippet）；key 未配置或失败返回 ok:false。
-    agent 用结果的 url 作溯源，不回测搜索数量。"""
+    """（内部）搜索引擎代理（CCTV REST，key 服务端持有）。"""
     try:
         return _search_web(query, max(1, min(n, 10)))
     except Exception as exc:  # noqa: BLE001
         return {"ok": False, "error": f"search_web 内部错误: {exc}"[:300]}
 
 
-@mcp.tool()
 def enterprise_query(kind: str, search_key: str) -> dict:
-    """工具聚合（P7）：企业数据代理（企查查/快查，key 服务端持有）。
-    kind: shareholder/invest/controller/basic/risk。
-    key 只读服务端环境变量，agent 侧永不接触密钥。未接入时返回未配说明。"""
+    """（内部）企业数据代理（企查查/快查，key 服务端持有）。"""
     return _entq(kind, search_key)
 
 
-@mcp.tool()
 def tdx_query(tool: str, args_json: str = "{}") -> dict:
-    """工具聚合（P7）：tdx-tq 实时行情代理（HTTP bridge，连通达信终端，服务端归口）。
-    tool: market_data（日/分钟K线）/snapshot（实时快照）/sector_list/sector_stocks/
-          stock_list/formula_zb/formula_xg/calendar。
-    args_json: JSON 字符串参数；代码用后缀格式（如 600519.SH）。
-    返回 {ok, result}；bridge 不可达返回 ok:false。"""
+    """（内部）tdx-tq 实时行情代理（HTTP bridge）。"""
     try:
         args = json.loads(args_json) if args_json else {}
     except json.JSONDecodeError as exc:
@@ -601,6 +592,85 @@ def tdx_query(tool: str, args_json: str = "{}") -> dict:
     if not isinstance(args, dict):
         return {"ok": False, "error": "args_json 根必须是对象"}
     return _tdxq(tool, args)
+
+
+def gupiao_query(path: str, params_json: str = "{}") -> dict:
+    """（内部）NAS gupiao-core 行情 API 代理。"""
+    try:
+        params = json.loads(params_json) if params_json else {}
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "error": f"params_json 解析失败: {exc}"}
+    if not isinstance(params, dict):
+        return {"ok": False, "error": "params_json 根必须是对象"}
+    return _gpq(path, params)
+
+
+# ── 数据源工具注册表（按需经 discover/call 暴露，不进 tools/list，省 token）──
+
+TOOL_REGISTRY: dict[str, dict] = {
+    "search_web": {"provider": "cctv", "fn": search_web,
+                   "desc": "联网搜索，返回 title/url/snippet",
+                   "keywords": ["搜索", "检索", "网页", "search", "web", "找资料"],
+                   "params": "query:str, n:int=5"},
+    "enterprise_query": {"provider": "qcc/kuaicha", "fn": enterprise_query,
+                         "desc": "企业工商/股东/对外投资/风险（服务端持 key）",
+                         "keywords": ["企业", "工商", "股东", "穿透", "风险", "司法", "企查查", "快查"],
+                         "params": "kind:str(shareholder/invest/controller/basic/risk), search_key:str"},
+    "tdx_query": {"provider": "tdx_tq", "fn": tdx_query,
+                  "desc": "通达信实时行情：快照/K线/板块/选股（后缀码 600519.SH）",
+                  "keywords": ["实时", "快照", "k线", "板块", "选股", "tdx", "通达信", "行情"],
+                  "params": "tool:str(market_data/snapshot/sector_list/sector_stocks/stock_list/formula_zb/formula_xg/calendar), args_json:str"},
+    "gupiao_query": {"provider": "gupiao_core", "fn": gupiao_query,
+                     "desc": "NAS 行情 API：历史K线/估值/北向/两融/行业（30GB 库直查）",
+                     "keywords": ["历史", "估值", "北向", "两融", "行业", "龙虎榜", "资金面", "gupiao"],
+                     "params": "path:str(engine/kline/SH600519 或 data/northbound), params_json:str"},
+    "market_query": {"provider": "local_market_db", "fn": market_query,
+                     "desc": "本地行情库只读（日线/估值/股东持股，离线旁证）",
+                     "keywords": ["本地", "行情库", "日线", "估值", "股东持股", "离线"],
+                     "params": "symbol:str, table:str=daily_bars, start:str, end:str"},
+    "render_report": {"provider": "report", "fn": render_report,
+                      "desc": "dossier JSON 渲染为自包含 report.html（不落盘）",
+                      "keywords": ["报告", "html", "渲染", "report", "成稿"],
+                      "params": "dossier_json:str"},
+}
+
+
+@mcp.tool()
+def discover(query: str = "") -> dict:
+    """按能力发现数据源工具（按需暴露，省 token）。
+    返回工具名 + 一句用途 + 参数签名（不含完整 JSON schema），随后用 call 执行。
+    query 为空返回全部；如 "行情"/"企业"/"搜索"/"报告"。"""
+    q = (query or "").strip().lower()
+    out = []
+    for name, spec in TOOL_REGISTRY.items():
+        hay = (name + " " + spec["desc"] + " " + " ".join(spec["keywords"])).lower()
+        if q and q not in hay:
+            continue
+        out.append({"tool": name, "provider": spec["provider"],
+                    "desc": spec["desc"], "params": spec["params"]})
+    return {"ok": True, "count": len(out), "tools": out}
+
+
+@mcp.tool()
+def call(tool: str, args_json: str = "{}") -> dict:
+    """执行 discover 返回的任一数据源工具。args_json 为参数 JSON 字符串。
+    例：call("search_web", '{"query":"贵州茅台 三季报"}')、
+        call("tdx_query", '{"tool":"snapshot","args_json":"{\\"stock_code\\":\\"600519.SH\\"}"}')。"""
+    spec = TOOL_REGISTRY.get(tool)
+    if not spec:
+        return {"ok": False, "error": f"未知工具 {tool}；先调 discover 查可用工具"}
+    try:
+        args = json.loads(args_json) if args_json else {}
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "error": f"args_json 解析失败: {exc}"}
+    if not isinstance(args, dict):
+        return {"ok": False, "error": "args_json 根必须是对象"}
+    try:
+        return spec["fn"](**args)
+    except TypeError as exc:
+        return {"ok": False, "error": f"参数不匹配 {tool}: {exc}（参考 params: {spec['params']}）"}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": f"{tool} 执行错误: {exc}"[:300]}
 
 
 def main():
