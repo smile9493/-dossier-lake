@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "dossier-lake 配置键单一事实源（DESIGN §4.5）。与 skills/capital-network-investigation/references/config-registry.md 双向同步；ds_config.py 与 /setup 页共用本 schema 生成表单。解析优先级：环境变量 > ~/.dossier-lake.local.json > 默认值。机密键只进 .env 环境变量，绝不进配置文件明文分发。",
+  "groups": [
+    {
+      "id": "service",
+      "label": "服务运行",
+      "keys": [
+        { "key": "TEI_IMAGE", "desc": "TEI 官方基础镜像 tag（GPU compute cap 或 cpu）", "default": "ghcr.io/huggingface/text-embeddings-inference:89-1.8", "secret": false, "scope": "container", "degrade": "无 GPU 用 cpu-1.8" },
+        { "key": "TEI_MODEL_DIR", "desc": "embedding 模型本地目录（挂到 /models/embed）", "default": "./models/bge-m3-local", "secret": false, "scope": "container", "degrade": "缺模型则容器无法出向量，检索退 FTS" },
+        { "key": "TEI_RERANK_MODEL_DIR", "desc": "rerank 模型本地目录（挂到 /models/rerank）", "default": "./models/bge-reranker-local", "secret": false, "scope": "container", "degrade": "同上" },
+        { "key": "TEI_RERANK_ENABLED", "desc": "rerank 进程开关（0 省 ~2.6G 内存+1.5G 显存）", "default": "1", "secret": false, "scope": "container", "degrade": "0 时检索退化 RRF 排序（MRR 0.943）" },
+        { "key": "TEI_EMBED_ARGS", "desc": "embedding 进程参数（pooling/dtype/batch）", "default": "", "secret": false, "scope": "container", "degrade": "" },
+        { "key": "TEI_RERANK_ARGS", "desc": "rerank 进程参数", "default": "", "secret": false, "scope": "container", "degrade": "" },
+        { "key": "MCP_AUTH_TOKENS", "desc": "MCP 鉴权 Bearer token（'name:token' 或裸 token，逗号分隔）", "default": "", "secret": true, "scope": "container", "degrade": "留空不鉴权（仅限内网）" },
+        { "key": "MCP_ENABLE_WRITE", "desc": "写路径开关：=1 注册 submit_dossier 写工具", "default": "0", "secret": false, "scope": "container", "degrade": "0 时写工具可见但调用返回 disabled" },
+        { "key": "MCP_PUBLIC_URL", "desc": "启用鉴权时的对外完整 MCP 地址（令牌绑定 resource）", "default": "http://127.0.0.1:8790/mcp", "secret": false, "scope": "container", "degrade": "" },
+        { "key": "WEB_SESSION_HOURS", "desc": "浏览页登录会话有效期（小时）", "default": "168", "secret": false, "scope": "container", "degrade": "" },
+        { "key": "PIP_INDEX_URL", "desc": "构建时 pip 镜像（国内可填清华源）", "default": "", "secret": false, "scope": "container", "degrade": "留空用官方 pypi.org" },
+        { "key": "HF_ENDPOINT", "desc": "在线拉模型的 HuggingFace 镜像", "default": "https://hf-mirror.com", "secret": false, "scope": "container", "degrade": "用本地模型目录时不需要" },
+        { "key": "RESEARCH_DB_FILE", "desc": "事实层库文件（相对仓库根，容器挂到 /app/db/research.duckdb）", "default": "./research.duckdb", "secret": false, "scope": "container", "degrade": "不存在时容器启动即报错" },
+        { "key": "DOSSIER_IMAGE", "desc": "构建产物镜像名", "default": "dossier-lake:local", "secret": false, "scope": "container", "degrade": "" }
+      ]
+    },
+    {
+      "id": "datasource",
+      "label": "数据源",
+      "keys": [
+        { "key": "DOSSIER_LAKE", "desc": "dossier-lake 仓库根（etl.py / research.duckdb 所在）", "default": "技能根目录", "secret": false, "scope": "host", "degrade": "未配则跳过入库与检索验收，只交付 dossier.json + HTML" },
+        { "key": "DOSSIER_LAKE_CONFIG", "desc": "指向用户配置文件的路径覆盖（默认 ~/.dossier-lake.local.json）", "default": "~/.dossier-lake.local.json", "secret": false, "scope": "host", "degrade": "默认路径即可" },
+        { "key": "PROJECT_ROOT", "desc": "同 DOSSIER_LAKE，技能侧别名", "default": "技能根目录", "secret": false, "scope": "host", "degrade": "同上" },
+        { "key": "RESEARCH_DB", "desc": "事实层库文件（ds_config 侧）", "default": "research.duckdb", "secret": false, "scope": "host", "degrade": "同上" },
+        { "key": "MARKET_DB", "desc": "行情旁证库（daily_bars/valuation_daily/top10_holders/finance_*）", "default": "", "secret": false, "scope": "host", "degrade": "跳过行情富化；fetch_market.py 自动降级" },
+        { "key": "EMBED_BASE_URL", "desc": "TEI embedding 服务地址", "default": "http://127.0.0.1:8080", "secret": false, "scope": "host", "degrade": "检索退化为纯 FTS（不影响建档）" },
+        { "key": "RERANK_BASE_URL", "desc": "TEI rerank 服务地址", "default": "http://127.0.0.1:8081", "secret": false, "scope": "host", "degrade": "用 RRF 排序，不精排" },
+        { "key": "LLM_BASE_URL", "desc": "OpenAI 兼容回答服务地址", "default": "", "secret": false, "scope": "host", "degrade": "answer() 降级为带引用的抽取式" },
+        { "key": "LLM_MODEL", "desc": "上面服务的模型名", "default": "", "secret": false, "scope": "host", "degrade": "同上" },
+        { "key": "LLM_API_KEY", "desc": "LLM 服务密钥", "default": "", "secret": true, "scope": "host", "degrade": "同上" },
+        { "key": "KUAICHA_API_KEY", "desc": "同花顺·快查 MCP 密钥", "default": "", "secret": true, "scope": "host", "degrade": "快查不可用 → 用企查查 QCC 或网页检索" },
+        { "key": "CCTV_KEY", "desc": "CCTV 搜索网关（prism-search）Bearer 密钥", "default": "", "secret": true, "scope": "host", "degrade": "用其它检索通道" },
+        { "key": "CCTV_MCP_URL", "desc": "CCTV prism-search MCP 端点", "default": "https://api.cctv.mba/mcp", "secret": false, "scope": "host", "degrade": "同上" },
+        { "key": "SSH_HOST", "desc": "远程行情库主机（remote_pull.ps1 用）", "default": "", "secret": false, "scope": "host", "degrade": "改用本地 MARKET_DB 或公开行情接口" },
+        { "key": "SSH_USER", "desc": "远程主机用户", "default": "", "secret": false, "scope": "host", "degrade": "同上" },
+        { "key": "SSH_PASS", "desc": "远程主机密码", "default": "", "secret": true, "scope": "host", "degrade": "不执行远程拉取" },
+        { "key": "SSH_CONTAINER", "desc": "远程库所在容器名", "default": "", "secret": false, "scope": "host", "degrade": "不执行远程拉取" },
+        { "key": "SSH_DB", "desc": "远程库在容器内绝对路径", "default": "", "secret": false, "scope": "host", "degrade": "不执行远程拉取" },
+        { "key": "SSH_STATE_DIR", "desc": "远端临时目录", "default": "/tmp", "secret": false, "scope": "host", "degrade": "同上" }
+      ]
+    }
+  ],
+  "mcp_connectors": [
+    { "name": "企查查 QCC", "prefix": "mcp__Qichacha__", "state": "已接入", "auth": "宿主 MCP OAuth（无本地密钥）", "role": "登记/实控人/受益所有人/风险司法/交叉核验双库比对主源", "degrade": "工商细节退回快查或公开页面" },
+    { "name": "同花顺·快查", "prefix": "mcp__thskuaicha-search__", "state": "已接入", "auth": "宿主 MCP + KUAICHA_API_KEY", "role": "工商基座/股东穿透/对外投资/控股关系主结构性数据", "degrade": "用企查查 QCC 或网页替代" },
+    { "name": "通达信 tdx-tq", "prefix": "mcp__tdx-tq__", "state": "已接入", "auth": "宿主 MCP 连本机通达信终端", "role": "A 股实时快照/板块成分/选股，资本网络下探起点", "degrade": "用 MARKET_DB 离线行情" },
+    { "name": "moomoo（富途）", "prefix": "mcp__moomoo__", "state": "已接入", "auth": "宿主 MCP + moomoo OpenAPI 账号", "role": "港股/美股股东、机构持仓、实时 K 线、财报", "degrade": "港美股股东回退公开检索" },
+    { "name": "CCTV prism-search", "prefix": "mcp__cctv__", "state": "已接入", "auth": "MCP 网关 Bearer <CCTV_KEY>", "role": "实时搜索 + 回原文（search/read_page/deep_search）", "degrade": "走其它搜索通道" },
+    { "name": "firecrawl", "prefix": "mcp__firecrawl__", "state": "已接入", "auth": "宿主 MCP（Firecrawl 账号或免费档）", "role": "深爬/批量抓取/crawl/map 站点结构", "degrade": "单页回退浏览器直读" },
+    { "name": "本地行情库 MARKET_DB", "prefix": "local://market_db", "state": "已接入", "auth": "本地文件（ds_config 登记路径）", "role": "十大股东/财务/绩效结构化核验（离线旁证）", "degrade": "跳过行情富化，标注「无行情」" },
+    { "name": "office-docx/excel/slides", "prefix": "mcp__office*__", "state": "可选", "auth": "宿主 MCP", "role": "调查产出转 Word/Excel/PPT 交付", "degrade": "交付纯 HTML/JSON" },
+    { "name": "qoder-qmind", "prefix": "mcp__qoder-qmind__", "state": "可选", "auth": "宿主 MCP + 知识库授权", "role": "调查结论沉淀为可检索知识库", "degrade": "直接入 dossier 库，不额外沉淀" }
+  ]
+}
