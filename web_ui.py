@@ -407,6 +407,7 @@ def _company_table(lst: dict) -> str:
             f'<td class="num nowrap">{ec}</td>'
             f'<td class="num nowrap">{rc}</td>'
             f'<td class="num nowrap">{sc}</td>'
+            f'<td class="nowrap"><a href="/company/{quote(short, safe="")}#dorg" title="董监高名单">名单 ↗</a></td>'
             f'<td class="muted nowrap">{_fmt(c["as_of"])}</td></tr>'
         )
     if not rows:
@@ -429,7 +430,7 @@ def _company_table(lst: dict) -> str:
         '</div>'
         f'{track_pills}'
         '<div class="table-scroll"><table id="co-table"><thead>'
-        '<tr><th>对比</th><th>代码</th><th>档案标题</th><th>主体</th><th>关系</th><th>来源</th><th>as_of</th></tr>'
+        '<tr><th>对比</th><th>代码</th><th>档案标题</th><th>主体</th><th>关系</th><th>来源</th><th>董监高</th><th>as_of</th></tr>'
         f'</thead><tbody>{"".join(rows)}</tbody></table></div>'
     )
 
@@ -1133,7 +1134,11 @@ def _dorg_section(raw_doc: dict) -> str:
     rels = raw_doc.get("relationships") or []
     persons = [e for e in ents if isinstance(e, dict) and str(e.get("type")) == "person"]
     if not persons:
-        return ""
+        return (
+            '<section class="section" id="dorg">'
+            '<div class="section-head"><div><span class="eyebrow">董事会 · 监事 · 高管</span><h2>董监高名单</h2></div>'
+            '<p>本档案暂未收录董监高（person）实体；补录后在此按职务展列姓名/任职起止/持股/薪酬/风险</p></div>'
+            '<p class="muted">（本档案未收录人物实体，暂无名单）</p></section>')
     by_id = {str(e.get("id")): e for e in ents if isinstance(e, dict)}
     emp: dict[str, list] = {}
     hold: dict[str, list] = {}
