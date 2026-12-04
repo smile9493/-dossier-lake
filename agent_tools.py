@@ -326,9 +326,11 @@ _CNINFO_STOCKLIST_URL = "http://www.cninfo.com.cn/new/data/szse_stock.json"
 
 
 def _cninfo_db():
+    """cninfo 专用缓存库（独立文件，research_mcp 独占读写，不碰共享 fact 库，避免跨进程锁冲突）。"""
     import duckdb
-    path = secret("RESEARCH_DB") or os.environ.get("RESEARCH_DB") or "research.duckdb"
-    return duckdb.connect(path)
+    base = secret("RESEARCH_DB") or os.environ.get("RESEARCH_DB") or "research.duckdb"
+    cache_path = os.path.join(os.path.dirname(base) or ".", "cninfo_cache.duckdb")
+    return duckdb.connect(cache_path)
 
 
 def _cninfo_ensure_orgmap(con) -> None:
