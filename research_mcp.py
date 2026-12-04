@@ -646,9 +646,9 @@ TOOL_REGISTRY: dict[str, dict] = {
                  "keywords": ["仓库", "github", "wiki", "源码", "deepwiki", "代码库", "readme"],
                  "params": "tool:str(read_wiki_structure/read_wiki_contents/ask_wiki_question), args_json:str"},
     "cninfo": {"provider": "cninfo", "fn": _cninfo,
-               "desc": "巨潮资讯公告/定期报告原文（一手披露源，核十大股东/分红/业绩等明细）",
-               "keywords": ["巨潮", "公告", "定期报告", "年报", "季报", "cninfo", "披露", "十大股东", "分红"],
-               "params": "tool:'announcements', args_json:{code, category?(年报/半年报/一季报/三季报/分红/业绩预告), page?, page_size?}"},
+               "desc": "巨潮资讯：定期报告原文/十大股东结构化（一手披露源）",
+               "keywords": ["巨潮", "公告", "定期报告", "年报", "季报", "cninfo", "披露", "十大股东", "股东明细", "分红"],
+               "params": "tool:'holders'|'announcements', args_json:{code, category?}"},
 }
 
 
