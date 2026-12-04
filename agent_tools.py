@@ -329,48 +329,146 @@ def _cninfo_orgid(code: str):
     return c, "gssz0" + c, "szse"
 
 
-def cninfo_query(tool: str, args_json: str = "{}") -> dict:
-    """巨潮资讯（cninfo）公告/定期报告检索——股东明细等的一手披露原文源。
-    tool: announcements。args: {code, category?(年报/半年报/一季报/三季报/分红/业绩预告|category_xxx),
-          page?, page_size?}。
-    返回 title/date/pdf_url（原文 PDF，agent 可据此核十大股东等明细）。"""
+_CNINFO_NATURE = re.compile(r"(国有法人|境内非国有法人|境内自然人|境外法人|境外自然人|自然人|未知|其他)")
+_CNINFO_HEADER = re.compile(r"(股东名称|股东性质|持股数量|持股比例|持股比|质押|冻结|限售|报告期末|股份状态|"
+                            r"持有有|件股份|数量|状态|标记|情况|单位|总数|表决权|出借|不含|持有)")
+_CNINFO_NOISE = re.compile(r"(季度报告|半年度报告|年度报告|第?\s*\d+\s*[/／]\s*\d+|\d{4}年|^\d+$)")
+
+
+def _cninfo_query(stock_param: str, column: str, cat_code: str, page: int = 1, page_size: int = 20) -> list:
     import urllib.parse
+    form = {
+        "pageNum": str(page), "pageSize": str(page_size), "column": column, "tabName": "fulltext",
+        "plate": "", "stock": stock_param, "searchkey": "", "secid": "", "category": cat_code,
+        "trade": "", "seDate": "", "sortName": "", "sortType": "", "isHLtitle": "true",
+    }
+    c6 = stock_param.split(",", 1)[0]
+    req = urllib.request.Request(
+        "http://www.cninfo.com.cn/new/hisAnnouncement/query",
+        data=urllib.parse.urlencode(form).encode(), method="POST",
+        headers={"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+                 "User-Agent": "Mozilla/5.0", "Accept": "application/json",
+                 "Referer": f"https://www.cninfo.com.cn/new/disclosure/stock?stockCode={c6}"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        d = json.loads(r.read().decode("utf-8", "replace"))
+    return d.get("announcements") or []
+
+
+def _cninfo_split_share_ratio(nums: list) -> tuple[str, str]:
+    """自适应列序：比例是含小数点且 <100 的百分比，其余为持股数量。"""
+    if not nums:
+        return "", ""
+    if len(nums) == 1:
+        v = nums[0]
+        return ("", v) if ("." in v and float(v.replace(",", "")) < 100) else (v, "")
+
+    def is_pct(x: str) -> bool:
+        return "." in x and float(x.replace(",", "")) < 100
+
+    a, b = nums[0], nums[1]
+    if is_pct(a) and not is_pct(b):
+        return b, a
+    return a, b
+
+
+def _parse_holders(text: str) -> list:
+    """从定期报告 PDF 文本解析「前十名股东持股情况」表（规则解析，无需模型）。"""
+    starts = [text.find(k) for k in ("前十名股东", "前 10 名股东", "前10名股东")]
+    starts = [s for s in starts if s >= 0]
+    if not starts:
+        return []
+    st = min(starts)
+    ends = [text.find(k, st + 8) for k in ("前十名无限售条件股东", "前 10 名无限售条件股东",
+                                           "上述股东关联关系", "上述股东")]
+    ends = [e for e in ends if e > st]
+    seg = text[st:(min(ends) if ends else st + 4000)]
+    lines = [ln.strip() for ln in seg.splitlines() if ln.strip()]
+    holders: list = []
+    buf: list = []
+    for ln in lines:
+        m = _CNINFO_NATURE.search(ln)
+        if m:
+            raw = _CNINFO_HEADER.sub("", "".join(buf) + ln[:m.start()])
+            name = re.sub(r"\s+", "", raw)
+            rest = ln[m.start():]
+            nums = re.findall(r"[\d,]+\.?\d*", rest)
+            shares, ratio = _cninfo_split_share_ratio(nums)
+            if len(name) >= 2:
+                holders.append({"name": name, "nature": m.group(1),
+                                "shares": shares, "ratio": ratio})
+            buf = []
+        else:
+            if _CNINFO_HEADER.search(ln) or _CNINFO_NOISE.search(ln):
+                buf = []
+            else:
+                buf.append(ln)
+    return holders[:10]
+
+
+def cninfo_query(tool: str, args_json: str = "{}") -> dict:
+    """巨潮资讯（cninfo）——股东明细等的一手披露源。
+    tool:
+      announcements: args {code, category?(年报/半年报/一季报/三季报/分红/业绩预告), page?, page_size?}
+                     → 公告列表 title/date/pdf_url
+      holders:       args {code} → 自动取最新定期报告 PDF，规则解析「前十名股东」→
+                     {report_title, pdf_url, holders:[{name,nature,shares,ratio}]}"""
     try:
         args = json.loads(args_json) if args_json else {}
     except json.JSONDecodeError as exc:
         return {"ok": False, "error": f"args_json 解析失败: {exc}"}
-    if tool != "announcements":
-        return {"ok": False, "error": "tool 暂只支持 announcements"}
     code = str(args.get("code", "")).strip()
     if not code:
         return {"ok": False, "error": "缺少 code"}
     c6, org, column = _cninfo_orgid(code)
-    cat = args.get("category", "")
-    cat_code = _CNINFO_CAT.get(cat, cat if str(cat).startswith("category_") else "")
     try:
-        form = {
-            "pageNum": str(args.get("page", 1)), "pageSize": str(args.get("page_size", 20)),
-            "column": column, "tabName": "fulltext", "plate": "",
-            "stock": f"{c6},{org}", "searchkey": "", "secid": "", "category": cat_code,
-            "trade": "", "seDate": "", "sortName": "", "sortType": "", "isHLtitle": "true",
-        }
-        req = urllib.request.Request(
-            "http://www.cninfo.com.cn/new/hisAnnouncement/query",
-            data=urllib.parse.urlencode(form).encode(), method="POST",
-            headers={"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-                     "User-Agent": "Mozilla/5.0", "Accept": "application/json",
-                     "Referer": f"https://www.cninfo.com.cn/new/disclosure/stock?stockCode={c6}"})
-        with urllib.request.urlopen(req, timeout=25) as r:
-            d = json.loads(r.read().decode("utf-8", "replace"))
-        import datetime as _dt
-        out = []
-        for a in (d.get("announcements") or []):
-            ts = a.get("announcementTime")
-            date = _dt.datetime.fromtimestamp(ts / 1000).strftime("%Y-%m-%d") if ts else ""
-            adj = a.get("adjunctUrl", "")
-            out.append({"title": a.get("announcementTitle", ""), "date": date,
-                        "pdf_url": ("https://static.cninfo.com.cn/" + adj) if adj else ""})
-        return {"ok": True, "code": c6, "count": len(out), "announcements": out}
+        if tool == "announcements":
+            cat = args.get("category", "")
+            cat_code = _CNINFO_CAT.get(cat, cat if str(cat).startswith("category_") else "")
+            anns = _cninfo_query(f"{c6},{org}", column, cat_code,
+                                 args.get("page", 1), args.get("page_size", 20))
+            import datetime as _dt
+            out = []
+            for a in anns:
+                ts = a.get("announcementTime")
+                date = _dt.datetime.fromtimestamp(ts / 1000).strftime("%Y-%m-%d") if ts else ""
+                adj = a.get("adjunctUrl", "")
+                out.append({"title": a.get("announcementTitle", ""), "date": date,
+                            "pdf_url": ("https://static.cninfo.com.cn/" + adj) if adj else ""})
+            return {"ok": True, "code": c6, "count": len(out), "announcements": out}
+
+        if tool == "holders":
+            anns = _cninfo_query(f"{c6},{org}", column, "", 1, 50)
+            cands = []
+            for a in anns:
+                t = a.get("announcementTitle", "")
+                if any(k in t for k in ("季度报告", "半年度报告", "年度报告")) \
+                        and "摘要" not in t and "英文" not in t:
+                    cands.append((a.get("announcementTime", 0), a))
+            if not cands:
+                return {"ok": False, "error": "未找到该司定期报告"}
+            cands.sort(reverse=True)
+            _, a0 = cands[0]
+            title = a0.get("announcementTitle", "")
+            pdf = "https://static.cninfo.com.cn/" + a0.get("adjunctUrl", "")
+            try:
+                from pypdf import PdfReader
+            except Exception:  # noqa: BLE001
+                return {"ok": False, "error": "服务端缺 pypdf，无法解析 PDF"}
+            import tempfile
+            tmp = os.path.join(tempfile.gettempdir(), f"cn_{c6}.pdf")
+            urllib.request.urlretrieve(pdf, tmp)
+            try:
+                text = "\n".join((pg.extract_text() or "") for pg in PdfReader(tmp).pages)
+            finally:
+                try:
+                    os.remove(tmp)
+                except OSError:
+                    pass
+            hs = _parse_holders(text)
+            return {"ok": True, "code": c6, "report_title": title, "pdf_url": pdf,
+                    "count": len(hs), "holders": hs}
+
+        return {"ok": False, "error": "tool 须为 announcements 或 holders"}
     except Exception as exc:  # noqa: BLE001
         return {"ok": False, "error": f"cninfo 查询失败: {exc}"[:250]}
 

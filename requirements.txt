@@ -2,5 +2,6 @@
 duckdb>=1.0
 jieba>=0.42
 mcp[cli]>=2.0
+pypdf>=5.0          # cninfo 定期报告 PDF 文本/股东表解析
 # 测试
 pytest>=8.0
