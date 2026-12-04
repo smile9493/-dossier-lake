@@ -335,11 +335,12 @@ _CNINFO_HEADER = re.compile(r"(股东名称|股东性质|持股数量|持股比�
 _CNINFO_NOISE = re.compile(r"(季度报告|半年度报告|年度报告|第?\s*\d+\s*[/／]\s*\d+|\d{4}年|^\d+$)")
 
 
-def _cninfo_query(stock_param: str, column: str, cat_code: str, page: int = 1, page_size: int = 20) -> list:
+def _cninfo_query(stock_param: str, column: str, cat_code: str, page: int = 1,
+                  page_size: int = 20, searchkey: str = "") -> list:
     import urllib.parse
     form = {
         "pageNum": str(page), "pageSize": str(page_size), "column": column, "tabName": "fulltext",
-        "plate": "", "stock": stock_param, "searchkey": "", "secid": "", "category": cat_code,
+        "plate": "", "stock": stock_param, "searchkey": searchkey, "secid": "", "category": cat_code,
         "trade": "", "seDate": "", "sortName": "", "sortType": "", "isHLtitle": "true",
     }
     c6 = stock_param.split(",", 1)[0]
@@ -408,7 +409,8 @@ def _parse_holders(text: str) -> list:
 def cninfo_query(tool: str, args_json: str = "{}") -> dict:
     """巨潮资讯（cninfo）——股东明细等的一手披露源。
     tool:
-      announcements: args {code, category?(年报/半年报/一季报/三季报/分红/业绩预告), page?, page_size?}
+      announcements: args {code, category?(年报/半年报/一季报/三季报/分红/业绩预告),
+                     keyword?(质押/回购/减持/担保/诉讼…全文检索), page?, page_size?}
                      → 公告列表 title/date/pdf_url
       holders:       args {code} → 自动取最新定期报告 PDF，规则解析「前十名股东」→
                      {report_title, pdf_url, holders:[{name,nature,shares,ratio}]}
@@ -426,17 +428,19 @@ def cninfo_query(tool: str, args_json: str = "{}") -> dict:
         if tool == "announcements":
             cat = args.get("category", "")
             cat_code = _CNINFO_CAT.get(cat, cat if str(cat).startswith("category_") else "")
+            kw = str(args.get("keyword", "")).strip()
             anns = _cninfo_query(f"{c6},{org}", column, cat_code,
-                                 args.get("page", 1), args.get("page_size", 20))
+                                 args.get("page", 1), args.get("page_size", 20), kw)
             import datetime as _dt
             out = []
             for a in anns:
                 ts = a.get("announcementTime")
                 date = _dt.datetime.fromtimestamp(ts / 1000).strftime("%Y-%m-%d") if ts else ""
                 adj = a.get("adjunctUrl", "")
-                out.append({"title": a.get("announcementTitle", ""), "date": date,
+                title = re.sub(r"</?em>", "", a.get("announcementTitle", ""))
+                out.append({"title": title, "date": date,
                             "pdf_url": ("https://static.cninfo.com.cn/" + adj) if adj else ""})
-            return {"ok": True, "code": c6, "count": len(out), "announcements": out}
+            return {"ok": True, "code": c6, "keyword": kw, "count": len(out), "announcements": out}
 
         if tool in ("holders", "northbound"):
             anns = _cninfo_query(f"{c6},{org}", column, "", 1, 50)
