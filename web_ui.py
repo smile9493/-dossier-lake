@@ -1126,6 +1126,67 @@ def _render_raw_sections(raw_sections: list, name_map: dict[str, str], type_map:
     return nav_items, reading_grid, "".join(sec_htmls)
 
 
+def _dorg_section(raw_doc: dict) -> str:
+    """从档案事实渲染「董监高名单」：person 实体 + 任职(employment)/持股关系。
+    薪酬/风险库内无则显示 —（挖掘入库后可补）。"""
+    ents = raw_doc.get("entities") or []
+    rels = raw_doc.get("relationships") or []
+    persons = [e for e in ents if isinstance(e, dict) and str(e.get("type")) == "person"]
+    if not persons:
+        return ""
+    by_id = {str(e.get("id")): e for e in ents if isinstance(e, dict)}
+    emp: dict[str, list] = {}
+    hold: dict[str, list] = {}
+    for r in rels:
+        if not isinstance(r, dict):
+            continue
+        frm = str(r.get("from") or "")
+        p = by_id.get(frm)
+        if not p or str(p.get("type")) != "person":
+            continue
+        typ = str(r.get("type") or "")
+        lbl = str(r.get("label") or "")
+        if typ in ("employment", "任职", "position"):
+            emp.setdefault(frm, []).append((lbl, _fmt(r.get("date"))))
+        elif typ in ("ownership", "control", "investment"):
+            hold.setdefault(frm, []).append((lbl, r.get("percent")))
+
+    def pick(e, keys):
+        for f in (e.get("fields") or []):
+            if isinstance(f, dict) and any(k in str(f.get("label") or "") for k in keys):
+                return str(f.get("value") or "")
+        return ""
+
+    def _imp(e):
+        try:
+            return -float(e.get("importance") or 0)
+        except (TypeError, ValueError):
+            return 0
+    persons.sort(key=_imp)
+    rows = []
+    for e in persons[:40]:
+        pid = str(e.get("id"))
+        nm = str(e.get("name") or pid)
+        duties = "；".join(l for l, _ in emp.get(pid, []) if l) or pick(e, ["职务", "职位", "角色"]) or str(e.get("role") or "")
+        dates = "；".join(d for _, d in emp.get(pid, []) if d)
+        holds = "；".join(f"{l}{' ' + str(p) + '%' if isinstance(p, (int, float)) else ''}"
+                         for l, p in hold.get(pid, [])) or pick(e, ["持股", "间接持股", "直接持股"])
+        salary = pick(e, ["薪酬", "报酬"])
+        risk = pick(e, ["风险", "失信", "被执行", "限高", "涉诉"])
+        link = f'<a href="/entity?name={quote(nm, safe="")}">{E(nm)}</a>'
+        rows.append(
+            f'<tr><td>{link}</td><td>{E(duties) or "—"}</td>'
+            f'<td class="muted nowrap">{E(dates) or "—"}</td><td>{E(holds) or "—"}</td>'
+            f'<td class="num">{E(salary) or "—"}</td><td>{E(risk) or "—"}</td></tr>')
+    return (
+        '<section class="section" id="dorg">'
+        '<div class="section-head"><div><span class="eyebrow">董事会 · 监事 · 高管</span><h2>董监高名单</h2></div>'
+        '<p>按档案事实展列：职务 / 任职起止 / 持股；薪酬·风险未入库的显示 —（挖掘后可补）。点姓名进个人档案</p></div>'
+        '<div class="table-scroll"><table><thead><tr><th>姓名</th><th>职务</th><th>任职起止</th>'
+        '<th>持股</th><th>薪酬</th><th>风险</th></tr></thead>'
+        f'<tbody>{"".join(rows)}</tbody></table></div></section>')
+
+
 def company(request):
     code = request.path_params["code"]
     try:
@@ -1178,6 +1239,7 @@ def company(request):
     except Exception:
         srcs = []
     net_html = _network_panel(cc)
+    dorg_html = _dorg_section(raw_doc)
     claims_html = _claims_html(cc, name_map)
     tl_html = _timeline_html(cc)
     sec_nav, reading_grid, raw_sections_html = _render_raw_sections(raw_doc.get("sections") or [], name_map, type_map)
@@ -1190,6 +1252,8 @@ def company(request):
     entries = [("公司判断", "#overview", True)]
     if net_html:
         entries.append(("关系网络", "#network", False))
+    if dorg_html:
+        entries.append(("董监高名单", "#dorg", False))
     entries.extend(sec_nav)
     if claims_html:
         entries.append(("事实核验台", "#claims", False))
@@ -1271,6 +1335,8 @@ def company(request):
         secs.append('<section class="section" id="network">'
                     '<div class="section-head"><div><span class="eyebrow">神经网络式拓扑</span><h2>关系网络</h2></div>'
                     '<p>左侧探索图谱，右侧常驻详情栏，底部实时展示回到中心主体的传导路径</p></div>' + net_html + "</section>")
+    if dorg_html:
+        secs.append(dorg_html)
     if raw_sections_html:
         secs.append(raw_sections_html)
     if claims_html:
