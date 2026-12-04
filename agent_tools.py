@@ -491,6 +491,111 @@ def cninfo_query(tool: str, args_json: str = "{}") -> dict:
         return {"ok": False, "error": f"cninfo 查询失败: {exc}"[:250]}
 
 
+# ────────────────────────────── fund_query（公募基金季报十大重仓） ──────────────────────────────
+
+def _fund_ann(query_stock: str = "", searchkey: str = "", page_size: int = 40) -> list:
+    import urllib.parse
+    form = {"pageNum": "1", "pageSize": str(page_size), "column": "fund", "tabName": "fulltext",
+            "plate": "fund", "stock": query_stock, "searchkey": searchkey, "secid": "",
+            "category": "", "trade": "", "seDate": "", "sortName": "", "sortType": "", "isHLtitle": "true"}
+    req = urllib.request.Request(
+        "http://www.cninfo.com.cn/new/hisAnnouncement/query",
+        data=urllib.parse.urlencode(form).encode(), method="POST",
+        headers={"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+                 "User-Agent": "Mozilla/5.0", "Accept": "application/json",
+                 "Referer": "https://www.cninfo.com.cn/"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return json.loads(r.read().decode("utf-8", "replace")).get("announcements") or []
+
+
+def _parse_fund_holdings(text: str) -> list:
+    """解析基金季报「前十名股票投资明细」表：序号 代码 名称 数量 公允价值 占净值比例。"""
+    idx = None
+    for m in re.finditer("股票代码", text):
+        seg = text[m.start():m.start() + 80]
+        if "数量" in seg and "公允价值" in seg:
+            idx = m.start()
+            break
+    if idx is None:
+        return []
+    rows = []
+    for ln in text[idx:].splitlines():
+        ln = ln.strip()
+        m = re.match(r"^(\d{1,3})\s+(\d{6})\s+(\S+)\s+([\d,]+)\s+([\d,]+\.\d+)\s+([\d.]+)$", ln)
+        if m:
+            rows.append({"code": m.group(2), "name": re.sub(r"\s+", "", m.group(3)),
+                         "qty": m.group(4), "value": m.group(5), "ratio": m.group(6)})
+            if len(rows) >= 10:
+                break
+        elif rows and not re.match(r"^\d", ln):
+            break
+    return rows
+
+
+def fund_query(tool: str, args_json: str = "{}") -> dict:
+    """公募基金定期报告（季报/年报）十大重仓股——巨潮一手。
+    tool:
+      search:   args {keyword(基金名关键词)} → 候选基金 [{code,name,org_id}]
+      holdings: args {code, org_id}（来自 search）→ 最新定期报告 PDF 解析十大重仓
+                → {report_title, report_date, holdings:[{code,name,qty,value,ratio}]}"""
+    try:
+        args = json.loads(args_json) if args_json else {}
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "error": f"args_json 解析失败: {exc}"}
+    try:
+        if tool == "search":
+            kw = str(args.get("keyword", "")).strip()
+            if not kw:
+                return {"ok": False, "error": "缺少 keyword（基金名关键词）"}
+            anns = _fund_ann(searchkey=kw)
+            seen = {}
+            for a in anns:
+                code = a.get("secCode")
+                if code and code not in seen:
+                    seen[code] = {"code": code, "org_id": a.get("orgId"),
+                                  "name": re.sub(r"</?em>", "", a.get("secName", ""))}
+            return {"ok": True, "keyword": kw, "count": len(seen), "funds": list(seen.values())[:15]}
+
+        if tool == "holdings":
+            code = str(args.get("code", "")).strip()
+            org = str(args.get("org_id", "")).strip()
+            if not code or not org:
+                return {"ok": False, "error": "需 code + org_id（先 tool=search 拿）"}
+            anns = _fund_ann(query_stock=f"{code},{org}")
+            reps = [a for a in anns if any(k in a.get("announcementTitle", "")
+                                           for k in ("季度报告", "半年度报告", "年度报告"))]
+            if not reps:
+                return {"ok": False, "error": "未找到该基金定期报告"}
+            reps.sort(key=lambda a: a.get("announcementTime", 0), reverse=True)
+            a0 = reps[0]
+            title = re.sub(r"</?em>", "", a0.get("announcementTitle", ""))
+            pdf = "https://static.cninfo.com.cn/" + a0.get("adjunctUrl", "")
+            import datetime as _dt
+            ts = a0.get("announcementTime", 0)
+            report_date = _dt.datetime.fromtimestamp(ts / 1000).strftime("%Y-%m-%d") if ts else ""
+            try:
+                from pypdf import PdfReader
+            except Exception:  # noqa: BLE001
+                return {"ok": False, "error": "服务端缺 pypdf"}
+            import tempfile
+            tmp = os.path.join(tempfile.gettempdir(), f"fund_{code}.pdf")
+            urllib.request.urlretrieve(pdf, tmp)
+            try:
+                text = "\n".join((pg.extract_text() or "") for pg in PdfReader(tmp).pages)
+            finally:
+                try:
+                    os.remove(tmp)
+                except OSError:
+                    pass
+            hs = _parse_fund_holdings(text)
+            return {"ok": True, "code": code, "report_title": title, "report_date": report_date,
+                    "pdf_url": pdf, "count": len(hs), "holdings": hs}
+
+        return {"ok": False, "error": "tool 须为 search / holdings"}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": f"基金查询失败: {exc}"[:250]}
+
+
 # ────────────────────────────── sec_edgar（美股/中概一手） ──────────────────────────────
 
 _SEC_UA = {"User-Agent": "dossier-lake research admin@dossier-lake.local",

@@ -66,6 +66,7 @@ from agent_tools import context7_query as _ctx7
 from agent_tools import deepwiki_query as _dwiki
 from agent_tools import cninfo_query as _cninfo
 from agent_tools import sec_edgar as _sec
+from agent_tools import fund_query as _fundq
 
 DB_PATH = os.environ.get("RESEARCH_DB", "research.duckdb")
 MCP_ENABLE_WRITE = os.environ.get("MCP_ENABLE_WRITE", "0") == "1"
@@ -655,6 +656,10 @@ TOOL_REGISTRY: dict[str, dict] = {
                   "desc": "SEC EDGAR 一手：美股/中概财报(us-gaap 数值)/申报/公司信息",
                   "keywords": ["美股", "中概", "sec", "edgar", "10-K", "10-Q", "13F", "财报", "美股申报"],
                   "params": "tool:'company'|'filings'|'facts', args_json:{ticker|cik, form?, tag?}"},
+    "fund": {"provider": "cninfo_fund", "fn": _fundq,
+             "desc": "公募基金季报十大重仓股（巨潮一手，PDF 解析）",
+             "keywords": ["基金", "重仓", "基金持仓", "十大重仓", "公募", "重仓股", "基金季报"],
+             "params": "tool:'search'(args:keyword) | 'holdings'(args:code,org_id)"},
 }
 
 
