@@ -21,7 +21,8 @@
   discover(query)                       按能力发现数据源工具（返回 name/用途/参数签名，不含完整 schema）
   call(tool, args_json)                 执行 discover 返回的任一数据源工具
   注册表 TOOL_REGISTRY：search_web(CCTV) / enterprise_query(企查查·快查) /
-    tdx_query(通达信实时) / gupiao_query(NAS 行情 API) / market_query(本地库) / render_report(HTML)
+    tdx_query(通达信实时) / gupiao_query(NAS 行情 API) / market_query(本地库) /
+    render_report(HTML) / context7(库文档) / deepwiki(GitHub wiki)
 
 传输：streamable-http，路径 /mcp（与 dsh 现有 mcp-* 一致）。
 数据库连接：检索线程每线程一个只读连接；写工具独占使用进程内写连接（单写者收敛）。
@@ -61,6 +62,8 @@ from agent_tools import market_query as _mktq
 from agent_tools import render_report_html as _render_html
 from agent_tools import search_web as _search_web
 from agent_tools import tdx_query as _tdxq
+from agent_tools import context7_query as _ctx7
+from agent_tools import deepwiki_query as _dwiki
 
 DB_PATH = os.environ.get("RESEARCH_DB", "research.duckdb")
 MCP_ENABLE_WRITE = os.environ.get("MCP_ENABLE_WRITE", "0") == "1"
@@ -632,6 +635,14 @@ TOOL_REGISTRY: dict[str, dict] = {
                       "desc": "dossier JSON 渲染为自包含 report.html（不落盘）",
                       "keywords": ["报告", "html", "渲染", "report", "成稿"],
                       "params": "dossier_json:str"},
+    "context7": {"provider": "context7", "fn": _ctx7,
+                 "desc": "库/框架官方文档检索（Context7 MCP，公网）",
+                 "keywords": ["文档", "库", "框架", "api", "docs", "context7", "怎么用"],
+                 "params": "tool:resolve-library-id(args: libraryName,query) | query-docs(args: libraryId,query)"},
+    "deepwiki": {"provider": "deepwiki", "fn": _dwiki,
+                 "desc": "GitHub 仓库 wiki 问答/结构（DeepWiki MCP，公网）",
+                 "keywords": ["仓库", "github", "wiki", "源码", "deepwiki", "代码库", "readme"],
+                 "params": "tool:str(read_wiki_structure/read_wiki_contents/ask_wiki_question), args_json:str"},
 }
 
 
