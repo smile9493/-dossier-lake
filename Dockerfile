@@ -35,7 +35,7 @@ RUN if [ -n "$PIP_INDEX_URL" ]; then \
       pip install --no-cache-dir -r requirements.txt; \
     fi
 
-COPY research_mcp.py agent_tools.py auth_connector.py etl.py chunk_builder.py validate_dossier.py embed_client.py web_ui.py /app/
+COPY research_mcp.py agent_tools.py auth_connector.py admin_ui.py etl.py chunk_builder.py validate_dossier.py embed_client.py web_ui.py /app/
 COPY static /app/static
 COPY skills/company-background-investigation/assets /app/skills/company-background-investigation/assets
 COPY entrypoint.sh /entrypoint.sh

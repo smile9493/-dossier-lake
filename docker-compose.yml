@@ -1,4 +1,5 @@
-# dossier-lake 单容器编排：TEI embed(:8080) + TEI rerank(:8081) + research-mcp(:8790) + 浏览页(:8800)
+# dossier-lake 单容器编排：TEI embed(:8080) + TEI rerank(:8081) + research-mcp(:8790)
+#   + 展示面(:8800 档案湖) + 配置面(:8801 数据源连接器/setup，独立 web 进程)
 #
 # 用法：
 #   make bootstrap                # 全新克隆一键首跑（推荐，自动检测 GPU）
@@ -29,6 +30,7 @@ services:
       - "8081:8081"
       - "8790:8790"
       - "8800:8800"
+      - "8801:8801"
     volumes:
       - ./models:/data
       - ${TEI_MODEL_DIR:-./models/bge-m3-local}:/models/embed:ro
@@ -42,6 +44,9 @@ services:
       MCP_AUTH_TOKENS: ${MCP_AUTH_TOKENS:-}
       MCP_PUBLIC_URL: ${MCP_PUBLIC_URL:-http://127.0.0.1:8790/mcp}
       MCP_ENABLE_WRITE: ${MCP_ENABLE_WRITE:-0}
+      AUTH_ENV_FILE: ${AUTH_ENV_FILE:-/app/.env}
+      AUTH_PUBLIC_URL: ${AUTH_PUBLIC_URL:-http://127.0.0.1:8801}
+      ADMIN_PORT: ${ADMIN_PORT:-8801}
       LLM_BASE_URL: ${LLM_BASE_URL:-}
       LLM_API_KEY: ${LLM_API_KEY:-}
       LLM_MODEL: ${LLM_MODEL:-}

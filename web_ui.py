@@ -39,7 +39,6 @@ from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
 import research_mcp as rm
-import auth_connector as ac
 
 E = html.escape
 HERE = Path(__file__).resolve().parent
@@ -547,7 +546,6 @@ def _home_side(active_path: str) -> str:
         ("公司对比", "/compare", active_path == "/compare"),
         ("主体反查", "/entity", active_path == "/entity"),
         ("配置自检", "/config", active_path == "/config"),
-        ("数据源连接", "/auth", active_path == "/auth"),
     ]
     if WEB_AUTH_ENABLED:
         entries.append(("退出登录", "/logout", False))
@@ -2465,48 +2463,8 @@ async def logout(request):
     return resp
 
 
-async def auth_page(request):
-    """连接器状态总览：每类显示 已连接/未连接/说明 + 操作入口。"""
-    rows = []
-    for p in ac.PROVIDERS:
-        state = "已连接" if p.configured() else "未连接"
-        state_cls = "ok" if p.configured() else "off"
-        action = f"/auth/{p.id}/start" if p.kind in ("oauth", "key") else ""
-        action_label = "重新授权" if p.configured() else "连接"
-        btn = (f'<a class="auth-btn" href="{action}">{action_label}</a>' if action else
-               '<span class="auth-btn mute">宿主授权</span>')
-        rows.append(f"""<tr>
-            <td><b>{E(p.label)}</b><div class="auth-hint">{E(p.status_hint)}</div></td>
-            <td><span class="auth-state {state_cls}">{state}</span></td>
-            <td>{btn}</td></tr>""")
-    body = f"""<section class="card"><div class="card-head"><h2>数据源连接器</h2></div>
-    <p class="muted">从零部署时在此逐项连接。授权回调的凭据只写服务器 <code>.env</code>，agent 侧不接触真实值。</p>
-    <div class="table-scroll"><table><thead><tr><th>连接器</th><th>状态</th><th>操作</th></tr></thead>
-    <tbody>{''.join(rows)}</tbody></table></div></section>"""
-    side = _home_side("/auth")
-    return _layout("连接器", body, side)
-
-
-async def auth_start(request):
-    pid = request.path_params.get("id", "")
-    p = ac.PROVIDER_MAP.get(pid)
-    if not p:
-        return HTMLResponse("<p>未知连接器。</p><a href='/auth'>返回</a>", status_code=404)
-    return p.start(request)
-
-
-async def auth_callback(request):
-    pid = request.path_params.get("id", "")
-    p = ac.PROVIDER_MAP.get(pid)
-    if not p:
-        return HTMLResponse("<p>未知连接器。</p><a href='/auth'>返回</a>", status_code=404)
-    if request.method == "GET" and p.kind == "key":
-        return p.start(request)
-    return p.callback(request)
-
-
 PUBLIC_PATHS = {"/login", "/logout", "/healthz"}
-PUBLIC_PREFIXES = ("/static/", "/auth/")
+PUBLIC_PREFIXES = ("/static/",)
 
 
 class WebAuthMiddleware:
@@ -2560,9 +2518,6 @@ routes = [
     Route("/login", login_page, methods=["GET"]),
     Route("/login", login_submit, methods=["POST"]),
     Route("/logout", logout, methods=["GET", "POST"]),
-    Route("/auth", auth_page),
-    Route("/auth/{id}/start", auth_start, methods=["GET", "POST"]),
-    Route("/auth/{id}/callback", auth_callback, methods=["GET", "POST"]),
     Route("/healthz", healthz),
 ]
 if STATIC_DIR.is_dir():
