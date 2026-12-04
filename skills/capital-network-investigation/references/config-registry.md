@@ -116,6 +116,7 @@ agent 取数**优先走这一个 MCP 入口**（`http://<host>:8790/mcp`，Beare
 |---|---|---|
 | `cninfo` | 巨潮：十大股东 / 北向(香港中央结算) / 股东户数 / 公告关键词检索 | `call("cninfo",'{"tool":"holders","args_json":"{\"code\":\"600519\"}"}')`；`tool` 取 `holders`/`northbound`/`announcements`(带 `keyword`)。**本地缓存**：orgId 映射一次性下载(6269档,30天)+holders/northbound 结果缓存24h（`refresh:true` 强刷），不每次爬巨潮（反爬/限速） |
 | `sec_edgar` | 美股/中概：company / filings(20-F等) / facts(us-gaap 财报数值) | `call("sec_edgar",'{"tool":"facts","args_json":"{\"ticker\":\"BABA\",\"tag\":\"Revenues\"}"}')` |
+| `aqc` | **爱企查企业数据 MCP**（一手商业源）：工商/股东/对外投资、风险司法(失信/执行/限高)、知产(商标/专利/ICP/软著)、经营、高管 | `call("aqc",'{"server":"company","tool":"aqc_search_companies","args_json":"{\"keyword\":\"贵州茅台\"}"}')`；`server` ∈ company/risk/ipr/operation/executives/common，`tool`:工具体名或 `__list__` 列该 server 全部工具 |
 | `fund` | 公募基金季报十大重仓（`search`→`holdings`） | `search{keyword}` 得 code/org_id → `holdings{code,org_id}` |
 | `tdx_query` | 通达信实时快照/K线/板块/选股（后缀码 600519.SH） | `call("tdx_query",'{"tool":"snapshot","args_json":"{\"stock_code\":\"600519.SH\"}"}')` |
 | `gupiao_query` | NAS 行情 API：历史K线/估值/北向/两融/行业 | `call("gupiao_query",'{"path":"engine/kline/SH600519","params_json":"{\"days\":60}"}')` |
@@ -126,7 +127,7 @@ agent 取数**优先走这一个 MCP 入口**（`http://<host>:8790/mcp`，Beare
 
 **第二独立源原则（重要）**：快照类数据公告/年报不披露 → 交叉必须换**原始提供方**：
 北向 = 巨潮「香港中央结算」/ 交易所股通（**CCASS 排除沪股通/深股通，不可用**）；股东明细 = 巨潮定期报告；
-工商 = 国家公示系统 gsxt（程序化反爬阻断）。**akshare/东财/同花顺等二次封装不算独立源**。
+工商/风险 = 爱企查 MCP(`aqc`，一手商业源) vs 快查/企查查(宿主 MCP) 交叉；国家公示系统 gsxt 程序化反爬阻断。**akshare/东财/同花顺等二次封装不算独立源**。
 
 **服务器边界**：数据湖 + 公网源（CCTV/context7/deepwiki/SEC/巨潮）服务器全通；`tdx_query`（本地通达信）、
 `gupiao_query`（NAS 内网）在服务器需先打通跨网（内网穿透/同步）才可用。
