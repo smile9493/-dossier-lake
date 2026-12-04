@@ -1,0 +1,129 @@
+/* admin_ui.py 配置管理面专属样式（与展示面 report.css 独立，配置面自包含） */
+:root {
+  --bg: #f4f6f8;
+  --panel: #ffffff;
+  --ink: #1c2733;
+  --muted: #6b7683;
+  --line: #e3e8ee;
+  --accent: #1d63b8;
+  --accent-soft: #e8f0fb;
+  --ok: #1a7f37;
+  --ok-soft: #e6f4ea;
+  --off: #a0a8b3;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.6;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* 顶栏 */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 28px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.topbar-actions { display: flex; gap: 16px; }
+.topbar-actions a.quiet { color: var(--muted); font-weight: 500; font-size: 14px; }
+
+/* 主区 */
+.admin-main { max-width: 860px; margin: 28px auto 64px; padding: 0 20px; }
+
+/* 卡片 */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, .04);
+}
+.card-head h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+.card-head + * { margin-top: 14px; }
+
+.muted { color: var(--muted); font-size: 14px; }
+
+/* 表格 */
+.table-scroll { overflow-x: auto; }
+.table-scroll table { width: 100%; border-collapse: collapse; }
+.table-scroll th, .table-scroll td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+.table-scroll th { color: var(--muted); font-weight: 600; font-size: 13px; }
+.table-scroll tr:last-child td { border-bottom: 0; }
+
+/* 连接器状态 */
+.auth-hint { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.auth-state {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.auth-state.ok { background: var(--ok-soft); color: var(--ok); }
+.auth-state.off { background: #eceff3; color: var(--off); }
+
+/* 操作按钮 */
+.auth-btn {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  border: 0;
+  cursor: pointer;
+}
+.auth-btn:hover { background: #164a94; text-decoration: none; }
+.auth-btn.mute { background: #eceff3; color: var(--muted); cursor: default; }
+
+/* 登录页 */
+.login-page {
+  max-width: 420px;
+  margin: 12vh auto 0;
+  padding: 0 24px;
+}
+.login-page h2 { font-size: 20px; }
+.login-err {
+  color: #b3261e;
+  background: #fdecea;
+  border: 1px solid #f5c6c2;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin: 14px 0;
+  font-size: 14px;
+}
+.login-page form { display: flex; gap: 10px; margin-top: 18px; }
+.login-page input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #d5dce3;
+  border-radius: 8px;
+  font-size: 15px;
+}
+.login-page input:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
+.login-page .hint { color: var(--muted); font-size: 13px; line-height: 1.7; margin-top: 12px; }
