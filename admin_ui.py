@@ -24,6 +24,7 @@ import json as _json
 import os
 import time
 import urllib.parse
+from pathlib import Path
 
 from starlette.applications import Starlette
 from starlette.middleware import Middleware
@@ -34,7 +35,7 @@ import auth_connector as ac
 
 E = _html.escape
 
-STATIC_DIR = None  # admin 面不挂静态目录（继承展示面的 report.css 由部署侧反代或同容器静态可复用）
+STATIC_DIR = None  # 由 main() 探测仓库 static/ 并挂载（管理面自包含样式 admin.css）
 
 # ── 鉴权（与 web_ui 同源 token，独立会话 cookie） ──
 
@@ -100,7 +101,7 @@ def _read_session(value: str) -> str | None:
 def _layout(title: str, body: str) -> HTMLResponse:
     page = f"""<!doctype html><html lang="zh-CN" data-theme="forest"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="/static/report.css">
+<link rel="stylesheet" href="/static/admin.css">
 <title>{E(title)} · dossier-lake 配置</title></head><body>
 <header class="mobilebar"><a href="/auth">◈ dossier-lake 配置</a></header>
 <main class="admin-main"><div class="topbar"><span>配置管理面</span>
@@ -120,16 +121,14 @@ def _login_html(err: str = "", nxt: str = "/auth") -> str:
     msg = '<div class="login-err">令牌无效，请重试。</div>' if err else ""
     return f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>登录 · dossier-lake 配置</title><link rel="stylesheet" href="/static/report.css"><style>
-body{{max-width:420px;margin:12vh auto 0;padding:0 24px;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}}
-form{{display:flex;gap:10px;margin-top:18px}}input{{flex:1;padding:10px 12px;border:1px solid #ddd;border-radius:8px}}
-.hint{{color:#8a8f98;font-size:13px;line-height:1.7;margin-top:12px}}</style></head><body>
+<title>登录 · dossier-lake 配置</title><link rel="stylesheet" href="/static/admin.css"></head><body>
+<div class="login-page">
 <h2>配置管理面登录</h2>{msg}
 <form method="post" action="/login?next={urllib.parse.quote(nxt, safe='/')}">
 <input type="password" name="token" placeholder="访问令牌" autocomplete="current-password" autofocus>
 <button class="btn" type="submit">登录</button></form>
 <div class="hint">令牌由部署方在服务器 .env 的 MCP_AUTH_TOKENS 配置。仅配置面使用，与展示面（:8800）独立。</div>
-</body></html>"""
+</div></body></html>"""
 
 
 # ── 页面处理器 ──
@@ -210,13 +209,14 @@ class AdminAuthMiddleware:
         self.app = app
 
     PUBLIC_PATHS = {"/login", "/logout", "/healthz"}
+    PUBLIC_PREFIXES = ("/static/",)
 
     async def __call__(self, scope, receive, send):
         if scope["type"] != "http":
             await self.app(scope, receive, send)
             return
         path = scope.get("path", "/")
-        if path in self.PUBLIC_PATHS:
+        if path in self.PUBLIC_PATHS or path.startswith(self.PUBLIC_PREFIXES):
             await self.app(scope, receive, send)
             return
         cookies: dict[str, str] = {}
@@ -251,6 +251,20 @@ routes = [
 ]
 
 app = Starlette(routes=routes, middleware=[Middleware(AdminAuthMiddleware)])
+app.state.static_dir = None
+
+def _mount_static():
+    """挂载本仓库 static/ 目录服务 admin.css（管理面自包含，不依赖展示面进程）。"""
+    global app
+    from starlette.staticfiles import StaticFiles
+    root = Path(__file__).resolve().parent
+    for cand in (root / "static",):
+        if cand.is_dir():
+            app.routes.append(Mount("/static", app=StaticFiles(directory=str(cand)), name="static"))
+            app.state.static_dir = str(cand)
+            return
+
+_mount_static()
 
 
 def main():
