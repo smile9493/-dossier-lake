@@ -47,6 +47,10 @@ from mcp.server.mcpserver import MCPServer
 
 from etl import ingest_dossier
 from validate_dossier import validate_dossier
+from agent_tools import enterprise_query as _entq
+from agent_tools import market_query as _mktq
+from agent_tools import render_report_html as _render_html
+from agent_tools import search_web as _search_web
 
 DB_PATH = os.environ.get("RESEARCH_DB", "research.duckdb")
 MCP_ENABLE_WRITE = os.environ.get("MCP_ENABLE_WRITE", "0") == "1"
@@ -526,6 +530,60 @@ def submit_dossier(code: str, dossier_json: str) -> dict:
             "counts": {"entities": len(dossier.get("entities", [])),
                        "relationships": len(dossier.get("relationships", [])),
                        "sources": len(dossier.get("sources", []))}}
+
+
+@mcp.tool()
+def render_report(dossier_json: str) -> dict:
+    """工具聚合（P7）：dossier JSON → 自包含 report.html 字符串。
+    复用 company-background 的 report.html/css/js 模板与 validate_dossier 校验；
+    不落盘、直接返回 HTML（agent 自行保存/展示）。失败返回 errors 列表。"""
+    try:
+        dossier = json.loads(dossier_json)
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "errors": [{"code": "bad_json", "message": str(exc)}]}
+    if not isinstance(dossier, dict):
+        return {"ok": False, "errors": [{"code": "bad_type", "message": "dossier_json 根必须是对象"}]}
+    try:
+        html, report = _render_html(dossier)
+        return {"ok": True, "html": html, "warnings": report.get("warnings", [])}
+    except ValueError as exc:
+        import json as _jj
+        try:
+            parsed = _jj.loads(str(exc))
+            return {"ok": False, "errors": parsed.get("errors", [{"message": str(exc)}])}
+        except Exception:
+            return {"ok": False, "errors": [{"code": "render_error", "message": str(exc)[:300]}]}
+
+
+@mcp.tool()
+def market_query(symbol: str, table: str = "daily_bars", start: str = "", end: str = "") -> dict:
+    """工具聚合（P7）：本地行情库只读代理（MARKET_DB，agent 零 SSH）。
+    table: daily_bars（日线）/ valuation_daily（估值）/ stk_holdertrade（股东持股）。
+    symbol 支持 6 位裸码自动补交易所前缀。
+    未配置或失败返回 ok:false + error，不抛给 agent。"""
+    try:
+        return _mktq(symbol, table, start, end)
+    except Exception as exc:  # noqa: BLE001 —— 代理不因单次失败中断
+        return {"ok": False, "error": f"market_query 内部错误: {exc}"[:300]}
+
+
+@mcp.tool()
+def search_web(query: str, n: int = 5) -> dict:
+    """工具聚合（P7）：搜索引擎代理（CCTV REST，key 服务端持有）。
+    返回 search 结果（title/url/snippet）；key 未配置或失败返回 ok:false。
+    agent 用结果的 url 作溯源，不回测搜索数量。"""
+    try:
+        return _search_web(query, max(1, min(n, 10)))
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": f"search_web 内部错误: {exc}"[:300]}
+
+
+@mcp.tool()
+def enterprise_query(kind: str, search_key: str) -> dict:
+    """工具聚合（P7）：企业数据代理（企查查/快查，key 服务端持有）。
+    kind: shareholder/invest/controller/basic/risk。
+    key 只读服务端环境变量，agent 侧永不接触密钥。未接入时返回未配说明。"""
+    return _entq(kind, search_key)
 
 
 def main():
