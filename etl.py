@@ -275,22 +275,30 @@ def build_hnsw(con) -> None:
     con.execute("CREATE INDEX chunks_hnsw ON chunks USING HNSW (embedding) WITH (metric='cosine')")
 
 
+def ingest_dossier(con, dossier: dict, code: str, do_embed: bool = True,
+                   report_path: str | None = None) -> dict:
+    """服务端可 import 的入库核心：校验由调用方完成，此处只做「拆表 + 索引 + HNSW」。
+    与 run() 共享同一序列；run() 负责开连接，服务端传入写连接。"""
+    init_db(con)
+    load_dossier(con, dossier, code, report_path)
+    ec = EmbedClient() if do_embed else None
+    stats = sync_chunks(con, dossier, code, ec)
+    rebuild_fts(con)
+    nvec = con.execute("SELECT count(*) FROM chunks WHERE embedding IS NOT NULL").fetchone()[0]
+    if nvec > 0:
+        build_hnsw(con)
+    stats["doc_vectors"] = nvec
+    _log(con, code, "etl", "ok", json.dumps(stats, ensure_ascii=False))
+    return stats
+
+
 def run(dossier_path: Path, code: str, db: Path, do_embed: bool, report_path: str | None):
     dossier = json.load(open(dossier_path, encoding="utf-8"))
     con = duckdb.connect(str(db))
     try:
-        init_db(con)
-        load_dossier(con, dossier, code, report_path)
-        ec = EmbedClient() if do_embed else None
-        stats = sync_chunks(con, dossier, code, ec)
-        rebuild_fts(con)
-        # 仅当存在向量时建 HNSW
-        nvec = con.execute("SELECT count(*) FROM chunks WHERE embedding IS NOT NULL").fetchone()[0]
-        if nvec > 0:
-            build_hnsw(con)
-        _log(con, code, "etl", "ok", json.dumps(stats, ensure_ascii=False))
+        stats = ingest_dossier(con, dossier, code, do_embed, report_path)
         print(f"[OK] {code}  chunks={stats['total']} embedded={stats['embedded']} "
-              f"reused={stats['reused']} deleted={stats['deleted']} vectors={nvec}")
+              f"reused={stats['reused']} deleted={stats['deleted']} vectors={stats['doc_vectors']}")
     finally:
         con.close()
 

@@ -37,3 +37,7 @@ docs/ETF成分股全量_2026-12-04.csv
 
 # 行情原始抓取 dump（data/mine 根目录零散件）
 data/mine/_*_market.json
+
+# 一次性挖掘脚本与校验快照（审计只留 mine.jsonl 与最终档案）
+data/mine/_make_*.py
+data/mine/_*_val.json
