@@ -491,6 +491,103 @@ def cninfo_query(tool: str, args_json: str = "{}") -> dict:
         return {"ok": False, "error": f"cninfo 查询失败: {exc}"[:250]}
 
 
+# ────────────────────────────── sec_edgar（美股/中概一手） ──────────────────────────────
+
+_SEC_UA = {"User-Agent": "dossier-lake research admin@dossier-lake.local",
+           "Accept": "application/json"}
+_SEC_TICKERS = None
+
+
+def _sec_ticker_map() -> dict:
+    global _SEC_TICKERS
+    if _SEC_TICKERS is not None:
+        return _SEC_TICKERS
+    req = urllib.request.Request("https://www.sec.gov/files/company_tickers.json", headers=_SEC_UA)
+    d = json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace"))
+    m = {v["ticker"].upper(): {"cik": int(v["cik_str"]), "title": v.get("title", "")}
+         for v in d.values()}
+    _SEC_TICKERS = m
+    return m
+
+
+def _sec_get(url: str) -> dict:
+    req = urllib.request.Request(url, headers=_SEC_UA)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8", "replace"))
+
+
+def _sec_resolve(args: dict):
+    ticker = str(args.get("ticker", "")).upper().strip()
+    if ticker:
+        e = _sec_ticker_map().get(ticker)
+        if not e:
+            return None, None
+        return int(e["cik"]), e["title"]
+    cik = args.get("cik")
+    if cik:
+        return int(str(cik).lstrip("0") or "0"), ""
+    return None, None
+
+
+def sec_edgar(tool: str, args_json: str = "{}") -> dict:
+    """SEC EDGAR 一手数据（美股/中概）。tool:
+      company: {ticker|cik} → 名称/SIC/财年
+      filings: {ticker|cik, form?(10-K/10-Q/20-F/6-K/13F…), limit?} → 近期申报列表(日期/表单/原文URL)
+      facts:   {ticker|cik, tag?(Revenues/NetIncomeLoss…)} → 该 us-gaap 标签近期数值
+    """
+    try:
+        args = json.loads(args_json) if args_json else {}
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "error": f"args_json 解析失败: {exc}"}
+    cik, title = _sec_resolve(args)
+    if cik is None:
+        return {"ok": False, "error": "需 ticker（美股/中概代码）或 cik"}
+    cik10 = f"{cik:010d}"
+    try:
+        if tool == "company":
+            d = _sec_get(f"https://data.sec.gov/submissions/CIK{cik10}.json")
+            return {"ok": True, "cik": cik, "name": d.get("name"), "ticker_title": title,
+                    "sic": d.get("sicDescription"), "fiscalYearEnd": d.get("fiscalYearEnd"),
+                    "entityType": d.get("entityType"), "formerNames": d.get("formerNames", [])[:5]}
+        if tool == "filings":
+            d = _sec_get(f"https://data.sec.gov/submissions/CIK{cik10}.json")
+            rec = d.get("filings", {}).get("recent", {})
+            forms = rec.get("form", [])
+            dates = rec.get("filingDate", [])
+            accs = rec.get("accessionNumber", [])
+            docs = rec.get("primaryDocument", [])
+            want = str(args.get("form", "")).upper().strip()
+            limit = int(args.get("limit", 20))
+            out = []
+            for i in range(len(forms)):
+                if want and want not in forms[i].upper():
+                    continue
+                acc = accs[i] if i < len(accs) else ""
+                doc = docs[i] if i < len(docs) else ""
+                url = (f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{doc}"
+                       if acc and doc else "")
+                out.append({"form": forms[i], "date": dates[i] if i < len(dates) else "",
+                            "accession": acc, "url": url})
+                if len(out) >= limit:
+                    break
+            return {"ok": True, "cik": cik, "name": d.get("name"), "count": len(out), "filings": out}
+        if tool == "facts":
+            tag = str(args.get("tag", "Revenues")).strip()
+            d = _sec_get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik10}.json")
+            node = (d.get("facts", {}).get("us-gaap", {}) or {}).get(tag)
+            if not node:
+                return {"ok": False, "error": f"未找到 us-gaap:{tag}", "cik": cik}
+            units = node.get("units", {})
+            key = "USD" if "USD" in units else (list(units)[0] if units else "")
+            vals = units.get(key, [])[-8:]
+            return {"ok": True, "cik": cik, "tag": tag, "unit": key,
+                    "values": [{"end": v.get("end"), "val": v.get("val"), "fy": v.get("fy"),
+                                "fp": v.get("fp"), "form": v.get("form")} for v in vals]}
+        return {"ok": False, "error": "tool 须为 company / filings / facts"}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": f"SEC EDGAR 查询失败: {exc}"[:250]}
+
+
 # ────────────────────────────── enterprise_query ──────────────────────────────
 
 

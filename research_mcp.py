@@ -65,6 +65,7 @@ from agent_tools import tdx_query as _tdxq
 from agent_tools import context7_query as _ctx7
 from agent_tools import deepwiki_query as _dwiki
 from agent_tools import cninfo_query as _cninfo
+from agent_tools import sec_edgar as _sec
 
 DB_PATH = os.environ.get("RESEARCH_DB", "research.duckdb")
 MCP_ENABLE_WRITE = os.environ.get("MCP_ENABLE_WRITE", "0") == "1"
@@ -650,6 +651,10 @@ TOOL_REGISTRY: dict[str, dict] = {
                "keywords": ["巨潮", "公告", "定期报告", "年报", "季报", "cninfo", "披露", "十大股东",
                             "股东明细", "北向", "香港中央结算", "陆股通", "股东户数", "筹码", "分红"],
                "params": "tool:'holders'|'northbound'|'announcements', args_json:{code, category?, keyword?}"},
+    "sec_edgar": {"provider": "sec_edgar", "fn": _sec,
+                  "desc": "SEC EDGAR 一手：美股/中概财报(us-gaap 数值)/申报/公司信息",
+                  "keywords": ["美股", "中概", "sec", "edgar", "10-K", "10-Q", "13F", "财报", "美股申报"],
+                  "params": "tool:'company'|'filings'|'facts', args_json:{ticker|cik, form?, tag?}"},
 }
 
 
