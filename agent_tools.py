@@ -525,7 +525,7 @@ def cninfo_query(tool: str, args_json: str = "{}") -> dict:
                     cands.append((a.get("announcementTime", 0), a))
             if not cands:
                 return {"ok": False, "error": "未找到该司定期报告"}
-            cands.sort(reverse=True)
+            cands.sort(key=lambda x: x[0], reverse=True)
             ts, a0 = cands[0]
             title = a0.get("announcementTitle", "")
             pdf = "https://static.cninfo.com.cn/" + a0.get("adjunctUrl", "")
