@@ -313,6 +313,68 @@ def deepwiki_query(tool: str, args_json: str = "{}") -> dict:
     return _remote_mcp_call(url, tool, args)
 
 
+# ────────────────────────────── cninfo_query（巨潮公告/定期报告） ──────────────────────────────
+
+_CNINFO_CAT = {
+    "年报": "category_ndbg_szsh", "半年报": "category_bndbg_szsh",
+    "一季报": "category_yjdbg_szsh", "三季报": "category_sjdbg_szsh",
+    "分红": "category_fxts_szsh", "业绩预告": "category_yjygjxz_szsh",
+}
+
+
+def _cninfo_orgid(code: str):
+    c = code.strip().upper().replace(".SH", "").replace(".SZ", "").replace(".BJ", "")
+    if c.startswith("6"):
+        return c, "gssh0" + c, "sse"
+    return c, "gssz0" + c, "szse"
+
+
+def cninfo_query(tool: str, args_json: str = "{}") -> dict:
+    """巨潮资讯（cninfo）公告/定期报告检索——股东明细等的一手披露原文源。
+    tool: announcements。args: {code, category?(年报/半年报/一季报/三季报/分红/业绩预告|category_xxx),
+          page?, page_size?}。
+    返回 title/date/pdf_url（原文 PDF，agent 可据此核十大股东等明细）。"""
+    import urllib.parse
+    try:
+        args = json.loads(args_json) if args_json else {}
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "error": f"args_json 解析失败: {exc}"}
+    if tool != "announcements":
+        return {"ok": False, "error": "tool 暂只支持 announcements"}
+    code = str(args.get("code", "")).strip()
+    if not code:
+        return {"ok": False, "error": "缺少 code"}
+    c6, org, column = _cninfo_orgid(code)
+    cat = args.get("category", "")
+    cat_code = _CNINFO_CAT.get(cat, cat if str(cat).startswith("category_") else "")
+    try:
+        form = {
+            "pageNum": str(args.get("page", 1)), "pageSize": str(args.get("page_size", 20)),
+            "column": column, "tabName": "fulltext", "plate": "",
+            "stock": f"{c6},{org}", "searchkey": "", "secid": "", "category": cat_code,
+            "trade": "", "seDate": "", "sortName": "", "sortType": "", "isHLtitle": "true",
+        }
+        req = urllib.request.Request(
+            "http://www.cninfo.com.cn/new/hisAnnouncement/query",
+            data=urllib.parse.urlencode(form).encode(), method="POST",
+            headers={"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+                     "User-Agent": "Mozilla/5.0", "Accept": "application/json",
+                     "Referer": f"https://www.cninfo.com.cn/new/disclosure/stock?stockCode={c6}"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            d = json.loads(r.read().decode("utf-8", "replace"))
+        import datetime as _dt
+        out = []
+        for a in (d.get("announcements") or []):
+            ts = a.get("announcementTime")
+            date = _dt.datetime.fromtimestamp(ts / 1000).strftime("%Y-%m-%d") if ts else ""
+            adj = a.get("adjunctUrl", "")
+            out.append({"title": a.get("announcementTitle", ""), "date": date,
+                        "pdf_url": ("https://static.cninfo.com.cn/" + adj) if adj else ""})
+        return {"ok": True, "code": c6, "count": len(out), "announcements": out}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": f"cninfo 查询失败: {exc}"[:250]}
+
+
 # ────────────────────────────── enterprise_query ──────────────────────────────
 
 
