@@ -41,3 +41,15 @@ data/mine/_*_market.json
 # 一次性挖掘脚本与校验快照（审计只留 mine.jsonl 与最终档案）
 data/mine/_make_*.py
 data/mine/_*_val.json
+
+# 本地枢纽挖掘档案（只在本地 main 留存，不进公开仓库；数据已入 research.duckdb）
+companies/co-*/
+companies/gz-*/
+companies/ef-*/
+companies/pa-*/
+companies/picc-*/
+companies/prov-*/
+companies/six-*/
+companies/hk-*/
+companies/601333/
+data/mine/hub_manifest.json
