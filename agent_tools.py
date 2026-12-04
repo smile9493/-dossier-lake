@@ -322,11 +322,74 @@ _CNINFO_CAT = {
 }
 
 
-def _cninfo_orgid(code: str):
+_CNINFO_STOCKLIST_URL = "http://www.cninfo.com.cn/new/data/szse_stock.json"
+
+
+def _cninfo_db():
+    import duckdb
+    path = secret("RESEARCH_DB") or os.environ.get("RESEARCH_DB") or "research.duckdb"
+    return duckdb.connect(path)
+
+
+def _cninfo_ensure_orgmap(con) -> None:
+    """一次性下载巨潮股票清单(code→真实 orgId) 落本地库，30 天刷新（改掉不可靠的拼码规则）。"""
+    con.execute("CREATE TABLE IF NOT EXISTS cninfo_orgid("
+                "code VARCHAR PRIMARY KEY, org_id VARCHAR, name VARCHAR, synced_at TIMESTAMP)")
+    try:
+        n = con.execute("SELECT count(*) FROM cninfo_orgid").fetchone()[0]
+        stale = con.execute("SELECT count(*) FROM cninfo_orgid "
+                            "WHERE synced_at < now() - INTERVAL 30 DAY").fetchone()[0]
+    except Exception:  # noqa: BLE001
+        n, stale = 0, 0
+    if n > 0 and stale == 0:
+        return
+    req = urllib.request.Request(_CNINFO_STOCKLIST_URL,
+        headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json",
+                 "Referer": "https://www.cninfo.com.cn/"})
+    d = json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace"))
+    lst = d.get("stockList") if isinstance(d, dict) else d
+    rows = [(x.get("code"), x.get("orgId"), x.get("zwjc"))
+            for x in (lst or []) if x.get("code") and x.get("orgId")]
+    if rows:
+        con.executemany("INSERT OR REPLACE INTO cninfo_orgid(code,org_id,name,synced_at) "
+                        "VALUES (?,?,?,now())", rows)
+
+
+def _cninfo_resolve(con, code: str):
     c = code.strip().upper().replace(".SH", "").replace(".SZ", "").replace(".BJ", "")
-    if c.startswith("6"):
-        return c, "gssh0" + c, "sse"
-    return c, "gssz0" + c, "szse"
+    org = None
+    if con is not None:
+        try:
+            row = con.execute("SELECT org_id FROM cninfo_orgid WHERE code=?", [c]).fetchone()
+            org = row[0] if row else None
+        except Exception:  # noqa: BLE001
+            org = None
+    if not org:  # 兜底（仅少数恰好等于拼码的股票有效）
+        org = ("gssh0" + c) if c.startswith("6") else ("gssz0" + c)
+    column = "sse" if c.startswith("6") else "szse"
+    return c, org, column
+
+
+def _cninfo_cache_get(con, code, kind, ttl_hours=24):
+    con.execute("CREATE TABLE IF NOT EXISTS cninfo_cache("
+                "code VARCHAR, kind VARCHAR, payload TEXT, fetched_at TIMESTAMP, PRIMARY KEY(code,kind))")
+    row = con.execute("SELECT payload, fetched_at FROM cninfo_cache WHERE code=? AND kind=?",
+                      [code, kind]).fetchone()
+    if not row:
+        return None
+    import datetime as _dt
+    try:
+        age = (_dt.datetime.now() - row[1]).total_seconds()
+    except Exception:  # noqa: BLE001
+        return None
+    return json.loads(row[0]) if age < ttl_hours * 3600 else None
+
+
+def _cninfo_cache_put(con, code, kind, obj) -> None:
+    con.execute("CREATE TABLE IF NOT EXISTS cninfo_cache("
+                "code VARCHAR, kind VARCHAR, payload TEXT, fetched_at TIMESTAMP, PRIMARY KEY(code,kind))")
+    con.execute("INSERT OR REPLACE INTO cninfo_cache VALUES (?,?,?,now())",
+                [code, kind, json.dumps(obj, ensure_ascii=False)])
 
 
 _CNINFO_NATURE = re.compile(r"(国有法人|境内非国有法人|境内自然人|境外法人|境外自然人|自然人|未知|其他)")
@@ -423,8 +486,13 @@ def cninfo_query(tool: str, args_json: str = "{}") -> dict:
     code = str(args.get("code", "")).strip()
     if not code:
         return {"ok": False, "error": "缺少 code"}
-    c6, org, column = _cninfo_orgid(code)
+    refresh = bool(args.get("refresh"))
+    con = None
     try:
+        con = _cninfo_db()
+        _cninfo_ensure_orgmap(con)
+        c6, org, column = _cninfo_resolve(con, code)
+
         if tool == "announcements":
             cat = args.get("category", "")
             cat_code = _CNINFO_CAT.get(cat, cat if str(cat).startswith("category_") else "")
@@ -443,6 +511,11 @@ def cninfo_query(tool: str, args_json: str = "{}") -> dict:
             return {"ok": True, "code": c6, "keyword": kw, "count": len(out), "announcements": out}
 
         if tool in ("holders", "northbound"):
+            if not refresh:
+                cached = _cninfo_cache_get(con, c6, tool)
+                if cached is not None:
+                    cached["cached"] = True
+                    return cached
             anns = _cninfo_query(f"{c6},{org}", column, "", 1, 50)
             cands = []
             for a in anns:
@@ -476,19 +549,27 @@ def cninfo_query(tool: str, args_json: str = "{}") -> dict:
             m_cnt = re.search(r"(?:普通股)?股东总数[^0-9]{0,12}([\d,]+)", text)
             total_holders = m_cnt.group(1) if m_cnt else ""
             if tool == "holders":
-                return {"ok": True, "code": c6, "report_title": title, "report_date": report_date,
-                        "pdf_url": pdf, "total_holders": total_holders,
-                        "count": len(hs), "holders": hs}
-            # northbound：巨潮十大股东里的「香港中央结算有限公司」= HKSCC 经沪深股通持有（北向）
-            nb = next((h for h in hs if "香港中央结算" in h["name"]), None)
-            return {"ok": True, "code": c6, "report_title": title, "report_date": report_date,
-                    "pdf_url": pdf, "total_holders": total_holders, "northbound": nb,
-                    "note": ("香港中央结算=北向持股(HKSCC 经沪深股通)，取自定期报告原文，独立于东财"
-                             if nb else "北向未进入该司前十名股东（占比小或已退出）")}
+                result = {"ok": True, "code": c6, "report_title": title, "report_date": report_date,
+                          "pdf_url": pdf, "total_holders": total_holders,
+                          "count": len(hs), "holders": hs}
+            else:
+                nb = next((h for h in hs if "香港中央结算" in h["name"]), None)
+                result = {"ok": True, "code": c6, "report_title": title, "report_date": report_date,
+                          "pdf_url": pdf, "total_holders": total_holders, "northbound": nb,
+                          "note": ("香港中央结算=北向持股(HKSCC 经沪深股通)，取自定期报告原文，独立于东财"
+                                   if nb else "北向未进入该司前十名股东（占比小或已退出）")}
+            _cninfo_cache_put(con, c6, tool, result)
+            return result
 
         return {"ok": False, "error": "tool 须为 announcements / holders / northbound"}
     except Exception as exc:  # noqa: BLE001
         return {"ok": False, "error": f"cninfo 查询失败: {exc}"[:250]}
+    finally:
+        if con is not None:
+            try:
+                con.close()
+            except Exception:  # noqa: BLE001
+                pass
 
 
 # ────────────────────────────── fund_query（公募基金季报十大重仓） ──────────────────────────────
