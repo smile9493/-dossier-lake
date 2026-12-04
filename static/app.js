@@ -425,6 +425,23 @@
     });
   }
 
+  /* ── 5.5 资料来源即时筛选 ─────────────────────────────────── */
+  var sf = document.getElementById('source-filter');
+  if (sf) {
+    var scards = Array.prototype.slice.call(document.querySelectorAll('.source-card'));
+    var scnt = document.getElementById('source-filter-count');
+    sf.addEventListener('input', function () {
+      var kw = sf.value.trim().toLowerCase();
+      var shown = 0;
+      scards.forEach(function (el) {
+        var ok = !kw || el.textContent.toLowerCase().indexOf(kw) !== -1;
+        el.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      });
+      if (scnt) scnt.textContent = shown + ' / ' + scards.length + ' 条';
+    });
+  }
+
   /* ── 6. 公司清单即时过滤（关键词 + 双轨/桥梁胶囊）+ 多公司勾选对比栏 ── */
   var cf = document.getElementById('co-filter');
   if (cf) {
