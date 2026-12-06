@@ -1,0 +1,795 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "洛阳栾川钼业集团股份有限公司 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（独立圆心 · 603993.SH）",
+  "root_id": "co-cmoc",
+  "company_code": "603993.SH",
+  "as_of": "2026-12-06",
+  "summary": "全球铜钴/钼钨矿业龙头A+H。鸿商产业24.93%(于泳实控24.7555%)+时代资源24.91%(宁德时代系)双控股;对外投资44家,集团成员100家;刚果金TFM/KFM为核心境外资产。8年序列px4.36→11.71,beta1.356。",
+  "core_ids": [
+   "co-cmoc",
+   "inv-hongshang",
+   "person-yu-yong",
+   "inv-era-resources",
+   "co-tfm"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cmoc",
+   "name": "洛阳栾川钼业集团股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "全球铜钴/钼钨矿业龙头(A+H,603993.SH/03993.HK,美股OTC);鸿商产业24.93%+时代资源24.91%双控股,于泳为实控人",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-CMOC-AR"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "91410000171080594J",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "1999-12-22成立;2012A股上市;2007H股上市(03993)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "427886.2035万人民币",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "刘建锋",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "员工数",
+     "value": "16122人",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "鸿商产业24.93%(于泳控制)+洛阳时代资源24.91%(宁德时代系)并列第一;对外投资44家;集团成员100家;刚果金TFM/KFM为核心资产",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px4.36/PE54.0/PB2.3419/股息率2.5229%; 2020:px6.25/PE60.7/PB3.3439/股息率0.688%; 2021:px5.58/PE28.2/PB3.0538/股息率0.5914%; 2022:px4.55/PE14.3/PB1.9324/股息率1.5659%; 2023:px5.2/PE35.1/PB2.103/股息率1.6172%; 2024:px6.65/PE10.2/PB2.2754/股息率2.2926%; 2025:px20.0/PE21.9/PB5.5078/股息率1.275%; 2026:px11.71/PE8.3/PB2.6523/股息率3.2536%",
+     "sources": [
+      "S-MKT-603993"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:43.35%; 2021:-10.72%; 2022:-18.46%; 2023:14.29%; 2024:27.88%; 2025:200.75%; 2026:-41.45%",
+     "sources": [
+      "S-MKT-603993"
+     ]
+    }
+   ],
+   "short_name": "洛阳钼业"
+  },
+  {
+   "id": "inv-hongshang",
+   "name": "鸿商产业控股集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "第一大股东,持股24.93%;于泳99%+瓦房店维斯特1%持有",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "24.93%(5,333,220,000股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91310000752458495C",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-era-resources",
+   "name": "洛阳时代资源控股有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "第二大股东,持股24.91%;宁德时代(四川)100%持有",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "24.91%(5,329,780,400股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-catl-sichuan",
+   "name": "宁德时代(四川)新能源科技有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 4,
+   "summary": "100%持时代资源;宁德时代持79.2%,穿透洛钼",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-catl",
+   "name": "宁德时代新能源科技股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 4,
+   "summary": "持宁德时代(四川)79.2%,间接持洛钼约19.73%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-yu-yong",
+   "name": "于泳",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 5,
+   "summary": "实际控制人;经鸿商产业穿透24.7555%;快查最终受益人",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "24.7555%(鸿商99%链+维斯特1%链)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "实控人"
+  },
+  {
+   "id": "gov-luoyang-sasac",
+   "name": "洛阳市人民政府国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 2,
+   "summary": "经洛阳工业控股→国宏→宁德时代四川→时代资源穿透持4.91%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hkscc-nominees",
+   "name": "HKSCC NOMINEES LIMITED",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 3,
+   "summary": "H股代理人通道,持16.84%流通H股",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "16.84%(3,603,448,200股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "陆股通(北向),持2.2%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-nonferrous-etf",
+   "name": "南方中证申万有色金属ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 1,
+   "summary": "被动指数基金,持0.43%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-chinalife",
+   "name": "中国人寿-传统普通保险产品",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 1,
+   "summary": "险资,持0.23%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-tfm",
+   "name": "刚果(金)TFM铜钴矿(境外矿山)",
+   "type": "company",
+   "status": "current",
+   "cluster": "overseas",
+   "importance": 5,
+   "summary": "境外核心铜钴矿,2024铜产能约45万吨/钴3.7万吨;2025采矿量1161.47万吨",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-CMOC-CONGO"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kfm",
+   "name": "刚果(金)KFM铜钴矿(境外矿山)",
+   "type": "company",
+   "status": "current",
+   "cluster": "overseas",
+   "importance": 4,
+   "summary": "境外铜钴矿,一期2023满产;2025-10公告投11亿美元扩建,2027二期投产新增约10万吨/年",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-CMOC-KFM"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-xinjiang-moly",
+   "name": "新疆洛钼矿业有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "持股65.1%,注册资本15.05亿,钼铜铅锌金镍开发",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cmoc-sales",
+   "name": "洛阳栾川钼业集团销售有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 1,
+   "summary": "全资销售平台,注册资本5000万",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cmoc-tungsten",
+   "name": "洛阳栾川钼业集团钨业有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "全资钨业,注册资本3亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r1",
+   "from": "person-yu-yong",
+   "to": "inv-hongshang",
+   "type": "ownership",
+   "label": "于泳99%持鸿商产业(另维斯特1%链)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 99.0
+  },
+  {
+   "id": "r2",
+   "from": "inv-hongshang",
+   "to": "co-cmoc",
+   "type": "ownership",
+   "label": "鸿商产业持24.93%(第一大股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 24.93
+  },
+  {
+   "id": "r3",
+   "from": "person-yu-yong",
+   "to": "co-cmoc",
+   "type": "ownership",
+   "label": "于泳穿透24.7555%(实控人/最终受益人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 24.7555
+  },
+  {
+   "id": "r4",
+   "from": "co-catl",
+   "to": "co-catl-sichuan",
+   "type": "ownership",
+   "label": "宁德时代持四川公司79.2%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 79.2004
+  },
+  {
+   "id": "r5",
+   "from": "co-catl-sichuan",
+   "to": "inv-era-resources",
+   "type": "ownership",
+   "label": "四川公司100%持时代资源",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r6",
+   "from": "inv-era-resources",
+   "to": "co-cmoc",
+   "type": "ownership",
+   "label": "时代资源持24.91%(第二大股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 24.91
+  },
+  {
+   "id": "r7",
+   "from": "gov-luoyang-sasac",
+   "to": "co-cmoc",
+   "type": "investment",
+   "label": "洛阳国资穿透约4.91%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 4.9097
+  },
+  {
+   "id": "r8",
+   "from": "inv-hkscc-nominees",
+   "to": "co-cmoc",
+   "type": "investment",
+   "label": "H股代理人通道持16.84%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 16.84
+  },
+  {
+   "id": "r9",
+   "from": "inv-hkscc",
+   "to": "co-cmoc",
+   "type": "investment",
+   "label": "陆股通持2.2%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 2.2
+  },
+  {
+   "id": "r10",
+   "from": "ins-nonferrous-etf",
+   "to": "co-cmoc",
+   "type": "investment",
+   "label": "有色ETF持0.43%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.43
+  },
+  {
+   "id": "r11",
+   "from": "ins-chinalife",
+   "to": "co-cmoc",
+   "type": "investment",
+   "label": "中国人寿持0.23%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.23
+  },
+  {
+   "id": "r12",
+   "from": "co-cmoc",
+   "to": "co-tfm",
+   "type": "ownership",
+   "label": "境外TFM铜钴矿(核心资产)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8",
+    "S-CMOC-CONGO"
+   ]
+  },
+  {
+   "id": "r13",
+   "from": "co-cmoc",
+   "to": "co-kfm",
+   "type": "ownership",
+   "label": "境外KFM铜钴矿,11亿美元扩建",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8",
+    "S-CMOC-KFM"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": "co-cmoc",
+   "to": "co-xinjiang-moly",
+   "type": "ownership",
+   "label": "新疆洛钼65.1%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 65.1
+  },
+  {
+   "id": "r15",
+   "from": "co-cmoc",
+   "to": "co-cmoc-sales",
+   "type": "ownership",
+   "label": "销售平台100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r16",
+   "from": "co-cmoc",
+   "to": "co-cmoc-tungsten",
+   "type": "ownership",
+   "label": "钨业100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA8",
+   "title": "同花顺快查 工商/穿透/对外投资/董监高/十大股东(2026-12-06)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-MKT-603993",
+   "title": "本地行情库 8年序列+流动性+beta实测(2026-12-06, market.duckdb)",
+   "url": "#source-mkt-603993",
+   "kind": "analysis",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-CMOC-AR",
+   "title": "洛阳栾川钼业集团股份有限公司2025年年度报告(公司披露)",
+   "url": "https://www.cmoc.com/",
+   "kind": "first_party",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-CMOC-CONGO",
+   "title": "洛阳钼业刚果(金)TFM/KFM铜钴矿扩产(巨潮公告)",
+   "url": "https://dataclouds.cninfo.com.cn/shgonggao/2025/2025-08-23/67e21df57f4211f08135fa163e957f7a.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-CMOC-KFM",
+   "title": "洛阳钼业11亿美元扩建刚果(金)KFM铜矿(2025-10)",
+   "url": "https://www.100ppi.com/news/detail-20251027-4898578.html",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "双控股股东结构:鸿商产业24.93%(于泳实控)+时代资源24.91%(宁德时代系)",
+   "text": "鸿商产业(于泳99%)持24.93%为第一大股东,洛阳时代资源(宁德时代四川100%持有)持24.91%为第二大股东;于泳穿透24.7555%为快查认定的实际控制人/最终受益人。洛阳国资经多层穿透约4.91%。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-CMOC-AR"
+   ],
+   "entity_ids": [
+    "co-cmoc",
+    "inv-hongshang",
+    "person-yu-yong",
+    "inv-era-resources"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "对外投资全量44家:境内外矿山+贸易平台+研究院",
+   "text": "快查对外投资全量44家一级主体:山东钼兴100%、北京永帛100%、施莫克(上海)100%、新疆洛钼65.1%、洛阳钼业销售100%、钨业100%、金属材料100%、栾川三道庄/大东坡等矿业、国创智能矿山研究院20%、洛阳国际大酒店100%。集团成员100家。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-cmoc",
+    "co-xinjiang-moly",
+    "co-cmoc-tungsten",
+    "co-cmoc-sales"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型拆分(2026-06-30):双产业资本+H股通道+ETF+险资",
+   "text": "前十:鸿商产业24.93%(民企产业资本)、时代资源24.91%(宁德时代系产业资本)、HKSCC16.84%(H股)、香港中央结算2.2%(陆股通)、南方有色ETF0.43%、万家有色ETF0.27%、中国人寿0.23%(险资)、天弘有色ETF0.21%、华夏细分有色ETF0.18%、嘉实稀有金属ETF0.17%。无自然人股东进前十。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-cmoc",
+    "inv-hongshang",
+    "inv-era-resources",
+    "inv-hkscc-nominees"
+   ]
+  },
+  {
+   "id": "f-overseas",
+   "title": "境外层:刚果(金)TFM/KFM为核心资产;A+H+美股OTC",
+   "text": "A股603993(2012)、H股03993.HK(2007)、美股OTC CMCLY。境外矿山:刚果(金)TFM铜钴矿(2024铜产能约45万吨/钴3.7万吨,2025采矿量1161.47万吨)、KFM铜钴矿(2023满产,2025-10投11亿美元扩建,2027二期新增约10万吨/年)。再下层BVI/开曼SPV未公开即为边界。",
+   "sources": [
+    "S-CMOC-CONGO",
+    "S-CMOC-KFM",
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-cmoc",
+    "co-tfm",
+    "co-kfm"
+   ]
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px4.36/PE54.0/PB2.3419/股息率2.5229%; 2020:px6.25/PE60.7/PB3.3439/股息率0.688%; 2021:px5.58/PE28.2/PB3.0538/股息率0.5914%; 2022:px4.55/PE14.3/PB1.9324/股息率1.5659%; 2023:px5.2/PE35.1/PB2.103/股息率1.6172%; 2024:px6.65/PE10.2/PB2.2754/股息率2.2926%; 2025:px20.0/PE21.9/PB5.5078/股息率1.275%; 2026:px11.71/PE8.3/PB2.6523/股息率3.2536%。由收盘价自算年度收益率: 2020:43.35%; 2021:-10.72%; 2022:-18.46%; 2023:14.29%; 2024:27.88%; 2025:200.75%; 2026:-41.45%。流动性: 日均成交额42.22亿元, 换手率1.355%, 自由流通市值3780.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-MKT-603993"
+   ],
+   "entity_ids": [
+    "co-cmoc"
+   ]
+  },
+  {
+   "id": "f-beta",
+   "title": "相对沪深300的beta与相关系数（客观计算,含窗口）",
+   "text": "本地DuckDB日频收盘价,对沪深300(SH000300)日收益回归,窗口2024-01-01至2026-11-20,n=697: beta=1.356, 相关系数=0.527。仅记录计算结果与样本窗口,不含配置/风险结论。",
+   "sources": [
+    "S-MKT-603993"
+   ],
+   "entity_ids": [
+    "co-cmoc"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "1999-12-22",
+   "title": "公司成立",
+   "text": "洛阳栾川钼业集团有限责任公司成立,后改制股份公司。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-cmoc"
+   ]
+  },
+  {
+   "date": "2007-04-26",
+   "title": "H股上市",
+   "text": "03993.HK港交所上市。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-cmoc"
+   ]
+  },
+  {
+   "date": "2012-10-09",
+   "title": "A股上市",
+   "text": "603993.SH上交所主板上市。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-cmoc"
+   ]
+  },
+  {
+   "date": "2023-01-01",
+   "title": "KFM一期满产",
+   "text": "刚果(金)KFM铜钴矿一期达产。",
+   "sources": [
+    "S-CMOC-KFM"
+   ],
+   "entity_ids": [
+    "co-kfm"
+   ]
+  },
+  {
+   "date": "2025-10-27",
+   "title": "KFM扩建",
+   "text": "公告投资11亿美元扩建KFM铜矿,计划2027年二期投产。",
+   "sources": [
+    "S-CMOC-KFM"
+   ],
+   "entity_ids": [
+    "co-kfm"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "4.36–20.0元",
+   "sources": [
+    "S-MKT-603993"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 8.3 / PB 2.6523 / 股息率 3.2536%",
+   "sources": [
+    "S-MKT-603993"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额42.22亿元 · 换手率1.355% · 自由流通市值3780.0亿元",
+   "sources": [
+    "S-MKT-603993"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ],
+ "assets": []
+}

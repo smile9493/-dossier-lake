@@ -1,0 +1,2350 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "潍柴动力股份有限公司 完整资本网络调查",
+  "subtitle": "雅戈尔级证据标准 · 一司一档 · 公开披露与官方登记",
+  "root_id": "co-weichai",
+  "company_code": "000338.SZ",
+  "as_of": "2026-12-06",
+  "summary": "山东国资三层控股(潍柴控股16.61%/穿透约14.88%)+H股结算22.39%；2025营收2318.09亿元(+7.47%)/归母109.31亿元(-4.15%)；凯傲113亿欧元；对外投资64家；A+H双上市。",
+  "core_ids": [
+   "co-weichai",
+   "gov-sd-sasac",
+   "inv-sd-heavy",
+   "inv-weichai-holding",
+   "co-kion"
+  ],
+  "language": "zh-CN",
+  "navigation": [
+   {
+    "label": "资本与股东结构",
+    "target": "section-capital"
+   },
+   {
+    "label": "业务与利润结构",
+    "target": "section-business"
+   },
+   {
+    "label": "控制链与关键人",
+    "target": "section-control"
+   },
+   {
+    "label": "资本运作与事件",
+    "target": "section-events"
+   },
+   {
+    "label": "问题",
+    "target": "questions"
+   },
+   {
+    "label": "档案",
+    "target": "archives"
+   },
+   {
+    "label": "时间线",
+    "target": "timeline"
+   },
+   {
+    "label": "来源",
+    "target": "sources"
+   }
+  ],
+  "snapshot_at": "2026-12-06"
+ },
+ "entities": [
+  {
+   "id": "co-weichai",
+   "name": "潍柴动力股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H动力总成龙头(000338.SZ/02338.HK);山东重工集团经潍柴控股持16.61%,山东省国资委为最终实控,马常海为工商口径最终受益人",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-WM-AR"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "913700007456765902",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "2002-12-23成立;2004A股上市;2004H股上市",
+     "sources": [
+      "S-KUAICHA8",
+      "S-WM-HK"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "864022.0621万人民币",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "马常海",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "员工数",
+     "value": "101440人",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "2025营业收入",
+     "value": "2,318.09亿元，同比+7.47%",
+     "sources": [
+      "S-WM-AR",
+      "S-WM-CNS"
+     ]
+    },
+    {
+     "label": "2025归母净利润",
+     "value": "109.31亿元，同比-4.15%；扣非96.6亿元（年报点评口径）",
+     "sources": [
+      "S-WM-AR",
+      "S-WM-9F"
+     ]
+    },
+    {
+     "label": "A+H上市",
+     "value": "A股000338.SZ 2004-08-31；H股02338.HK 2004-04-30",
+     "sources": [
+      "S-KUAICHA8",
+      "S-WM-HK"
+     ]
+    },
+    {
+     "label": "总股本/注册资本",
+     "value": "注册资本864,022.0621万元人民币",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "员工人数",
+     "value": "101,440人（快查登记口径）",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "动力总成地位",
+     "value": "2024年重卡行业销量下滑1%背景下发动机份额38.7%（媒体报道口径）",
+     "sources": [
+      "S-WM-SINA"
+     ]
+    },
+    {
+     "label": "新增长曲线",
+     "value": "大缸径发动机与AIDC发电设备被年报点评单列，未单列收入",
+     "sources": [
+      "S-WM-9F",
+      "S-WM-DFCF"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "山东国资体系:山东重工→潍柴控股16.61%,国资穿透约14.88%;对外投资64家;集团成员含德国凯傲(KION)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px15.88/PE13.0/PB2.9384/股息率2.7078%; 2020:px15.79/PE13.7/PB2.5989/股息率1.8113%; 2021:px17.89/PE15.6/PB2.2906/股息率2.3365%; 2022:px10.18/PE19.0/PB1.2647/股息率2.7272%; 2023:px13.65/PE14.7/PB1.5795/股息率2.7919%; 2024:px13.7/PE11.0/PB1.4376/股息率4.8476%; 2025:px17.2/PE12.6/PB1.6479/股息率4.0813%; 2026:px18.18/PE12.4/PB1.6708/股息率4.901%",
+     "sources": [
+      "S-MKT-000338"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:-0.57%; 2021:13.3%; 2022:-43.1%; 2023:34.09%; 2024:0.37%; 2025:25.55%; 2026:5.7%",
+     "sources": [
+      "S-MKT-000338"
+     ]
+    }
+   ],
+   "short_name": "潍柴动力"
+  },
+  {
+   "id": "gov-sd-sasac",
+   "name": "山东省人民政府国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "最终实控人:持山东重工70%,穿透潍柴14.88%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "约14.8786%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "控制链终值",
+     "value": "持山东重工70%；快查穿透至潍柴动力约14.88%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "investor｜最终实控人:持山东重工70%,穿透潍柴14.88%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-sd-heavy",
+   "name": "山东重工集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "山东省国资委70%持有,100%持潍柴控股集团",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "91370000690641760Y",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "集团层级",
+     "value": "山东发展投资持山东重工20%；山东重工100%持潍柴控股",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "investor｜山东省国资委70%持有,100%持潍柴控股集团",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-weichai-holding",
+   "name": "潍柴控股集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "控股股东,持16.61%(受限流通股+A股);山东重工100%持有",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "16.61%(1,422,550,620股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91370700165420898Q",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "控股股东",
+     "value": "持潍柴动力16.61%（工商口径）；2026-06-30十大股东16.42%",
+     "sources": [
+      "S-KUAICHA8",
+      "S-WM-REG-TOP"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "investor｜控股股东,持16.61%(受限流通股+A股);山东重工100%持有",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-sd-develop",
+   "name": "山东发展投资控股集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 2,
+   "summary": "持山东重工20%(山东省国资委97.88%持),穿透约3.32%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "主体性质",
+     "value": "investor｜持山东重工20%(山东省国资委97.88%持),穿透约3.32%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-weifang-invest",
+   "name": "潍坊市投资集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 2,
+   "summary": "第四大股东,持3.42%;潍坊市国资委93.23%持有",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "主体性质",
+     "value": "investor｜第四大股东,持3.42%;潍坊市国资委93.23%持有",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-ma-changhai",
+   "name": "马常海",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 4,
+   "summary": "董事长/法定代表人;快查工商口径人事财务控制人(最终受益人)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "董事长",
+     "value": "工商口径法定代表人/人事财务控制人",
+     "sources": [
+      "S-KUAICHA8",
+      "S-WM-REG-DJG"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "person｜董事长/法定代表人;快查工商口径人事财务控制人(最终受益人)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长"
+  },
+  {
+   "id": "inv-hkscc-agent",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 4,
+   "summary": "H股代理人通道,持22.39%流通H股(第一大股东)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "22.39%(1,939,031,455股H股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "H股结算口径",
+     "value": "2026-06-30持股22.39%，H股名义持有人非实益股东",
+     "sources": [
+      "S-WM-REG-TOP"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "institution｜H股代理人通道,持22.39%流通H股(第一大股东)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 3,
+   "summary": "陆股通(北向),持13.78%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "13.78%(1,193,652,714股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "陆股通",
+     "value": "2026-06-30持股13.78%",
+     "sources": [
+      "S-WM-REG-TOP"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "institution｜陆股通(北向),持13.78%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "ins-chinalife",
+   "name": "中国人寿-传统普通保险产品",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "险资,持1.28%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "险资",
+     "value": "中国人寿传统普通保险产品账户2026-06-30持股1.28%",
+     "sources": [
+      "S-WM-REG-TOP"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "institution｜险资,持1.28%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-ivm",
+   "name": "奥地利IVM技术咨询维也纳有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "境外产业股东,持1.16%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "境外产业股东",
+     "value": "奥地利IVM技术咨询维也纳持股1.16%",
+     "sources": [
+      "S-WM-REG-TOP"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "investor｜境外产业股东,持1.16%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-tan-xuguang",
+   "name": "谭旭光",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 3,
+   "summary": "自然人股东,持0.68%(第7大股东)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.68%(58,842,596股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "个人股东",
+     "value": "谭旭光2026-06-30持股0.68%",
+     "sources": [
+      "S-WM-REG-TOP"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "person｜自然人股东,持0.68%(第7大股东)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-hu-zhongxiang",
+   "name": "胡中祥",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 2,
+   "summary": "自然人股东,持0.54%(第10大股东)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.54%(46,404,356股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "个人股东",
+     "value": "胡中祥2026-06-30持股0.54%",
+     "sources": [
+      "S-WM-REG-TOP"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "person｜自然人股东,持0.54%(第10大股东)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-kion",
+   "name": "德国凯傲集团(KION Group,凯傲股份公司)",
+   "type": "company",
+   "status": "current",
+   "cluster": "overseas",
+   "importance": 5,
+   "summary": "德国上市叉车/智慧物流子公司(KION:DE000KBX1006),2025收入113亿欧元;MSCI ESG AAA",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-WM-KION",
+    "S-WM-AR"
+   ],
+   "fields": [
+    {
+     "label": "2025收入",
+     "value": "113亿欧元；林德/斯蒂尔叉车业务82.7亿欧元，德马泰克供应链解决方案",
+     "sources": [
+      "S-WM-AR",
+      "S-WM-ARFULL"
+     ]
+    },
+    {
+     "label": "上市地",
+     "value": "德国凯傲集团KION Group，法兰克福上市；潍柴控股",
+     "sources": [
+      "S-KUAICHA8",
+      "S-WM-ARFULL"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "company｜德国上市叉车/智慧物流子公司(KION:DE000KBX1006),2025收入113亿欧元;MSCI ESG AAA",
+     "sources": [
+      "S-KUAICHA8",
+      "S-WM-KION"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8,S-WM-KION",
+     "sources": [
+      "S-KUAICHA8",
+      "S-WM-KION"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "潍柴动力通过境外平台控股凯傲集团,为A股公司中少数控股德国上市公司的案例;2025年凯傲收入113亿欧元",
+     "sources": [
+      "S-WM-KION",
+      "S-WM-AR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-ballard",
+   "name": "潍柴巴拉德氢能科技有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "持股51%,氢燃料电池(2018-11),注册资本11亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "氢能合资",
+     "value": "2018-11-26设立，潍柴持股51%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "institution｜持股51%,氢燃料电池(2018-11),注册资本11亿",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-weichai-power",
+   "name": "潍柴(潍坊)电力设备成套有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "new",
+   "importance": 1,
+   "summary": "全资(2024-04),注册资本1亿,发电机组/储能",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "对外投资",
+     "value": "潍柴(潍坊)电力设备成套100%（快查对外投资口径）",
+     "sources": [
+      "S-WM-REG-INV"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "company｜全资(2024-04),注册资本1亿,发电机组/储能",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-weichai-digital",
+   "name": "潍柴数字科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 1,
+   "summary": "全资(2019-04),注册资本1亿,工业互联网",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "对外投资",
+     "value": "潍柴数字科技100%",
+     "sources": [
+      "S-WM-REG-INV"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "company｜全资(2019-04),注册资本1亿,工业互联网",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-shanxi-wuxing",
+   "name": "山东五星车辆股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 1,
+   "summary": "持股62%(2022-08),注册资本3000万",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "对外投资",
+     "value": "山东五星车辆62%",
+     "sources": [
+      "S-WM-REG-INV"
+     ]
+    },
+    {
+     "label": "主体性质",
+     "value": "company｜持股62%(2022-08),注册资本3000万",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "证据口径",
+     "value": "来源：S-KUAICHA8",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r1",
+   "from": "gov-sd-sasac",
+   "to": "inv-sd-heavy",
+   "type": "ownership",
+   "label": "山东省国资委持山东重工70%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 70.0
+  },
+  {
+   "id": "r2",
+   "from": "inv-sd-heavy",
+   "to": "inv-weichai-holding",
+   "type": "ownership",
+   "label": "山东重工100%持潍柴控股",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r3",
+   "from": "inv-weichai-holding",
+   "to": "co-weichai",
+   "type": "ownership",
+   "label": "潍柴控股持16.61%(控股股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 16.61
+  },
+  {
+   "id": "r4",
+   "from": "gov-sd-sasac",
+   "to": "co-weichai",
+   "type": "ownership",
+   "label": "山东省国资委穿透约14.88%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 14.8786
+  },
+  {
+   "id": "r5",
+   "from": "inv-sd-develop",
+   "to": "inv-sd-heavy",
+   "type": "investment",
+   "label": "山东发展持山东重工20%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 20.0
+  },
+  {
+   "id": "r6",
+   "from": "inv-weifang-invest",
+   "to": "co-weichai",
+   "type": "investment",
+   "label": "潍坊市投资集团持3.42%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 3.42
+  },
+  {
+   "id": "r7",
+   "from": "person-ma-changhai",
+   "to": "co-weichai",
+   "type": "control",
+   "label": "工商口径人事财务控制人(最终受益人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ]
+  },
+  {
+   "id": "r8",
+   "from": "inv-hkscc-agent",
+   "to": "co-weichai",
+   "type": "investment",
+   "label": "H股代理人通道持22.39%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 22.39
+  },
+  {
+   "id": "r9",
+   "from": "inv-hkscc",
+   "to": "co-weichai",
+   "type": "investment",
+   "label": "陆股通持13.78%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 13.78
+  },
+  {
+   "id": "r10",
+   "from": "ins-chinalife",
+   "to": "co-weichai",
+   "type": "investment",
+   "label": "中国人寿持1.28%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.28
+  },
+  {
+   "id": "r11",
+   "from": "inv-ivm",
+   "to": "co-weichai",
+   "type": "investment",
+   "label": "奥地利IVM持1.16%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.17
+  },
+  {
+   "id": "r12",
+   "from": "person-tan-xuguang",
+   "to": "co-weichai",
+   "type": "investment",
+   "label": "谭旭光持0.68%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.68
+  },
+  {
+   "id": "r13",
+   "from": "person-hu-zhongxiang",
+   "to": "co-weichai",
+   "type": "investment",
+   "label": "胡中祥持0.54%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.54
+  },
+  {
+   "id": "r14",
+   "from": "co-weichai",
+   "to": "co-kion",
+   "type": "ownership",
+   "label": "控股德国凯傲集团(KION),2025收入113亿欧元",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8",
+    "S-WM-KION"
+   ]
+  },
+  {
+   "id": "r15",
+   "from": "co-weichai",
+   "to": "co-ballard",
+   "type": "ownership",
+   "label": "潍柴巴拉德氢能51%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 51.0
+  },
+  {
+   "id": "r16",
+   "from": "co-weichai",
+   "to": "co-weichai-power",
+   "type": "ownership",
+   "label": "潍坊电力设备100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r17",
+   "from": "co-weichai",
+   "to": "co-weichai-digital",
+   "type": "ownership",
+   "label": "潍柴数字科技100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r18",
+   "from": "co-weichai",
+   "to": "co-shanxi-wuxing",
+   "type": "ownership",
+   "label": "山东五星车辆62%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 62.0
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA8",
+   "title": "同花顺快查 工商/穿透/对外投资/董监高/十大股东(2026-12-06)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-MKT-000338",
+   "title": "本地行情库 8年序列+流动性+beta实测(2026-12-06, market.duckdb)",
+   "url": "#source-mkt-000338",
+   "kind": "analysis",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-WM-AR",
+   "title": "潍柴动力股份有限公司2025年年度报告摘要(公司披露,营收2318.09亿/归母109.31亿)",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225037558.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-WM-HK",
+   "title": "潍柴动力 02338.HK 香港主板上市(港交所年报)",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0429/2025042903525.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-WM-KION",
+   "title": "21世纪经济报道:潍柴动力2025年报,德国凯傲集团收入113亿欧元",
+   "url": "https://www.21jingji.com/article/20260327/herald/bceea68ca49f898596bba42ed1a7b0e8.html",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-WM-ARFULL",
+   "title": "潍柴动力2025年年度报告全文（巨潮资讯网）：凯傲收入113亿欧元/叉车82.7亿欧元",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225037559.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "潍柴动力股份有限公司",
+   "published_at": "2026-03-27",
+   "locator": "第三节管理层讨论与分析"
+  },
+  {
+   "id": "S-WM-CNS",
+   "title": "中新网山东：潍柴动力2025年营收2318亿元、归母净利109亿元、凯傲113亿欧元",
+   "url": "https://www.sd.chinanews.com.cn/2/2026/0327/100861.html",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "中国新闻网",
+   "published_at": "2026-03-27",
+   "locator": "业绩报道"
+  },
+  {
+   "id": "S-WM-BIGGO",
+   "title": "潍柴动力2025年报：增收不增利，营收2318.09亿元、净利微降4%",
+   "url": "https://finance.biggo.com.tw/news/W-LFLZ0Bga3fZL9MDcCe",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "BigGo财经",
+   "published_at": "2026-03-26",
+   "locator": "年报解读"
+  },
+  {
+   "id": "S-WM-HKEX",
+   "title": "潍柴动力02338.HK港交所年报与A+H两地上市披露",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0429/2025042903525.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "香港交易所披露易",
+   "published_at": "2025-04-29",
+   "locator": "年度业绩公告"
+  },
+  {
+   "id": "S-WM-9F",
+   "title": "年报点评：2025营收2318.1亿/归母109.3亿/扣非96.6亿，AIDC发电业务",
+   "url": "https://www.9fzt.com/detail/sz_000338_10_828256489392.html",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "publisher": "九方智投",
+   "published_at": "2026-03-30",
+   "locator": "年报点评"
+  },
+  {
+   "id": "S-WM-SINA",
+   "title": "新浪财经：2024年重卡行业销量下滑1%，潍柴发动机份额38.7%",
+   "url": "https://finance.sina.com.cn/stock/relnews/cn/2025-04-11/doc-inesusvs4900307.shtml",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "新浪财经",
+   "published_at": "2025-04-11",
+   "locator": "2024年报解读"
+  },
+  {
+   "id": "S-WM-DFCF",
+   "title": "大缸径发动机与重卡景气修复、新能源布局研报",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202506061685720151_1.pdf",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "publisher": "东方财富研究",
+   "published_at": "2025-06-05",
+   "locator": "深度报告"
+  },
+  {
+   "id": "S-WM-REG-TOP",
+   "title": "快查实测：十大股东2026-06-30（H股代理人22.39%/潍柴控股16.42%/陆股通13.78%）",
+   "url": "#source-wm-top10",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_stock_ten_hold"
+  },
+  {
+   "id": "S-WM-REG-DJG",
+   "title": "快查实测：董监高名单与任职起止/持股/薪酬",
+   "url": "#source-wm-djg",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_main_person_djg"
+  },
+  {
+   "id": "S-WM-REG-INV",
+   "title": "快查实测：一级对外投资total=64，氢能/电力设备/数字科技",
+   "url": "#source-wm-inv",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_invest_abroad"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "山东国资链:山东省国资委→山东重工(70%)→潍柴控股(100%)→持16.61%",
+   "text": "山东省国资委持山东重工70%,山东重工100%持潍柴控股,潍柴控股持潍柴动力16.61%为控股股东,国资穿透约14.88%;山东发展投资持山东重工20%。董事长马常海为工商口径人事财务控制人。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-WM-AR"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "gov-sd-sasac",
+    "inv-sd-heavy",
+    "inv-weichai-holding"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "对外投资全量64家:动力总成+氢能+智慧物流(德国凯傲)",
+   "text": "快查对外投资全量64家一级主体:潍柴(潍坊)电力设备100%、潍柴(山东)动力总成34%、青岛智慧重工10%、山东五星车辆62%、启星机械62%、重庆金福100%、凯傲(济南)叉车5%、潍柴数字科技100%、潍柴新能源动力70%、潍柴巴拉德氢能51%、湖州盈灿基金99.99%、潍柴液压传动51%等。核心境外资产为控股德国凯傲集团(KION)。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-WM-KION"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "co-kion",
+    "co-ballard",
+    "co-weichai-digital"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型拆分(2026-06-30):山东国资+H股通道+陆股通+险资+外资QFII+自然人",
+   "text": "前十:香港中央结算代理人22.39%(H股)、潍柴控股16.42%(山东国资)、香港中央结算13.78%(陆股通)、潍坊市投资3.42%(地方国资)、中国人寿1.28%(险资)、奥地利IVM1.16%(外资产业股东)、谭旭光0.68%(个人)、法国巴黎银行0.63%(QFII)、花旗环球0.56%(QFII)、胡中祥0.54%(个人)。个人股东2席。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "inv-weichai-holding",
+    "inv-hkscc-agent",
+    "person-tan-xuguang"
+   ]
+  },
+  {
+   "id": "f-overseas",
+   "title": "境外层:控股德国上市凯傲集团(KION);A+H双上市",
+   "text": "A股000338(2004)、H股02338.HK(2004)。核心境外平台为德国凯傲集团(KION Group,法兰克福上市),2025年收入113亿欧元,叉车/智慧物流龙头(林德、斯蒂尔品牌),MSCI ESG评级AAA;奥地利IVM为持股1.16%的境外产业股东。凯傲下层子公司/BVI SPV不公开即为边界。",
+   "sources": [
+    "S-WM-KION",
+    "S-WM-HK",
+    "S-WM-AR"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "co-kion",
+    "inv-ivm"
+   ]
+  },
+  {
+   "id": "f-financial",
+   "title": "财务基线(只记数据):2025营收2318.09亿(+7.47%)/归母净利109.31亿(-4.15%)",
+   "text": "公司2025年报:营业收入2318.09亿元(同比+7.47%),归母净利润109.31亿元(同比-4.15%);德国凯傲集团2025收入113亿欧元。仅记录披露数据,不含投资判断。",
+   "sources": [
+    "S-WM-AR",
+    "S-WM-KION"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "co-kion"
+   ]
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px15.88/PE13.0/PB2.9384/股息率2.7078%; 2020:px15.79/PE13.7/PB2.5989/股息率1.8113%; 2021:px17.89/PE15.6/PB2.2906/股息率2.3365%; 2022:px10.18/PE19.0/PB1.2647/股息率2.7272%; 2023:px13.65/PE14.7/PB1.5795/股息率2.7919%; 2024:px13.7/PE11.0/PB1.4376/股息率4.8476%; 2025:px17.2/PE12.6/PB1.6479/股息率4.0813%; 2026:px18.18/PE12.4/PB1.6708/股息率4.901%。由收盘价自算年度收益率: 2020:-0.57%; 2021:13.3%; 2022:-43.1%; 2023:34.09%; 2024:0.37%; 2025:25.55%; 2026:5.7%。流动性: 日均成交额27.04亿元, 换手率2.075%, 自由流通市值1750.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-MKT-000338"
+   ],
+   "entity_ids": [
+    "co-weichai"
+   ]
+  },
+  {
+   "id": "f-beta",
+   "title": "相对沪深300的beta与相关系数（客观计算,含窗口）",
+   "text": "本地DuckDB日频收盘价,对沪深300(SH000300)日收益回归,窗口2024-01-01至2026-11-20,n=697: beta=1.249, 相关系数=0.552。仅记录计算结果与样本窗口,不含配置/风险结论。",
+   "sources": [
+    "S-MKT-000338"
+   ],
+   "entity_ids": [
+    "co-weichai"
+   ]
+  },
+  {
+   "title": "2025增收不增利",
+   "text": "营收+7.47%至2318.09亿元，归母净利-4.15%至109.31亿元，扣非96.6亿元；媒体与年报全文口径一致。",
+   "sources": [
+    "S-WM-AR",
+    "S-WM-CNS",
+    "S-WM-9F"
+   ],
+   "entity_ids": [
+    "co-weichai"
+   ],
+   "confidence": "high",
+   "id": "f-wm-08"
+  },
+  {
+   "title": "凯傲叉车与供应链双支柱",
+   "text": "凯傲2025收入113亿欧元，叉车业务82.7亿欧元；德马泰克供应链解决方案为另一支柱。",
+   "sources": [
+    "S-WM-ARFULL",
+    "S-WM-KION"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "co-kion"
+   ],
+   "confidence": "high",
+   "id": "f-wm-09"
+  },
+  {
+   "title": "重卡发动机份额",
+   "text": "2024年重卡行业销量下滑1%，潍柴发动机份额38.7%（媒体引年报）。",
+   "sources": [
+    "S-WM-SINA"
+   ],
+   "entity_ids": [
+    "co-weichai"
+   ],
+   "confidence": "medium",
+   "id": "f-wm-10"
+  },
+  {
+   "title": "H股代理人非实益",
+   "text": "香港中央结算(代理人)22.39%为H股名义持有人，不能等同单一机构持仓。",
+   "sources": [
+    "S-WM-REG-TOP"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "inv-hkscc-agent"
+   ],
+   "confidence": "high",
+   "id": "f-wm-11"
+  },
+  {
+   "title": "个人股东两席",
+   "text": "谭旭光0.68%、胡中祥0.54%，逐字引用十大股东终值不自算。",
+   "sources": [
+    "S-WM-REG-TOP"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "person-tan-xuguang",
+    "person-hu-zhongxiang"
+   ],
+   "confidence": "high",
+   "id": "f-wm-12"
+  },
+  {
+   "title": "氢能路径",
+   "text": "潍柴巴拉德氢能51%，2018-11-26设立；氢能为对外投资独立方向。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-WM-REG-INV"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "co-ballard"
+   ],
+   "confidence": "high",
+   "id": "f-wm-13"
+  },
+  {
+   "title": "8年序列与beta",
+   "text": "收盘价10.18–18.18元；beta1.249/相关0.552，样本窗口与n已记录。",
+   "sources": [
+    "S-MKT-000338"
+   ],
+   "entity_ids": [
+    "co-weichai"
+   ],
+   "confidence": "high",
+   "id": "f-wm-14"
+  }
+ ],
+ "sections": [
+  {
+   "id": "section-capital",
+   "title": "资本与股东结构",
+   "kicker": "资本",
+   "intro": "山东国资三层控股 + H股结算/陆股通/险资/外资产业股东/自然人混合。",
+   "blocks": [
+    {
+     "title": "三层国资控制链与终值",
+     "text": "山东省国资委持山东重工70%，山东发展投资持20%；山东重工100%持潍柴控股，潍柴控股持上市主体16.61%为控股股东；快查穿透终值约14.88%逐字引用，不将各层比例相乘还原。",
+     "sources": [
+      "S-KUAICHA8"
+     ],
+     "entity_ids": [
+      "co-weichai",
+      "gov-sd-sasac",
+      "inv-sd-heavy",
+      "inv-weichai-holding"
+     ]
+    },
+    {
+     "title": "十大股东（2026-06-30）",
+     "text": "香港中央结算(代理人)22.39%为H股名义托管；潍柴控股16.42%；香港中央结算(陆股通)13.78%；潍坊市投资3.42%；中国人寿1.28%；奥地利IVM1.16%；谭旭光0.68%；法国巴黎银行0.63%；花旗环球0.56%；胡中祥0.54%。",
+     "sources": [
+      "S-WM-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-weichai",
+      "inv-hkscc-agent",
+      "inv-hkscc",
+      "ins-chinalife",
+      "inv-ivm",
+      "person-tan-xuguang",
+      "person-hu-zhongxiang"
+     ]
+    },
+    {
+     "title": "A+H双平台与登记边界",
+     "text": "A股2004-08-31上市、H股02338.HK 2004-04-30上市；H股经香港中央结算(代理人)托管，CCASS下层个人持仓不公开；董事长马常海为工商口径人事财务控制人，与国资实控口径并存。",
+     "sources": [
+      "S-KUAICHA8",
+      "S-WM-HK",
+      "S-WM-REG-DJG"
+     ],
+     "entity_ids": [
+      "co-weichai",
+      "inv-hkscc-agent",
+      "person-ma-changhai"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-business",
+   "title": "业务与利润结构",
+   "kicker": "主业",
+   "intro": "重卡动力总成为根、德国凯傲智慧物流为海外支柱、氢能与大缸径为增量。",
+   "blocks": [
+    {
+     "title": "2025损益基线",
+     "text": "营业收入2,318.09亿元（同比+7.47%），归母净利润109.31亿元（同比-4.15%），扣非归母96.6亿元（年报点评口径）；呈现增收不增利。",
+     "sources": [
+      "S-WM-AR",
+      "S-WM-9F",
+      "S-WM-CNS"
+     ],
+     "entity_ids": [
+      "co-weichai"
+     ]
+    },
+    {
+     "title": "动力总成与重卡周期",
+     "text": "2024年重卡行业销量下滑1%背景下，潍柴发动机份额38.7%（媒体口径）；大缸径发动机与AIDC发电设备被年报点评单列为价值重估方向，年报未单列其收入，不外推。",
+     "sources": [
+      "S-WM-SINA",
+      "S-WM-9F",
+      "S-WM-DFCF"
+     ],
+     "entity_ids": [
+      "co-weichai"
+     ]
+    },
+    {
+     "title": "凯傲海外板块",
+     "text": "控股德国上市凯傲集团2025收入113亿欧元；林德、斯蒂尔叉车业务82.7亿欧元，德马泰克供应链解决方案为另一支柱；境外下层BVI/SPV不公开为数据边界。",
+     "sources": [
+      "S-WM-ARFULL",
+      "S-WM-KION"
+     ],
+     "entity_ids": [
+      "co-weichai",
+      "co-kion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-control",
+   "title": "控制链与关键人",
+   "kicker": "治理",
+   "intro": "人事财务控制人与国资实控人两条口径并列；董监高持股薪酬按法定披露。",
+   "blocks": [
+    {
+     "title": "控制口径并列",
+     "text": "快查穿透约14.88%与工商链条“国资委→山东重工→潍柴控股→16.61%”并存；不将两条口径合并为新百分比。",
+     "sources": [
+      "S-KUAICHA8"
+     ],
+     "entity_ids": [
+      "co-weichai",
+      "gov-sd-sasac",
+      "inv-weichai-holding"
+     ]
+    },
+    {
+     "title": "关键人",
+     "text": "马常海任董事长/法定代表人（工商口径）；谭旭光、胡中祥同时进入十大股东（0.68%、0.54%），逐字引用快查终值。",
+     "sources": [
+      "S-KUAICHA8",
+      "S-WM-REG-TOP",
+      "S-WM-REG-DJG"
+     ],
+     "entity_ids": [
+      "co-weichai",
+      "person-ma-changhai",
+      "person-tan-xuguang",
+      "person-hu-zhongxiang"
+     ]
+    },
+    {
+     "title": "对外投资版图",
+     "text": "一级对外投资total=64：电力设备100%、数字科技100%、五星车辆62%、巴拉德氢能51%、动力总成34%、凯傲(济南)叉车5%；控股/参股分类记录。",
+     "sources": [
+      "S-WM-REG-INV"
+     ],
+     "entity_ids": [
+      "co-weichai",
+      "co-weichai-power",
+      "co-weichai-digital",
+      "co-ballard",
+      "co-shanxi-wuxing",
+      "co-kion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-events",
+   "title": "资本运作与事件",
+   "kicker": "事件",
+   "intro": "成立—A+H上市—氢能合资—2025年报披露，时间线只记公开事实。",
+   "blocks": [
+    {
+     "title": "A+H与产业合资",
+     "text": "2002-12-23设立；2004年A/H两地上市；2018-11-26与巴拉德设氢能合资（51%）。",
+     "sources": [
+      "S-KUAICHA8",
+      "S-WM-HK"
+     ],
+     "entity_ids": [
+      "co-weichai",
+      "co-ballard"
+     ]
+    },
+    {
+     "title": "2025年报与口径交叉",
+     "text": "2026-03-26/27披露年报：营收2318.09亿元、归母109.31亿元；中新网、21世纪经济报道、巨潮全文交叉，差异只列不调和。",
+     "sources": [
+      "S-WM-AR",
+      "S-WM-KION",
+      "S-WM-CNS"
+     ],
+     "entity_ids": [
+      "co-weichai",
+      "co-kion"
+     ]
+    },
+    {
+     "title": "8年序列与流动性（实测）",
+     "text": "年度收盘价2019-2026：15.88/15.79/17.89/10.18/13.65/13.70/17.20/18.18元；2026 PE12.4/PB1.6708/股息率4.901%；近120日日均成交额27.04亿元、换手率2.075%、自由流通市值1750.0亿元；beta1.249、相关0.552（窗口2024-01-01至2026-11-20，n=697）。",
+     "sources": [
+      "S-MKT-000338"
+     ],
+     "entity_ids": [
+      "co-weichai"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "question": "谁控制潍柴动力？",
+   "answer": "山东省国资委经山东重工、潍柴控股控制；工商链条16.61%，快查穿透约14.88%，两条口径并列不相乘。",
+   "why_it_matters": "控制权决定重卡与海外板块战略方向；区分集团与上市主体口径是估值起点。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "evidence": [
+    {
+     "text": "潍柴控股16.61% / 穿透约14.88%",
+     "sources": [
+      "S-KUAICHA8"
+     ],
+     "entity_ids": [
+      "co-weichai"
+     ]
+    }
+   ],
+   "id": "q-wm-01"
+  },
+  {
+   "question": "凯傲对业绩意味着什么？",
+   "answer": "凯傲2025收入113亿欧元，其中叉车82.7亿欧元；下层BVI/SPV不公开。",
+   "why_it_matters": "海外业务与国内重卡周期不同步，须先划清披露边界。",
+   "sources": [
+    "S-WM-ARFULL",
+    "S-WM-KION"
+   ],
+   "evidence": [
+    {
+     "text": "凯傲113亿欧元；叉车82.7亿欧元",
+     "sources": [
+      "S-WM-ARFULL",
+      "S-WM-KION"
+     ],
+     "entity_ids": [
+      "co-weichai"
+     ]
+    }
+   ],
+   "id": "q-wm-02"
+  },
+  {
+   "question": "H股代理人22.39%能当作机构看多吗？",
+   "answer": "不能；香港中央结算(代理人)是H股名义托管口径，非单一实益持仓。",
+   "why_it_matters": "误读会高估机构集中度与流动性结构。",
+   "sources": [
+    "S-WM-REG-TOP"
+   ],
+   "evidence": [
+    {
+     "text": "H股代理人22.39%",
+     "sources": [
+      "S-WM-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-weichai"
+     ]
+    }
+   ],
+   "id": "q-wm-03"
+  },
+  {
+   "question": "增收不增利的证据？",
+   "answer": "营收+7.47%至2318.09亿元，归母净利-4.15%至109.31亿元，扣非96.6亿元。",
+   "why_it_matters": "利润率变化比收入增速更能反映重卡周期与海外并表贡献。",
+   "sources": [
+    "S-WM-AR",
+    "S-WM-9F"
+   ],
+   "evidence": [
+    {
+     "text": "营收2318.09亿/净利109.31亿",
+     "sources": [
+      "S-WM-AR",
+      "S-WM-9F"
+     ],
+     "entity_ids": [
+      "co-weichai"
+     ]
+    }
+   ],
+   "id": "q-wm-04"
+  },
+  {
+   "question": "氢能与大缸径是否有单列收入？",
+   "answer": "年报点评单列大缸径/AIDC发电方向，氢能合资持股51%，年报未单列收入，不外推。",
+   "why_it_matters": "防止把主题曲线当作已兑现利润。",
+   "sources": [
+    "S-WM-9F",
+    "S-WM-REG-INV"
+   ],
+   "evidence": [
+    {
+     "text": "大缸径/AIDC；巴拉德51%",
+     "sources": [
+      "S-WM-9F",
+      "S-WM-REG-INV"
+     ],
+     "entity_ids": [
+      "co-weichai"
+     ]
+    }
+   ],
+   "id": "q-wm-05"
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-wm-control",
+   "title": "控制链与股东档案",
+   "intro": "山东国资三层链条与H股结算/陆股通/险资/自然人分层。",
+   "entity_ids": [
+    "co-weichai",
+    "gov-sd-sasac",
+    "inv-sd-heavy",
+    "inv-weichai-holding",
+    "inv-hkscc-agent"
+   ],
+   "source_ids": [
+    "S-KUAICHA8",
+    "S-WM-REG-TOP"
+   ],
+   "blocks": [
+    {
+     "title": "控制链逐值",
+     "text": "山东省国资委→山东重工70%→潍柴控股100%→上市主体16.61%；快查穿透终值约14.88%逐字引用。",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "title": "十大股东（2026-06-30）",
+     "text": "H股代理人22.39%、潍柴控股16.42%、陆股通13.78%、潍坊投资3.42%、国寿1.28%、IVM1.16%、谭旭光0.68%、巴黎银行0.63%、花旗0.56%、胡中祥0.54%。",
+     "sources": [
+      "S-WM-REG-TOP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-wm-fin",
+   "title": "财务与海外板块档案",
+   "intro": "2025年报与凯傲分部，只记披露不预测。",
+   "entity_ids": [
+    "co-weichai",
+    "co-kion"
+   ],
+   "source_ids": [
+    "S-WM-AR",
+    "S-WM-ARFULL",
+    "S-WM-9F"
+   ],
+   "blocks": [
+    {
+     "title": "损益基线",
+     "text": "营收2,318.09亿元（+7.47%）、归母109.31亿元（-4.15%）、扣非96.6亿元。",
+     "sources": [
+      "S-WM-AR",
+      "S-WM-9F"
+     ]
+    },
+    {
+     "title": "凯傲",
+     "text": "2025收入113亿欧元；叉车业务82.7亿欧元，德马泰克供应链方案为另一支柱。",
+     "sources": [
+      "S-WM-ARFULL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-wm-market",
+   "title": "行情与事件档案",
+   "intro": "8年序列、流动性、beta与关键日期。",
+   "entity_ids": [
+    "co-weichai",
+    "co-ballard"
+   ],
+   "source_ids": [
+    "S-MKT-000338",
+    "S-WM-HK"
+   ],
+   "blocks": [
+    {
+     "title": "序列与流动性",
+     "text": "2019-2026收盘价15.88/15.79/17.89/10.18/13.65/13.70/17.20/18.18元；2026 PE12.4/PB1.6708/股息率4.901%；日均成交额27.04亿元。",
+     "sources": [
+      "S-MKT-000338"
+     ]
+    },
+    {
+     "title": "A+H与氢能",
+     "text": "2004年A/H上市；2018-11-26巴拉德氢能合资持股51%。",
+     "sources": [
+      "S-WM-HK",
+      "S-KUAICHA8"
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2002-12-23",
+   "title": "公司成立",
+   "text": "潍柴动力股份有限公司成立(原山东潍柴动力股份有限公司)。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-weichai"
+   ]
+  },
+  {
+   "date": "2004-04-30",
+   "title": "H股上市",
+   "text": "02338.HK港交所主板上市。",
+   "sources": [
+    "S-WM-HK"
+   ],
+   "entity_ids": [
+    "co-weichai"
+   ]
+  },
+  {
+   "date": "2004-08-31",
+   "title": "A股上市",
+   "text": "000338.SZ深交所主板上市。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-weichai"
+   ]
+  },
+  {
+   "date": "2018-11-26",
+   "title": "氢能合资设立",
+   "text": "持股51%的潍柴巴拉德氢能科技有限公司成立。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-ballard"
+   ]
+  },
+  {
+   "date": "2026-03-26",
+   "title": "2025年报披露",
+   "text": "营收2318.09亿(+7.47%),归母净利109.31亿(-4.15%);凯傲收入113亿欧元。",
+   "sources": [
+    "S-WM-AR",
+    "S-WM-KION"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "co-kion"
+   ]
+  },
+  {
+   "date": "2012-01-01",
+   "title": "A+H双平台口径",
+   "text": "A股000338与H股02338.HK并行交易，H股经香港中央结算代理人持有。",
+   "sources": [
+    "S-WM-HK",
+    "S-WM-REG-TOP"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "inv-hkscc-agent"
+   ]
+  },
+  {
+   "date": "2024-04-11",
+   "title": "2024年报份额披露",
+   "text": "媒体报道2024年重卡行业销量下滑1%，潍柴发动机份额38.7%。",
+   "sources": [
+    "S-WM-SINA"
+   ],
+   "entity_ids": [
+    "co-weichai"
+   ]
+  },
+  {
+   "date": "2026-03-27",
+   "title": "年报全文披露",
+   "text": "巨潮全文载凯傲2025收入113亿欧元、叉车82.7亿欧元。",
+   "sources": [
+    "S-WM-ARFULL"
+   ],
+   "entity_ids": [
+    "co-weichai",
+    "co-kion"
+   ]
+  },
+  {
+   "date": "2026-06-30",
+   "title": "十大股东报告期",
+   "text": "H股代理人22.39%、潍柴控股16.42%、陆股通13.78%。",
+   "sources": [
+    "S-WM-REG-TOP"
+   ],
+   "entity_ids": [
+    "co-weichai"
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "title": "行情窗口截止",
+   "text": "近120日日均成交额27.04亿元；beta回归样本截止。",
+   "sources": [
+    "S-MKT-000338"
+   ],
+   "entity_ids": [
+    "co-weichai"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim-wm-fin",
+   "text": "2025年营业收入2,318.09亿元（同比+7.47%），归母净利润109.31亿元（同比-4.15%），扣非归母96.6亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-weichai"
+   ],
+   "source_ids": [
+    "S-WM-AR",
+    "S-WM-9F"
+   ],
+   "locator": "年报合并利润表/主要会计数据",
+   "published_at": "2026-03-27",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-WM-AR",
+     "locator": "主要会计数据表",
+     "published_at": "2026-03-27",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-wm-ar"
+    },
+    {
+     "source_id": "S-WM-9F",
+     "locator": "年报点评损益表",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-wm-9f"
+    }
+   ]
+  },
+  {
+   "id": "claim-wm-kion",
+   "text": "德国凯傲集团2025年收入113亿欧元，其中林德/斯蒂尔叉车业务82.7亿欧元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-weichai",
+    "co-kion"
+   ],
+   "source_ids": [
+    "S-WM-KION",
+    "S-WM-ARFULL"
+   ],
+   "locator": "年报第三节管理层讨论",
+   "published_at": "2026-03-27",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-WM-KION",
+     "locator": "凯傲收入报道",
+     "published_at": "2026-03-27",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-wm-kion"
+    },
+    {
+     "source_id": "S-WM-ARFULL",
+     "locator": "管理层讨论与分析",
+     "published_at": "2026-03-27",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-wm-arfull"
+    }
+   ]
+  },
+  {
+   "id": "claim-wm-ctrl",
+   "text": "山东重工持潍柴控股100%、潍柴控股持上市主体16.61%；快查穿透终值约14.88%逐字引用。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-weichai",
+    "gov-sd-sasac",
+    "inv-sd-heavy",
+    "inv-weichai-holding"
+   ],
+   "source_ids": [
+    "S-KUAICHA8",
+    "S-WM-REG-TOP"
+   ],
+   "locator": "快查穿透股东/十大股东",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-06-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-KUAICHA8",
+     "locator": "穿透股东全量",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-wm-reg"
+    },
+    {
+     "source_id": "S-WM-REG-TOP",
+     "locator": "十大股东2026-06-30",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-wm-top"
+    }
+   ]
+  },
+  {
+   "id": "claim-wm-mkt",
+   "text": "8年年度序列与流动性/beta为本地行情库实测：2026收盘价18.18元、PE12.4、PB1.6708、股息率4.901%；beta1.249。",
+   "kind": "analysis",
+   "entity_ids": [
+    "co-weichai"
+   ],
+   "source_ids": [
+    "S-MKT-000338"
+   ],
+   "locator": "daily_bars/valuation_daily/index_bars",
+   "published_at": "2026-11-20",
+   "effective_at": null,
+   "as_of": "2026-11-20",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-MKT-000338",
+     "locator": "序列与回归窗口",
+     "published_at": "2026-11-20",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-wm-mkt"
+    }
+   ]
+  },
+  {
+   "id": "claim-wm-inv",
+   "text": "一级对外投资total=64，含电力设备100%、数字科技100%、巴拉德氢能51%等。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-weichai",
+    "co-weichai-power",
+    "co-weichai-digital",
+    "co-ballard"
+   ],
+   "source_ids": [
+    "S-WM-REG-INV"
+   ],
+   "locator": "快查对外投资全量",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-12-06",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-WM-REG-INV",
+     "locator": "basic_get_invest_abroad",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-wm-inv"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-wm-ar",
+   "source_id": "S-WM-AR",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-wm-9f",
+   "source_id": "S-WM-9F",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-wm-kion",
+   "source_id": "S-WM-KION",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-wm-arfull",
+   "source_id": "S-WM-ARFULL",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-wm-reg",
+   "source_id": "S-KUAICHA8",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-wm-top",
+   "source_id": "S-WM-REG-TOP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-wm-mkt",
+   "source_id": "S-MKT-000338",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-wm-inv",
+   "source_id": "S-WM-REG-INV",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-wm-cns",
+   "source_id": "S-WM-CNS",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-wm-hk",
+   "source_id": "S-WM-HK",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-wm-sina",
+   "source_id": "S-WM-SINA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-wm-regdjg",
+   "source_id": "S-WM-REG-DJG",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  }
+ ],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "10.18–18.18元",
+   "sources": [
+    "S-MKT-000338"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 12.4 / PB 1.6708 / 股息率 4.901%",
+   "sources": [
+    "S-MKT-000338"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额27.04亿元 · 换手率2.075% · 自由流通市值1750.0亿元",
+   "sources": [
+    "S-MKT-000338"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  },
+  {
+   "label": "2025营收",
+   "value": "2,318.09亿元",
+   "detail": "同比+7.47%，年报合并口径",
+   "sources": [
+    "S-WM-AR",
+    "S-WM-CNS"
+   ]
+  },
+  {
+   "label": "2025归母净利",
+   "value": "109.31亿元",
+   "detail": "同比-4.15%；扣非96.6亿元为点评口径",
+   "sources": [
+    "S-WM-AR",
+    "S-WM-9F"
+   ]
+  },
+  {
+   "label": "凯傲2025收入",
+   "value": "113亿欧元",
+   "detail": "叉车业务82.7亿欧元",
+   "sources": [
+    "S-WM-ARFULL",
+    "S-WM-KION"
+   ]
+  },
+  {
+   "label": "国资穿透终值",
+   "value": "约14.88%",
+   "detail": "快查逐字引用；工商链条16.61%并列",
+   "sources": [
+    "S-KUAICHA8"
+   ]
+  },
+  {
+   "label": "H股代理人持股",
+   "value": "22.39%",
+   "detail": "2026-06-30十大股东，名义持有人",
+   "sources": [
+    "S-WM-REG-TOP"
+   ]
+  },
+  {
+   "label": "发动机份额",
+   "value": "38.7%",
+   "detail": "2024年重卡行业下滑1%背景下（媒体引年报）",
+   "sources": [
+    "S-WM-SINA"
+   ]
+  },
+  {
+   "label": "一级对外投资",
+   "value": "64家",
+   "detail": "快查total，氢能/电力设备/数字科技等",
+   "sources": [
+    "S-WM-REG-INV"
+   ]
+  },
+  {
+   "label": "年度收益率区间",
+   "value": "-43.1%–34.09%",
+   "detail": "由8年年末收盘价自算（非预测）",
+   "sources": [
+    "S-MKT-000338"
+   ]
+  },
+  {
+   "label": "beta/相关系数",
+   "value": "beta 1.249 / corr 0.552",
+   "detail": "vs沪深300，2024-01-01至2026-11-20，n=697",
+   "sources": [
+    "S-MKT-000338"
+   ]
+  }
+ ],
+ "assets": []
+}

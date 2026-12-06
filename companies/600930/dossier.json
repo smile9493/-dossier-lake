@@ -1,0 +1,1233 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "华电新能源集团股份有限公司 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（独立圆心 · 600930.SH）",
+  "root_id": "co-huadian-ne",
+  "company_code": "600930.SH",
+  "as_of": "2026-12-06",
+  "summary": "国务院国资委实控(穿透53.34%)的新能源发电龙头。控股链:国资委91.52%→中国华电集团→福瑞45.22%+华电国际26.78%(集团合计57.44%)。前身H股华电福新2020-09-29私有化退市后回归A股,2025-07-16上市。对外投资593家项目公司。2025归母净利72.63亿,beta0.428。",
+  "core_ids": [
+   "co-huadian-ne",
+   "gov-sasac",
+   "co-chd-group",
+   "co-fujian-furui",
+   "co-huadian-fuxin-hk"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-huadian-ne",
+   "name": "华电新能源集团股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A股新能源发电龙头(600930.SH),2025-07-16上市;国务院国资委为实控人(穿透53.34%)",
+   "aliases": [
+    "华电新能",
+    "华电新能源"
+   ],
+   "sources": [
+    "S-KUAICHA-REG",
+    "S-CHDNE-AR2025"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "91350181694368538K",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "2009-08-18成立;2025-07-16上证主板上市(发行价3.18元/股)",
+     "sources": [
+      "S-KUAICHA-REG",
+      "S-EAST-600930"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "4171428.5714万人民币",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "侯军虎",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "前身",
+     "value": "华电(福清)风电/华电福新能源发展,曾为H股华电福新(0816.HK)资产",
+     "sources": [
+      "S-LAW-HK"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "实控链:国务院国资委→(91.52%)中国华电集团→福建华电福瑞45.22%+华电国际26.78%→上市公司;中国华电集团直接+间接合计57.4397%",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "实际控制人,经中国华电集团(91.52%)穿透持华电新能53.3439%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "53.3439%(另有多条央企基金间接链)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-chd-group",
+   "name": "中国华电集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "央企集团(国有独资),持华电新能合计57.4397%(经福瑞45.22%+华电国际26.78%)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "9111000071093107XN",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "法人/成立",
+     "value": "叶向东/2003-04-01,雄安新区中国华电总部",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "国资委持股",
+     "value": "91.52%",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-fujian-furui",
+   "name": "福建华电福瑞能源发展有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "控股股东,直接持股45.22%(受限流通股),中国华电集团100%持有",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "45.22%(18,863,671,173股,2026-09-30)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91350100MA33WCDD1Q",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-huadian-intl",
+   "name": "华电国际电力股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "siblings",
+   "importance": 4,
+   "summary": "第二大股东26.78%,兄弟上市平台(600027.SH/1071.HK),中国华电集团持45.63%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "持股华电新能",
+     "value": "26.78%(11,169,477,998股)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-huadian-energy",
+   "name": "华电能源股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "siblings",
+   "importance": 2,
+   "summary": "兄弟上市平台(600726.SH),中国华电集团持股46.61%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-chinalife-h",
+   "name": "中国人寿保险股份有限公司-传统-普通保险产品",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 3,
+   "summary": "险资,第三大股东2.16%(899,697,474股)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-shandong-dev",
+   "name": "山东发展投资控股集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "第四大股东1.53%,山东省国资委持97.88%;另经华电国际持1.6871%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-guoxin-xinyuan",
+   "name": "国新建源股权投资基金(成都)合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "央企基金(国新系),持股1.53%,国务院国资委穿透",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-guoxin-zhongxin",
+   "name": "国新中鑫私募股权投资基金(青岛)合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "央企基金(中银资本/国新系),持股1.53%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-influence-fund",
+   "name": "影响力新能源产业基金(北京)合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "国投创益管理,持股1.23%,央企基金",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-nanhui-green",
+   "name": "南网双碳绿电(广州)股权投资基金合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "南网系基金,持股1.00%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-tebian",
+   "name": "特变电工科技投资有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "民企产业资本,持股0.95%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-haisi",
+   "name": "福建省海丝新能投资合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "福建地方产业基金,持股0.86%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-nssf",
+   "name": "全国社会保障基金理事会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 3,
+   "summary": "社保基金,穿透持股4.9345%(多条央企基金链),第六大股东层",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hk-clear-h",
+   "name": "香港中央结算有限公司/(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "H股/陆股通通道合计穿透约5.02%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-hou-junhu",
+   "name": "侯军虎",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 5,
+   "summary": "董事长/党委书记/总经理(1974年生,热能工程博士),工商口径最终受益人,2025薪酬94.76万元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "2025年薪酬",
+     "value": "947600元",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "最终受益人",
+     "value": "快查判定:人事财务控制人,法定代表人,关键管理人员(无>25%自然人)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "兼职",
+     "value": "三门核电副董事长(2021.12起)、福建福清核电副董事长(2025.04起)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长/董事/经理",
+   "career": [
+    {
+     "date": "2024-12-01",
+     "title": "董事长/总经理",
+     "text": "2024年12月起任党委书记、董事长、总经理;电力行业22年经验",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-wu-hao",
+   "name": "吴豪",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 3,
+   "summary": "董事/总经理(1978年生,博士,正高级经济师/会计师),2025薪酬85.23万元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "2025年薪酬",
+     "value": "852300元",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-qin-jiehai",
+   "name": "秦介海",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 2,
+   "summary": "董事,华电国际董事会秘书兼任,2025薪酬73.67万元(兄弟公司交叉任职)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "2025年薪酬",
+     "value": "736700元",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-lan-jianxun",
+   "name": "兰建勋",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 1,
+   "summary": "自然人股东,十大流通股东0.0321%(2026-06-30)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-zhao-zhiyi",
+   "name": "赵志毅",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 1,
+   "summary": "自然人股东,十大流通股东0.0276%(2026-06-30)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-huadian-fuxin-hk",
+   "name": "华电福新能源股份有限公司(原0816.HK)",
+   "type": "company",
+   "status": "historical",
+   "cluster": "overseas",
+   "importance": 5,
+   "summary": "已私有化退市:2020-09-29从港交所撤销上市,经华电福瑞吸收合并(现金+股权对价),为华电新能A股资产前身",
+   "aliases": [],
+   "sources": [
+    "S-LAW-HK",
+    "S-PEOPLE-HK"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "港股十年首单现金+股权对价吸并H股私有化案例;退市后新能源资产注入回归A股(600930于2025-07-16上市)",
+     "sources": [
+      "S-LAW-HK"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ins-chd-finance",
+   "name": "中国华电集团产融控股有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "group",
+   "importance": 2,
+   "summary": "集团金融平台,中国华电集团持股83.96%,注册资本134.58亿元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-chd-north",
+   "name": "华电北方新能源有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "group",
+   "importance": 2,
+   "summary": "集团新能源平台(内蒙古),持股45.22%,注册资本100亿元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-chd-xinjiang",
+   "name": "华电新疆发电有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "group",
+   "importance": 1,
+   "summary": "集团区域发电平台,100%持有,注册资本114.10亿元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-chd-zero-carbon",
+   "name": "华电零碳科技(荆门)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "new",
+   "importance": 2,
+   "summary": "2026-11新设,华电新能持70%,注册资本10亿元,零碳/储能技术",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-chd-hainan-wind",
+   "name": "华电(昌江)海上风电有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "new",
+   "importance": 2,
+   "summary": "2026-09新设,持股80%,注册资本1亿元,海上风电",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-chd-qingdao-sea",
+   "name": "华电(青岛)海洋能源发展有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "new",
+   "importance": 2,
+   "summary": "2026-06新设,持股58%,注册资本1.5亿元,海洋能源",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "hr1",
+   "from": "gov-sasac",
+   "to": "co-chd-group",
+   "type": "ownership",
+   "label": "国资委持中国华电集团91.52%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 91.52
+  },
+  {
+   "id": "hr2",
+   "from": "co-chd-group",
+   "to": "co-fujian-furui",
+   "type": "ownership",
+   "label": "中国华电集团100%持福建华电福瑞",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "hr3",
+   "from": "co-fujian-furui",
+   "to": "co-huadian-ne",
+   "type": "ownership",
+   "label": "控股股东直接持股45.22%(受限流通股)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 45.22
+  },
+  {
+   "id": "hr4",
+   "from": "co-chd-group",
+   "to": "co-huadian-intl",
+   "type": "ownership",
+   "label": "中国华电集团持华电国际45.63%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 45.63
+  },
+  {
+   "id": "hr5",
+   "from": "co-huadian-intl",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "华电国际持股26.78%(兄弟上市平台)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 26.78
+  },
+  {
+   "id": "hr6",
+   "from": "co-chd-group",
+   "to": "co-huadian-ne",
+   "type": "ownership",
+   "label": "集团直接+间接合计57.4397%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 57.4397
+  },
+  {
+   "id": "hr7",
+   "from": "gov-sasac",
+   "to": "co-huadian-ne",
+   "type": "ownership",
+   "label": "国资委穿透合计53.3439%(实际控制人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 53.3439
+  },
+  {
+   "id": "hr8",
+   "from": "ins-chinalife-h",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "中国人寿传统险持2.16%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 2.16
+  },
+  {
+   "id": "hr9",
+   "from": "inv-shandong-dev",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "山东发展投资持1.53%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 1.53
+  },
+  {
+   "id": "hr10",
+   "from": "inv-guoxin-xinyuan",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "国新建源基金持1.53%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 1.53
+  },
+  {
+   "id": "hr11",
+   "from": "inv-guoxin-zhongxin",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "国新中鑫基金持1.53%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 1.53
+  },
+  {
+   "id": "hr12",
+   "from": "inv-influence-fund",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "影响力新能源基金持1.23%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 1.23
+  },
+  {
+   "id": "hr13",
+   "from": "inv-nanhui-green",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "南网双碳基金持1.00%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 1.0
+  },
+  {
+   "id": "hr14",
+   "from": "inv-tebian",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "特变电工科技投资持0.95%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 0.95
+  },
+  {
+   "id": "hr15",
+   "from": "inv-haisi",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "福建海丝新能基金持0.86%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 0.86
+  },
+  {
+   "id": "hr16",
+   "from": "inv-nssf",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "社保基金穿透持4.9345%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 4.9345
+  },
+  {
+   "id": "hr17",
+   "from": "inv-hk-clear-h",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "H股/陆股通通道穿透约5.0213%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 5.0213
+  },
+  {
+   "id": "hr18",
+   "from": "person-lan-jianxun",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "兰建勋(个人)持0.0321%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 0.0321
+  },
+  {
+   "id": "hr19",
+   "from": "person-zhao-zhiyi",
+   "to": "co-huadian-ne",
+   "type": "investment",
+   "label": "赵志毅(个人)持0.0276%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 0.0276
+  },
+  {
+   "id": "hr20",
+   "from": "person-hou-junhu",
+   "to": "co-huadian-ne",
+   "type": "ownership",
+   "label": "侯军虎为工商口径最终受益人(人事财务控制人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ]
+  },
+  {
+   "id": "hr21",
+   "from": "co-huadian-ne",
+   "to": "co-chd-zero-carbon",
+   "type": "ownership",
+   "label": "零碳科技(荆门)70%(2026-11新设)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 70.0
+  },
+  {
+   "id": "hr22",
+   "from": "co-huadian-ne",
+   "to": "co-chd-hainan-wind",
+   "type": "ownership",
+   "label": "昌江海上风电80%(2026-09)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 80.0
+  },
+  {
+   "id": "hr23",
+   "from": "co-huadian-ne",
+   "to": "co-chd-qingdao-sea",
+   "type": "ownership",
+   "label": "青岛海洋能源58%(2026-06)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 58.0
+  },
+  {
+   "id": "hr24",
+   "from": "co-chd-group",
+   "to": "ins-chd-finance",
+   "type": "ownership",
+   "label": "集团产融控股83.96%(金融平台)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 83.96
+  },
+  {
+   "id": "hr25",
+   "from": "co-chd-group",
+   "to": "co-chd-north",
+   "type": "ownership",
+   "label": "华电北方新能源45.22%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 45.22
+  },
+  {
+   "id": "hr26",
+   "from": "co-chd-group",
+   "to": "co-chd-xinjiang",
+   "type": "ownership",
+   "label": "华电新疆发电100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "hr27",
+   "from": "co-chd-group",
+   "to": "co-huadian-energy",
+   "type": "ownership",
+   "label": "兄弟上市平台华电能源46.61%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 46.61
+  },
+  {
+   "id": "hr28",
+   "from": "co-huadian-fuxin-hk",
+   "to": "co-huadian-ne",
+   "type": "ownership",
+   "label": "原H股华电福新已私有化(2020-09-29),资产注入A股平台",
+   "date": "2026-12-06",
+   "status": "historical",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG",
+    "S-LAW-HK"
+   ]
+  },
+  {
+   "id": "hr29",
+   "from": "person-wu-hao",
+   "to": "co-huadian-ne",
+   "type": "employment",
+   "label": "吴豪任董事/总经理(2025-12起),2025薪酬85.23万元",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA-REG"
+   ]
+  },
+  {
+   "id": "hr30",
+   "from": "person-qin-jiehai",
+   "to": "co-huadian-ne",
+   "type": "employment",
+   "label": "秦介海任董事(兼华电国际董秘),2025薪酬73.67万元",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA-REG"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA-REG",
+   "title": "同花顺快查 工商/穿透/对外投资/董监高/十大股东(2026-12-06)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-MKT-600930",
+   "title": "本地行情库 序列+流动性+beta(2026-12-06实测, market.duckdb)",
+   "url": "#source-mkt-600930",
+   "kind": "analysis",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-CHDNE-AR2025",
+   "title": "华电新能2025年年度报告(公司官网)",
+   "url": "https://www.chdne.com.cn/documents/reports/华电新能源集团股份有限公司2025年年度报告.pdf",
+   "kind": "first_party",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-SSE-PROSPECTUS",
+   "title": "华电新能首次公开发行股票招股说明书(上交所)",
+   "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202503/001451_20250325_H9F0.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-PEOPLE-HK",
+   "title": "人民日报:华电福新有望年内实现港股退市",
+   "url": "https://https://paper.people.com.cn/zgnyb/html/2020-07/13/content_1997620.htm",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-LAW-HK",
+   "title": "金杜律所:中国华电全资子公司对华电福新私有化(2020-09-29退市)",
+   "url": "https://www.chinalawinsight.com/2020/10/articles/uncategorized/中国华电全资子公司对华电福新进行私有化/",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-EAST-600930",
+   "title": "东方财富:华电新能数据资料(2026中报净利38.39亿)",
+   "url": "https://data.eastmoney.com/stockdata/600930.html",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-STATEPOWER",
+   "title": "国家能源局网站转载:新能源巨无霸华电新能上市(招股书数据)",
+   "url": "https://www.statepower.com.cn/sys-nd/620.html",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  }
+ ],
+ "findings": [
+  {
+   "id": "hf1",
+   "title": "央企控股链:国资委53.34%→中国华电集团57.44%→福瑞45.22%+华电国际26.78%",
+   "text": "国务院国资委持中国华电集团91.52%,集团经全资福建华电福瑞直接持45.22%、经持股45.63%的华电国际间接持26.78%,集团合计57.4397%,国资委穿透53.3439%。董事长侯军虎个人无持股,为工商口径人事财务控制人。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "gov-sasac",
+    "co-chd-group",
+    "co-fujian-furui",
+    "co-huadian-intl"
+   ]
+  },
+  {
+   "id": "hf2",
+   "title": "十大股东以国资/险资/央企基金为主,散户与个人股东占比极低",
+   "text": "2026-09-30前十:福瑞45.22%+华电国际26.78%(合计72%国资锁定),中国人寿2.16%(险资),山东发展1.53%+国新建源1.53%+国新中鑫1.53%+影响力基金1.23%+南网双碳1.00%(国资/央企基金),特变电工0.95%(民企),海丝新能0.86%。十大流通股东中个人(兰建勋0.0321%、赵志毅0.0276%、张静0.024%)与ETF为主。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "co-fujian-furui",
+    "ins-chinalife-h",
+    "inv-tebian"
+   ]
+  },
+  {
+   "id": "hf3",
+   "title": "境外层下探:原H股华电福新(0816.HK)已于2020-09-29私有化退市",
+   "text": "华电新能前身资产曾通过华电福新在H股上市(0816.HK)。2020-06-01公布私有化,华电福瑞作为要约人以吸收合并完成H股私有化(港股十年首单现金+股权对价吸并H股案例),2020-09-29撤销H股上市地位。此后新能源资产注入A股平台,华电新能2025-07-16以3.18元/股上市。再下层BVI/开曼SPV为非公开边界。",
+   "sources": [
+    "S-LAW-HK",
+    "S-PEOPLE-HK",
+    "S-EAST-600930"
+   ],
+   "entity_ids": [
+    "co-huadian-fuxin-hk",
+    "co-huadian-ne"
+   ]
+  },
+  {
+   "id": "hf4",
+   "title": "对外投资593家:以项目公司形态覆盖风光储全谱系",
+   "text": "快查对外投资全量593家,集团成员2590家。均为新能源发电项目公司(风电/光伏/储能/海上风电/氢能),如华电零碳科技(荆门)70%/10亿、昌江海上风电80%、青岛海洋能源58%。持有一个兄弟上市平台华电国际26.78%及华电能源46.61%(集团层)。无金融牌照直接投资(金融平台在集团层产融控股83.96%)。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "co-chd-zero-carbon",
+    "co-chd-hainan-wind",
+    "ins-chd-finance"
+   ]
+  },
+  {
+   "id": "hf5",
+   "title": "8年序列:2025年上市,首年PE29.7/PB2.38,2026年PB降至1.52",
+   "text": "本地行情库2019-2024无价格(未上市);2025年末6.29元/PE29.7/PB2.378,2026年末4.09元/PE37.6/PB1.524/股息率1.467%。近120日日均成交5.87亿、换手1.941%、流通市值472亿。2024-2026相对沪深300 beta=0.428、相关系数0.236(n=327)。2025年报营收389.80亿/利润总额92.36亿/归母净利72.63亿。",
+   "sources": [
+    "S-MKT-600930",
+    "S-CHDNE-AR2025"
+   ],
+   "entity_ids": [
+    "co-huadian-ne"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2009-08-18",
+   "title": "公司成立",
+   "text": "华电(福清)风电有限公司成立,后历经华电福新能源发展等阶段。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "co-huadian-ne"
+   ]
+  },
+  {
+   "date": "2020-06-01",
+   "title": "H股私有化启动",
+   "text": "华电福新公告华电福瑞以吸收合并方式私有化。",
+   "sources": [
+    "S-PEOPLE-HK",
+    "S-LAW-HK"
+   ],
+   "entity_ids": [
+    "co-huadian-fuxin-hk"
+   ]
+  },
+  {
+   "date": "2020-09-29",
+   "title": "华电福新H股退市",
+   "text": "从港交所撤销上市,港股十年首单现金+股权对价H股私有化落地。",
+   "sources": [
+    "S-LAW-HK"
+   ],
+   "entity_ids": [
+    "co-huadian-fuxin-hk"
+   ]
+  },
+  {
+   "date": "2021-05-01",
+   "title": "增资引战",
+   "text": "引入中国人寿、国新控股等战略投资者(招股书口径)。",
+   "sources": [
+    "S-STATEPOWER"
+   ],
+   "entity_ids": [
+    "co-huadian-ne"
+   ]
+  },
+  {
+   "date": "2025-07-16",
+   "title": "A股主板上市",
+   "text": "华电新能600930.SH上市,发行价3.18元/股,为近年A股最大IPO之一。",
+   "sources": [
+    "S-EAST-600930",
+    "S-SSE-PROSPECTUS"
+   ],
+   "entity_ids": [
+    "co-huadian-ne"
+   ]
+  },
+  {
+   "date": "2026-07-16",
+   "title": "2025年报数据",
+   "text": "营业总收入389.80亿元,利润总额92.36亿元,归母净利润72.63亿元。",
+   "sources": [
+    "S-CHDNE-AR2025"
+   ],
+   "entity_ids": [
+    "co-huadian-ne"
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "title": "海外项目拓展",
+   "text": "华电(东山)新能源有限公司设立,持续扩张项目公司网络。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "co-huadian-ne"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [],
+ "assets": []
+}

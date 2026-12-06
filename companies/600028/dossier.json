@@ -1,0 +1,4319 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国石化 完整资本网络调查（SH600028）",
+  "root_id": "co-sinopec",
+  "as_of": "2026-12-05",
+  "summary": "国资委→中国石化集团100%→上市主体68.91%（穿透71.47%）；2025营收2.78万亿元/归母318.09亿元；资本支出1,472亿元；对外投资379家/集团成员3,889家；A+H上市。",
+  "core_ids": [
+   "co-sinopec",
+   "inv-sinopec-group",
+   "gov-sasac"
+  ],
+  "language": "zh-CN",
+  "navigation": [
+   {
+    "label": "资本与股东结构",
+    "target": "section-capital"
+   },
+   {
+    "label": "业务与利润结构",
+    "target": "section-business"
+   },
+   {
+    "label": "控制链与关键人",
+    "target": "section-control"
+   },
+   {
+    "label": "资本运作与事件",
+    "target": "section-events"
+   },
+   {
+    "label": "问题",
+    "target": "questions"
+   },
+   {
+    "label": "档案",
+    "target": "archives"
+   },
+   {
+    "label": "时间线",
+    "target": "timeline"
+   },
+   {
+    "label": "来源",
+    "target": "sources"
+   }
+  ],
+  "subtitle": "雅戈尔级证据标准 · 一司一档 · 公开披露与官方登记",
+  "snapshot_at": "2026-12-06"
+ },
+ "entities": [
+  {
+   "id": "co-sinopec",
+   "name": "中国石油化工股份有限公司",
+   "type": "company",
+   "summary": "A+H上市综合石油石化龙头；上证600028、港交所00386、美股OTC SNPMF",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 5,
+   "facts": [
+    {
+     "text": "统一社会信用代码91110000710926094P；成立2000-02-25；注册资本12117761.3698万元；法人侯启军；员工340966人",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "text": "上市地：上证主板600028、香港主板00386、美股OTC SNPMF（快查listed_state）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "2025营收/归母净利",
+     "value": "营业收入2.78万亿元（同比-9.5%），归母净利润318.09亿元",
+     "sources": [
+      "S-SH-AR",
+      "S-SH-XH"
+     ]
+    },
+    {
+     "label": "国际准则口径",
+     "value": "股东应占利润324.76亿元，每股盈利0.268元",
+     "sources": [
+      "S-SH-HKRESULT"
+     ]
+    },
+    {
+     "label": "经营收益",
+     "value": "2025经营收益486亿元，同比降低31.2%",
+     "sources": [
+      "S-SH-SINA"
+     ]
+    },
+    {
+     "label": "资本支出",
+     "value": "全年1,472亿元；上游709亿元、成品油销售网络138亿元",
+     "sources": [
+      "S-SH-RESULT"
+     ]
+    },
+    {
+     "label": "上市地",
+     "value": "上证600028、港交所00386、美股OTC SNPMF",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91110000710926094P；成立2000-02-25；注册资本12,117,761.3698万元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "summary": "实际控制人：穿透口径合计71.47%；官方公示控制链为集团100%持有",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 4,
+   "facts": [],
+   "fields": [
+    {
+     "label": "控制链",
+     "value": "国资委持中国石化集团100%；快查穿透合计71.47%",
+     "sources": [
+      "S-KUAICHA",
+      "S-SINOPEC-OFFICIAL"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-sinopec-group",
+   "name": "中国石油化工集团有限公司",
+   "type": "investor",
+   "summary": "控股股东68.91%；国有独资，法人侯启军，成立1983-09-14，代码9111000010169286X1",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 4,
+   "facts": [],
+   "fields": [
+    {
+     "label": "控股股东",
+     "value": "持上市主体68.91%（2026-09-30十大股东）",
+     "sources": [
+      "S-SH-REG-TOP",
+      "S-SINOPEC-OFFICIAL"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-petrochina-group",
+   "name": "中国石油天然气集团有限公司",
+   "type": "investor",
+   "summary": "国资委100%持有；直接持中国石化1.79%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "央企交叉持股",
+     "value": "持中国石化1.79%",
+     "sources": [
+      "S-SH-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-guoxin",
+   "name": "中国国新控股有限责任公司",
+   "type": "investor",
+   "summary": "国资委100%持有；持国新宏盛100%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "国资委100%持有；持国新宏盛100%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-guoxin-hongsheng",
+   "name": "国新宏盛投资(北京)有限公司",
+   "type": "investor",
+   "summary": "中国国新100%持有；直接持中国石化0.77%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "国资基金",
+     "value": "国新宏盛持0.77%",
+     "sources": [
+      "S-SH-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-hk-agent",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "summary": "H股名义持有人，2026-09-30持19.5%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "H股结算",
+     "value": "香港中央结算(代理人)19.5%，名义持有人",
+     "sources": [
+      "S-SH-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-hk-clear",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "summary": "北向/港股通名义持有人，2026-09-30持0.69%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "陆股通",
+     "value": "香港中央结算0.69%",
+     "sources": [
+      "S-SH-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-csf",
+   "name": "中国证券金融股份有限公司",
+   "type": "institution",
+   "summary": "证金公司，持0.35%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "证金",
+     "value": "中国证券金融0.35%",
+     "sources": [
+      "S-SH-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-chinalife",
+   "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+   "type": "institution",
+   "summary": "险资账户，持0.26%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "险资",
+     "value": "中国人寿0.26%",
+     "sources": [
+      "S-SH-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-guofeng1",
+   "name": "国丰兴华鸿鹄志远三期私募证券投资基金1号",
+   "type": "institution",
+   "summary": "阳光私募，持0.25%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "阳光私募，持0.25%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-guofeng2",
+   "name": "鸿鹄志远(上海)私募投资基金有限公司",
+   "type": "institution",
+   "summary": "私募基金，持0.10%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "私募基金，持0.10%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-etf",
+   "name": "南方标普中国A股大盘红利低波50ETF",
+   "type": "institution",
+   "summary": "ETF，持0.07%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "ETF，持0.07%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-hou",
+   "name": "侯启军",
+   "type": "person",
+   "summary": "董事长、非执行董事；1966年生，博士；任职2025-08-21至2027-06-27；快查最终受益人(人事财务控制人口径)，持股未披露",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "董事长、非执行董事；1966年生，博士；任职2025-08-21至2027-06-27；快查最终受益人(人事财务控制人口径)，持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "董事长",
+     "value": "侯启军2025-08-21起任董事长至2027-06-27",
+     "sources": [
+      "S-KUAICHA",
+      "S-SH-REG-DJG"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zhao",
+   "name": "赵东",
+   "type": "person",
+   "summary": "执行董事、副董事长；1971年生，博士；2024年薪酬1,928,200元；持股未披露",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "执行董事、副董事长；1971年生，博士；2024年薪酬1,928,200元；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "薪酬",
+     "value": "赵东2025薪酬192.82万元",
+     "sources": [
+      "S-KUAICHA",
+      "S-SH-REG-DJG"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-wan",
+   "name": "万涛",
+   "type": "person",
+   "summary": "总裁、执行董事；1968年生，硕士；持股未披露",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "总裁、执行董事；1968年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "总裁、执行董事；1968年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-chen",
+   "name": "陈燕斌",
+   "type": "person",
+   "summary": "执行董事、高级副总裁；1969年生，硕士；持股未披露",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "执行董事、高级副总裁；1969年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "执行董事、高级副总裁；1969年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-tian",
+   "name": "田宏斌",
+   "type": "person",
+   "summary": "执行董事、高级副总裁；1970年生，硕士；持股未披露",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "执行董事、高级副总裁；1970年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "执行董事、高级副总裁；1970年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-niu",
+   "name": "牛栓文",
+   "type": "person",
+   "summary": "高级副总裁、执行董事；1974年生，博士；持股未披露",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "高级副总裁、执行董事；1974年生，博士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "高级副总裁、执行董事；1974年生，博士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-wangshijie",
+   "name": "王世洁",
+   "type": "person",
+   "summary": "职工董事；1972年生，硕士；持股未披露",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "职工董事；1972年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "职工董事；1972年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-cai",
+   "name": "蔡勇",
+   "type": "person",
+   "summary": "非执行董事；1974年生，硕士；持股未披露",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "非执行董事；1974年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "非执行董事；1974年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zhong",
+   "name": "钟韧",
+   "type": "person",
+   "summary": "非执行董事；1966年生，硕士；持股未披露",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "非执行董事；1966年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "非执行董事；1966年生，硕士；持股未披露",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liwei",
+   "name": "厉伟",
+   "type": "person",
+   "summary": "独立非执行董事；1963年生，硕士；薪酬45,800元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "独立非执行董事；1963年生，硕士；薪酬45,800元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "独立非执行董事；1963年生，硕士；薪酬45,800元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zhangliying",
+   "name": "张丽英",
+   "type": "person",
+   "summary": "独立非执行董事；1960年生，博士；薪酬550,000元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "独立非执行董事；1960年生，博士；薪酬550,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "独立非执行董事；1960年生，博士；薪酬550,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zhangxiliang",
+   "name": "张希良",
+   "type": "person",
+   "summary": "独立非执行董事；1964年生，博士；薪酬550,000元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "独立非执行董事；1964年生，博士；薪酬550,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "独立非执行董事；1964年生，博士；薪酬550,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-xulin",
+   "name": "徐林",
+   "type": "person",
+   "summary": "独立非执行董事；1962年生，硕士；薪酬550,000元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "独立非执行董事；1962年生，硕士；薪酬550,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "独立非执行董事；1962年生，硕士；薪酬550,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liao",
+   "name": "廖子彬",
+   "type": "person",
+   "summary": "独立非执行董事；1962年生，本科；薪酬550,000元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "独立非执行董事；1962年生，本科；薪酬550,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "独立非执行董事；1962年生，本科；薪酬550,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zheng",
+   "name": "张征",
+   "type": "person",
+   "summary": "董事会秘书；1969年生，本科；薪酬404,000元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "董事会秘书；1969年生，本科；薪酬404,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "董事会秘书；1969年生，本科；薪酬404,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-xuyi",
+   "name": "许毅",
+   "type": "person",
+   "summary": "副总裁；1967年生，硕士；薪酬1,480,700元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "副总裁；1967年生，硕士；薪酬1,480,700元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "副总裁；1967年生，硕士；薪酬1,480,700元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liyuxing",
+   "name": "李玉杏",
+   "type": "person",
+   "summary": "副总裁；1967年生，硕士；薪酬1,473,000元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "副总裁；1967年生，硕士；薪酬1,473,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "副总裁；1967年生，硕士；薪酬1,473,000元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-huang",
+   "name": "黄文生",
+   "type": "person",
+   "summary": "副总裁；1967年生，本科；薪酬1,402,700元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "副总裁；1967年生，本科；薪酬1,402,700元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "薪酬",
+     "value": "黄文生140.27万元",
+     "sources": [
+      "S-KUAICHA",
+      "S-SH-REG-DJG"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liujiahai",
+   "name": "刘家海",
+   "type": "person",
+   "summary": "安全总监；1966年生，博士；薪酬1,306,100元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "安全总监；1966年生，博士；薪酬1,306,100元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "安全总监；1966年生，博士；薪酬1,306,100元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-zhenhai",
+   "name": "中石化宁波镇海炼化有限公司",
+   "type": "company",
+   "summary": "炼化子公司，上市主体持股85%，注册资本345亿元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "炼化子公司",
+     "value": "镇海炼化85%",
+     "sources": [
+      "S-KUAICHA",
+      "S-SH-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-capital",
+   "name": "中国石化集团资本有限公司",
+   "type": "investor",
+   "summary": "资本/一级基金平台，上市主体持股49%（集团口径51%）",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "资本平台",
+     "value": "石化资本49%",
+     "sources": [
+      "S-SH-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-zh-finance",
+   "name": "中国石化财务有限责任公司",
+   "type": "institution",
+   "summary": "金融牌照（集团财务公司），集团口径51%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "金融牌照",
+     "value": "财务公司51%",
+     "sources": [
+      "S-SH-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-zh-insbroker",
+   "name": "中石化保险经纪有限公司",
+   "type": "institution",
+   "summary": "金融牌照（保险经纪），上市主体持股49%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "金融牌照（保险经纪），上市主体持股49%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-pipe",
+   "name": "国家石油天然气管网集团有限公司",
+   "type": "investor",
+   "summary": "参股央企（陆地管道运输），上市主体持股9.42%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "参股央企",
+     "value": "国家管网9.42%",
+     "sources": [
+      "S-SH-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-shpetro",
+   "name": "中国石化上海石油化工股份有限公司",
+   "type": "company",
+   "summary": "兄弟上市平台600688/00338.HK，集团口径35.70%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "集团上市平台",
+     "value": "上海石化600688/00338.HK",
+     "sources": [
+      "S-SH-REG-GROUP",
+      "S-WEB-HK-600028"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-sei",
+   "name": "中石化炼化工程(集团)股份有限公司",
+   "type": "company",
+   "summary": "集团港股上市平台(快查is_listing=1)，集团口径61.17%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "集团上市平台",
+     "value": "中石化炼化工程（集团口径）",
+     "sources": [
+      "S-SH-REG-GROUP",
+      "S-WEB-HK-600028"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-oilservice",
+   "name": "中石化石油工程技术服务股份有限公司",
+   "type": "company",
+   "summary": "兄弟上市平台600871/1033.HK，集团口径52.59%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "集团上市平台",
+     "value": "石化油服600871/1033.HK",
+     "sources": [
+      "S-SH-REG-GROUP",
+      "S-WEB-HK-600028"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-intlexplore",
+   "name": "中国石化集团国际石油勘探开发有限公司",
+   "type": "company",
+   "summary": "境外油气勘探平台，集团口径90.42%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "境外油气勘探平台，集团口径90.42%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-hainan",
+   "name": "中国石化海南炼油化工有限公司",
+   "type": "company",
+   "summary": "炼化子公司，集团口径51.68%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "炼化子公司",
+     "value": "海南炼化51.68%",
+     "sources": [
+      "S-KUAICHA",
+      "S-SH-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-fujianarab",
+   "name": "福建中阿炼油化工有限公司",
+   "type": "company",
+   "summary": "中外合营炼化，上市主体持股25%，注册资本288.01亿元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "中外合营炼化，上市主体持股25%，注册资本288.01亿元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-carbon",
+   "name": "中石化碳产业科技股份有限公司",
+   "type": "company",
+   "summary": "双碳技术平台，集团口径31.70%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "双碳",
+     "value": "碳产业科技31.7%",
+     "sources": [
+      "S-SH-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-energyfund",
+   "name": "恩泽海河(天津)股权投资基金合伙企业(有限合伙)",
+   "type": "investor",
+   "summary": "一级基金，集团口径25.50%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "一级基金",
+     "value": "恩泽海河基金25.5%",
+     "sources": [
+      "S-SH-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-catalyst",
+   "name": "中国石化催化剂有限公司",
+   "type": "company",
+   "summary": "催化剂产业子公司，上市主体持股100%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "催化剂产业子公司，上市主体持股100%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-lube",
+   "name": "中国石化润滑油有限公司",
+   "type": "company",
+   "summary": "润滑油产业子公司，上市主体持股100%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "润滑油产业子公司，上市主体持股100%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-hk",
+   "name": "中国石油化工股份有限公司(香港登记主体)",
+   "type": "company",
+   "summary": "香港登记主体orgid Q11E789468，2000-10-17注册于湾仔会展广场；对应H股00386.HK",
+   "sources": [
+    "S-WEB-HK-600028"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "香港登记主体orgid Q11E789468，2000-10-17注册于湾仔会展广场；对应H股00386.HK",
+     "sources": [
+      "S-WEB-HK-600028"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-WEB-HK-600028",
+     "sources": [
+      "S-WEB-HK-600028"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-WEB-HK-600028",
+     "sources": [
+      "S-WEB-HK-600028"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-WEB-HK-600028",
+     "sources": [
+      "S-WEB-HK-600028"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zh-kantons",
+   "name": "中石化冠德控股有限公司",
+   "type": "company",
+   "summary": "集团在港唯一红筹窗口平台（媒体披露，集团口径）",
+   "sources": [
+    "S-SINOPEC-OFFICIAL"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "红筹窗口",
+     "value": "中石化冠德为集团在港红筹平台",
+     "sources": [
+      "S-WEB-HK-600028"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-SINOPEC-OFFICIAL",
+     "sources": [
+      "S-SINOPEC-OFFICIAL"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-SINOPEC-OFFICIAL",
+     "sources": [
+      "S-SINOPEC-OFFICIAL"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-SINOPEC-OFFICIAL",
+     "sources": [
+      "S-SINOPEC-OFFICIAL"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r28-p-hou",
+   "from": "p-hou",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "董事长、非执行董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-zhao",
+   "from": "p-zhao",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "执行董事、副董事长",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-wan",
+   "from": "p-wan",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "总裁、执行董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-chen",
+   "from": "p-chen",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "执行董事、高级副总裁",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-tian",
+   "from": "p-tian",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "执行董事、高级副总裁",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-niu",
+   "from": "p-niu",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "高级副总裁、执行董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-wangshijie",
+   "from": "p-wangshijie",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "职工董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-cai",
+   "from": "p-cai",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "非执行董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-zhong",
+   "from": "p-zhong",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "非执行董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-liwei",
+   "from": "p-liwei",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "独立非执行董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-zhangliying",
+   "from": "p-zhangliying",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "独立非执行董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-zhangxiliang",
+   "from": "p-zhangxiliang",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "独立非执行董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-xulin",
+   "from": "p-xulin",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "独立非执行董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-liao",
+   "from": "p-liao",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "独立非执行董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-zheng",
+   "from": "p-zheng",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "董事会秘书",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-xuyi",
+   "from": "p-xuyi",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "副总裁",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-liyuxing",
+   "from": "p-liyuxing",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "副总裁",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-huang",
+   "from": "p-huang",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "副总裁",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-p-liujiahai",
+   "from": "p-liujiahai",
+   "to": "co-sinopec",
+   "type": "employment",
+   "label": "安全总监",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-fb",
+   "from": "p-hou",
+   "to": "co-sinopec",
+   "type": "beneficial_owner",
+   "label": "快查最终受益人：侯启军（人事财务控制人/法定代表人/董事长口径；未穿透出持股25%以上自然人）",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-zhenhai",
+   "from": "co-sinopec",
+   "to": "co-zh-zhenhai",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：炼化子公司，上市主体持股85%，注册资本345亿元",
+   "percent": 85.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-capital",
+   "from": "co-sinopec",
+   "to": "co-zh-capital",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：资本/一级基金平台，上市主体持股49%（集团口径51%）",
+   "percent": 49.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-inst-zh-finance",
+   "from": "co-sinopec",
+   "to": "inst-zh-finance",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：金融牌照（集团财务公司），集团口径51%",
+   "percent": 51.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-inst-zh-insbroker",
+   "from": "co-sinopec",
+   "to": "inst-zh-insbroker",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：金融牌照（保险经纪），上市主体持股49%",
+   "percent": 49.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-pipe",
+   "from": "co-sinopec",
+   "to": "co-zh-pipe",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：参股央企（陆地管道运输），上市主体持股9.42%",
+   "percent": 9.42,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-shpetro",
+   "from": "co-sinopec",
+   "to": "co-zh-shpetro",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：兄弟上市平台600688/00338.HK，集团口径35.70%",
+   "percent": 35.7,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-sei",
+   "from": "co-sinopec",
+   "to": "co-zh-sei",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：集团港股上市平台(快查is_listing=1)，集团口径61.17%",
+   "percent": 61.17,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-oilservice",
+   "from": "co-sinopec",
+   "to": "co-zh-oilservice",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：兄弟上市平台600871/1033.HK，集团口径52.59%",
+   "percent": 52.59,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-intlexplore",
+   "from": "co-sinopec",
+   "to": "co-zh-intlexplore",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：境外油气勘探平台，集团口径90.42%",
+   "percent": 90.42,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-hainan",
+   "from": "co-sinopec",
+   "to": "co-zh-hainan",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：炼化子公司，集团口径51.68%",
+   "percent": 51.68,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-fujianarab",
+   "from": "co-sinopec",
+   "to": "co-zh-fujianarab",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：中外合营炼化，上市主体持股25%，注册资本288.01亿元",
+   "percent": 25.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-carbon",
+   "from": "co-sinopec",
+   "to": "co-zh-carbon",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：双碳技术平台，集团口径31.70%",
+   "percent": 31.7,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-energyfund",
+   "from": "co-sinopec",
+   "to": "co-zh-energyfund",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：一级基金，集团口径25.50%",
+   "percent": 25.5,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-catalyst",
+   "from": "co-sinopec",
+   "to": "co-zh-catalyst",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：催化剂产业子公司，上市主体持股100%",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-inv-co-zh-lube",
+   "from": "co-sinopec",
+   "to": "co-zh-lube",
+   "type": "ownership",
+   "label": "快查对外投资/集团成员口径：润滑油产业子公司，上市主体持股100%",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-hk",
+   "from": "co-sinopec",
+   "to": "co-zh-hk",
+   "type": "listing",
+   "label": "H股香港登记/上市主体00386.HK",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-WEB-HK-600028"
+   ]
+  },
+  {
+   "id": "r28-kantons",
+   "from": "inv-sinopec-group",
+   "to": "co-zh-kantons",
+   "type": "group_membership",
+   "label": "集团在港红筹平台（集团口径，媒体披露）",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-SINOPEC-OFFICIAL"
+   ]
+  },
+  {
+   "id": "r28-1",
+   "from": "gov-sasac",
+   "to": "inv-sinopec-group",
+   "type": "ownership",
+   "label": "国资委100%持有中国石化集团（官方公示控制链）",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA",
+    "S-SINOPEC-OFFICIAL"
+   ]
+  },
+  {
+   "id": "r28-2",
+   "from": "inv-sinopec-group",
+   "to": "co-sinopec",
+   "type": "ownership",
+   "label": "控股股东持股68.91%（2026-09-30十大股东831.84亿股）",
+   "percent": 68.91,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA",
+    "S-SINOPEC-OFFICIAL"
+   ]
+  },
+  {
+   "id": "r28-3",
+   "from": "gov-sasac",
+   "to": "co-sinopec",
+   "type": "ownership",
+   "label": "穿透口径合计71.47%（集团68.91+中石油1.79+国新0.77，快查聚合终值）",
+   "percent": 71.47,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-4",
+   "from": "gov-sasac",
+   "to": "inv-petrochina-group",
+   "type": "ownership",
+   "label": "国资委100%持有中石油集团",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-5",
+   "from": "inv-petrochina-group",
+   "to": "co-sinopec",
+   "type": "ownership",
+   "label": "中石油集团直接持股1.79%",
+   "percent": 1.79,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-6",
+   "from": "gov-sasac",
+   "to": "inv-guoxin",
+   "type": "ownership",
+   "label": "国资委100%持有中国国新",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-7",
+   "from": "inv-guoxin",
+   "to": "inv-guoxin-hongsheng",
+   "type": "ownership",
+   "label": "中国国新100%持有国新宏盛",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-8",
+   "from": "inv-guoxin-hongsheng",
+   "to": "co-sinopec",
+   "type": "ownership",
+   "label": "国新宏盛直接持股0.77%",
+   "percent": 0.77,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-h0",
+   "from": "inst-hk-agent",
+   "to": "co-sinopec",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股19.50%",
+   "percent": 19.5,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-h1",
+   "from": "inst-hk-clear",
+   "to": "co-sinopec",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股0.69%",
+   "percent": 0.69,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-h2",
+   "from": "inst-csf",
+   "to": "co-sinopec",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股0.35%",
+   "percent": 0.35,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-h3",
+   "from": "inst-chinalife",
+   "to": "co-sinopec",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股0.26%",
+   "percent": 0.26,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-h4",
+   "from": "inst-guofeng1",
+   "to": "co-sinopec",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股0.25%",
+   "percent": 0.25,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-h5",
+   "from": "inst-guofeng2",
+   "to": "co-sinopec",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股0.10%",
+   "percent": 0.1,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r28-h6",
+   "from": "inst-etf",
+   "to": "co-sinopec",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股0.07%",
+   "percent": 0.07,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA",
+   "title": "同花顺快查企业数据引擎：工商登记/穿透股东/实控人/最终受益人/对外投资/集团成员/十大股东/董监高（2026-12-05取数）",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-SINOPEC-OFFICIAL",
+   "title": "中国石化官网公告与集团年报：控股股东及一致行动人、集团国有独资、控股股东与实控人均为国务院国资委（2026主体信用评级报告）",
+   "url": "#source-sinopec-official-600028",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-WEB-HK-600028",
+   "title": "HKEX及财经媒体：中国石化00386.HK、中石化油服1033.HK、上海石化00338.HK港股代码与行情；中石化冠德为集团在港红筹窗口",
+   "url": "#source-hk-platforms-600028",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-MKT-600028",
+   "title": "本地行情库DuckDB market.duckdb：2019-2026年度序列、近120日流动性、相对沪深300的beta与相关系数（窗口2024-01-01至2026-11-20，n=697）",
+   "url": "#source-market-600028",
+   "kind": "analysis",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-SH-AR",
+   "title": "中国石化2025年度报告（巨潮）：营收2.78万亿元/归母318.09亿元/经营收益486亿元",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-03-23/1225024063.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中国石油化工股份有限公司",
+   "published_at": "2026-03-23",
+   "locator": "主要会计数据与分部经营收益"
+  },
+  {
+   "id": "S-SH-RESULT",
+   "title": "中国石化官网2025年业绩发布：资本支出1,472亿元、上游709亿元、销售网络138亿元",
+   "url": "https://www.sinopec.com/listco/000/000/070/70634.shtml",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中国石化",
+   "published_at": "2026-03-23",
+   "locator": "业绩发布材料"
+  },
+  {
+   "id": "S-SH-HKRESULT",
+   "title": "中国石化在港发布2025年经营业绩：国际准则利润324.76亿元、每股0.268元、分红比例81%",
+   "url": "https://www.sinopec.com/listco/000/000/070/70718.shtml",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中国石化",
+   "published_at": "2026-03-24",
+   "locator": "香港业绩发布"
+  },
+  {
+   "id": "S-SH-XH",
+   "title": "新华网：2025营收2.78万亿元、归母318.09亿元、新能源加速布局",
+   "url": "https://www.news.cn/finance/20260325/fd0b509bae524c9abeab6d5775240b4e/c.html",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "新华社",
+   "published_at": "2026-03-25",
+   "locator": "业绩报道"
+  },
+  {
+   "id": "S-SH-CJ",
+   "title": "财经网：中国石化2025年归母净利润318.09亿元",
+   "url": "https://m.caijing.com.cn/s/202603/5148686",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "财经网",
+   "published_at": "2026-03-22",
+   "locator": "业绩快讯"
+  },
+  {
+   "id": "S-SH-SINA",
+   "title": "新浪公告：2025年报摘要，上游外销收入1,579亿元（占5.7%）、化工对外销售3,780亿元",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600028&id=12009908",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中国石化公告",
+   "published_at": "2026-03-23",
+   "locator": "年报摘要"
+  },
+  {
+   "id": "S-SH-REG-TOP",
+   "title": "快查实测：十大股东2026-09-30（集团68.91%/H股19.5%/中石油1.79%）",
+   "url": "#source-sh-top10",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_stock_ten_hold"
+  },
+  {
+   "id": "S-SH-REG-DJG",
+   "title": "快查实测：董监高19人任职与薪酬",
+   "url": "#source-sh-djg",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_main_person_djg"
+  },
+  {
+   "id": "S-SH-REG-INV",
+   "title": "快查实测：对外投资total=379",
+   "url": "#source-sh-inv379",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_invest_abroad"
+  },
+  {
+   "id": "S-SH-REG-GROUP",
+   "title": "快查实测：集团成员total=3889",
+   "url": "#source-sh-group3889",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_group_member"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f28-1",
+   "title": "工序1 向上穿透至国务院国资委",
+   "text": "实控链：国务院国资委→中国石化集团(100%)→上市主体(68.91%)；另有中石油集团1.79%、国新宏盛0.77%（国资委100%→国新100%→宏盛）。快查穿透股东口径国资委合计71.47%，实际控制人接口给集团68.91%(官方公示)与国资委71.47%(大数据分析)两条；最终受益人按\"未穿透出持股25%以上自然人\"认定董事长侯启军为人事财务控制人（口径差异已记录）。",
+   "entity_ids": [
+    "co-sinopec",
+    "inv-sinopec-group",
+    "gov-sasac",
+    "p-hou"
+   ],
+   "sources": [
+    "S-KUAICHA",
+    "S-SINOPEC-OFFICIAL"
+   ]
+  },
+  {
+   "id": "f28-2",
+   "title": "工序2 向下全量对外投资",
+   "text": "快查 basic_get_invest_abroad 返回 total=379，档案按分类收录重点：炼化/油气子公司（镇海炼化85%、海南炼化51.68%）、金融牌照（财务公司51%、保险经纪49%）、资本与一级基金（石化资本49%、恩泽海河基金25.5%）、参股央企（国家管网9.42%）、新材料/双碳（天津新材料68.91%、碳产业31.7%）；全量明细计数与口径写入notes.json。",
+   "entity_ids": [
+    "co-sinopec",
+    "co-zh-pipe",
+    "co-zh-capital",
+    "inst-zh-finance"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "f28-3",
+   "title": "工序3 横向集团矩阵",
+   "text": "快查集团成员返回 total=3889。上市平台：中国石化600028/00386、石化油服600871/1033.HK、上海石化600688/00338.HK、中石化炼化工程(集团)(快查标记is_listing)；集团在港红筹窗口中石化冠德。集团口径与上市主体口径严格分列。",
+   "entity_ids": [
+    "co-sinopec",
+    "co-zh-oilservice",
+    "co-zh-shpetro",
+    "co-zh-sei",
+    "co-zh-kantons"
+   ],
+   "sources": [
+    "S-KUAICHA",
+    "S-SINOPEC-OFFICIAL",
+    "S-WEB-HK-600028"
+   ]
+  },
+  {
+   "id": "f28-4",
+   "title": "工序4 个人股东拓扑",
+   "text": "2026-09-30十大股东无自然人；董监高19人已建person实体并连边：侯启军(董事长)、赵东(薪酬192.82万元)、廖子彬/徐林/张丽英/张希良(各55万元)、黄文生(140.27万元)等；快查持股字段均为null，仅公开披露薪酬与任职起止，不臆造持股。",
+   "entity_ids": [
+    "co-sinopec",
+    "p-hou",
+    "p-zhao",
+    "p-liao",
+    "p-huang"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "f28-5",
+   "title": "工序5 逆向持股画像",
+   "text": "2026-09-30口径：国资系合计71.47%（集团68.91+中石油1.79+国新宏盛0.77）；H股结算19.5%；北向0.69%；证金0.35%；险资（中国人寿）0.26%；私募（鸿鹄志远系列）0.35%；ETF（红利低波50）0.07%。前十大无牛散自然人。",
+   "entity_ids": [
+    "co-sinopec",
+    "inst-hk-agent",
+    "inst-hk-clear",
+    "inst-chinalife",
+    "inst-guofeng1",
+    "inst-etf"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "f28-6",
+   "title": "工序6 时间序列（2019-2026，8年）",
+   "text": "本地行情库年度序列：收盘价5.11/4.03/4.23/4.36/5.58/6.68/6.18/6.03元；PE-TTM 13.3/12.9/7.4/7.7/10.6/15.7/20.7/17.8；PB 0.8523/0.677/0.6657/0.6707/0.8344/0.9901/0.8999/0.8674；股息率7.4364%/6.4516%/6.8558%/10.8299%/6.1024%/5.1866%/3.6925%/3.6007%。仅记录数据本身，不作预测。",
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "sources": [
+    "S-MKT-600028"
+   ]
+  },
+  {
+   "id": "f28-7",
+   "title": "工序7 流动性",
+   "text": "近120个交易日（窗口截至2026-11-20）：日均成交额13.57亿元，日均换手率0.275%，流通市值5707亿元；股东户数/质押率快查未返回，列为缺口。",
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "sources": [
+    "S-MKT-600028",
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "f28-8",
+   "title": "工序8 关联数据",
+   "text": "本地行情库计算（2024-01-01至2026-11-20，n=697）：相对沪深300 beta=0.2225、相关系数0.1611；与中国石油601857相关系数0.7677、与中国海油600938 0.6621、与中国神华601088 0.5917。仅记录计算结果与窗口。",
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "sources": [
+    "S-MKT-600028"
+   ]
+  },
+  {
+   "id": "f28-9",
+   "title": "工序9 多源交叉验证",
+   "text": "①实控人：快查(大数据分析)71.47%与官网/评级报告\"控股股东和实际控制人均为国务院国资委\"一致；②控股股东68.91%：快查十大股东与官网公告一致；③口径差：工商登记股东显示集团100%（历史发起人/登记口径）vs 十大股东68.91%（当前口径）；④快查\"最终受益人侯启军\"为人事财务控制人口径，与国资委实控人口径并存，不互相替代。",
+   "entity_ids": [
+    "co-sinopec",
+    "inv-sinopec-group",
+    "gov-sasac",
+    "p-hou"
+   ],
+   "sources": [
+    "S-KUAICHA",
+    "S-SINOPEC-OFFICIAL"
+   ]
+  },
+  {
+   "id": "f28-10",
+   "title": "工序10 境外层下探",
+   "text": "H股00386.HK持续上市（快查listed_state+HKEX行情），香港登记主体Q11E789468；集团港股平台中石化油服1033.HK、上海石化00338.HK、中石化炼化工程(is_listing=1)、中石化冠德红筹。未发现私有化/退市记录；再下层BVI/开曼SPV非公开，为数据边界。",
+   "entity_ids": [
+    "co-sinopec",
+    "co-zh-hk",
+    "co-zh-oilservice",
+    "co-zh-shpetro"
+   ],
+   "sources": [
+    "S-KUAICHA",
+    "S-WEB-HK-600028"
+   ]
+  },
+  {
+   "id": "f-sh-fin",
+   "title": "2025业绩三口径并列",
+   "text": "营收2.78万亿元（-9.5%）、归母318.09亿元；国际准则应占利润324.76亿元、每股0.268元；经营收益486亿元（-31.2%）。",
+   "sources": [
+    "S-SH-AR",
+    "S-SH-HKRESULT",
+    "S-SH-SINA"
+   ],
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-sh-capex",
+   "title": "资本开支向下游网络倾斜",
+   "text": "全年1,472亿元，上游709亿元、成品油销售网络138亿元，用于油气氢电服加能站。",
+   "sources": [
+    "S-SH-RESULT"
+   ],
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-sh-seg",
+   "title": "上游外销占5.7%",
+   "text": "外销原油天然气及其他上游产品1,579亿元（-10.2%），化工对外销售3,780亿元，一体化内部转移需注意口径。",
+   "sources": [
+    "S-SH-SINA"
+   ],
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "f-sh-group",
+   "title": "集团与上市主体分列",
+   "text": "集团成员3,889家、上市主体对外投资379家；上市平台包括石化油服、上海石化、炼化工程、冠德。",
+   "sources": [
+    "S-KUAICHA",
+    "S-SH-REG-GROUP"
+   ],
+   "entity_ids": [
+    "co-sinopec",
+    "inv-sinopec-group"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "sections": [
+  {
+   "id": "section-capital",
+   "title": "资本与股东结构",
+   "kicker": "资本",
+   "intro": "央企绝对控股 + H股结算 + 险资/私募/ETF；集团口径与上市主体口径严格分列。",
+   "blocks": [
+    {
+     "title": "向上穿透至国资委",
+     "text": "国务院国资委持中国石化集团100%，集团持上市主体68.91%；中石油集团1.79%、国新宏盛0.77%；快查穿透口径合计71.47%逐字引用，不与工商登记100%混用。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SH-REG-TOP",
+      "S-SINOPEC-OFFICIAL"
+     ],
+     "entity_ids": [
+      "co-sinopec",
+      "gov-sasac",
+      "inv-sinopec-group",
+      "inv-petrochina-group",
+      "inv-guoxin-hongsheng"
+     ]
+    },
+    {
+     "title": "十大股东（2026-09-30）",
+     "text": "集团68.91%、香港中央结算(代理人)19.5%、中石油1.79%、国新宏盛0.77%、陆股通0.69%、证金0.35%、鸿鹄志远私募0.35%、中国人寿0.26%、红利低波ETF 0.07%；前十大无自然人。",
+     "sources": [
+      "S-SH-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-sinopec",
+      "inst-hk-agent",
+      "inst-hk-clear",
+      "inst-csf",
+      "inst-chinalife",
+      "inst-guofeng2",
+      "inst-etf"
+     ]
+    },
+    {
+     "title": "口径差异与受益人",
+     "text": "工商登记股东显示集团100%为历史发起人/登记口径，十大股东68.91%为当前口径；快查“最终受益人侯启军”为人事财务控制人口径，与国资委实控口径并存不互替。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SINOPEC-OFFICIAL"
+     ],
+     "entity_ids": [
+      "co-sinopec",
+      "inv-sinopec-group",
+      "p-hou"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-business",
+   "title": "业务与利润结构",
+   "kicker": "主业",
+   "intro": "上中下游一体化：上游外销收入小、炼化销售规模大，化工经营收益承压。",
+   "blocks": [
+    {
+     "title": "2025损益基线",
+     "text": "营业收入2.78万亿元（同比-9.5%），归母净利润318.09亿元；国际财务报告准则股东应占利润324.76亿元、每股盈利0.268元；经营收益486亿元（同比-31.2%）。",
+     "sources": [
+      "S-SH-AR",
+      "S-SH-XH",
+      "S-SH-HKRESULT",
+      "S-SH-SINA"
+     ],
+     "entity_ids": [
+      "co-sinopec"
+     ]
+    },
+    {
+     "title": "分部与外销口径",
+     "text": "上游外销原油、天然气及其他产品收入1,579亿元（占营业收入5.7%，同比-10.2%）；化工产品对外销售收入3,780亿元；成品油销售网络为经营基本盘。",
+     "sources": [
+      "S-SH-SINA",
+      "S-SH-AR"
+     ],
+     "entity_ids": [
+      "co-sinopec",
+      "co-zh-hainan",
+      "co-zh-zhenhai"
+     ]
+    },
+    {
+     "title": "资本开支结构",
+     "text": "全年资本支出1,472亿元（2024年1,750亿元）；勘探及开发709亿元投向济阳、塔河产能与天然气；成品油销售板块138亿元用于“油气氢电服”综合加能站网络。",
+     "sources": [
+      "S-SH-RESULT",
+      "S-SH-XH"
+     ],
+     "entity_ids": [
+      "co-sinopec",
+      "co-zh-energyfund"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-control",
+   "title": "控制链与关键人",
+   "kicker": "治理",
+   "intro": "实控人为国资委，董监高19人任职与薪酬来自公开披露，持股字段未披露不臆造。",
+   "blocks": [
+    {
+     "title": "董监高口径",
+     "text": "侯启军2025-08-21起任董事长（至2027-06-27）；赵东薪酬192.82万元、黄文生140.27万元、廖子彬/徐林/张丽英/张希良各55万元；快查持股字段多为null，按未披露处理。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SH-REG-DJG"
+     ],
+     "entity_ids": [
+      "co-sinopec",
+      "p-hou",
+      "p-zhao",
+      "p-huang",
+      "p-xulin",
+      "p-zhangliying",
+      "p-zhangxiliang",
+      "p-liao"
+     ]
+    },
+    {
+     "title": "十大股东无自然人",
+     "text": "2026-09-30前十大全部为机构/结算主体；自然人不在前十，不据此推断散户结构。",
+     "sources": [
+      "S-SH-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-sinopec",
+      "inst-hk-agent"
+     ]
+    },
+    {
+     "title": "境外平台层级",
+     "text": "H股00386.HK持续上市；集团在港平台石化油服1033.HK、上海石化00338.HK、中石化炼化工程与红筹中石化冠德；集团口径与上市主体口径分列。",
+     "sources": [
+      "S-KUAICHA",
+      "S-WEB-HK-600028",
+      "S-SH-REG-GROUP"
+     ],
+     "entity_ids": [
+      "co-sinopec",
+      "co-zh-oilservice",
+      "co-zh-shpetro",
+      "co-zh-sei",
+      "co-zh-kantons"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-events",
+   "title": "资本运作与事件",
+   "kicker": "事件",
+   "intro": "对外投资379家、集团成员3889家；H股持续上市，未发现私有化记录。",
+   "blocks": [
+    {
+     "title": "对外投资分类",
+     "text": "镇海炼化85%、海南炼化51.68%、财务公司51%、保险经纪49%、石化资本49%、恩泽海河基金25.5%、国家管网9.42%、碳产业31.7%；total=379按分类收录重点。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SH-REG-INV"
+     ],
+     "entity_ids": [
+      "co-sinopec",
+      "co-zh-zhenhai",
+      "co-zh-hainan",
+      "inst-zh-finance",
+      "inst-zh-insbroker",
+      "co-zh-capital",
+      "co-zh-pipe",
+      "co-zh-carbon"
+     ]
+    },
+    {
+     "title": "集团矩阵与新增主体",
+     "text": "集团成员total=3889；2026-11-20新增中石化(北海)油气作业有限公司（持股100%、注册资本8亿元）。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SH-REG-GROUP"
+     ],
+     "entity_ids": [
+      "co-sinopec",
+      "inv-sinopec-group"
+     ]
+    },
+    {
+     "title": "8年序列与流动性",
+     "text": "2019-2026收盘价5.11/4.03/4.23/4.36/5.58/6.68/6.18/6.03元；2026 PE17.8/PB0.8674/股息率3.6007%；近120日日均成交额13.57亿元、换手率0.275%、流通市值5,707亿元；beta0.2225、相关0.1611（n=697）。",
+     "sources": [
+      "S-MKT-600028"
+     ],
+     "entity_ids": [
+      "co-sinopec"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-sh-1",
+   "question": "中国石化实际控制人是谁？",
+   "answer": "国务院国资委：100%持中国石化集团，集团持上市主体68.91%；快查穿透合计71.47%。",
+   "why_it_matters": "决定能源安全与股东回报双重目标；集团口径与上市主体口径不可混用。",
+   "sources": [
+    "S-KUAICHA",
+    "S-SINOPEC-OFFICIAL"
+   ],
+   "evidence": [
+    {
+     "text": "国资委→集团100%→股份68.91%；穿透71.47%",
+     "sources": [
+      "S-KUAICHA",
+      "S-SINOPEC-OFFICIAL"
+     ],
+     "entity_ids": [
+      "co-sinopec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-sh-2",
+   "question": "十大股东有自然人牛散吗？",
+   "answer": "无。2026-09-30前十大全部为机构/结算主体；董监高持股字段未披露。",
+   "why_it_matters": "避免把H股结算持仓误读为单一机构观点。",
+   "sources": [
+    "S-SH-REG-TOP"
+   ],
+   "evidence": [
+    {
+     "text": "前十大无自然人",
+     "sources": [
+      "S-SH-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-sinopec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-sh-3",
+   "question": "H股是否已私有化？",
+   "answer": "未发现私有化或退市记录，00386.HK持续上市交易。",
+   "why_it_matters": "境外上市 status 影响流动性及跨境估值锚。",
+   "sources": [
+    "S-KUAICHA",
+    "S-WEB-HK-600028"
+   ],
+   "evidence": [
+    {
+     "text": "00386.HK持续上市",
+     "sources": [
+      "S-KUAICHA",
+      "S-WEB-HK-600028"
+     ],
+     "entity_ids": [
+      "co-sinopec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-sh-4",
+   "question": "上中下游如何分工？",
+   "answer": "上游外销收入1,579亿元占5.7%，化工对外销售3,780亿元，销售网络为规模基本盘；经营收益486亿元（-31.2%）。",
+   "why_it_matters": "一体化公司内部转移使收入结构不能替代利润结构。",
+   "sources": [
+    "S-SH-SINA",
+    "S-SH-AR"
+   ],
+   "evidence": [
+    {
+     "text": "上游外销5.7%/化工3,780亿元",
+     "sources": [
+      "S-SH-SINA",
+      "S-SH-AR"
+     ],
+     "entity_ids": [
+      "co-sinopec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-sh-5",
+   "question": "资本开支透露什么？",
+   "answer": "1,472亿元中上游709亿元、成品油销售网络138亿元，投向济阳/塔河产能与油气氢电服加能站。",
+   "why_it_matters": "资本开支方向比收入增速更能反映央企的战略约束。",
+   "sources": [
+    "S-SH-RESULT",
+    "S-SH-XH"
+   ],
+   "evidence": [
+    {
+     "text": "1,472亿元；709/138亿元",
+     "sources": [
+      "S-SH-RESULT",
+      "S-SH-XH"
+     ],
+     "entity_ids": [
+      "co-sinopec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-sh-6",
+   "question": "两套利润口径差异如何处理？",
+   "answer": "中国准则归母318.09亿元，国际准则应占利润324.76亿元、每股0.268元；并列记录，不调和。",
+   "why_it_matters": "跨市场投资者使用不同准则，混用会造成口径错误。",
+   "sources": [
+    "S-SH-AR",
+    "S-SH-HKRESULT"
+   ],
+   "evidence": [
+    {
+     "text": "318.09亿元/324.76亿元",
+     "sources": [
+      "S-SH-AR",
+      "S-SH-HKRESULT"
+     ],
+     "entity_ids": [
+      "co-sinopec"
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1983-09-14",
+   "title": "中国石化集团成立",
+   "text": "前身中国石油化工总公司，1998年重组成立集团公司，2018年公司制改制为国有独资公司。",
+   "entity_ids": [
+    "inv-sinopec-group"
+   ],
+   "sources": [
+    "S-KUAICHA",
+    "S-SINOPEC-OFFICIAL"
+   ]
+  },
+  {
+   "date": "2000-02-25",
+   "title": "中国石化股份有限公司设立",
+   "text": "统一社会信用代码91110000710926094P，注册资本12117761.3698万元。",
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "date": "2000-10-17",
+   "title": "香港登记主体注册",
+   "text": "香港湾仔会展广场办公大楼20楼登记，orgid Q11E789468，对应H股00386.HK。",
+   "entity_ids": [
+    "co-zh-hk"
+   ],
+   "sources": [
+    "S-WEB-HK-600028"
+   ]
+  },
+  {
+   "date": "2025-08-21",
+   "title": "侯启军任董事长",
+   "text": "快查董监高：任职2025-08-21至2027-06-27；2025-06起任集团董事长、党组书记。",
+   "entity_ids": [
+    "p-hou"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "十大股东报告期",
+   "text": "集团68.91%、H股结算19.5%、中石油1.79%、国新宏盛0.77%、北向0.69%、证金0.35%。",
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "title": "新增油气作业子公司",
+   "text": "中石化(北海)油气作业有限公司成立，上市主体持股100%，注册资本8亿元。",
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "date": "2026-03-23",
+   "title": "2025年报披露",
+   "text": "营收2.78万亿元、归母318.09亿元；经营收益486亿元。",
+   "sources": [
+    "S-SH-AR",
+    "S-SH-CJ"
+   ],
+   "entity_ids": [
+    "co-sinopec"
+   ]
+  },
+  {
+   "date": "2026-03-24",
+   "title": "香港业绩发布",
+   "text": "国际准则股东应占利润324.76亿元、每股0.268元、分红比例81%。",
+   "sources": [
+    "S-SH-HKRESULT"
+   ],
+   "entity_ids": [
+    "co-sinopec"
+   ]
+  },
+  {
+   "date": "2026-03-25",
+   "title": "资本开支结构披露",
+   "text": "全年1,472亿元，上游709亿元、成品油销售网络138亿元。",
+   "sources": [
+    "S-SH-RESULT",
+    "S-SH-XH"
+   ],
+   "entity_ids": [
+    "co-sinopec"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2019-2026收盘价序列(元)",
+   "value": "5.11;4.03;4.23;4.36;5.58;6.68;6.18;6.03",
+   "sources": [
+    "S-MKT-600028"
+   ]
+  },
+  {
+   "label": "2019-2026 PE-TTM",
+   "value": "13.3;12.9;7.4;7.7;10.6;15.7;20.7;17.8",
+   "sources": [
+    "S-MKT-600028"
+   ]
+  },
+  {
+   "label": "2019-2026 PB",
+   "value": "0.8523;0.677;0.6657;0.6707;0.8344;0.9901;0.8999;0.8674",
+   "sources": [
+    "S-MKT-600028"
+   ]
+  },
+  {
+   "label": "2019-2026股息率(%)",
+   "value": "7.4364;6.4516;6.8558;10.8299;6.1024;5.1866;3.6925;3.6007",
+   "sources": [
+    "S-MKT-600028"
+   ]
+  },
+  {
+   "label": "日均成交额(近120日,亿元)",
+   "value": "13.57",
+   "sources": [
+    "S-MKT-600028"
+   ]
+  },
+  {
+   "label": "日均换手率(近120日,%)",
+   "value": "0.275",
+   "sources": [
+    "S-MKT-600028"
+   ]
+  },
+  {
+   "label": "流通市值(亿元)",
+   "value": "5707.0",
+   "sources": [
+    "S-MKT-600028"
+   ]
+  },
+  {
+   "label": "beta/相关系数(vs沪深300,2024-01-01至2026-11-20,n=697)",
+   "value": "beta=0.2225; corr=0.1611",
+   "sources": [
+    "S-MKT-600028"
+   ]
+  },
+  {
+   "label": "同业相关系数(同期,n=697)",
+   "value": "601857=0.7677;600938=0.6621;601088=0.5917",
+   "sources": [
+    "S-MKT-600028"
+   ]
+  },
+  {
+   "label": "2025营业收入",
+   "value": "2.78万亿元",
+   "detail": "同比-9.5%",
+   "sources": [
+    "S-SH-AR",
+    "S-SH-XH"
+   ]
+  },
+  {
+   "label": "2025归母净利润",
+   "value": "318.09亿元",
+   "detail": "中国会计准则",
+   "sources": [
+    "S-SH-AR",
+    "S-SH-CJ"
+   ]
+  },
+  {
+   "label": "国际准则应占利润",
+   "value": "324.76亿元",
+   "detail": "每股0.268元",
+   "sources": [
+    "S-SH-HKRESULT"
+   ]
+  },
+  {
+   "label": "2025经营收益",
+   "value": "486亿元",
+   "detail": "同比-31.2%",
+   "sources": [
+    "S-SH-SINA"
+   ]
+  },
+  {
+   "label": "全年资本支出",
+   "value": "1,472亿元",
+   "detail": "上游709亿元；销售网络138亿元",
+   "sources": [
+    "S-SH-RESULT"
+   ]
+  },
+  {
+   "label": "控股股东持股",
+   "value": "68.91%",
+   "detail": "2026-09-30十大股东",
+   "sources": [
+    "S-SH-REG-TOP"
+   ]
+  },
+  {
+   "label": "穿透合计",
+   "value": "71.47%",
+   "detail": "快查大数据口径逐字引用",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "label": "H股代理人",
+   "value": "19.5%",
+   "detail": "名义持有人，非实益",
+   "sources": [
+    "S-SH-REG-TOP"
+   ]
+  },
+  {
+   "label": "对外投资/集团成员",
+   "value": "379家 / 3,889家",
+   "detail": "快查total，两个口径分列",
+   "sources": [
+    "S-KUAICHA",
+    "S-SH-REG-INV",
+    "S-SH-REG-GROUP"
+   ]
+  },
+  {
+   "label": "全年分红比例",
+   "value": "81%",
+   "detail": "含回购金额，国际准则口径",
+   "sources": [
+    "S-SH-HKRESULT"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim-sh-fin",
+   "text": "2025年营业收入2.78万亿元（同比-9.5%），归母净利润318.09亿元；国际准则股东应占利润324.76亿元、每股0.268元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "source_ids": [
+    "S-SH-AR",
+    "S-SH-HKRESULT"
+   ],
+   "locator": "年报主要会计数据/香港业绩发布",
+   "published_at": "2026-03-23",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-SH-AR",
+     "locator": "主要会计数据",
+     "published_at": "2026-03-23",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sh-ar"
+    },
+    {
+     "source_id": "S-SH-HKRESULT",
+     "locator": "香港业绩发布",
+     "published_at": "2026-03-24",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sh-hk"
+    }
+   ]
+  },
+  {
+   "id": "claim-sh-ctrl",
+   "text": "国务院国资委持中国石化集团100%，集团持上市主体68.91%；快查穿透合计71.47%逐字引用。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-sinopec",
+    "gov-sasac",
+    "inv-sinopec-group"
+   ],
+   "source_ids": [
+    "S-KUAICHA",
+    "S-SH-REG-TOP"
+   ],
+   "locator": "十大股东+实际控制人",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-KUAICHA",
+     "locator": "实际控制人/穿透股东",
+     "published_at": "2026-12-05",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sh-reg"
+    },
+    {
+     "source_id": "S-SH-REG-TOP",
+     "locator": "十大股东2026-09-30",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sh-top"
+    }
+   ]
+  },
+  {
+   "id": "claim-sh-capex",
+   "text": "2025年资本支出1,472亿元，其中勘探及开发709亿元、成品油销售网络138亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "source_ids": [
+    "S-SH-RESULT",
+    "S-SH-XH"
+   ],
+   "locator": "业绩发布材料",
+   "published_at": "2026-03-23",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-SH-RESULT",
+     "locator": "资本支出分板块",
+     "published_at": "2026-03-23",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sh-result"
+    },
+    {
+     "source_id": "S-SH-XH",
+     "locator": "资本支出报道",
+     "published_at": "2026-03-25",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sh-xh"
+    }
+   ]
+  },
+  {
+   "id": "claim-sh-mkt",
+   "text": "本地行情库实测：2019-2026收盘价5.11–6.68元区间，2026 PE17.8/PB0.8674/股息率3.6007%；beta0.2225。",
+   "kind": "analysis",
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "source_ids": [
+    "S-MKT-600028"
+   ],
+   "locator": "daily_bars/valuation_daily/index_bars",
+   "published_at": "2026-11-20",
+   "effective_at": null,
+   "as_of": "2026-11-20",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-MKT-600028",
+     "locator": "序列与回归窗口",
+     "published_at": "2026-11-20",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sh-mkt"
+    }
+   ]
+  },
+  {
+   "id": "claim-sh-inv",
+   "text": "快查对外投资total=379、集团成员total=3889；镇海炼化85%、财务公司51%、国家管网9.42%。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-sinopec",
+    "inv-sinopec-group",
+    "co-zh-zhenhai",
+    "co-zh-pipe"
+   ],
+   "source_ids": [
+    "S-SH-REG-INV",
+    "S-SH-REG-GROUP"
+   ],
+   "locator": "对外投资/集团成员",
+   "published_at": "2026-12-05",
+   "effective_at": null,
+   "as_of": "2026-12-05",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-SH-REG-INV",
+     "locator": "basic_get_invest_abroad",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sh-inv"
+    },
+    {
+     "source_id": "S-SH-REG-GROUP",
+     "locator": "basic_get_group_member",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sh-group"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-sh-ar",
+   "source_id": "S-SH-AR",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sh-hk",
+   "source_id": "S-SH-HKRESULT",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sh-reg",
+   "source_id": "S-KUAICHA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sh-top",
+   "source_id": "S-SH-REG-TOP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sh-result",
+   "source_id": "S-SH-RESULT",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sh-xh",
+   "source_id": "S-SH-XH",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sh-mkt",
+   "source_id": "S-MKT-600028",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sh-inv",
+   "source_id": "S-SH-REG-INV",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sh-group",
+   "source_id": "S-SH-REG-GROUP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sh-sina",
+   "source_id": "S-SH-SINA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sh-cj",
+   "source_id": "S-SH-CJ",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sh-regdjg",
+   "source_id": "S-SH-REG-DJG",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-sh-control",
+   "title": "央企控制链档案",
+   "intro": "国资委—集团—上市主体与十大股东分层。",
+   "entity_ids": [
+    "co-sinopec",
+    "gov-sasac",
+    "inv-sinopec-group",
+    "inst-hk-agent"
+   ],
+   "source_ids": [
+    "S-KUAICHA",
+    "S-SH-REG-TOP"
+   ],
+   "blocks": [
+    {
+     "title": "控制链逐值",
+     "text": "国资委100%→集团68.91%；中石油1.79%、国新宏盛0.77%；穿透合计71.47%逐字引用。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SH-REG-TOP"
+     ]
+    },
+    {
+     "title": "十大股东",
+     "text": "集团68.91%、H股代理人19.5%、陆股通0.69%、证金0.35%、险资0.26%、私募0.35%、ETF0.07%。",
+     "sources": [
+      "S-SH-REG-TOP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-sh-fin",
+   "title": "财务与分板块档案",
+   "intro": "2025年报三口径与资本开支。",
+   "entity_ids": [
+    "co-sinopec"
+   ],
+   "source_ids": [
+    "S-SH-AR",
+    "S-SH-HKRESULT",
+    "S-SH-SINA",
+    "S-SH-RESULT"
+   ],
+   "blocks": [
+    {
+     "title": "损益",
+     "text": "营收2.78万亿元、归母318.09亿元；国际准则324.76亿元、每股0.268元；经营收益486亿元（-31.2%）。",
+     "sources": [
+      "S-SH-AR",
+      "S-SH-HKRESULT",
+      "S-SH-SINA"
+     ]
+    },
+    {
+     "title": "资本开支",
+     "text": "1,472亿元；上游709亿元、销售网络138亿元。",
+     "sources": [
+      "S-SH-RESULT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-sh-network",
+   "title": "集团与境外平台档案",
+   "intro": "379家对外投资、3,889家集团成员与H股平台。",
+   "entity_ids": [
+    "co-sinopec",
+    "inv-sinopec-group",
+    "co-zh-oilservice",
+    "co-zh-shpetro",
+    "co-zh-kantons"
+   ],
+   "source_ids": [
+    "S-SH-REG-INV",
+    "S-SH-REG-GROUP",
+    "S-WEB-HK-600028"
+   ],
+   "blocks": [
+    {
+     "title": "重点被投",
+     "text": "镇海炼化85%、海南炼化51.68%、财务公司51%、国家管网9.42%。",
+     "sources": [
+      "S-SH-REG-INV"
+     ]
+    },
+    {
+     "title": "境外平台",
+     "text": "00386.HK持续上市；石化油服1033.HK、上海石化00338.HK、炼化工程、冠德红筹。",
+     "sources": [
+      "S-WEB-HK-600028"
+     ]
+    }
+   ]
+  }
+ ]
+}

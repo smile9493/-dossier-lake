@@ -1,0 +1,993 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "华泰证券｜资本网络调查",
+  "subtitle": "江苏省国资控制链与券商投资布局",
+  "root_id": "co-root",
+  "as_of": "2026-12-04",
+  "summary": "华泰证券为头部券商，A+H双上市，实控人江苏省国资委(国资系合计约28.29%)；2025年营收358.1亿(+6.83%)、归母163.8亿(+6.7%)；对外投资47家，以全资资管/创投子公司群为主。",
+  "core_ids": [
+   "co-root"
+  ],
+  "language": "zh-CN"
+ },
+ "entities": [
+  {
+   "id": "co-root",
+   "name": "华泰证券股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "头部券商，A+H双上市(601688.SH/6886.HK)，实控人江苏省国资委。2025年营收358.1亿元(+6.83%)、归母净利润163.8亿元(+6.7%)。",
+   "short_name": "华泰证券",
+   "aliases": [
+    "华泰",
+    "HTSC"
+   ],
+   "status": "current",
+   "fields": [
+    {
+     "label": "A股代码",
+     "value": "601688.SH",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "H股代码",
+     "value": "6886.HK",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91320000704041011J",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "王会清",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "902686.38万人民币",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1991-04-09",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册地",
+     "value": "南京市江东中路228号",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "所属行业",
+     "value": "资本市场服务(证券)",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "员工人数",
+     "value": "15513",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025年营业收入358.1亿元，同比增长6.83%；归母净利润163.8亿元，同比增长6.7%；扣非归母净利润162.7亿元。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-03-30"
+    },
+    {
+     "text": "2025年上半年归母净利润75.49亿元，同比增长42.16%。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2025-08-30"
+    },
+    {
+     "text": "2025年前三季度营业收入271.29亿元，同比下降13.67%；归母净利润127.33亿元。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2025-11-06"
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "id": "inv-jsggzw",
+   "name": "江苏省人民政府国有资产监督管理委员会",
+   "type": "institution",
+   "importance": 1,
+   "summary": "华泰证券实际控制人，直接持股15.6519%(含江苏省国信集团直接15.22%+穿透)。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "15.6519%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "穿透合计(含省政府系)",
+     "value": "约28.29%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "inv-jsgov",
+   "name": "江苏省人民政府",
+   "type": "institution",
+   "importance": 1,
+   "summary": "江苏省政府穿透持股12.6402%，含苏豪控股3.6475%、江苏交通控股5.681%、江苏高投4.0%等路径。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "12.6402%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-gxjt",
+   "name": "江苏省国信集团有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "江苏省国资委100%控股的省属投资平台，直接持股15.4804%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "15.4804%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "实控人",
+     "value": "江苏省国资委",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-jsjtkg",
+   "name": "江苏交通控股有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "江苏省属交通投资平台，直接持股5.681%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "5.681%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-jsgktz",
+   "name": "江苏高科技投资集团有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "江苏省属创投平台，直接持股4.0%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "4.0%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-suhao",
+   "name": "江苏省苏豪控股集团有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "江苏省属外贸/投资平台，直接持股3.6475%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "3.6475%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-suhao-intl",
+   "name": "江苏苏豪国际集团股份有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "苏豪系国际业务平台，直接持股1.55%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "1.55%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hkex",
+   "name": "香港交易及结算所有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "H股上市相关持股17.999%（含HKSCC Nominees名义持有人14.4676%+香港中央结算3.5314%）。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "17.999%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-htsc-ama",
+   "name": "华泰证券(上海)资产管理有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本26亿元，证券资产管理与公募基金管理。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2014-10-16",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-htsc-inn",
+   "name": "华泰创新投资有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本35亿元，私募股权投资。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2013-11-21",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-zhentong",
+   "name": "证通股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "参股1.9851%，注册资本25.19亿元，证券行业联网互通平台/金融科技。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "1.9851%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2015-01-08",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-shjrfz",
+   "name": "上海金融发展投资基金(有限合伙)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "参股12.5%，上海国资背景产业基金。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "12.5%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-huaibei",
+   "name": "淮北绿金产业投资股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "参股1.28%，安徽淮北，产业投资平台。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "1.28%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-baoyouji",
+   "name": "苏州宝优际科技股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "参股2.95%，苏州，光电显示薄膜器件。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "2.95%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-xi'an-yicai",
+   "name": "西安奕斯伟材料科技股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "参股0.0867%，陕西西安，半导体材料(奕斯伟)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "0.0867%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r01",
+   "from": "inv-gxjt",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "国信集团直接持股15.4804%",
+   "percent": 15.4804,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r02",
+   "from": "inv-jsggzw",
+   "to": "inv-gxjt",
+   "type": "ownership",
+   "label": "江苏省国资委持国信集团100%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r03",
+   "from": "inv-jsgov",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "江苏省政府穿透持股12.6402%",
+   "percent": 12.6402,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r04",
+   "from": "inv-jsjtkg",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "江苏交通控股直接持股5.681%",
+   "percent": 5.681,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r05",
+   "from": "inv-jsgktz",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "江苏高投直接持股4.0%",
+   "percent": 4.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r06",
+   "from": "inv-suhao",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "苏豪控股直接持股3.6475%",
+   "percent": 3.6475,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r07",
+   "from": "inv-suhao-intl",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "苏豪国际直接持股1.55%",
+   "percent": 1.55,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r08",
+   "from": "inv-hkex",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "H股相关持股17.999%",
+   "percent": 17.999,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r09",
+   "from": "co-root",
+   "to": "co-htsc-ama",
+   "type": "investment",
+   "label": "全资子公司华泰资管",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r10",
+   "from": "co-root",
+   "to": "co-htsc-inn",
+   "type": "investment",
+   "label": "全资子公司华泰创新投资",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r11",
+   "from": "co-root",
+   "to": "co-zhentong",
+   "type": "investment",
+   "label": "参股证通股份1.9851%",
+   "percent": 1.9851,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r12",
+   "from": "co-root",
+   "to": "co-shjrfz",
+   "type": "investment",
+   "label": "参股上海金融发展基金12.5%",
+   "percent": 12.5,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r13",
+   "from": "co-root",
+   "to": "co-huaibei",
+   "type": "investment",
+   "label": "参股淮北绿金1.28%",
+   "percent": 1.28,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": "co-root",
+   "to": "co-baoyouji",
+   "type": "investment",
+   "label": "参股宝优际2.95%",
+   "percent": 2.95,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r15",
+   "from": "co-root",
+   "to": "co-xi'an-yicai",
+   "type": "investment",
+   "label": "参股西安奕材0.0867%",
+   "percent": 0.0867,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "同花顺·快查-工商穿透(股东/对外投资)",
+   "url": "https://open.kuaicha365.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S2",
+   "title": "企查查-实际控制人",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S3",
+   "title": "华泰证券2025年年报/定期报告(东方财富/中证网)",
+   "url": "https://wap.eastmoney.com/a/202603303688794732.html",
+   "kind": "media",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S4",
+   "title": "本地行情库 market.duckdb 实测(年度序列/流动性)",
+   "url": "#source-S4",
+   "kind": "analysis",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f1",
+   "title": "实控人江苏省国资委系合计约28.29%",
+   "text": "江苏省国资委直接+穿透持股15.6519%(国信集团15.22%直接+穿透)，江苏省政府穿透12.6402%(含苏豪3.6475%、交通控股5.681%、高投4.0%)；H股相关持股17.999%。",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f2",
+   "title": "2025年营收358.1亿(+6.83%)、归母163.8亿(+6.7%)",
+   "text": "2025H1归母75.49亿(+42.16%)高增，但前三季营收271.29亿(-13.67%)受市场波动影响，归母127.33亿仍保持韧性。",
+   "sources": [
+    "S3"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f3",
+   "title": "A+H双平台：601688.SH + 6886.HK",
+   "text": "2010年A股上市，2015年H股上市；H股相关持股(含HKSCC Nominees名义持有人)合计17.999%。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f4",
+   "title": "对外投资47家：全资资管/创投子公司+产业基金",
+   "text": "华泰资管(100%,26亿)、华泰创新投资(100%,35亿)为全资平台；参股证通股份1.99%、上海金融发展基金12.5%、淮北绿金1.28%、宝优际2.95%、西安奕材0.09%等。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "sec-overview",
+   "title": "公司概览",
+   "blocks": [
+    {
+     "title": "主营业务",
+     "text": "综合性券商，覆盖经纪、投行、资管、自营、信用业务；A+H双上市平台。",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "title": "年度序列(2019-2026,年末口径)",
+     "text": "2019股价20.31元/PE 26.4；2020年18.01元；2021年17.76元；2022年12.74元(周期底)；2023年13.95元；2024年17.59元；2025年23.59元；2026年17.54元。PB在2022年0.81低点后回升至2025年1.25。",
+     "sources": [
+      "S4"
+     ],
+     "table": {
+      "headers": [
+       "年度",
+       "收盘价(元)",
+       "PE",
+       "PB",
+       "股息率"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "20.31",
+         "26.4",
+         "1.54",
+         "1.4771"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "18.01",
+         "14.3",
+         "1.29",
+         "1.6494"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "17.76",
+         "12.4",
+         "1.18",
+         "2.2384"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "12.74",
+         "11.4",
+         "0.81",
+         "3.9396"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "13.95",
+         "9.9",
+         "0.84",
+         "3.2262"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "17.59",
+         "10.1",
+         "1.00",
+         "3.2980"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "23.59",
+         "13.7",
+         "1.25",
+         "2.2044"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "17.54",
+         "8.5",
+         "0.87",
+         "3.3067"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "流动性实测",
+     "text": "日均成交额14.59亿元，日均换手率1.03%，自由流通市值1581亿元(本地行情库实测口径)。",
+     "sources": [
+      "S4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sec-network",
+   "title": "资本网络",
+   "blocks": [
+    {
+     "title": "控制链：江苏省国资委→国信集团→华泰证券",
+     "text": "江苏省国资委持国信集团100%，国信集团直接持华泰证券15.4804%；江苏省政府穿透合计12.6402%(苏豪、交通控股、高投等路径)。实控人=江苏省国资委(企查查确认)。",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "title": "股东结构拆分",
+     "text": "实控人系(江苏省国资委+省政府穿透)约28.29%；H股相关17.999%；江苏交通控股5.681%；江苏高投4.0%；苏豪系3.6475%+1.55%；香港中央结算3.5314%。",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "title": "向下投资：全资资管/创投+产业基金",
+     "text": "华泰资管(100%,26亿)、华泰创新投资(100%,35亿)为全资平台；参股证通股份(证券行业联网平台)、上海金融发展基金12.5%、淮北绿金、宝优际、西安奕材等47家。",
+     "sources": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "question": "江苏省国资系合计控制多少？",
+   "answer": "江苏省国资委直接+穿透15.6519%，江苏省政府穿透12.6402%，合计约28.29%(快查穿透链+企查查实控人一致)。",
+   "why_it_matters": "国资控制链是券商治理与人事任命的基础。",
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "2025年前三季营收为何下滑？",
+   "answer": "前三季营收271.29亿(-13.67%)，主因市场交投波动；归母127.33亿仍保持韧性(H1同比+42.16%)。",
+   "why_it_matters": "区分收入波动与利润韧性。",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "H股持股结构如何？",
+   "answer": "HKSCC Nominees名义持有人14.4676%+香港中央结算3.5314%，合计17.999%为H股相关持股。",
+   "why_it_matters": "双平台资本结构影响后续融资渠道。",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1991-04-09",
+   "title": "公司前身设立",
+   "text": "江苏证券有限公司前身设立于南京。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2010-02-26",
+   "title": "A股上市",
+   "text": "华泰证券在上交所上市(601688.SH)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2015-06-01",
+   "title": "H股上市",
+   "text": "华泰证券在港交所上市(6886.HK)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2025-08-30",
+   "title": "2025年中报",
+   "text": "2025H1归母净利润75.49亿元，同比增长42.16%。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "date": "2026-03-30",
+   "title": "2025年报披露",
+   "text": "2025年营收358.1亿元(+6.83%)，归母净利润163.8亿元(+6.7%)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S3"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "358.1亿元",
+   "detail": "同比+6.83%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "163.8亿元",
+   "detail": "同比+6.7%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "实控人穿透持股",
+   "value": "15.6519%",
+   "detail": "江苏省国资委",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "label": "自由流通市值",
+   "value": "1581亿元",
+   "detail": "本地行情库实测",
+   "sources": [
+    "S4"
+   ]
+  }
+ ]
+}

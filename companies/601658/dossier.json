@@ -1,0 +1,1056 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "邮储银行 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（一司一档·独立圆心）",
+  "root_id": "co-psbc",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "财政部—中国邮政集团(90.08%)—邮储银行(51.92%,穿透62.60%)+财政部直接15.77%; 社保基金5.16%/中国移动6.7%/平安人寿1.96%参股; 对外投资total=120含中邮理财/邮惠万家银行/中邮消费金融/大基金三期; A+H+美股OTC三地上市。",
+  "core_ids": [
+   "co-psbc",
+   "mof-prc",
+   "inv-postal"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-psbc",
+   "name": "中国邮政储蓄银行股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H+美股OTC上市国有大行(601658.SH/01658.HK/PSTVY); 实控财政部/国务院(经中国邮政集团)",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG",
+    "S-601658-WEB",
+    "S-601658-MKT"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px5.86/PE8.5/PB1.0298; 2020:px4.78/PE7.0/PB0.7855/股息率4.3975%; 2021:px5.1/PE6.2/PB0.7601/股息率4.0882%; 2022:px4.62/PE5.0/PB0.6309/股息率5.355%; 2023:px4.35/PE5.0/PB0.5575/股息率5.9287%; 2024:px5.68/PE6.5/PB0.6778/股息率4.5951%; 2025:px5.45/PE7.5/PB0.6457/股息率3.7976%; 2026:px5.8/PE7.7/PB0.6487/股息率3.7638%",
+     "sources": [
+      "S-601658-MKT"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:-18.43%; 2021:6.69%; 2022:-9.41%; 2023:-5.84%; 2024:30.57%; 2025:-4.05%; 2026:6.42%",
+     "sources": [
+      "S-601658-MKT"
+     ]
+    }
+   ],
+   "short_name": "邮储银行"
+  },
+  {
+   "id": "mof-prc",
+   "name": "中华人民共和国财政部",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "终极实控人(与国务院体系); 持邮政集团90.08%,直接持股份15.77%,穿透合计62.6025%",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG",
+    "S-601658-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "财政部→邮政集团90.08%→股份51.92%,另直接15.77%,穿透62.60%",
+     "sources": [
+      "S-601658-REG",
+      "S-601658-WEB"
+     ]
+    }
+   ],
+   "short_name": "财政部"
+  },
+  {
+   "id": "inv-postal",
+   "name": "中国邮政集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "控股股东; 国有独资; 持股份51.92%(623.6亿股)",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG",
+    "S-601658-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份51.92%; 财政部持集团90.08%",
+     "sources": [
+      "S-601658-REG",
+      "S-601658-WEB"
+     ]
+    }
+   ],
+   "short_name": "中国邮政集团"
+  },
+  {
+   "id": "gov-sasac-psbc",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "经中国电信集团/中国移动/中远海运等央企参股(穿透8.2463%)",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国资委系经多央企合计穿透约8.25%",
+     "sources": [
+      "S-601658-REG"
+     ]
+    }
+   ],
+   "short_name": "国务院国资委(央企系)"
+  },
+  {
+   "id": "inv-social-security",
+   "name": "全国社会保障基金理事会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "持邮政集团9.92%,穿透持股份5.1642%",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "社保基金持邮政集团9.92%",
+     "sources": [
+      "S-601658-REG"
+     ]
+    }
+   ],
+   "short_name": "社保基金"
+  },
+  {
+   "id": "inv-cmcc-psbc",
+   "name": "中国移动通信集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "央企, 持股份6.70%",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份6.70%",
+     "sources": [
+      "S-601658-REG"
+     ]
+    }
+   ],
+   "short_name": "中国移动"
+  },
+  {
+   "id": "inv-pingan-life",
+   "name": "中国平安人寿保险股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 2,
+   "summary": "平安集团子公司, 持股份1.96%",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "平安人寿持1.96%",
+     "sources": [
+      "S-601658-REG"
+     ]
+    }
+   ],
+   "short_name": "平安人寿"
+  },
+  {
+   "id": "inv-hk-agent-psbc",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 4,
+   "summary": "H股结算代理人持16.52%",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "H股结算代理人"
+  },
+  {
+   "id": "inv-hkscc-psbc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "陆股通持0.41%",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "陆股通"
+  },
+  {
+   "id": "inv-picc",
+   "name": "中国人民财产保险股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "人保财险持0.15%",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "人保财险"
+  },
+  {
+   "id": "co-zhongyou-fin",
+   "name": "中邮金融资产投资有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "100%持股金融投资平台, 注册资本100亿元(2026设立)",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中邮金投"
+  },
+  {
+   "id": "co-zhongyou-wealth",
+   "name": "中邮理财有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "100%持股理财子公司, 注册资本80亿元",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中邮理财"
+  },
+  {
+   "id": "co-youhui-bank",
+   "name": "中邮邮惠万家银行有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "100%持股直销银行, 注册资本50亿元",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "邮惠万家银行"
+  },
+  {
+   "id": "co-zhongyou-consumer",
+   "name": "中邮消费金融有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "持70.5%消费金融",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中邮消费金融"
+  },
+  {
+   "id": "inv-bigfund3",
+   "name": "国家集成电路产业投资基金三期股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "参股2.3256%大基金三期",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "大基金三期"
+  },
+  {
+   "id": "inv-nat-guarantee",
+   "name": "国家融资担保基金有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股3.0257%",
+   "aliases": [],
+   "sources": [
+    "S-601658-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国家融担基金"
+  },
+  {
+   "id": "p-zhenguoyu",
+   "name": "郑国雨",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 4,
+   "summary": "董事长; 兼邮政集团董事/总经理/首席合规官; 华中科大MBA",
+   "aliases": [],
+   "sources": [
+    "S-601658-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、非执行董事; 邮政集团董事、总经理",
+     "sources": [
+      "S-601658-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-02-13 至 2028-01-21",
+     "sources": [
+      "S-601658-REG"
+     ]
+    },
+    {
+     "label": "直接持股/薪酬",
+     "value": "未取得, candidate",
+     "sources": [
+      "S-601658-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、非执行董事",
+   "career": [
+    {
+     "date": "2025-02-13",
+     "title": "董事长（现任）",
+     "text": "历任中国银行四川省分行行长、中行副行长、工商银行执行董事/副行长。",
+     "sources": [
+      "S-601658-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-luwei",
+   "name": "芦苇",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "行长; 兼邮政集团副总经理; 澳迪肯大学会计硕士",
+   "aliases": [],
+   "sources": [
+    "S-601658-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、行长、首席合规官",
+     "sources": [
+      "S-601658-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-02-13 至 2029-01-19",
+     "sources": [
+      "S-601658-REG"
+     ]
+    },
+    {
+     "label": "直接持股/薪酬",
+     "value": "未取得, candidate",
+     "sources": [
+      "S-601658-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行董事、行长、首席合规官",
+   "career": [
+    {
+     "date": "2026-02-13",
+     "title": "行长（现任）",
+     "text": "历任中信银行总行董秘、深圳分行行长、中信银行行长、中信信托董事长。",
+     "sources": [
+      "S-601658-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-songxiaodong",
+   "name": "宋晓东",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 2,
+   "summary": "董事; 上港集团总裁",
+   "aliases": [],
+   "sources": [
+    "S-601658-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非执行董事; 上港集团总裁",
+     "sources": [
+      "S-601658-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-06-01 至 2028-10-09",
+     "sources": [
+      "S-601658-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "非执行董事",
+   "career": [
+    {
+     "date": "2026-06-01",
+     "title": "非执行董事（现任）",
+     "text": "历任上海隧道工程股份副总裁/董秘、上港集团党委副书记。",
+     "sources": [
+      "S-601658-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liuxinan",
+   "name": "刘新安",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 2,
+   "summary": "董事; 财政部条法司原司长",
+   "aliases": [],
+   "sources": [
+    "S-601658-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非执行董事",
+     "sources": [
+      "S-601658-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-09-10 至 2027-06-27",
+     "sources": [
+      "S-601658-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "非执行董事",
+   "career": [
+    {
+     "date": "2024-09-10",
+     "title": "非执行董事（现任）",
+     "text": "历任财政部办公厅副主任、教科文司副司长、条法司司长; 现任邮政集团董事。",
+     "sources": [
+      "S-601658-PER"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "cr1",
+   "from": "mof-prc",
+   "to": "inv-postal",
+   "type": "ownership",
+   "label": "财政部持邮政集团90.08%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 90.08
+  },
+  {
+   "id": "cr2",
+   "from": "inv-postal",
+   "to": "co-psbc",
+   "type": "ownership",
+   "label": "邮政集团持股份51.92%(控股股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG",
+    "S-601658-WEB"
+   ],
+   "percent": 51.92
+  },
+  {
+   "id": "cr3",
+   "from": "mof-prc",
+   "to": "co-psbc",
+   "type": "ownership",
+   "label": "财政部直接持15.77%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG",
+    "S-601658-WEB"
+   ],
+   "percent": 15.77
+  },
+  {
+   "id": "cr4",
+   "from": "mof-prc",
+   "to": "co-psbc",
+   "type": "ownership",
+   "label": "财政部穿透合计62.6025%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 62.6025
+  },
+  {
+   "id": "cr5",
+   "from": "inv-social-security",
+   "to": "co-psbc",
+   "type": "investment",
+   "label": "社保基金穿透5.1642%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 5.1642
+  },
+  {
+   "id": "cr6",
+   "from": "inv-cmcc-psbc",
+   "to": "co-psbc",
+   "type": "investment",
+   "label": "中国移动持6.70%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 6.7
+  },
+  {
+   "id": "cr7",
+   "from": "inv-pingan-life",
+   "to": "co-psbc",
+   "type": "investment",
+   "label": "平安人寿持1.96%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 1.96
+  },
+  {
+   "id": "cr8",
+   "from": "gov-sasac-psbc",
+   "to": "co-psbc",
+   "type": "investment",
+   "label": "国务院国资委系央企经多路径合计穿透约8.2463%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 8.2463
+  },
+  {
+   "id": "hr_inv-hk-agent-psbc",
+   "from": "inv-hk-agent-psbc",
+   "to": "co-psbc",
+   "type": "investment",
+   "label": "H股结算代理人持16.52%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 16.52
+  },
+  {
+   "id": "hr_inv-hkscc-psbc",
+   "from": "inv-hkscc-psbc",
+   "to": "co-psbc",
+   "type": "investment",
+   "label": "陆股通持0.41%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 0.41
+  },
+  {
+   "id": "hr_inv-picc",
+   "from": "inv-picc",
+   "to": "co-psbc",
+   "type": "investment",
+   "label": "人保财险持0.15%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 0.15
+  },
+  {
+   "id": "or_co-zhongyou-fin",
+   "from": "co-psbc",
+   "to": "co-zhongyou-fin",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-zhongyou-wealth",
+   "from": "co-psbc",
+   "to": "co-zhongyou-wealth",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-youhui-bank",
+   "from": "co-psbc",
+   "to": "co-youhui-bank",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-zhongyou-consumer",
+   "from": "co-psbc",
+   "to": "co-zhongyou-consumer",
+   "type": "ownership",
+   "label": "持70.5%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 70.5
+  },
+  {
+   "id": "or_inv-bigfund3",
+   "from": "co-psbc",
+   "to": "inv-bigfund3",
+   "type": "investment",
+   "label": "持2.3256%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 2.3256
+  },
+  {
+   "id": "or_inv-nat-guarantee",
+   "from": "co-psbc",
+   "to": "inv-nat-guarantee",
+   "type": "investment",
+   "label": "持3.0257%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "percent": 3.0257
+  },
+  {
+   "id": "pr_p-zhenguoyu",
+   "from": "p-zhenguoyu",
+   "to": "co-psbc",
+   "type": "employment",
+   "label": "郑国雨·董事长、非执行董事",
+   "date": "2025-02-13",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-PER"
+   ]
+  },
+  {
+   "id": "pr_p-luwei",
+   "from": "p-luwei",
+   "to": "co-psbc",
+   "type": "employment",
+   "label": "芦苇·执行董事、行长、首席合规官",
+   "date": "2026-02-13",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-PER"
+   ]
+  },
+  {
+   "id": "pr_p-songxiaodong",
+   "from": "p-songxiaodong",
+   "to": "co-psbc",
+   "type": "employment",
+   "label": "宋晓东·非执行董事",
+   "date": "2026-06-01",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-PER"
+   ]
+  },
+  {
+   "id": "pr_p-liuxinan",
+   "from": "p-liuxinan",
+   "to": "co-psbc",
+   "type": "employment",
+   "label": "刘新安·非执行董事",
+   "date": "2024-09-10",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601658-PER"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-601658-REG",
+   "title": "快查企业数据引擎：中国邮政储蓄银行股份有限公司穿透股东/对外投资/十大股东/董监高（工商登记口径）",
+   "url": "#source-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "快查穿透total=26, 对外投资total=120, 董监高total=18"
+  },
+  {
+   "id": "S-601658-MKT",
+   "title": "本地行情库 market.duckdb：邮储银行 8年年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "excerpt": "daily_bars + valuation_daily 预生成快照"
+  },
+  {
+   "id": "S-601658-WEB",
+   "title": "邮储银行控股股东增持公告（官网）+ 邮储银行主要股东（新浪财经）",
+   "url": "https://www.psbc.com/cn/gyyc/tzzgx/gsgg/aggg/202504/t20250408_316407.html",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中国邮政储蓄银行",
+   "excerpt": "邮政集团为控股股东/实际控制人; 2025-04增持公告; 财政部为第三大股东189.34亿股"
+  },
+  {
+   "id": "S-601658-PER",
+   "title": "快查上市企业董监高（职务/任职起止/履历/薪酬/持股，公开披露口径）",
+   "url": "#source-PERSON-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "个人维度仅采公开披露/官方登记; 未采集隐私字段"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "向上穿透：财政部—中国邮政集团—邮储银行",
+   "text": "财政部持邮政集团90.08%,集团持股份51.92%(623.6亿股,控股股东/实控人),财政部另直接持15.77%(189.34亿股),穿透合计62.6025%; 社保基金持邮政集团9.92%穿透5.16%。",
+   "sources": [
+    "S-601658-REG",
+    "S-601658-WEB"
+   ],
+   "entity_ids": [
+    "co-psbc",
+    "mof-prc",
+    "inv-postal"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "向下全量对外投资total=120：金融牌照+大基金",
+   "text": "100%持中邮金融资产投资100亿、中邮理财80亿、邮惠万家银行50亿; 持中邮消费金融70.5%; 参股大基金三期2.3256%、国家融资担保基金3.0257%。",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "entity_ids": [
+    "co-psbc",
+    "co-zhongyou-wealth",
+    "inv-bigfund3"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型：邮政集团绝对控股+财政部/社保/央企/险资/H股",
+   "text": "邮政集团51.92%、财政部15.77%、H股结算代理人16.52%、中国移动6.7%、社保基金5.16%、平安人寿1.96%、陆股通0.41%、人保财险0.15%; 无自然人。",
+   "sources": [
+    "S-601658-REG",
+    "S-601658-WEB"
+   ],
+   "entity_ids": [
+    "co-psbc",
+    "inv-hk-agent-psbc"
+   ]
+  },
+  {
+   "id": "f-person",
+   "title": "个人维度：董监高画像(多来自邮政集团/财政部)",
+   "text": "郑国雨董事长(兼邮政集团总经理)、芦苇行长(兼邮政集团副总)、宋晓东董事(上港集团总裁)、刘新安董事(财政部条法司原司长); 薪酬/持股快查多为空,如实标未取得。",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "entity_ids": [
+    "p-zhenguoyu",
+    "p-luwei"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-oversea",
+   "title": "境外层：01658.HK + 美股OTC",
+   "text": "邮储银行A+H(01658.HK)+美股OTC(PSTVY); H股经香港中央结算(代理人)持16.52%; 下层CCASS不公开为边界。",
+   "sources": [
+    "S-601658-REG",
+    "S-601658-WEB"
+   ],
+   "entity_ids": [
+    "co-psbc",
+    "inv-hk-agent-psbc"
+   ]
+  },
+  {
+   "id": "f-xverify",
+   "title": "多源交叉：邮政集团控股股东/实控人公告与快查一致",
+   "text": "邮储官网2025-04增持公告明确邮政集团为控股股东/实控人,持股约62.78%(含A股621.75亿+H股0.807亿); 快查穿透51.92%+财政部15.77%; 新浪财经列邮政集团623.6亿股/财政部189.34亿股为前三大股东,口径与报告期差异记录。",
+   "sources": [
+    "S-601658-REG",
+    "S-601658-WEB"
+   ],
+   "entity_ids": [
+    "co-psbc"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy",
+   "title": "个人维度隐私边界声明",
+   "text": "本档案个人维度仅采公开披露/官方登记(上市公司董监高法定披露、公开履历、权威报道),逐条标注来源与访问日期; 未采集身份证号、住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容、非公开健康/财务信息; 敏感判断标candidate待核,符合《个人信息保护法》合理范围,仅用于尽职调查必要范围。",
+   "sources": [
+    "S-601658-PER"
+   ],
+   "entity_ids": [
+    "co-psbc"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px5.86/PE8.5/PB1.0298; 2020:px4.78/PE7.0/PB0.7855/股息率4.3975%; 2021:px5.1/PE6.2/PB0.7601/股息率4.0882%; 2022:px4.62/PE5.0/PB0.6309/股息率5.355%; 2023:px4.35/PE5.0/PB0.5575/股息率5.9287%; 2024:px5.68/PE6.5/PB0.6778/股息率4.5951%; 2025:px5.45/PE7.5/PB0.6457/股息率3.7976%; 2026:px5.8/PE7.7/PB0.6487/股息率3.7638%。由收盘价自算年度收益率: 2020:-18.43%; 2021:6.69%; 2022:-9.41%; 2023:-5.84%; 2024:30.57%; 2025:-4.05%; 2026:6.42%。流动性: 日均成交额8.92亿元, 换手率0.234%, 自由流通市值4207.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-601658-MKT"
+   ],
+   "entity_ids": [
+    "co-psbc"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "id": "q-auto-3",
+   "question": "控股股东和实际控制人是谁?",
+   "answer": "中国邮政集团有限公司(持股51.92%)为控股股东,财政部/国务院为最终实控人(穿透62.60%)。",
+   "sources": [
+    "S-601658-REG",
+    "S-601658-WEB"
+   ]
+  },
+  {
+   "id": "q-auto-4",
+   "question": "财政部直接持股多少?",
+   "answer": "财政部直接持15.77%(约189.34亿股),为第三大股东。",
+   "sources": [
+    "S-601658-REG",
+    "S-601658-WEB"
+   ]
+  }
+ ],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2007-03-06",
+   "title": "中国邮政储蓄银行有限责任公司设立",
+   "text": "注册地北京。",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "entity_ids": [
+    "co-psbc"
+   ]
+  },
+  {
+   "date": "2012-01-01",
+   "title": "改制为股份有限公司",
+   "text": "整体改制。",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "entity_ids": [
+    "co-psbc"
+   ]
+  },
+  {
+   "date": "2016-09-28",
+   "title": "H股上市(01658.HK)",
+   "text": "港交所上市。",
+   "sources": [
+    "S-601658-WEB"
+   ],
+   "entity_ids": [
+    "co-psbc"
+   ]
+  },
+  {
+   "date": "2019-12-10",
+   "title": "A股上市(601658.SH)",
+   "text": "上交所上市,完成A+H。",
+   "sources": [
+    "S-601658-WEB"
+   ],
+   "entity_ids": [
+    "co-psbc"
+   ]
+  },
+  {
+   "date": "2025-02-13",
+   "title": "郑国雨任董事长",
+   "text": "任期至2028-01-21。",
+   "sources": [
+    "S-601658-REG"
+   ],
+   "entity_ids": [
+    "p-zhenguoyu"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "4.35–5.86元",
+   "sources": [
+    "S-601658-MKT"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8; 缺失年份如实留空"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 7.7 / PB 0.6487 / 股息率 3.7638%",
+   "sources": [
+    "S-601658-MKT"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额8.92亿元 · 换手率0.234% · 自由流通市值4207.0亿元",
+   "sources": [
+    "S-601658-MKT"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ]
+}

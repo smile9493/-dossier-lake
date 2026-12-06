@@ -1,0 +1,940 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "北京金山办公软件股份有限公司 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（独立圆心 · 688111.SH）",
+  "root_id": "co-kingsoft-office",
+  "company_code": "688111.SH",
+  "as_of": "2026-12-06",
+  "summary": "国产办公软件龙头。金山软件(03888.HK)经WPS开曼持51.38%;雷军穿透7.66%为实控人;奇文系员工平台约5.3%。对外投资19家,穿透股东129条。8年序列px163.9→221.62,beta1.619。",
+  "core_ids": [
+   "co-kingsoft-office",
+   "co-kingsoft-sw",
+   "co-kingsoft-wps-hk",
+   "person-lei-jun",
+   "inv-qiwen-5"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-kingsoft-office",
+   "name": "北京金山办公软件股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "国产办公软件龙头(688111.SH科创板);金山软件(03888.HK)经WPS开曼持51.38%,雷军为工商口径最终受益人(实控人)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-KSO-AR"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "91110108587665983J",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "2011-12-20成立;2019-11科创板上市(688111)",
+     "sources": [
+      "S-KUAICHA8",
+      "S-KSO-SSE"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "46337.2121万人民币",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "邹涛",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "员工数",
+     "value": "6048人",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Kingsoft WPS Corporation Limited(香港)持51.38%;雷军穿透7.66%为实控人;对外投资19家;穿透股东129条",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px163.9/PE247.4/PB12.872/股息率None%; 2020:px411.0/PE239.4/PB29.0336/股息率0.073%; 2021:px265.0/PE108.0/PB16.2746/股息率0.2264%; 2022:px264.49/PE121.2/PB14.5481/股息率0.2645%; 2023:px316.2/PE121.9/PB15.4204/股息率0.2306%; 2024:px286.39/PE90.5/PB12.3746/股息率0.3067%; 2025:px307.07/PE79.7/PB11.7262/股息率0.2925%; 2026:px221.62/PE31.2/PB6.7891/股息率0.564%",
+     "sources": [
+      "S-MKT-688111"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:150.76%; 2021:-35.52%; 2022:-0.19%; 2023:19.55%; 2024:-9.43%; 2025:7.22%; 2026:-27.83%",
+     "sources": [
+      "S-MKT-688111"
+     ]
+    }
+   ],
+   "short_name": "金山办公"
+  },
+  {
+   "id": "co-kingsoft-wps-hk",
+   "name": "Kingsoft WPS Corporation Limited(金山办公应用软件有限公司)",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "控股股东,持51.38%(238,387,351股);注册于香港",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "51.38%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-kingsoft-holding",
+   "name": "金山办公应用软件控股有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 4,
+   "summary": "100%持Kingsoft WPS Corporation Limited",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kingsoft-sw",
+   "name": "金山软件有限公司(03888.HK)",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "香港上市母公司,100%持金山办公应用软件控股;持小米7.11%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "金山软件为港股03888.HK上市公司,是金山办公的间接控股股东",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-lei-jun",
+   "name": "雷军",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 5,
+   "summary": "董事/实际控制人;穿透7.66%(经Color Link→金山软件12.65% + 奇文系合伙企业);快查最终受益人",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "7.6644%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "受益类型",
+     "value": "实际控制人,关键管理人员",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事"
+  },
+  {
+   "id": "co-color-link",
+   "name": "Color Link Management Limited",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 3,
+   "summary": "雷军100%持有,持金山软件12.65%,穿透金山办公6.50%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-xiaomi",
+   "name": "小米集团(01810.HK)",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 3,
+   "summary": "持金山软件7.11%,穿透金山办公约7.30%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-qiwen-5",
+   "name": "天津奇文五维企业管理咨询合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "people-pool",
+   "importance": 3,
+   "summary": "第二大股东,持3.86%;雷军持19.13%,葛珂34.52%,章庆元27.63%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "3.86%(17,932,710股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-qiwen-4",
+   "name": "天津奇文四维企业管理咨询合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "people-pool",
+   "importance": 2,
+   "summary": "持0.75%,员工/高管持股平台",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-qiwen-7",
+   "name": "天津奇文七维企业管理咨询合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "people-pool",
+   "importance": 2,
+   "summary": "持0.68%,员工/高管持股平台",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "陆股通(北向),第三大股东1.79%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "1.79%(8,319,658股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "ins-star50-etf",
+   "name": "华夏上证科创板50成份ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 1,
+   "summary": "被动指数基金,持0.90%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-ge-ke",
+   "name": "葛珂",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 2,
+   "summary": "自然人股东,经奇文五维穿透约1.33%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-zhang-qingyuan",
+   "name": "章庆元",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 2,
+   "summary": "自然人股东,经奇文五维穿透约1.07%;多家子公司法人",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-zou-tao",
+   "name": "邹涛",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 2,
+   "summary": "法定代表人/董事;经金山软件穿透约0.40%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kso-beijing-xc",
+   "name": "北京金山信创办公软件有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 1,
+   "summary": "全资(2020-02),注册资本1500万",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kso-wuhan",
+   "name": "武汉金山办公软件有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "全资(2017-12),注册资本6.5亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kso-zhuhai-qiwen",
+   "name": "珠海奇文办公软件有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "全资(2009-08),注册资本16.18亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kso-shuke",
+   "name": "北京数科网维技术有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "全资(2006-03),注册资本3492.89万",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-kso-hk",
+   "name": "金山办公软件有限公司(香港)",
+   "type": "company",
+   "status": "current",
+   "cluster": "overseas",
+   "importance": 2,
+   "summary": "香港全资平台,境外业务主体",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-shunying-fund",
+   "name": "深圳顺赢私募股权投资基金合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 2,
+   "summary": "参投基金,持股58.82%,注册资本8.5亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r1",
+   "from": "co-kingsoft-sw",
+   "to": "co-kingsoft-holding",
+   "type": "ownership",
+   "label": "金山软件100%持金山办公应用软件控股",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r2",
+   "from": "co-kingsoft-holding",
+   "to": "co-kingsoft-wps-hk",
+   "type": "ownership",
+   "label": "控股公司100%持Kingsoft WPS Corporation Limited",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r3",
+   "from": "co-kingsoft-wps-hk",
+   "to": "co-kingsoft-office",
+   "type": "ownership",
+   "label": "持51.38%(控股股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 51.38
+  },
+  {
+   "id": "r4",
+   "from": "person-lei-jun",
+   "to": "co-color-link",
+   "type": "ownership",
+   "label": "雷军100%持Color Link",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r5",
+   "from": "co-color-link",
+   "to": "co-kingsoft-sw",
+   "type": "investment",
+   "label": "持金山软件12.65%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 12.65
+  },
+  {
+   "id": "r6",
+   "from": "person-lei-jun",
+   "to": "co-kingsoft-office",
+   "type": "ownership",
+   "label": "雷军穿透7.66%(实控人/最终受益人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 7.6644
+  },
+  {
+   "id": "r7",
+   "from": "person-lei-jun",
+   "to": "co-kingsoft-office",
+   "type": "control",
+   "label": "工商口径实际控制人",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ]
+  },
+  {
+   "id": "r8",
+   "from": "co-xiaomi",
+   "to": "co-kingsoft-sw",
+   "type": "investment",
+   "label": "小米持金山软件7.11%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 7.11
+  },
+  {
+   "id": "r9",
+   "from": "inv-qiwen-5",
+   "to": "co-kingsoft-office",
+   "type": "investment",
+   "label": "奇文五维持3.86%(员工/高管平台)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 3.86
+  },
+  {
+   "id": "r10",
+   "from": "inv-qiwen-4",
+   "to": "co-kingsoft-office",
+   "type": "investment",
+   "label": "奇文四维持0.75%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.75
+  },
+  {
+   "id": "r11",
+   "from": "inv-qiwen-7",
+   "to": "co-kingsoft-office",
+   "type": "investment",
+   "label": "奇文七维持0.68%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.68
+  },
+  {
+   "id": "r12",
+   "from": "person-ge-ke",
+   "to": "inv-qiwen-5",
+   "type": "ownership",
+   "label": "葛珂持奇文五维34.52%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 34.5206
+  },
+  {
+   "id": "r13",
+   "from": "person-zhang-qingyuan",
+   "to": "inv-qiwen-5",
+   "type": "ownership",
+   "label": "章庆元持奇文五维27.63%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 27.6252
+  },
+  {
+   "id": "r14",
+   "from": "inv-hkscc",
+   "to": "co-kingsoft-office",
+   "type": "investment",
+   "label": "陆股通持1.79%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.79
+  },
+  {
+   "id": "r15",
+   "from": "ins-star50-etf",
+   "to": "co-kingsoft-office",
+   "type": "investment",
+   "label": "科创50ETF持0.90%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.9
+  },
+  {
+   "id": "r16",
+   "from": "co-kingsoft-office",
+   "to": "co-kso-beijing-xc",
+   "type": "ownership",
+   "label": "北京信创100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r17",
+   "from": "co-kingsoft-office",
+   "to": "co-kso-wuhan",
+   "type": "ownership",
+   "label": "武汉金山100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r18",
+   "from": "co-kingsoft-office",
+   "to": "co-kso-zhuhai-qiwen",
+   "type": "ownership",
+   "label": "珠海奇文100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r19",
+   "from": "co-kingsoft-office",
+   "to": "co-kso-shuke",
+   "type": "ownership",
+   "label": "数科网维100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r20",
+   "from": "co-kingsoft-office",
+   "to": "co-kso-hk",
+   "type": "ownership",
+   "label": "香港金山办公软件100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r21",
+   "from": "co-kingsoft-office",
+   "to": "inv-shunying-fund",
+   "type": "investment",
+   "label": "顺赢基金58.82%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 58.82
+  },
+  {
+   "id": "r22",
+   "from": "person-zou-tao",
+   "to": "co-kingsoft-office",
+   "type": "employment",
+   "label": "法定代表人/董事(经金山软件穿透约0.40%)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA8",
+   "title": "同花顺快查 工商/穿透/对外投资/董监高/十大股东(2026-12-06)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-MKT-688111",
+   "title": "本地行情库 8年序列+流动性+beta实测(2026-12-06, market.duckdb)",
+   "url": "#source-mkt-688111",
+   "kind": "analysis",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-KSO-AR",
+   "title": "北京金山办公软件股份有限公司2025年年度报告(公司披露)",
+   "url": "https://www.wps.cn/",
+   "kind": "first_party",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-KSO-SSE",
+   "title": "金山办公科创板上市公告(上交所)",
+   "url": "https://www.sse.com.cn/",
+   "kind": "official",
+   "observed_at": "2026-12-06"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "控制链:金山软件(03888.HK)→WPS开曼→持51.38%;雷军穿透7.66%为实控人",
+   "text": "金山软件(港股03888.HK)100%持金山办公应用软件控股,后者100%持注册于香港的Kingsoft WPS Corporation Limited,持金山办公51.38%为控股股东。雷军经Color Link→金山软件12.65%及奇文系合伙企业穿透合计7.66%,为快查认定的实际控制人/最终受益人。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-KSO-AR"
+   ],
+   "entity_ids": [
+    "co-kingsoft-office",
+    "co-kingsoft-sw",
+    "co-kingsoft-wps-hk",
+    "person-lei-jun"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "对外投资全量19家:区域研发中心+持股平台+香港平台",
+   "text": "快查对外投资全量19家:北京信创100%、武汉金山100%(6.5亿)、珠海奇文100%(16.18亿)、数科网维100%、江苏/天津/湖南/安徽/广州金山100%、珠海行空10%、北京才博14.27%;基金:深圳顺赢58.82%、香港金山办公软件100%、金山办公科技(香港)100%。穿透股东129条。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-kingsoft-office",
+    "co-kso-wuhan",
+    "co-kso-zhuhai-qiwen",
+    "co-kso-hk"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型拆分(2026-06-30):控股股东+员工平台+陆股通+ETF+私募",
+   "text": "前十:Kingsoft WPS Corporation Limited51.38%(控股股东)、天津奇文五维3.86%(员工/高管平台)、香港中央结算1.79%(陆股通)、华夏科创50ETF0.90%、奇文四维0.75%、奇文七维0.68%、嘉实软件服务ETF0.57%、易方达科创50ETF0.56%、伊洛私募0.49%、易方达AI ETF0.31%。无自然人直接进前十。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-kingsoft-office",
+    "co-kingsoft-wps-hk",
+    "inv-qiwen-5",
+    "inv-hkscc"
+   ]
+  },
+  {
+   "id": "f-overseas",
+   "title": "境外层:母公司金山软件03888.HK+开曼/香港多层控股架构",
+   "text": "A股688111(2019-11科创板)。间接控股股东金山软件为港股03888.HK上市公司;中间层Kingsoft WPS Corporation Limited、金山办公应用软件控股有限公司注册于香港/开曼;对外投资含香港金山办公软件、金山办公科技两家香港全资主体。再下层BVI/开曼SPV不公开即为边界。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-KSO-SSE"
+   ],
+   "entity_ids": [
+    "co-kingsoft-office",
+    "co-kingsoft-sw",
+    "co-kingsoft-wps-hk",
+    "co-kso-hk"
+   ]
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px163.9/PE247.4/PB12.872/股息率None%; 2020:px411.0/PE239.4/PB29.0336/股息率0.073%; 2021:px265.0/PE108.0/PB16.2746/股息率0.2264%; 2022:px264.49/PE121.2/PB14.5481/股息率0.2645%; 2023:px316.2/PE121.9/PB15.4204/股息率0.2306%; 2024:px286.39/PE90.5/PB12.3746/股息率0.3067%; 2025:px307.07/PE79.7/PB11.7262/股息率0.2925%; 2026:px221.62/PE31.2/PB6.7891/股息率0.564%。由收盘价自算年度收益率: 2020:150.76%; 2021:-35.52%; 2022:-0.19%; 2023:19.55%; 2024:-9.43%; 2025:7.22%; 2026:-27.83%。流动性: 日均成交额18.9亿元, 换手率1.711%, 自由流通市值1295.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-MKT-688111"
+   ],
+   "entity_ids": [
+    "co-kingsoft-office"
+   ]
+  },
+  {
+   "id": "f-beta",
+   "title": "相对沪深300的beta与相关系数（客观计算,含窗口）",
+   "text": "本地DuckDB日频收盘价,对沪深300(SH000300)日收益回归,窗口2024-01-01至2026-11-20,n=697: beta=1.619, 相关系数=0.57。仅记录计算结果与样本窗口,不含配置/风险结论。",
+   "sources": [
+    "S-MKT-688111"
+   ],
+   "entity_ids": [
+    "co-kingsoft-office"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2011-12-20",
+   "title": "公司成立",
+   "text": "北京金山办公软件有限公司成立,后改制股份公司。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-kingsoft-office"
+   ]
+  },
+  {
+   "date": "2019-11-18",
+   "title": "科创板上市",
+   "text": "688111.SH上交所科创板上市。",
+   "sources": [
+    "S-KSO-SSE"
+   ],
+   "entity_ids": [
+    "co-kingsoft-office"
+   ]
+  },
+  {
+   "date": "2020-02-20",
+   "title": "北京信创设立",
+   "text": "全资北京金山信创办公软件有限公司成立。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-kso-beijing-xc"
+   ]
+  },
+  {
+   "date": "2021-05-08",
+   "title": "顺赢基金参投",
+   "text": "参投深圳顺赢私募股权投资基金,持股58.82%。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "inv-shunying-fund"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "163.9–411.0元",
+   "sources": [
+    "S-MKT-688111"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 31.2 / PB 6.7891 / 股息率 0.564%",
+   "sources": [
+    "S-MKT-688111"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额18.9亿元 · 换手率1.711% · 自由流通市值1295.0亿元",
+   "sources": [
+    "S-MKT-688111"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ],
+ "assets": []
+}

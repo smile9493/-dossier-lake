@@ -1,0 +1,1365 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "阳光电源 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（ETF成分扩散）",
+  "root_id": "co-sungrow",
+  "as_of": "2026-12-04",
+  "summary": "阳光电源股份有限公司（300274.SZ，orgid T000053267）穿透股东 9 名：实控人曹仁贤直接持股 30.46%，香港中央结算合计 4.59%，郑桂标 0.59%、麒麟亚洲控股 0.55%、赵为 0.47%、阿联酋阿布扎比投资局 0.31%、香港特别行政区政府 0.2832%、摩根大通集团 0.1932%。对外投资登记 102 家，本档收录首页 20 家，多为 100% 全资子公司，另有阿基米德半导体 6.5955%、碳生万物 0.4%、新能多策略创投 49% 等少数股权。数据来源：同花顺旗下快查企业数据引擎。",
+  "core_ids": [
+   "co-sungrow"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-sungrow",
+   "name": "阳光电源股份有限公司",
+   "short_name": "阳光电源",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "创业板上市（300274.SZ），合肥，新能源发电设备/储能/制氢，法人曹仁贤，注册资本 207321.1424 万人民币。",
+   "aliases": [
+    "阳光电源",
+    "Sungrow"
+   ],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "300274.SZ",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "orgid T000053267",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "913401001492097421",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "法人 曹仁贤",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hp-caorenxian",
+   "name": "曹仁贤",
+   "short_name": "曹仁贤",
+   "type": "person",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "法定代表人/实控人，直接持股 30.46%。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "穿透持股 30.46%",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hp-hkcc",
+   "name": "香港中央结算有限公司",
+   "short_name": "香港中央结算",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 4,
+   "summary": "沪深股通持股通道，直接持股 4.59%。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股 4.59%",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hp-hkex",
+   "name": "香港交易及结算所有限公司",
+   "short_name": "港交所",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 3,
+   "summary": "持香港中央结算 100%，穿透持股 4.59%。",
+   "aliases": [
+    "香港交易所"
+   ],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持香港中央结算 100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "穿透 4.59%",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hp-zhengguibiao",
+   "name": "郑桂标",
+   "short_name": "郑桂标",
+   "type": "person",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "自然人股东，持股 0.59%。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股 0.59%",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hp-kirin-asia",
+   "name": "麒麟亚洲控股有限公司",
+   "short_name": "麒麟亚洲控股",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "机构股东，持股 0.55%。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股 0.55%",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hp-zhaowei",
+   "name": "赵为",
+   "short_name": "赵为",
+   "type": "person",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "自然人股东，持股 0.47%。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股 0.47%",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hp-adia",
+   "name": "阿联酋阿布扎比投资局",
+   "short_name": "阿布扎比投资局",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "主权基金股东，持股 0.31%。",
+   "aliases": [
+    "ADIA"
+   ],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股 0.31%",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hp-hkgov",
+   "name": "香港特别行政区政府",
+   "short_name": "香港特区政府",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "经港交所 6.17% 穿透持股 0.2832%。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "穿透 0.2832%",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hp-jpm",
+   "name": "摩根大通集团",
+   "short_name": "摩根大通",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "经港交所 4.21% 穿透持股 0.1932%。",
+   "aliases": [
+    "JPMorgan"
+   ],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "穿透 0.1932%",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-dongying",
+   "name": "东营阳光电源有限公司",
+   "short_name": "东营阳光电源",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，1000 万人民币，2026-11-12 成立，山东东营。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "1000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-maanshan",
+   "name": "马鞍山阳光储能科技有限公司",
+   "short_name": "马鞍山阳光储能",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 3,
+   "summary": "全资子公司 100%，50000 万人民币，2026-10-30 成立，安徽马鞍山。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "50000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-hefei-duomei",
+   "name": "合肥阳光多美能源科技有限公司",
+   "short_name": "合肥阳光多美",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，10000 万人民币，2026-09-14 成立，安徽合肥。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "10000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-yijie",
+   "name": "意界智创(上海)智能科技有限公司",
+   "short_name": "意界智创",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "参股 12%，100 万人民币，2026-05-17 成立，上海。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "12.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "12.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-hefei-chenzhi",
+   "name": "合肥宸智科技有限公司",
+   "short_name": "合肥宸智",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，10000 万人民币，2026-05-08 成立，安徽合肥。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "10000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-archimedes",
+   "name": "武汉阿基米德半导体有限公司",
+   "short_name": "阿基米德半导体",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 3,
+   "summary": "参股 6.5955%，1349.4 万人民币，2026-01-29 成立，湖北武汉。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "6.5955%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "89.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-shiye",
+   "name": "视野半导体(上海)有限公司",
+   "short_name": "视野半导体",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "参股 1.5027%，778.7238 万人民币，2025-09-17 成立，上海。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "1.5027%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "11.7021万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-hefei-yuanzhi",
+   "name": "合肥阳光源智科技有限公司",
+   "short_name": "合肥阳光源智",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，10000 万人民币，2025-05-13 成立，安徽合肥。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "10000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-ningxia",
+   "name": "阳光电源(宁夏)有限公司",
+   "short_name": "阳光电源宁夏",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，100 万人民币，2025-01-22 成立，宁夏。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "100.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-zhuhai",
+   "name": "阳光电源(珠海横琴)有限公司",
+   "short_name": "阳光电源珠海横琴",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，1000 万人民币，2024-10-24 成立，广东珠海。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "1000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-tansheng",
+   "name": "上海碳生万物科技有限公司",
+   "short_name": "碳生万物",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "参股 0.4%，1576.7151 万人民币，2024-10-18 成立，上海。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "0.4%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "6.3069万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-zhongwei",
+   "name": "上海众为远志新能源科技合伙企业(有限合伙)",
+   "short_name": "众为远志",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "参股 20%，7300 万人民币，2024-09-06 成立，上海。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "20.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "1460.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-neimenggu",
+   "name": "阳光电源(内蒙古)有限公司",
+   "short_name": "阳光电源内蒙古",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，100 万人民币，2024-09-03 成立，内蒙古。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "100.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-xian",
+   "name": "阳光电源(西安)有限公司",
+   "short_name": "阳光电源西安",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，1000 万人民币，2024-09-02 成立，陕西西安。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "1000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-xuanyang",
+   "name": "安徽宣阳电源科技有限公司",
+   "short_name": "宣阳电源",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，1000 万人民币，2024-05-11 成立，安徽宣城。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "1000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-hangzhou-venture",
+   "name": "杭州新能多策略创业投资合伙企业(有限合伙)",
+   "short_name": "新能多策略",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 3,
+   "summary": "参股创投 49%，100000 万人民币，2024-05-08 成立，浙江杭州。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "49.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "49000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-hangzhou",
+   "name": "阳光电源(杭州)有限公司",
+   "short_name": "阳光电源杭州",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，5000 万人民币，2024-04-22 成立，浙江杭州。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "5000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-tongyang",
+   "name": "山西同阳电源有限公司",
+   "short_name": "同阳电源",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，1000 万人民币，2024-01-16 成立，山西大同。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "1000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-jiangsu",
+   "name": "阳光电源(江苏)有限公司",
+   "short_name": "阳光电源江苏",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "全资子公司 100%，5000 万人民币，2024-01-15 成立，江苏南京。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "5000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iv-ruirui",
+   "name": "合肥碳睿科技有限公司",
+   "short_name": "碳睿科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "参股 30%，10000 万人民币，2023-12-25 成立，安徽合肥。",
+   "aliases": [],
+   "sources": [
+    "S-300274"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "30.0%",
+     "sources": [
+      "S-300274"
+     ]
+    },
+    {
+     "text": "3000.0万人民币",
+     "sources": [
+      "S-300274"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r1",
+   "from": "hp-caorenxian",
+   "to": "co-sungrow",
+   "type": "ownership",
+   "label": "曹仁贤 持股",
+   "percent": 30.46,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r2",
+   "from": "hp-hkcc",
+   "to": "co-sungrow",
+   "type": "ownership",
+   "label": "香港中央结算 持股",
+   "percent": 4.59,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r3",
+   "from": "hp-hkex",
+   "to": "hp-hkcc",
+   "type": "ownership",
+   "label": "港交所持有香港中央结算",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r4",
+   "from": "hp-hkex",
+   "to": "co-sungrow",
+   "type": "ownership",
+   "label": "港交所 穿透持股",
+   "percent": 4.59,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r5",
+   "from": "hp-zhengguibiao",
+   "to": "co-sungrow",
+   "type": "ownership",
+   "label": "郑桂标 持股",
+   "percent": 0.59,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r6",
+   "from": "hp-kirin-asia",
+   "to": "co-sungrow",
+   "type": "ownership",
+   "label": "麒麟亚洲控股 持股",
+   "percent": 0.55,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r7",
+   "from": "hp-zhaowei",
+   "to": "co-sungrow",
+   "type": "ownership",
+   "label": "赵为 持股",
+   "percent": 0.47,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r8",
+   "from": "hp-adia",
+   "to": "co-sungrow",
+   "type": "ownership",
+   "label": "阿联酋阿布扎比投资局 持股",
+   "percent": 0.31,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r9",
+   "from": "hp-hkgov",
+   "to": "hp-hkex",
+   "type": "ownership",
+   "label": "香港特区政府持有港交所",
+   "percent": 6.17,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r10",
+   "from": "hp-hkgov",
+   "to": "co-sungrow",
+   "type": "ownership",
+   "label": "香港特区政府 穿透持股",
+   "percent": 0.2832,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r11",
+   "from": "hp-jpm",
+   "to": "hp-hkex",
+   "type": "ownership",
+   "label": "摩根大通持有港交所",
+   "percent": 4.21,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r12",
+   "from": "hp-jpm",
+   "to": "co-sungrow",
+   "type": "ownership",
+   "label": "摩根大通 穿透持股",
+   "percent": 0.1932,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r13",
+   "from": "co-sungrow",
+   "to": "iv-dongying",
+   "type": "investment",
+   "label": "对外投资 东营阳光电源",
+   "percent": 100.0,
+   "date": "2026-11-12",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": "co-sungrow",
+   "to": "iv-maanshan",
+   "type": "investment",
+   "label": "对外投资 马鞍山阳光储能",
+   "percent": 100.0,
+   "date": "2026-10-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r15",
+   "from": "co-sungrow",
+   "to": "iv-hefei-duomei",
+   "type": "investment",
+   "label": "对外投资 合肥阳光多美",
+   "percent": 100.0,
+   "date": "2026-09-14",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r16",
+   "from": "co-sungrow",
+   "to": "iv-yijie",
+   "type": "investment",
+   "label": "对外投资 意界智创",
+   "percent": 12.0,
+   "date": "2026-05-17",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r17",
+   "from": "co-sungrow",
+   "to": "iv-hefei-chenzhi",
+   "type": "investment",
+   "label": "对外投资 合肥宸智",
+   "percent": 100.0,
+   "date": "2026-05-08",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r18",
+   "from": "co-sungrow",
+   "to": "iv-archimedes",
+   "type": "investment",
+   "label": "对外投资 阿基米德半导体",
+   "percent": 6.5955,
+   "date": "2026-01-29",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r19",
+   "from": "co-sungrow",
+   "to": "iv-shiye",
+   "type": "investment",
+   "label": "对外投资 视野半导体",
+   "percent": 1.5027,
+   "date": "2025-09-17",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r20",
+   "from": "co-sungrow",
+   "to": "iv-hefei-yuanzhi",
+   "type": "investment",
+   "label": "对外投资 合肥阳光源智",
+   "percent": 100.0,
+   "date": "2025-05-13",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r21",
+   "from": "co-sungrow",
+   "to": "iv-ningxia",
+   "type": "investment",
+   "label": "对外投资 阳光电源宁夏",
+   "percent": 100.0,
+   "date": "2025-01-22",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r22",
+   "from": "co-sungrow",
+   "to": "iv-zhuhai",
+   "type": "investment",
+   "label": "对外投资 阳光电源珠海横琴",
+   "percent": 100.0,
+   "date": "2024-10-24",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r23",
+   "from": "co-sungrow",
+   "to": "iv-tansheng",
+   "type": "investment",
+   "label": "对外投资 碳生万物",
+   "percent": 0.4,
+   "date": "2024-10-18",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r24",
+   "from": "co-sungrow",
+   "to": "iv-zhongwei",
+   "type": "investment",
+   "label": "对外投资 众为远志",
+   "percent": 20.0,
+   "date": "2024-09-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r25",
+   "from": "co-sungrow",
+   "to": "iv-neimenggu",
+   "type": "investment",
+   "label": "对外投资 阳光电源内蒙古",
+   "percent": 100.0,
+   "date": "2024-09-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r26",
+   "from": "co-sungrow",
+   "to": "iv-xian",
+   "type": "investment",
+   "label": "对外投资 阳光电源西安",
+   "percent": 100.0,
+   "date": "2024-09-02",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r27",
+   "from": "co-sungrow",
+   "to": "iv-xuanyang",
+   "type": "investment",
+   "label": "对外投资 宣阳电源",
+   "percent": 100.0,
+   "date": "2024-05-11",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r28",
+   "from": "co-sungrow",
+   "to": "iv-hangzhou-venture",
+   "type": "investment",
+   "label": "对外投资 新能多策略创投",
+   "percent": 49.0,
+   "date": "2024-05-08",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r29",
+   "from": "co-sungrow",
+   "to": "iv-hangzhou",
+   "type": "investment",
+   "label": "对外投资 阳光电源杭州",
+   "percent": 100.0,
+   "date": "2024-04-22",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r30",
+   "from": "co-sungrow",
+   "to": "iv-tongyang",
+   "type": "investment",
+   "label": "对外投资 同阳电源",
+   "percent": 100.0,
+   "date": "2024-01-16",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r31",
+   "from": "co-sungrow",
+   "to": "iv-jiangsu",
+   "type": "investment",
+   "label": "对外投资 阳光电源江苏",
+   "percent": 100.0,
+   "date": "2024-01-15",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  },
+  {
+   "id": "r32",
+   "from": "co-sungrow",
+   "to": "iv-ruirui",
+   "type": "investment",
+   "label": "对外投资 碳睿科技",
+   "percent": 30.0,
+   "date": "2023-12-25",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-300274"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-300274",
+   "title": "快查 持股穿透+对外投资(2026-12-04)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f1",
+   "title": "实控人高度集中",
+   "text": "曹仁贤直接持股 30.46%，为第一大股东与实际控制人；香港中央结算合计 4.59% 居第二。",
+   "sources": [
+    "S-300274"
+   ],
+   "entity_ids": [
+    "co-sungrow",
+    "hp-caorenxian"
+   ]
+  },
+  {
+   "id": "f2",
+   "title": "外资通道穿透",
+   "text": "港交所→香港中央结算链条下，香港特区政府穿透持股 0.2832%、摩根大通穿透持股 0.1932%，显示北向资金与主权/外资机构持仓。",
+   "sources": [
+    "S-300274"
+   ],
+   "entity_ids": [
+    "co-sungrow",
+    "hp-hkgov",
+    "hp-jpm"
+   ]
+  },
+  {
+   "id": "f3",
+   "title": "对外投资以全资子公司为主",
+   "text": "首页 20 家对外投资中 15 家为 100% 全资子公司，覆盖储能、光伏、电力电子制造；少数股权投资包括阿基米德半导体 6.5955%、新能多策略创投 49%、碳睿科技 30%。对外投资登记总数 102 家，本档仅收录首页。",
+   "sources": [
+    "S-300274"
+   ],
+   "entity_ids": [
+    "co-sungrow"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

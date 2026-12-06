@@ -1,0 +1,857 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中微半导体设备(上海)股份有限公司 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（独立圆心 · 688012.SH）",
+  "root_id": "co-amec",
+  "company_code": "688012.SH",
+  "as_of": "2026-12-06",
+  "summary": "国产半导体设备龙头,无实控人。上海国资约14.13%(上海创业投资13.64%)+陆股通13.23%+大基金一期经巽鑫8.26%+二期2.97%;尹志尧0.63%为人事财务控制人。对外投资32家,穿透股东60条。8年序列px92.4→261.5,beta1.759。",
+  "core_ids": [
+   "co-amec",
+   "inv-sh-venture",
+   "inv-hkscc",
+   "inv-xunxin",
+   "person-yin-zhijun"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-amec",
+   "name": "中微半导体设备(上海)股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "国产半导体设备龙头(688012.SH科创板);股权分散无实控人,上海国资系+大基金为主要股东,尹志尧为工商口径最终受益人",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-AMEC-AR"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "913101157626272806",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "2004-05-31成立;2019-07科创板上市(688012)",
+     "sources": [
+      "S-KUAICHA8",
+      "S-AMEC-SSE"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "95784.2348万人民币",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "尹志尧",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "员工数",
+     "value": "2963人",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "无实际控制人;上海创业投资13.64%+陆股通13.23%+巽鑫(大基金一期)8.26%;对外投资32家;穿透股东60条",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px92.4/PE248.7/PB13.3873/股息率None%; 2020:px157.59/PE255.0/PB20.5556/股息率None%; 2021:px126.6/PE103.0/PB5.831/股息率None%; 2022:px98.01/PE47.8/PB4.008/股息率None%; 2023:px153.6/PE61.9/PB5.565/股息率0.13%; 2024:px189.16/PE76.5/PB6.2288/股息率0.1575%; 2025:px272.72/PE89.2/PB7.9527/股息率0.1096%; 2026:px261.5/PE49.8/PB7.975/股息率0.0879%",
+     "sources": [
+      "S-MKT-688012"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:70.55%; 2021:-19.66%; 2022:-22.58%; 2023:56.72%; 2024:23.15%; 2025:44.17%; 2026:-4.11%",
+     "sources": [
+      "S-MKT-688012"
+     ]
+    }
+   ],
+   "short_name": "中微公司"
+  },
+  {
+   "id": "gov-sh-sasac",
+   "name": "上海市国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 4,
+   "summary": "穿透合计约14.13%;经上海国有资本投资→上海科技创业投资→上海创业投资等链",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-sh-venture",
+   "name": "上海创业投资有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 4,
+   "summary": "第一大股东,持13.64%(129,960,899股);上海科技创业投资集团100%持有",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "13.64%(13.5681%穿透)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-sh-techvc",
+   "name": "上海科技创业投资(集团)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 3,
+   "summary": "持上海创业投资44.72%,上海国有资本投资100%持有",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-sh-statecap",
+   "name": "上海国有资本投资有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 3,
+   "summary": "上海市国资委100%持有,持上海科技创业投资集团100%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 3,
+   "summary": "陆股通(北向),第二大股东13.23%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "13.23%(126,046,718股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-xunxin",
+   "name": "巽鑫(上海)投资有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 4,
+   "summary": "第三大股东8.26%;国家集成电路产业投资基金100%持有",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "8.26%(78,717,005股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-bigfund1",
+   "name": "国家集成电路产业投资基金股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 4,
+   "summary": "经巽鑫持中微6.86%;大基金一期,财政部/国开金融等出资",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-bigfund2",
+   "name": "国家集成电路产业投资基金二期股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 3,
+   "summary": "持2.97%(28,314,016股);大基金二期",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "2.97%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "ins-semi-etf",
+   "name": "国泰中证半导体材料设备主题ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 1,
+   "summary": "被动指数基金,持1.49%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-star50-etf",
+   "name": "华夏上证科创板50成份ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 1,
+   "summary": "被动指数基金,持1.25%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-yin-zhijun",
+   "name": "尹志尧",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 5,
+   "summary": "董事长/总经理;持股0.63%(第10大股东);快查工商口径人事财务控制人(最终受益人)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.63%(5,998,877股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长/总经理"
+  },
+  {
+   "id": "co-amec-shanghai",
+   "name": "中微半导体(上海)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "全资(2020-06),注册资本40亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-amec-sichuan",
+   "name": "中微半导体设备(四川)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "new",
+   "importance": 2,
+   "summary": "全资(2025-02),注册资本10亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-amec-wuhan",
+   "name": "中微半导体设备(武汉)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "new",
+   "importance": 1,
+   "summary": "全资(2026-07),注册资本5000万",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-amec-hefei",
+   "name": "中微半导体设备(合肥)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "new",
+   "importance": 1,
+   "summary": "全资(2026-11),注册资本5000万",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-amec-invest",
+   "name": "中微科技投资管理(上海)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "platform",
+   "importance": 2,
+   "summary": "全资投资平台(2021-01),注册资本3亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-amec-xiamen",
+   "name": "中微半导体设备(厦门)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 1,
+   "summary": "全资(2015-12),注册资本2000万",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r1",
+   "from": "gov-sh-sasac",
+   "to": "inv-sh-statecap",
+   "type": "ownership",
+   "label": "上海国资委100%持上海国有资本投资",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r2",
+   "from": "inv-sh-statecap",
+   "to": "inv-sh-techvc",
+   "type": "ownership",
+   "label": "上海国有资本投资100%持上海科技创业投资集团",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r3",
+   "from": "inv-sh-techvc",
+   "to": "inv-sh-venture",
+   "type": "ownership",
+   "label": "科技创业投资集团持上海创业投资44.72%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 44.7237
+  },
+  {
+   "id": "r4",
+   "from": "inv-sh-venture",
+   "to": "co-amec",
+   "type": "investment",
+   "label": "上海创业投资持13.64%(第一大股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 13.64
+  },
+  {
+   "id": "r5",
+   "from": "gov-sh-sasac",
+   "to": "co-amec",
+   "type": "ownership",
+   "label": "上海国资穿透合计约14.13%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 14.1335
+  },
+  {
+   "id": "r6",
+   "from": "inv-hkscc",
+   "to": "co-amec",
+   "type": "investment",
+   "label": "陆股通持13.23%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 13.23
+  },
+  {
+   "id": "r7",
+   "from": "inv-bigfund1",
+   "to": "inv-xunxin",
+   "type": "ownership",
+   "label": "大基金一期100%持巽鑫",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r8",
+   "from": "inv-xunxin",
+   "to": "co-amec",
+   "type": "investment",
+   "label": "巽鑫持8.26%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 8.26
+  },
+  {
+   "id": "r9",
+   "from": "inv-bigfund2",
+   "to": "co-amec",
+   "type": "investment",
+   "label": "大基金二期持2.97%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 2.97
+  },
+  {
+   "id": "r10",
+   "from": "ins-semi-etf",
+   "to": "co-amec",
+   "type": "investment",
+   "label": "半导体设备ETF持1.49%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.49
+  },
+  {
+   "id": "r11",
+   "from": "ins-star50-etf",
+   "to": "co-amec",
+   "type": "investment",
+   "label": "科创50ETF持1.25%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.25
+  },
+  {
+   "id": "r12",
+   "from": "person-yin-zhijun",
+   "to": "co-amec",
+   "type": "ownership",
+   "label": "尹志尧持股0.63%(最终受益人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.63
+  },
+  {
+   "id": "r13",
+   "from": "person-yin-zhijun",
+   "to": "co-amec",
+   "type": "control",
+   "label": "工商口径人事财务控制人",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": "co-amec",
+   "to": "co-amec-shanghai",
+   "type": "ownership",
+   "label": "中微半导体(上海)100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r15",
+   "from": "co-amec",
+   "to": "co-amec-sichuan",
+   "type": "ownership",
+   "label": "四川全资2025-02",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r16",
+   "from": "co-amec",
+   "to": "co-amec-wuhan",
+   "type": "ownership",
+   "label": "武汉全资2026-07",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r17",
+   "from": "co-amec",
+   "to": "co-amec-hefei",
+   "type": "ownership",
+   "label": "合肥全资2026-11",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r18",
+   "from": "co-amec",
+   "to": "inv-amec-invest",
+   "type": "ownership",
+   "label": "中微科技投资100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r19",
+   "from": "co-amec",
+   "to": "co-amec-xiamen",
+   "type": "ownership",
+   "label": "厦门全资100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA8",
+   "title": "同花顺快查 工商/穿透/对外投资/董监高/十大股东(2026-12-06)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-MKT-688012",
+   "title": "本地行情库 8年序列+流动性+beta实测(2026-12-06, market.duckdb)",
+   "url": "#source-mkt-688012",
+   "kind": "analysis",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-AMEC-AR",
+   "title": "中微半导体设备(上海)股份有限公司2025年年度报告(公司披露)",
+   "url": "https://www.amec-inc.com/",
+   "kind": "first_party",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-AMEC-SSE",
+   "title": "中微公司科创板上市公告(上交所)",
+   "url": "https://www.sse.com.cn/",
+   "kind": "official",
+   "observed_at": "2026-12-06"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "无实控人的分散股权:上海国资14.13%+陆股通13.23%+大基金系约11%",
+   "text": "公司无实际控制人。上海国资委经上海国有资本投资→科技创业投资→上海创业投资穿透约14.13%(第一大股东13.64%);陆股通13.23%;大基金一期经巽鑫8.26%+大基金二期2.97%约11%;尹志尧(董事长/总经理)持股0.63%,为工商口径人事财务控制人。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-AMEC-AR"
+   ],
+   "entity_ids": [
+    "co-amec",
+    "inv-sh-venture",
+    "inv-hkscc",
+    "inv-xunxin",
+    "person-yin-zhijun"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "对外投资全量32家:全国半导体设备基地+产业基金",
+   "text": "快查对外投资全量32家:中微半导体(上海)100%(注册资本40亿)、四川100%(10亿)、武汉100%、合肥100%、广州100%、厦门100%、南昌100%;超微半导体(上海)47.19%、中微众硅64.69%、中微汇链80%、芯汇康100%;基金:华芯盛景2.35%、无锡正海98.46%、中微科技投资100%。穿透股东60条。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-amec",
+    "co-amec-shanghai",
+    "inv-amec-invest"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型拆分(2026-06-30):上海国资+陆股通+大基金+ETF+实控人",
+   "text": "前十:上海创业投资13.64%(地方国资)、香港中央结算13.23%(陆股通)、巽鑫8.26%(大基金一期)、大基金二期2.97%(央企基金)、国泰半导体设备ETF1.49%、华夏科创50ETF1.25%、嘉实科创芯片ETF1.19%、易方达科创50ETF0.78%、东方人工智能混合0.72%、尹志尧0.63%(个人/实控人)。个人股东1席。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-amec",
+    "inv-sh-venture",
+    "inv-xunxin",
+    "person-yin-zhijun"
+   ]
+  },
+  {
+   "id": "f-overseas",
+   "title": "境外层:无境外上市平台,上海国资与大基金体系为主导",
+   "text": "688012为科创板上市,无H股/境外上市平台。穿透股东含香港中央结算(陆股通13.23%,通道非境外平台)、摩根大通0.48%等外资经通道持有。再下层BVI/开曼SPV不公开即为边界。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-AMEC-SSE"
+   ],
+   "entity_ids": [
+    "co-amec",
+    "inv-hkscc"
+   ]
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px92.4/PE248.7/PB13.3873/股息率None%; 2020:px157.59/PE255.0/PB20.5556/股息率None%; 2021:px126.6/PE103.0/PB5.831/股息率None%; 2022:px98.01/PE47.8/PB4.008/股息率None%; 2023:px153.6/PE61.9/PB5.565/股息率0.13%; 2024:px189.16/PE76.5/PB6.2288/股息率0.1575%; 2025:px272.72/PE89.2/PB7.9527/股息率0.1096%; 2026:px261.5/PE49.8/PB7.975/股息率0.0879%。由收盘价自算年度收益率: 2020:70.55%; 2021:-19.66%; 2022:-22.58%; 2023:56.72%; 2024:23.15%; 2025:44.17%; 2026:-4.11%。流动性: 日均成交额80.81亿元, 换手率2.541%, 自由流通市值4443.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-MKT-688012"
+   ],
+   "entity_ids": [
+    "co-amec"
+   ]
+  },
+  {
+   "id": "f-beta",
+   "title": "相对沪深300的beta与相关系数（客观计算,含窗口）",
+   "text": "本地DuckDB日频收盘价,对沪深300(SH000300)日收益回归,窗口2024-01-01至2026-11-20,n=688: beta=1.759, 相关系数=0.587。仅记录计算结果与样本窗口,不含配置/风险结论。",
+   "sources": [
+    "S-MKT-688012"
+   ],
+   "entity_ids": [
+    "co-amec"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2004-05-31",
+   "title": "公司成立",
+   "text": "中微半导体设备(上海)有限公司成立,后改制股份公司。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-amec"
+   ]
+  },
+  {
+   "date": "2019-07-22",
+   "title": "科创板上市",
+   "text": "688012.SH上交所科创板首批上市。",
+   "sources": [
+    "S-AMEC-SSE"
+   ],
+   "entity_ids": [
+    "co-amec"
+   ]
+  },
+  {
+   "date": "2025-02-25",
+   "title": "四川基地设立",
+   "text": "全资中微半导体设备(四川)有限公司成立,注册资本10亿。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-amec-sichuan"
+   ]
+  },
+  {
+   "date": "2026-07-28",
+   "title": "武汉基地设立",
+   "text": "全资中微半导体设备(武汉)有限公司成立。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-amec-wuhan"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "合肥基地设立",
+   "text": "全资中微半导体设备(合肥)有限公司成立。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-amec-hefei"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "92.4–272.72元",
+   "sources": [
+    "S-MKT-688012"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 49.8 / PB 7.975 / 股息率 0.0879%",
+   "sources": [
+    "S-MKT-688012"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额80.81亿元 · 换手率2.541% · 自由流通市值4443.0亿元",
+   "sources": [
+    "S-MKT-688012"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ],
+ "assets": []
+}

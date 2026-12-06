@@ -1,0 +1,2811 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "广东生益科技股份有限公司 完整资本网络调查",
+  "subtitle": "完整资本网络调查（独立圆心）",
+  "root_id": "co-sykj",
+  "company_code": "SH600183",
+  "as_of": "2026-12-05",
+  "snapshot_at": "2026-12-05",
+  "summary": "无控股股东/无实控人的覆铜板龙头；广新控股22.56%与东莞国资14.13%及伟华电子(BVI链)12.15%三方制衡；对外投资15条含生益电子57.88%与联瑞新材23.26%两家上市平台及两家香港平台；2025营收284.31亿/归母33.34亿。",
+  "core_ids": [
+   "co-sykj",
+   "inv-gxjt",
+   "inv-weihua"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-sykj",
+   "name": "广东生益科技股份有限公司",
+   "type": "company",
+   "summary": "上证主板覆铜板龙头；无控股股东、无实际控制人，广新控股22.56%/东莞国弘13.29%/伟华电子(BVI链)12.15%三方制衡；最终受益人陈仁喜（人事财务控制人口径）。",
+   "sources": [
+    "S-KC183-REGISTRY",
+    "S-CNINFO-183-AR2025"
+   ],
+   "cluster": "root",
+   "importance": 5,
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "91441900618163186Q",
+     "sources": [
+      "S-KC183-REGISTRY"
+     ]
+    },
+    {
+     "label": "证券代码",
+     "value": "SH600183",
+     "sources": [
+      "S-KC183-REGISTRY"
+     ]
+    },
+    {
+     "label": "登记机关/状态",
+     "value": "广东省；存续",
+     "sources": [
+      "S-KC183-REGISTRY"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "242900.367万人民币",
+     "sources": [
+      "S-KC183-REGISTRY"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025营收(亿元)：284.31（同比+39.45%）",
+     "sources": [
+      "S-CNINFO-183-AR2025"
+     ]
+    },
+    {
+     "text": "2025归母净利(亿元)：33.34（同比+91.75%）",
+     "sources": [
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-gxjt",
+   "name": "广东省广新控股集团有限公司",
+   "type": "investor",
+   "summary": "持股22.56%；第一大股东；十大股东2026-10-21为22.5598%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "gov-gd-people",
+   "name": "广东省人民政府",
+   "type": "investor",
+   "summary": "持股20.304%；持广新控股90%，穿透20.304%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "gov-dg-sasac",
+   "name": "东莞市人民政府国有资产监督管理委员会",
+   "type": "investor",
+   "summary": "持股14.1289%；100%持东莞科技创新投资集团，分四条链合计穿透14.1289%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "inv-dg-kc",
+   "name": "东莞科技创新投资集团有限公司",
+   "type": "investor",
+   "summary": "持股14.1289%；经国弘投资13.29%+科创资本产业0.36%+科创资本管理0.1868%+直接0.2921%合计14.1289%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "inv-dg-gh",
+   "name": "东莞市国弘投资有限公司",
+   "type": "investor",
+   "summary": "持股13.29%；东莞科创投100%持有，直接持股13.29%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "inv-dg-kcind",
+   "name": "东莞市科创资本产业发展投资有限公司",
+   "type": "investor",
+   "summary": "持股0.36%；东莞科创投100%持有，直接持股0.36%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "inv-dg-kcmgmt",
+   "name": "东莞市科创资本投资管理有限公司",
+   "type": "investor",
+   "summary": "持股0.1868%；东莞科创投100%持有，直接持股0.1868%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "inv-weihua",
+   "name": "伟华电子有限公司",
+   "type": "investor",
+   "summary": "持股12.15%；QFII口径第三大股东；2026-10-21为12.1453%，经BVI链上溯至自然人唐英年",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "inv-suxi-bvi",
+   "name": "苏锡(英属处女岛)有限公司",
+   "type": "investor",
+   "summary": "持股12.15%；BVI主体，持Top Mix Investments 100%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "inv-topmix",
+   "name": "Top Mix Investments Limited",
+   "type": "investor",
+   "summary": "持股12.15%；持MTG Laminate (BVI) Limited 100%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "inv-mtg",
+   "name": "MTG Laminate (BVI) Limited",
+   "type": "investor",
+   "summary": "持股12.15%；持伟华电子100%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "hk-clear",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "summary": "持股4.59%；北向(沪股通)主要持有人；2026-10-21为4.5943%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "ins-nci",
+   "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+   "type": "institution",
+   "summary": "持股0.7%；险资账户；2026-10-21为0.7018%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "ins-nci-div",
+   "name": "中国人寿保险股份有限公司-分红-个人分红-005L-FH002沪",
+   "type": "institution",
+   "summary": "持股0.35%；险资账户；2026-10-21为0.3529%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "inv-gx-trust",
+   "name": "广新集团-中信证券-26GXKEB1担保及信托财产专户",
+   "type": "institution",
+   "summary": "持股0.33%；控股股东可交换债担保及信托专户",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "cluster": "control",
+   "importance": 3
+  },
+  {
+   "id": "p183-tangyinian",
+   "name": "唐英年",
+   "type": "person",
+   "summary": "境外最终自然人：经两条链合计穿透伟华电子所持12.15%（83.4%直接+经Mein et Moi 16.6%）；仅采公开登记。",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "cluster": "overseas",
+   "importance": 4,
+   "fields": [
+    {
+     "label": "链1",
+     "value": "唐英年→苏锡(BVI)83.4%→Top Mix100%→MTG(BVI)100%→伟华电子100%→生益科技12.15%（穿透10.1331%）",
+     "sources": [
+      "S-KC183-PEN"
+     ]
+    },
+    {
+     "label": "链2",
+     "value": "唐英年→Mein et Moi limited100%→苏锡(BVI)16.6%→…→生益科技（穿透2.0169%）",
+     "sources": [
+      "S-KC183-PEN"
+     ]
+    },
+    {
+     "label": "合计",
+     "value": "12.15%（快查穿透聚合值，candidate待逐链复核）",
+     "sources": [
+      "S-KC183-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-meinetmoi",
+   "name": "Mein et Moi limited",
+   "type": "investor",
+   "summary": "唐英年100%持有，持苏锡(BVI)16.6%",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "cluster": "overseas"
+  },
+  {
+   "id": "inv-sykj-sub01",
+   "name": "东莞益安贸易有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；产业子公司；持股100.0%；2024-07-19成立，注册资本3000万元，危化品经营",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub02",
+   "name": "东莞君度生益股权投资合伙企业(有限合伙)",
+   "type": "institution",
+   "summary": "快查对外投资全量15条；基金；持股未披露%；2023-03-09成立，注册资本4.16亿元，私募股权基金",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub03",
+   "name": "东莞生益科技有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；产业子公司；持股100.0%；2021-03-18成立，注册资本1.5亿元",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub04",
+   "name": "东莞生益房地产开发有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；地产平台；持股100.0%；2018-01-16成立，注册资本21.83亿元",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub05",
+   "name": "江西生益科技有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；产业子公司；持股100.0%；2017-11-20成立，注册资本14亿元",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub06",
+   "name": "江苏生益特种材料有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；产业子公司；持股100.0%；2016-12-08成立，注册资本5亿元",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub07",
+   "name": "东莞生益资本投资有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；投资平台；持股100.0%；2015-03-18成立，注册资本3.957亿元",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub08",
+   "name": "东莞艾孚莱电子材料有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；合资公司；持股49.0%；2013-08-29成立，日方河原伸行任法人",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub09",
+   "name": "苏州生益科技有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；产业子公司；持股100.0%；2002-07-24成立，注册资本8.42亿元",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub10",
+   "name": "江苏联瑞新材料股份有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；上市参股；持股23.26%；联瑞新材(688300.SH)，2002-04-28成立，持5.6173亿股",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub11",
+   "name": "陕西生益科技有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；产业子公司；持股100.0%；2000-12-28成立，注册资本13.55亿元",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub12",
+   "name": "大鹏证券有限责任公司",
+   "type": "institution",
+   "summary": "快查对外投资全量15条；金融牌照；持股未披露%；1995-12-13成立(代码914403001923983317)，历史金融牌照，比例未披露/状态待核",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub13",
+   "name": "生益电子股份有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；上市子公司；持股57.88%；生益电子(688183.SH)，1985-08-02成立，持4.9788亿股",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub14",
+   "name": "生益科技(国际)有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；境外平台；持股100.0%；香港企业，出资61678.98万元人民币",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-sub15",
+   "name": "生益科技(香港)有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量15条；境外平台；持股100.0%；香港企业，出资25815.52万元人民币",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "cluster": "sykj-invest"
+  },
+  {
+   "id": "inv-sykj-grp01",
+   "name": "常熟生益科技有限公司",
+   "type": "company",
+   "summary": "集团成员；持股100.0%；2014-06-24成立，注册资本9亿元",
+   "sources": [
+    "S-KC183-GROUP"
+   ],
+   "cluster": "sykj-group"
+  },
+  {
+   "id": "inv-sykj-grp02",
+   "name": "吉安生益电子有限公司",
+   "type": "company",
+   "summary": "集团成员；持股57.88%；2018-11-12成立，注册资本15亿元",
+   "sources": [
+    "S-KC183-GROUP"
+   ],
+   "cluster": "sykj-group"
+  },
+  {
+   "id": "inv-sykj-grp03",
+   "name": "东莞生益置业开发有限公司",
+   "type": "company",
+   "summary": "集团成员；持股100.0%；2021-06-21成立，注册资本3.5亿元",
+   "sources": [
+    "S-KC183-GROUP"
+   ],
+   "cluster": "sykj-group"
+  },
+  {
+   "id": "inv-sykj-grp04",
+   "name": "永兴鹏琨环保有限公司",
+   "type": "company",
+   "summary": "集团成员；持股43.65%；2017-05-24成立，注册资本2.5亿元",
+   "sources": [
+    "S-KC183-GROUP"
+   ],
+   "cluster": "sykj-group"
+  },
+  {
+   "id": "p183-zhanglin",
+   "name": "张琳",
+   "type": "person",
+   "summary": "十大流通股东自然人（个人大股东）；2026-10-21持0.3660%",
+   "sources": [
+    "S-KC183-TOP10"
+   ],
+   "cluster": "natural-holder",
+   "importance": 2,
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.3660%（2026-10-21，快查十大流通股东）",
+     "sources": [
+      "S-KC183-TOP10"
+     ]
+    },
+    {
+     "label": "个人风险维度",
+     "value": "爱企查aqc额度不足未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-REGISTRY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-chenrenxi",
+   "name": "陈仁喜",
+   "type": "person",
+   "summary": "职工董事、董事长；陈仁喜。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "职工董事、董事长",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "职工董事、董事长（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-05 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1967年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "15733800.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-05",
+     "title": "职工董事、董事长（现任/本届）",
+     "text": "正高级工程师、高级经济师；兼生益电子董事、江苏/江西/陕西/苏州生益及生益资本董事长，生益科技(泰国)签字董事、(香港)/(国际)/(发展)董事长。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-xiongyong",
+   "name": "熊勇",
+   "type": "person",
+   "summary": "董事；熊勇。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-07-24 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1975年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-07-24",
+     "title": "董事（现任/本届）",
+     "text": "广新集团科技创新部总经理；兼广东省广新创新研究院董事、总经理。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-tangjiacheng",
+   "name": "唐嘉盛",
+   "type": "person",
+   "summary": "董事；唐嘉盛。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-11-13 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1988年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-11-13",
+     "title": "董事（现任/本届）",
+     "text": "中国香港籍；伟华电子有限公司高级管理人员；苏锡(英属处女岛)等BVI系公司董事；2025-11离任监事转任董事。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-zhangli",
+   "name": "张莉",
+   "type": "person",
+   "summary": "董事；张莉。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-04-18 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1979年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-04-18",
+     "title": "董事（现任/本届）",
+     "text": "高级会计师；广新集团财务资金部总经理，兼广新财资管理(香港)董事、总经理。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-tangzhenchuan",
+   "name": "唐镇川",
+   "type": "person",
+   "summary": "董事；唐镇川。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-05 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1979年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-05",
+     "title": "董事（现任/本届）",
+     "text": "东莞市国弘投资有限公司副总经理；兼广东南方宏明电子科技董事长。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-dengchunhua",
+   "name": "邓春华",
+   "type": "person",
+   "summary": "董事；邓春华。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2006-05-16 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1971年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2006-05-16",
+     "title": "董事（现任/本届）",
+     "text": "生益电子股份有限公司董事长；东莞科技创新投资集团副总经理。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-xiejingyun",
+   "name": "谢景云",
+   "type": "person",
+   "summary": "董事；谢景云。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2017-04-21 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1980年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2017-04-21",
+     "title": "董事（现任/本届）",
+     "text": "广新集团副总经理、资本投资中心总经理；兼广新香港投资董事长、清溢光电董事。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-zhuangdingding",
+   "name": "庄鼎鼎",
+   "type": "person",
+   "summary": "董事；庄鼎鼎。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-05 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1973年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-05",
+     "title": "董事（现任/本届）",
+     "text": "中国香港籍，CFA/CQF；苏锡企业有限公司及伟华电子董事总经理-首席投资官；清溢光电副董事长。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-jiangjilu",
+   "name": "蒋基路",
+   "type": "person",
+   "summary": "独立董事；蒋基路。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "独立董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-05 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "博士；1976年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "144000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-05",
+     "title": "独立董事（现任/本届）",
+     "text": "广东外语外贸大学会计学院副教授、审计治理与风险控制研究中心主任；兼中荣股份、融捷健康独董。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-jingnaiquan",
+   "name": "景乃权",
+   "type": "person",
+   "summary": "独立董事；景乃权。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "独立董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-05 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1962年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "144000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-05",
+     "title": "独立董事（现任/本届）",
+     "text": "浙江大学金融系副教授；新华社特约经济分析师；兼可靠护理独董。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-dujiaju",
+   "name": "杜家驹",
+   "type": "person",
+   "summary": "独立董事；杜家驹。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "独立董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-05 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1973年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "144000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-05",
+     "title": "独立董事（现任/本届）",
+     "text": "香港执业律师、英国注册律师；第十四届全国政协委员；东亚银行独立非执行董事。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-zhaotong",
+   "name": "赵彤",
+   "type": "person",
+   "summary": "独立董事；赵彤。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "独立董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-05 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "博士；1968年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "144000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-05",
+     "title": "独立董事（现任/本届）",
+     "text": "中国科学院化学所研究员、极端环境高分子材料重点实验室主任；兼北方长龙独董。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-zenghonghui",
+   "name": "总经理",
+   "type": "person",
+   "summary": "总经理；总经理。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "总经理",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总经理（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-05 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1969年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "16425500.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-05",
+     "title": "总经理（现任/本届）",
+     "text": "总经理兼营销总监、集团营销中心总裁；兼台湾生益科技董事长。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-tangfuyun",
+   "name": "董事会秘书",
+   "type": "person",
+   "summary": "董事会秘书；董事会秘书。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "董事会秘书",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2018-04-18 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1977年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "6109500.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2018-04-18",
+     "title": "董事会秘书（现任/本届）",
+     "text": "董秘兼法务部经理、董事会办公室经理、集团副总裁；兼生益科技(香港)/(国际)/(发展)/(泰国)董事。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-lindaohuan",
+   "name": "总会计师",
+   "type": "person",
+   "summary": "总会计师；总会计师。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "总会计师",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总会计师（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-05 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1979年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "5244200.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-05",
+     "title": "总会计师（现任/本届）",
+     "text": "总会计师、集团财务中心总裁；兼生益科技(香港)董事、联瑞新材监事。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p183-zengyaode",
+   "name": "总工程师",
+   "type": "person",
+   "summary": "总工程师；总工程师。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "role": "总工程师",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总工程师（公开披露/官方登记）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2017-03-29 至 2027-06-04",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1967年生",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "6454900.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC183-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2017-03-29",
+     "title": "总工程师（现任/本届）",
+     "text": "总工程师、集团研发中心总裁；兼江西/江苏/陕西生益董事。",
+     "sources": [
+      "S-KC183-DJG",
+      "S-CNINFO-183-AR2025"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r183-pen-inv-gxjt",
+   "from": "inv-gxjt",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透22.56%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 22.56,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-gov-gd-people",
+   "from": "gov-gd-people",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透20.304%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 20.304,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-gov-dg-sasac",
+   "from": "gov-dg-sasac",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透14.1289%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 14.1289,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-inv-dg-kc",
+   "from": "inv-dg-kc",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透14.1289%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 14.1289,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-inv-dg-gh",
+   "from": "inv-dg-gh",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透13.29%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 13.29,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-inv-dg-kcind",
+   "from": "inv-dg-kcind",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透0.36%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 0.36,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-inv-dg-kcmgmt",
+   "from": "inv-dg-kcmgmt",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透0.1868%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 0.1868,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-inv-weihua",
+   "from": "inv-weihua",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透12.15%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 12.15,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-inv-suxi-bvi",
+   "from": "inv-suxi-bvi",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透12.15%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 12.15,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-inv-topmix",
+   "from": "inv-topmix",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透12.15%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 12.15,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-inv-mtg",
+   "from": "inv-mtg",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透12.15%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 12.15,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-hk-clear",
+   "from": "hk-clear",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透4.59%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 4.59,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-ins-nci",
+   "from": "ins-nci",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透0.7%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 0.7,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-ins-nci-div",
+   "from": "ins-nci-div",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透0.35%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 0.35,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-pen-inv-gx-trust",
+   "from": "inv-gx-trust",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "持股/穿透0.33%",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 0.33,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-bvi-1",
+   "from": "p183-tangyinian",
+   "to": "inv-suxi-bvi",
+   "type": "ownership",
+   "label": "唐英年持苏锡(BVI)83.4%",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 83.4,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-bvi-2",
+   "from": "p183-tangyinian",
+   "to": "inv-meinetmoi",
+   "type": "ownership",
+   "label": "唐英年持Mein et Moi 100%",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-bvi-3",
+   "from": "inv-meinetmoi",
+   "to": "inv-suxi-bvi",
+   "type": "ownership",
+   "label": "Mein et Moi持苏锡(BVI)16.6%",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 16.6,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-bvi-4",
+   "from": "inv-suxi-bvi",
+   "to": "inv-topmix",
+   "type": "ownership",
+   "label": "苏锡(BVI)持Top Mix 100%",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-bvi-5",
+   "from": "inv-topmix",
+   "to": "inv-mtg",
+   "type": "ownership",
+   "label": "Top Mix持MTG Laminate(BVI)100%",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-bvi-6",
+   "from": "inv-mtg",
+   "to": "inv-weihua",
+   "type": "ownership",
+   "label": "MTG(BVI)持伟华电子100%",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-gx-gd",
+   "from": "gov-gd-people",
+   "to": "inv-gxjt",
+   "type": "ownership",
+   "label": "广东省人民政府持广新控股90%",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 90.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-dg-kc-gh",
+   "from": "inv-dg-kc",
+   "to": "inv-dg-gh",
+   "type": "ownership",
+   "label": "东莞科创投持国弘投资100%",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-dg-kc-ind",
+   "from": "inv-dg-kc",
+   "to": "inv-dg-kcind",
+   "type": "ownership",
+   "label": "东莞科创投持科创资本产业100%",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-dg-kc-mgmt",
+   "from": "inv-dg-kc",
+   "to": "inv-dg-kcmgmt",
+   "type": "ownership",
+   "label": "东莞科创投持科创资本管理100%",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-tang-root",
+   "from": "p183-tangyinian",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "经BVI链合计穿透12.15%（两条链）",
+   "sources": [
+    "S-KC183-PEN"
+   ],
+   "nature": "capital",
+   "status": "candidate",
+   "percent": 12.15,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv01",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub01",
+   "type": "investment",
+   "label": "东莞益安贸易有限公司持股100.0%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv02",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub02",
+   "type": "investment",
+   "label": "东莞君度生益股权投资合伙企业(有限合伙)持股未披露%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": null,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv03",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub03",
+   "type": "investment",
+   "label": "东莞生益科技有限公司持股100.0%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv04",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub04",
+   "type": "investment",
+   "label": "东莞生益房地产开发有限公司持股100.0%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv05",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub05",
+   "type": "investment",
+   "label": "江西生益科技有限公司持股100.0%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv06",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub06",
+   "type": "investment",
+   "label": "江苏生益特种材料有限公司持股100.0%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv07",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub07",
+   "type": "investment",
+   "label": "东莞生益资本投资有限公司持股100.0%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv08",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub08",
+   "type": "investment",
+   "label": "东莞艾孚莱电子材料有限公司持股49.0%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 49.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv09",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub09",
+   "type": "investment",
+   "label": "苏州生益科技有限公司持股100.0%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv10",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub10",
+   "type": "investment",
+   "label": "江苏联瑞新材料股份有限公司持股23.26%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 23.26,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv11",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub11",
+   "type": "investment",
+   "label": "陕西生益科技有限公司持股100.0%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv12",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub12",
+   "type": "investment",
+   "label": "大鹏证券有限责任公司持股未披露%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": null,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv13",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub13",
+   "type": "investment",
+   "label": "生益电子股份有限公司持股57.88%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 57.88,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv14",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub14",
+   "type": "investment",
+   "label": "生益科技(国际)有限公司持股100.0%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-sykj-inv15",
+   "from": "co-sykj",
+   "to": "inv-sykj-sub15",
+   "type": "investment",
+   "label": "生益科技(香港)有限公司持股100.0%",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-grp01",
+   "from": "co-sykj",
+   "to": "inv-sykj-grp01",
+   "type": "investment",
+   "label": "持股100.0%",
+   "sources": [
+    "S-KC183-GROUP"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-grp02",
+   "from": "co-sykj",
+   "to": "inv-sykj-grp02",
+   "type": "investment",
+   "label": "持股57.88%",
+   "sources": [
+    "S-KC183-GROUP"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 57.88,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-grp03",
+   "from": "co-sykj",
+   "to": "inv-sykj-grp03",
+   "type": "investment",
+   "label": "持股100.0%",
+   "sources": [
+    "S-KC183-GROUP"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-grp04",
+   "from": "co-sykj",
+   "to": "inv-sykj-grp04",
+   "type": "investment",
+   "label": "持股43.65%",
+   "sources": [
+    "S-KC183-GROUP"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 43.65,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r183-nat-zhanglin",
+   "from": "p183-zhanglin",
+   "to": "co-sykj",
+   "type": "investment",
+   "label": "自然人持股0.3660%",
+   "sources": [
+    "S-KC183-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 0.366,
+   "date": "2026-10-21"
+  },
+  {
+   "id": "r183-emp-p183-chenrenxi",
+   "from": "p183-chenrenxi",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "陈仁喜·职工董事、董事长",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-06-05"
+  },
+  {
+   "id": "r183-emp-p183-xiongyong",
+   "from": "p183-xiongyong",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "熊勇·董事",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2026-07-24"
+  },
+  {
+   "id": "r183-emp-p183-tangjiacheng",
+   "from": "p183-tangjiacheng",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "唐嘉盛·董事",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2025-11-13"
+  },
+  {
+   "id": "r183-emp-p183-zhangli",
+   "from": "p183-zhangli",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "张莉·董事",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2025-04-18"
+  },
+  {
+   "id": "r183-emp-p183-tangzhenchuan",
+   "from": "p183-tangzhenchuan",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "唐镇川·董事",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-06-05"
+  },
+  {
+   "id": "r183-emp-p183-dengchunhua",
+   "from": "p183-dengchunhua",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "邓春华·董事",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2006-05-16"
+  },
+  {
+   "id": "r183-emp-p183-xiejingyun",
+   "from": "p183-xiejingyun",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "谢景云·董事",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2017-04-21"
+  },
+  {
+   "id": "r183-emp-p183-zhuangdingding",
+   "from": "p183-zhuangdingding",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "庄鼎鼎·董事",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-06-05"
+  },
+  {
+   "id": "r183-emp-p183-jiangjilu",
+   "from": "p183-jiangjilu",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "蒋基路·独立董事",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-06-05"
+  },
+  {
+   "id": "r183-emp-p183-jingnaiquan",
+   "from": "p183-jingnaiquan",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "景乃权·独立董事",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-06-05"
+  },
+  {
+   "id": "r183-emp-p183-dujiaju",
+   "from": "p183-dujiaju",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "杜家驹·独立董事",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-06-05"
+  },
+  {
+   "id": "r183-emp-p183-zhaotong",
+   "from": "p183-zhaotong",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "赵彤·独立董事",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-06-05"
+  },
+  {
+   "id": "r183-emp-p183-zenghonghui",
+   "from": "p183-zenghonghui",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "总经理·总经理",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-06-05"
+  },
+  {
+   "id": "r183-emp-p183-tangfuyun",
+   "from": "p183-tangfuyun",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "董事会秘书·董事会秘书",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2018-04-18"
+  },
+  {
+   "id": "r183-emp-p183-lindaohuan",
+   "from": "p183-lindaohuan",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "总会计师·总会计师",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-06-05"
+  },
+  {
+   "id": "r183-emp-p183-zengyaode",
+   "from": "p183-zengyaode",
+   "to": "co-sykj",
+   "type": "employment",
+   "label": "总工程师·总工程师",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2017-03-29"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KC183-REGISTRY",
+   "title": "同花顺快查：企业归一/工商登记/穿透股东/对外投资/集团成员/董监高/十大股东（2026-12-05取数）",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-CNINFO-183-AR2025",
+   "title": "广东生益科技股份有限公司2025年年度报告（巨潮资讯）",
+   "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260424/a2f0c423d4f241f9a0978429a380851d.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-WEB-183-CLS",
+   "title": "财联社：生益科技预计上半年净利同比增117%-131%（含公司公告链接）",
+   "url": "https://www.cls.cn/detail/2424885",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-DB-183-MKT",
+   "title": "本地行情库 market.duckdb 实测：2019-2026年度序列/流动性/beta/相关系数（计算窗口2024-01-03至2026-11-20,n=697）",
+   "url": "#source-DB-183-MKT",
+   "kind": "analysis",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC183-GROUP",
+   "title": "快查集团成员（28条，含上市平台标识）",
+   "url": "#source-KC183-GROUP",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC183-PEN",
+   "title": "快查穿透股东（20条，含BVI/VI链条）",
+   "url": "#source-KC183-PEN",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC183-TOP10",
+   "title": "快查十大股东/十大流通股东（2026-03-31至2026-10-21四期）",
+   "url": "#source-KC183-TOP10",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC183-DJG",
+   "title": "快查上市企业董监高（16人，姓名/职务/任职起止/学历/履历/薪酬/持股）",
+   "url": "#source-KC183-DJG",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC183-UBO",
+   "title": "快查最终受益人（陈仁喜，人事财务控制人口径）",
+   "url": "#source-KC183-UBO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC183-PLEDGE",
+   "title": "快查股权质押（出质标的U口径，返回0条：未发现公开质押登记）",
+   "url": "#source-KC183-PLEDGE",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f183-control",
+   "title": "无控股股东、无实际控制人：国资22.56%+13.29%与境外法人12.15%三方制衡",
+   "text": "2025年报明确公司无控股股东、无实际控制人，自1998上市以来股权分散、无股东持股达30%。第一大股东广新控股22.5598%，第二东莞市国弘投资13.287%，第三伟华电子12.1453%（2026-10-21）；穿透后广东省人民政府20.304%、东莞市国资委14.1289%。",
+   "sources": [
+    "S-CNINFO-183-AR2025",
+    "S-KC183-TOP10",
+    "S-KC183-PEN"
+   ],
+   "entity_ids": [
+    "co-sykj",
+    "inv-gxjt",
+    "inv-dg-gh",
+    "inv-weihua"
+   ]
+  },
+  {
+   "id": "f183-bvi",
+   "title": "境外平台下探：伟华电子12.15%经BVI链上溯至自然人唐英年",
+   "text": "伟华电子←MTG Laminate(BVI)100%←Top Mix Investments100%←苏锡(英属处女岛)100%；唐英年持苏锡83.4%，另经Mein et Moi limited100%持苏锡16.6%，快查穿透合计12.15%（10.1331%+2.0169%）。唐嘉盛、庄鼎鼎两名董事同时为伟华/苏锡系高管，构成董事会层面连接（非持股，candidate）。",
+   "sources": [
+    "S-KC183-PEN",
+    "S-KC183-DJG"
+   ],
+   "entity_ids": [
+    "co-sykj",
+    "inv-weihua",
+    "p183-tangyinian",
+    "inv-mtg"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f183-ubo",
+   "title": "最终受益人为董事长陈仁喜（人事财务控制人口径，非>25%自然人）",
+   "text": "快查最终受益人仅1条：陈仁喜，benefit_type=人事财务控制人/法定代表人/关键管理人员；理由为未识别拥有或超25%股权或表决权的自然人。与公司无实控人披露并不矛盾：UBO为合规口径替代认定。",
+   "sources": [
+    "S-KC183-UBO",
+    "S-CNINFO-183-AR2025"
+   ],
+   "entity_ids": [
+    "co-sykj",
+    "p183-chenrenxi"
+   ]
+  },
+  {
+   "id": "f183-invest",
+   "title": "对外投资全量15条：两家上市平台+两家香港平台+历史金融牌照",
+   "text": "生益电子(688183.SH)57.88%、联瑞新材(688300.SH)23.26%为上市参股；生益科技(国际)与生益科技(香港)各100%为境外平台；东莞生益资本100%为投资平台、君度生益基金规模4.16亿元；大鹏证券为1995年历史金融牌照（比例未披露/状态待核）。",
+   "sources": [
+    "S-KC183-REGISTRY",
+    "S-KC183-GROUP"
+   ],
+   "entity_ids": [
+    "co-sykj",
+    "inv-sykj-sub13",
+    "inv-sykj-sub10",
+    "inv-sykj-sub14"
+   ]
+  },
+  {
+   "id": "f183-group",
+   "title": "横向矩阵：体系上市平台与关键未上市平台",
+   "text": "集团成员28条中is_listing=1者为生益电子57.88%；联瑞新材为23.26%上市参股；未上市关键平台含常熟生益100%、吉安生益电子57.88%、生益置业100%、永兴鹏琨环保43.65%。",
+   "sources": [
+    "S-KC183-GROUP",
+    "S-KC183-REGISTRY"
+   ],
+   "entity_ids": [
+    "co-sykj",
+    "inv-sykj-sub13",
+    "inv-sykj-grp01"
+   ]
+  },
+  {
+   "id": "f183-holders",
+   "title": "十大股东类型拆分（2026-10-21）：国资法人35.85%+QFII12.15%+北向4.59%+险资/社保/公募",
+   "text": "国资法人广新22.5598%+国弘13.287%=35.85%，另科创资本产业0.3578%；境外法人伟华电子(QFII)12.1453%；香港中央结算(北向)4.5943%；险资中国人寿传统0.7018%+分红0.3529%；自然人张琳0.3660%；广新可交换债担保专户0.332%；公募摩根士丹利数字经济0.3275%。",
+   "sources": [
+    "S-KC183-TOP10"
+   ],
+   "entity_ids": [
+    "co-sykj",
+    "inv-gxjt",
+    "inv-weihua",
+    "p183-zhanglin"
+   ]
+  },
+  {
+   "id": "f183-market",
+   "title": "八年序列与量化指标（只记录数据与窗口）",
+   "text": "2019-2026年末股价20.92/28.16/23.55/14.41/18.31/24.05/71.41/58.37元；PE 38.6/37.7/20.0/19.9/34.9/35.7/61.7/18.6；PB 5.72/6.80/4.33/2.54/3.15/4.07/11.17/5.90；股息率1.56/1.41/1.68/4.14/2.45/1.82/1.40/1.37%。流动性(近120日)：日均成交97.29亿元、换手3.147%、流通市值4483亿元。相对沪深300：beta=1.8582、相关系数=0.5619，窗口2024-01-03至2026-11-20，n=697。",
+   "sources": [
+    "S-DB-183-MKT"
+   ],
+   "entity_ids": [
+    "co-sykj"
+   ]
+  },
+  {
+   "id": "f183-fin",
+   "title": "2025经营两源交叉",
+   "text": "2025营收284.31亿元(+39.45%)、归母净利33.34亿元(+91.75%)、利润总额44.16亿元(+113.56%)、经营现金流52.74亿元(+262.17%)；2025年度拟每10股派现金红利8.00元(含税)。年报与新浪财经公告摘要、财联社报道一致。",
+   "sources": [
+    "S-CNINFO-183-AR2025",
+    "S-WEB-183-CLS"
+   ],
+   "entity_ids": [
+    "co-sykj"
+   ]
+  },
+  {
+   "id": "f183-liquidity",
+   "title": "股东户数与质押（实测数值，窗口标注）",
+   "text": "2025年报披露：报告期末普通股股东118,596户，年报披露日前上一月末171,634户（第六节口径）；本地行情库近120日日均成交97.29亿元、换手3.147%、流通市值4483亿元。快查股权质押(U口径)返回0条，未发现公开质押登记（非确定无质押）。",
+   "sources": [
+    "S-CNINFO-183-AR2025",
+    "S-DB-183-MKT",
+    "S-KC183-PLEDGE"
+   ],
+   "entity_ids": [
+    "co-sykj"
+   ]
+  },
+  {
+   "id": "f183-privacy",
+   "title": "隐私边界声明",
+   "text": "个人维度仅采公开披露与官方登记（董监高法定披露、工商任职、公开履历与权威报道），逐条挂来源与访问日；未采集证件号、住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容与非公开健康/财务信息；唐英年仅为公开登记链条上的境外最终自然人，不含任何私人信息；敏感判断标candidate。",
+   "sources": [
+    "S-KC183-DJG",
+    "S-KC183-PEN"
+   ],
+   "entity_ids": [
+    "co-sykj"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f183-gap",
+   "title": "数据边界与缺口",
+   "text": "无控股股东/无实际控制人，控制链终点为国资与BVI自然人两条并行线，不宜强行归一；工商登记股东含'其他股东'95.8489%历史口径，非当期结构；董监高held_ratio为空、部分annual_salary为空；股东质押返回0条；境外更下层BVI/开曼SPV未公开即边界；泰国/发展等境外主体仅见于董监高公开履历，未取得工商登记。",
+   "sources": [
+    "S-KC183-REGISTRY",
+    "S-KC183-TOP10",
+    "S-KC183-DJG",
+    "S-KC183-PLEDGE"
+   ],
+   "entity_ids": [
+    "co-sykj"
+   ],
+   "confidence": "candidate"
+  }
+ ],
+ "sections": [
+  {
+   "id": "capital-network",
+   "title": "资本网络",
+   "kicker": "CAPITAL NETWORK",
+   "intro": "本档案以单一上市公司为圆心，向上穿透控制链、向下全量对外投资、横向集团矩阵、个人股东与董监高、十大股东类型、量化序列与境外层，均挂来源。",
+   "blocks": [
+    {
+     "title": "十项工序与证据",
+     "text": "1向上穿透/2全量对外投资/3横向集团矩阵/4个人股东拓扑/5十大股东类型拆分/6八年序列/7流动性/8beta与相关/9两源交叉/10境外下探，逐项见 findings、relationships、timeline 与 sources。",
+     "sources": [
+      "S-KC183-REGISTRY",
+      "S-KC183-PEN",
+      "S-KC183-TOP10",
+      "S-DB-183-MKT"
+     ],
+     "entity_ids": []
+    }
+   ]
+  }
+ ],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "1985-06-27",
+   "title": "公司成立",
+   "text": "广东生益科技股份有限公司成立（前身东莞生益敷铜板股份有限公司），注册资本242900.367万元。",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "entity_ids": [
+    "co-sykj"
+   ]
+  },
+  {
+   "date": "1998-01-01",
+   "title": "上市与股权分散起点",
+   "text": "年报载公司自1998年上市以来股权结构一直较为分散，未有股东持股比例达30%。",
+   "sources": [
+    "S-CNINFO-183-AR2025"
+   ],
+   "entity_ids": [
+    "co-sykj"
+   ]
+  },
+  {
+   "date": "2002-04-28",
+   "title": "参股联瑞新材",
+   "text": "江苏联瑞新材料股份有限公司成立，生益科技持股23.26%（688300.SH）。",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "entity_ids": [
+    "inv-sykj-sub10"
+   ]
+  },
+  {
+   "date": "2015-03-18",
+   "title": "设立投资平台",
+   "text": "东莞生益资本投资有限公司成立，注册资本3.957亿元。",
+   "sources": [
+    "S-KC183-REGISTRY"
+   ],
+   "entity_ids": [
+    "inv-sykj-sub07"
+   ]
+  },
+  {
+   "date": "2024-06-05",
+   "title": "董事会换届",
+   "text": "陈仁喜任董事长、曾红慧任总经理；蒋基路、景乃权、杜家驹、赵彤任独立董事。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "entity_ids": [
+    "p183-chenrenxi",
+    "p183-zenghonghui"
+   ]
+  },
+  {
+   "date": "2025-11-13",
+   "title": "唐嘉盛转任董事",
+   "text": "唐嘉盛离任监事、转任董事；其为伟华电子高级管理人员及苏锡(BVI)系董事。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "entity_ids": [
+    "p183-tangjiacheng"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "2025年度业绩",
+   "text": "营收284.31亿元、归母净利33.34亿元；拟每10股派现金红利8.00元(含税)。",
+   "sources": [
+    "S-CNINFO-183-AR2025",
+    "S-WEB-183-CLS"
+   ],
+   "entity_ids": [
+    "co-sykj"
+   ]
+  },
+  {
+   "date": "2026-07-13",
+   "title": "发布业绩预增公告（公司自述）",
+   "text": "公司公告预计2026年上半年归母净利30.99亿-32.98亿元，同比增117%-131%；系公司预告非实现值。",
+   "sources": [
+    "S-WEB-183-CLS"
+   ],
+   "entity_ids": [
+    "co-sykj"
+   ]
+  },
+  {
+   "date": "2026-07-24",
+   "title": "熊勇任董事",
+   "text": "广新集团科技创新部总经理熊勇出任董事。",
+   "sources": [
+    "S-KC183-DJG"
+   ],
+   "entity_ids": [
+    "p183-xiongyong"
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "title": "最新股东快照",
+   "text": "广新控股22.5598%、国弘投资13.287%、伟华电子12.1453%、香港中央结算4.5943%、张琳0.3660%。",
+   "sources": [
+    "S-KC183-TOP10"
+   ],
+   "entity_ids": [
+    "co-sykj",
+    "p183-zhanglin"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

@@ -1,0 +1,4534 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国神华 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（A+H蓝筹·独立圆心）",
+  "root_id": "co-shenhua",
+  "company_code": "601088.SH",
+  "as_of": "2026-12-05",
+  "snapshot_at": "2026-12-05",
+  "summary": "国务院国资委实控(合计64.668%)的煤电路港航央企；一级对外投资94家、参控股5425家，兄弟上市平台国电电力与龙源电力；H股01088持续上市并于2026-12完成1.77亿股配售；高股息、八年净利持续为正。",
+  "core_ids": [
+   "co-shenhua",
+   "gov-sasac",
+   "co-ceic",
+   "co-hk-shenhua"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-shenhua",
+   "name": "中国神华能源股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H股煤电路港航一体化龙头，本档唯一root，601088.SH/01088.HK；国务院国资委实控",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "统一社会信用代码91110000710933024J；成立2004-11-08；注册资本1986851.9955万人民币；法定代表人吕志韧；员工126036人；注册地北京市东城区安定门西滨河路22号",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    },
+    {
+     "text": "三地上市：上证主板601088.SH、香港主板01088.HK、美股OTC CSUAY",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "中国神华"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov",
+   "importance": 3,
+   "summary": "实际控制人，合计权益64.668%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "实控人接口确认：经国家能源集团(90%)→中国神华69.97%得62.973%，另经国新控股两平台合计1.65%，经资本控股0.05%",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "gov-mof",
+   "name": "中华人民共和国财政部",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov",
+   "importance": 1,
+   "summary": "经中国太平保险集团间接持有(穿透末层)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持中国太平保险集团91.865%，间接及于太平人寿持有的神华股份",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "财政部"
+  },
+  {
+   "id": "co-ceic",
+   "name": "国家能源投资集团有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov",
+   "importance": 3,
+   "summary": "直接控股股东，持股69.97%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "统一社会信用代码91110000100018267J；国有独资，国务院国资委90%持有；直接持神华69.97%(15,175,957,642股)，另经资本控股0.05%",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国家能源集团"
+  },
+  {
+   "id": "co-capital",
+   "name": "国家能源集团资本控股有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov",
+   "importance": 3,
+   "summary": "持中国神华0.05%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国家能源集团100%全资，直接持神华0.05%",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国能资本控股"
+  },
+  {
+   "id": "co-guoxin",
+   "name": "中国国新控股有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov",
+   "importance": 3,
+   "summary": "国资委100%持有，经两平台合计1.65%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国新投资0.92%+国新宏盛0.73%",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "中国国新"
+  },
+  {
+   "id": "co-gxinvin",
+   "name": "国新投资有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov",
+   "importance": 3,
+   "summary": "持股0.92%(199,309,722股)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "中国国新100%全资",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国新投资"
+  },
+  {
+   "id": "co-gxhsh",
+   "name": "国新宏盛投资(北京)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov",
+   "importance": 3,
+   "summary": "持股0.73%(158,964,273股)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "中国国新100%全资",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国新宏盛"
+  },
+  {
+   "id": "inst-ssf",
+   "name": "全国社会保障基金理事会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov",
+   "importance": 3,
+   "summary": "穿透权益7.002%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "经国家能源集团10%权益及直接链路穿透合计7.002%，为财务投资者",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "全国社保基金"
+  },
+  {
+   "id": "inst-hksccnom",
+   "name": "HKSCC NOMINEES LIMITED",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 4,
+   "summary": "持15.54%(3,371,074,301股)流通H股，港股代理人名义持有",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持15.54%(3,371,074,301股)流通H股，港股代理人名义持有",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "HKSCC代理人"
+  },
+  {
+   "id": "inst-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股0.39%(85,581,666股)流通A股",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股0.39%(85,581,666股)流通A股",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "陆股通"
+  },
+  {
+   "id": "inst-hkex",
+   "name": "香港交易及结算所有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "HKSCC代理人及陆股通上层100%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "HKSCC代理人及陆股通上层100%",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "港交所"
+  },
+  {
+   "id": "inst-hkgov",
+   "name": "香港特别行政区政府",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 1,
+   "summary": "持港交所6.17%(穿透末层)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持港交所6.17%(穿透末层)",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "香港特区政府"
+  },
+  {
+   "id": "inst-jpm",
+   "name": "摩根大通集团",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 1,
+   "summary": "持港交所4.21%(穿透末层)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持港交所4.21%(穿透末层)",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "摩根大通"
+  },
+  {
+   "id": "inst-csrc",
+   "name": "中国证券金融股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 3,
+   "summary": "持股2.01%(436,687,905股)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股2.01%(436,687,905股)",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "证金公司"
+  },
+  {
+   "id": "co-chinalife",
+   "name": "中国人寿保险股份有限公司-传统-普通保险产品",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 3,
+   "summary": "持股1.27%(275,706,192股)，险资",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股1.27%(275,706,192股)，险资",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "中国人寿"
+  },
+  {
+   "id": "co-taiping",
+   "name": "太平人寿保险有限公司-传统-普通保险产品",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股0.53%(114,321,009股)，险资",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股0.53%(114,321,009股)，险资",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "太平人寿"
+  },
+  {
+   "id": "co-taipingco",
+   "name": "太平人寿保险有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股0.25%(54,958,845股)，险资",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股0.25%(54,958,845股)，险资",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "太平人寿(直)"
+  },
+  {
+   "id": "co-tpgroup",
+   "name": "中国太平保险集团有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 1,
+   "summary": "财政部91.865%持有，险资上层",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "财政部91.865%持有，险资上层",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "中国太平集团"
+  },
+  {
+   "id": "co-tphold",
+   "name": "中国太平保险控股有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 1,
+   "summary": "持太平人寿75.1%，险资上层",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持太平人寿75.1%，险资上层",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "中国太平控股"
+  },
+  {
+   "id": "fund-honghu",
+   "name": "国丰兴华-鸿鹄志远(上海)私募投资基金",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股0.26%(55,987,298股)，私募长线",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股0.26%(55,987,298股)，私募长线",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "鸿鹄志远"
+  },
+  {
+   "id": "fund-honghu2",
+   "name": "国丰兴华鸿鹄志远二期私募证券投资基金",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 1,
+   "summary": "持股0.24%(52,206,131股)，2026Q2新进",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股0.24%(52,206,131股)，2026Q2新进",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "鸿鹄二期"
+  },
+  {
+   "id": "inst-cnhui",
+   "name": "中央汇金资产管理有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 1,
+   "summary": "2026-04-07持0.49%，2025Q4持0.53%，后退前十(历史)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "2026-04-07持0.49%，2025Q4持0.53%，后退前十(历史)",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "中央汇金"
+  },
+  {
+   "id": "co-zhunneng",
+   "name": "国能准能集团有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%煤炭子公司，注册资本16.58亿元",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%煤炭子公司，注册资本16.58亿元；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国能准能"
+  },
+  {
+   "id": "co-baoshen",
+   "name": "国能包神铁路集团有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%铁路子公司，注册资本139.13亿元",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%铁路子公司，注册资本139.13亿元；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "包神铁路"
+  },
+  {
+   "id": "co-xinshuo",
+   "name": "国能新朔铁路有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%铁路子公司",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%铁路子公司；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "新朔铁路"
+  },
+  {
+   "id": "co-shendong",
+   "name": "国能神东煤炭集团有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%煤炭子公司",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%煤炭子公司；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "神东煤炭"
+  },
+  {
+   "id": "co-guoyuan",
+   "name": "国能国源电力(北京)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%电力平台，注册资本472.61亿元",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%电力平台，注册资本472.61亿元；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国源电力"
+  },
+  {
+   "id": "co-coalchem",
+   "name": "中国神华煤制油化工有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%煤化工平台，注册资本361.64亿元",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%煤化工平台，注册资本361.64亿元；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "神华煤化工"
+  },
+  {
+   "id": "co-sales",
+   "name": "国能销售集团有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%煤炭销售平台，注册资本77.89亿元",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%煤炭销售平台，注册资本77.89亿元；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国能销售"
+  },
+  {
+   "id": "co-rail equip",
+   "name": "国能铁路装备有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%铁路装备平台",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%铁路装备平台；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国能铁路装备"
+  },
+  {
+   "id": "co-supply",
+   "name": "国能供应链管理集团有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%供应链平台",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%供应链平台；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国能供应链"
+  },
+  {
+   "id": "co-beijingpower",
+   "name": "北京国电电力有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "参股42.5264%电力平台",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参股42.5264%电力平台；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "北京国电电力"
+  },
+  {
+   "id": "co-haoji",
+   "name": "浩吉铁路股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 2,
+   "summary": "参股12.5%煤运专线",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参股12.5%煤运专线；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "浩吉铁路"
+  },
+  {
+   "id": "co-lease",
+   "name": "神华(天津)融资租赁有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "持股51%融资租赁牌照",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股51%融资租赁牌照；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "神华融资租赁"
+  },
+  {
+   "id": "co-ruralfund",
+   "name": "中央企业乡村产业投资基金股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 2,
+   "summary": "参股2.9721%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参股2.9721%；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "央企乡村基金"
+  },
+  {
+   "id": "co-greenfund",
+   "name": "北京国能绿色低碳发展投资基金(有限合伙)",
+   "type": "institution",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "参与设立的私募股权基金",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参与设立的私募股权基金；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国能绿色低碳基金"
+  },
+  {
+   "id": "co-newenergyfund",
+   "name": "北京国能新能源产业投资基金(有限合伙)",
+   "type": "institution",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "参股39.9202%私募基金",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参股39.9202%私募基金；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国能新能源基金"
+  },
+  {
+   "id": "co-shtechfund",
+   "name": "国能(陕西)科技成果转化投资基金合伙企业",
+   "type": "institution",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "参股26.087%私募基金",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参股26.087%私募基金；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "陕西科技成果基金"
+  },
+  {
+   "id": "co-finance",
+   "name": "国家能源集团财务有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "集团财务公司牌照，集团口径60%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "集团财务公司牌照，集团口径60%；比例为快查登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国能财务"
+  },
+  {
+   "id": "co-guodian",
+   "name": "国电电力发展股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 4,
+   "summary": "兄弟上市平台600795.SH，集团口径持股50.68%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "兄弟上市平台600795.SH，集团口径持股50.68%",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "国电电力"
+  },
+  {
+   "id": "co-longyuan",
+   "name": "龙源电力集团股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 4,
+   "summary": "兄弟上市平台001289.SZ/0916.HK，集团口径55.05%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "兄弟上市平台001289.SZ/0916.HK，集团口径55.05%",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "龙源电力"
+  },
+  {
+   "id": "per-zzy",
+   "name": "张长岩",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "董事长/执行董事/党委书记，最终受益人(人事财务控制人)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "1970年生，2024-12起执行董事，2026-10起党委书记，2024-11至2026-11任总经理；薪酬101.83万元；快查最终受益人接口认定为人事财务控制人(非股权)",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "张长岩"
+  },
+  {
+   "id": "per-lxh",
+   "name": "李新华",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "非执行董事",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国家能源集团煤炭与运输产业管理部主任，2024-09起任非执行董事",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "李新华"
+  },
+  {
+   "id": "per-jl",
+   "name": "焦蕾",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "职工董事",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "薪酬100.16万元，资本运营部资本运作处经理",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "焦蕾"
+  },
+  {
+   "id": "per-kfw",
+   "name": "康凤伟",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "非执行董事",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国家能源集团总经理助理、首席工程师",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "康凤伟"
+  },
+  {
+   "id": "per-zm j",
+   "name": "张梦娇",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "独立非执行董事",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "高级会计师，2026-09-23起任独董",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "张梦娇"
+  },
+  {
+   "id": "per-yl d",
+   "name": "叶礼德",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "独立非执行董事",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "香港太平绅士，香港郭叶陈律师事务所合伙人",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "叶礼德"
+  },
+  {
+   "id": "per-wh",
+   "name": "王虹",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "独立非执行董事",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "中国煤炭科工集团一级首席科学家，薪酬30万元",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "王虹"
+  },
+  {
+   "id": "per-lzm",
+   "name": "李志明",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "副总经理",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "薪酬132.70万元，2021-03起任副总经理",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "李志明"
+  },
+  {
+   "id": "per-wxz",
+   "name": "王兴中",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "副总经理",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "薪酬127.99万元，2019-12起任副总经理；兼浩吉铁路副董事长",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "王兴中"
+  },
+  {
+   "id": "co-hk-shenhua",
+   "name": "中国神华能源股份有限公司(香港登记)",
+   "type": "company",
+   "status": "current",
+   "cluster": "overseas",
+   "importance": 2,
+   "summary": "香港注册非香港公司，编号35673466，状态仍注册，备注上市公司；即H股上市主体登记",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "香港公司编号35673466，成立2005-03-22，状态仍注册，类型注册非香港公司，备注上市公司；对应01088.HK H股上市",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ]
+    }
+   ],
+   "short_name": "中国神华(港)"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-hold-co-ceic",
+   "from": "co-ceic",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "持股 69.97%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 69.97
+  },
+  {
+   "id": "r-hold-co-capital",
+   "from": "co-capital",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "持股 0.05%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 0.05
+  },
+  {
+   "id": "r-hold-inst-hksccnom",
+   "from": "inst-hksccnom",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "持股 15.54%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 15.54
+  },
+  {
+   "id": "r-hold-inst-csrc",
+   "from": "inst-csrc",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "持股 2.01%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 2.01
+  },
+  {
+   "id": "r-hold-co-chinalife",
+   "from": "co-chinalife",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "持股 1.27%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 1.27
+  },
+  {
+   "id": "r-hold-co-gxinvin",
+   "from": "co-gxinvin",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "持股 0.92%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 0.92
+  },
+  {
+   "id": "r-hold-co-gxhsh",
+   "from": "co-gxhsh",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "持股 0.73%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 0.73
+  },
+  {
+   "id": "r-hold-co-taiping",
+   "from": "co-taiping",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "持股 0.53%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 0.53
+  },
+  {
+   "id": "r-hold-inst-hkscc",
+   "from": "inst-hkscc",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "持股 0.39%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 0.39
+  },
+  {
+   "id": "r-hold-fund-honghu",
+   "from": "fund-honghu",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "持股 0.26%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 0.26
+  },
+  {
+   "id": "r-hold-co-taipingco",
+   "from": "co-taipingco",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "持股 0.25%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 0.25
+  },
+  {
+   "id": "r-sasac-ceic",
+   "from": "gov-sasac",
+   "to": "co-ceic",
+   "type": "ownership",
+   "label": "90%持有国家能源集团",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 90.0
+  },
+  {
+   "id": "r-ssf-ceic",
+   "from": "inst-ssf",
+   "to": "co-ceic",
+   "type": "ownership",
+   "label": "持国家能源集团10%(穿透中间层)",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 10.0
+  },
+  {
+   "id": "r-ceic-fin",
+   "from": "co-ceic",
+   "to": "co-finance",
+   "type": "ownership",
+   "label": "集团口径60%持有国家能源集团财务",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 60.0
+  },
+  {
+   "id": "r-sasac-guoxin",
+   "from": "gov-sasac",
+   "to": "co-guoxin",
+   "type": "ownership",
+   "label": "100%持有中国国新",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-ceic-capital",
+   "from": "co-ceic",
+   "to": "co-capital",
+   "type": "ownership",
+   "label": "100%持有资本控股",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-guoxin-inv",
+   "from": "co-guoxin",
+   "to": "co-gxinvin",
+   "type": "ownership",
+   "label": "100%持有国新投资",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-guoxin-hs",
+   "from": "co-guoxin",
+   "to": "co-gxhsh",
+   "type": "ownership",
+   "label": "100%持有国新宏盛",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-mof-tp",
+   "from": "gov-mof",
+   "to": "co-tpgroup",
+   "type": "ownership",
+   "label": "91.865%持有中国太平集团",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 91.865
+  },
+  {
+   "id": "r-tp-hold",
+   "from": "co-tpgroup",
+   "to": "co-tphold",
+   "type": "ownership",
+   "label": "持中国太平控股53.23%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 53.23
+  },
+  {
+   "id": "r-tphold-life",
+   "from": "co-tphold",
+   "to": "co-taipingco",
+   "type": "ownership",
+   "label": "持太平人寿75.1%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 75.1
+  },
+  {
+   "id": "r-hkex-nom",
+   "from": "inst-hkex",
+   "to": "inst-hksccnom",
+   "type": "ownership",
+   "label": "100%持有HKSCC代理人",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-hkex-hkscc",
+   "from": "inst-hkex",
+   "to": "inst-hkscc",
+   "type": "ownership",
+   "label": "100%持有香港中央结算",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-hkgov",
+   "from": "inst-hkgov",
+   "to": "inst-hkex",
+   "type": "ownership",
+   "label": "持港交所6.17%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 6.17
+  },
+  {
+   "id": "r-jpm",
+   "from": "inst-jpm",
+   "to": "inst-hkex",
+   "type": "ownership",
+   "label": "持港交所4.21%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 4.21
+  },
+  {
+   "id": "r-cnhui",
+   "from": "inst-cnhui",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "2026-04-07持0.49%，后退前十",
+   "date": "2026-04-07",
+   "status": "historical",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 0.49
+  },
+  {
+   "id": "r-honghu2",
+   "from": "fund-honghu2",
+   "to": "co-shenhua",
+   "type": "ownership",
+   "label": "2026Q2持0.24%新进前十",
+   "date": "2026-06-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 0.24
+  },
+  {
+   "id": "r-inv-zn",
+   "from": "co-shenhua",
+   "to": "co-zhunneng",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-bs",
+   "from": "co-shenhua",
+   "to": "co-baoshen",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-xs",
+   "from": "co-shenhua",
+   "to": "co-xinshuo",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-sd",
+   "from": "co-shenhua",
+   "to": "co-shendong",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-gy",
+   "from": "co-shenhua",
+   "to": "co-guoyuan",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-chem",
+   "from": "co-shenhua",
+   "to": "co-coalchem",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-sal",
+   "from": "co-shenhua",
+   "to": "co-sales",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-rail",
+   "from": "co-shenhua",
+   "to": "co-rail equip",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-sup",
+   "from": "co-shenhua",
+   "to": "co-supply",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-bjp",
+   "from": "co-shenhua",
+   "to": "co-beijingpower",
+   "type": "investment",
+   "label": "对外投资/持股 42.5264%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 42.5264
+  },
+  {
+   "id": "r-inv-hj",
+   "from": "co-shenhua",
+   "to": "co-haoji",
+   "type": "investment",
+   "label": "对外投资/持股 12.5%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 12.5
+  },
+  {
+   "id": "r-inv-lease",
+   "from": "co-shenhua",
+   "to": "co-lease",
+   "type": "investment",
+   "label": "对外投资/持股 51%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 51.0
+  },
+  {
+   "id": "r-inv-rural",
+   "from": "co-shenhua",
+   "to": "co-ruralfund",
+   "type": "investment",
+   "label": "对外投资/持股 2.9721%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 2.9721
+  },
+  {
+   "id": "r-inv-nefund",
+   "from": "co-shenhua",
+   "to": "co-newenergyfund",
+   "type": "investment",
+   "label": "对外投资/持股 39.9202%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 39.9202
+  },
+  {
+   "id": "r-inv-stf",
+   "from": "co-shenhua",
+   "to": "co-shtechfund",
+   "type": "investment",
+   "label": "对外投资/持股 26.087%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 26.087
+  },
+  {
+   "id": "r-inv-green",
+   "from": "co-shenhua",
+   "to": "co-greenfund",
+   "type": "investment",
+   "label": "参与设立绿色低碳基金",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "r-sib-gd",
+   "from": "co-ceic",
+   "to": "co-guodian",
+   "type": "investment",
+   "label": "兄弟上市平台，集团口径50.68%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 50.68
+  },
+  {
+   "id": "r-sib-ly",
+   "from": "co-ceic",
+   "to": "co-longyuan",
+   "type": "investment",
+   "label": "兄弟上市平台，集团口径55.05%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "percent": 55.05
+  },
+  {
+   "id": "r-emp-per-zzy",
+   "from": "per-zzy",
+   "to": "co-shenhua",
+   "type": "employment",
+   "label": "董事长,执行董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "r-emp-per-lxh",
+   "from": "per-lxh",
+   "to": "co-shenhua",
+   "type": "employment",
+   "label": "非执行董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "r-emp-per-jl",
+   "from": "per-jl",
+   "to": "co-shenhua",
+   "type": "employment",
+   "label": "职工董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "r-emp-per-kfw",
+   "from": "per-kfw",
+   "to": "co-shenhua",
+   "type": "employment",
+   "label": "非执行董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "r-emp-per-zm_j",
+   "from": "per-zm j",
+   "to": "co-shenhua",
+   "type": "employment",
+   "label": "独立非执行董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "r-emp-per-yl_d",
+   "from": "per-yl d",
+   "to": "co-shenhua",
+   "type": "employment",
+   "label": "独立非执行董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "r-emp-per-wh",
+   "from": "per-wh",
+   "to": "co-shenhua",
+   "type": "employment",
+   "label": "独立非执行董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "r-emp-per-lzm",
+   "from": "per-lzm",
+   "to": "co-shenhua",
+   "type": "employment",
+   "label": "副总经理",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "r-emp-per-wxz",
+   "from": "per-wxz",
+   "to": "co-shenhua",
+   "type": "employment",
+   "label": "副总经理",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "r-hkshare",
+   "from": "co-shenhua",
+   "to": "co-hk-shenhua",
+   "type": "ownership",
+   "label": "香港登记/H股上市主体",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "detail": "同一法律主体的香港登记，非另设子公司"
+  },
+  {
+   "id": "r-wxz-hj",
+   "from": "per-wxz",
+   "to": "co-haoji",
+   "type": "employment",
+   "label": "兼任浩吉铁路副董事长",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-REG",
+   "title": "同花顺快查：工商登记/穿透股东/实控人/对外投资/集团成员/董监高/十大股东",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-MKT",
+   "title": "本地行情库 market.duckdb：601088.SH 2019-2026 年度收盘价/PE/PB/股息率 + 近120日流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "publisher": "本地行情库(实测)",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-BETA",
+   "title": "本地行情库日收益：601088.SH 相对沪深300(SH000300) beta与相关系数实测",
+   "url": "#source-BETA",
+   "kind": "analysis",
+   "publisher": "本地计算",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-FIN",
+   "title": "同花顺快查/问财：601088 年报归母净利润 2019-2025 + 2026三季报",
+   "url": "#source-FIN",
+   "kind": "registry",
+   "publisher": "同花顺旗下快查",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-HK",
+   "title": "同花顺快查香港企业基本信息：中国神华能源股份有限公司 注册非香港公司/上市公司",
+   "url": "#source-HKREG",
+   "kind": "registry",
+   "publisher": "同花顺旗下快查",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-MOO",
+   "title": "moomoo 港股实时行情：HK.01088 中国神华 快照(2026-12)",
+   "url": "https://www.moomoo.com",
+   "kind": "analysis",
+   "publisher": "moomoo",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PLAC",
+   "title": "格隆汇/TradingView：中国神华完成配售1.77亿新H股，净筹67.26亿港元",
+   "url": "https://es.tradingview.com/news/gelonghui:b1ab8aa01e3f9:0/",
+   "kind": "media",
+   "publisher": "格隆汇",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-MTH",
+   "title": "中国神华2026年11月证券变动月报：H股3,377,482,000股；12月临时股东会",
+   "url": "https://www.caiwennews.com/article/1728717.shtml",
+   "kind": "media",
+   "publisher": "财文社",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-YH",
+   "title": "Yahoo财经港股：中国神华1088.HK 市值约1.21万亿港元、TTM PE 12.59",
+   "url": "https://hk.finance.yahoo.com/quote/1088.HK/",
+   "kind": "media",
+   "publisher": "Yahoo财经",
+   "observed_at": "2026-12-05"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "F1",
+   "title": "控制链：国务院国资委经国家能源集团控股69.97%",
+   "text": "实控人接口认定国务院国资委合计权益64.668%：经国家能源集团(国资委90%)直持69.97%得62.973%，经国新控股两平台1.65%，经资本控股0.05%。控股股东为国家能源投资集团，直接69.97%。与隆基自然人控制形成鲜明对照。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-shenhua",
+    "gov-sasac",
+    "co-ceic"
+   ]
+  },
+  {
+   "id": "F2",
+   "title": "对外投资：94家一级、5425家参控股，煤电路港航+金融牌照齐全",
+   "text": "一级对外投资94家：100%控股的准能集团、包神铁路、新朔铁路、神东煤炭、国源电力(472.6亿)、神华煤化工、国能销售、铁路装备、供应链集团；参股42.5264%北京国电电力、12.5%浩吉铁路；金融牌照含51%神华融资租赁、集团财务公司(集团口径60%)；另参与4只私募股权基金。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-shenhua",
+    "co-zhunneng",
+    "co-guoyuan",
+    "co-lease"
+   ]
+  },
+  {
+   "id": "F3",
+   "title": "集团矩阵：兄弟上市平台国电电力与龙源电力",
+   "text": "集团成员登记3335家，is_listing=1的除自身外还有国电电力600795.SH(集团口径50.68%)与龙源电力001289.SZ/0916.HK(55.05%)。注意口径：这些比例是集团口径，不是上市主体中国神华的持股比例。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-guodian",
+    "co-longyuan",
+    "co-ceic"
+   ]
+  },
+  {
+   "id": "F4",
+   "title": "个人股东拓扑：十大股东无自然人牛散，仅董监高建person实体",
+   "text": "2026-09-30前十全部为机构/法人，无自然人股东，故本项以9名董监高person实体为主：张长岩(董事长/法定代表人/党委书记，薪酬101.83万元，快查认定为人事财务控制人型最终受益人)、王兴中兼浩吉铁路副董事长等。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "per-zzy",
+    "per-wxz",
+    "per-lzm"
+   ]
+  },
+  {
+   "id": "F5",
+   "title": "股东结构：国资+险资+H股代理人为主，证金与汇金具历史变动",
+   "text": "前十：控股股东69.97%、HKSCC代理人15.54%(H股)、证金2.01%、险资(国寿1.27%+太平0.53%+0.25%=2.05%)、国新系1.65%、陆股通0.39%、鸿鹄私募0.26%。口径差：69.97%为总股本口径，十大流通A股口径为63.684%。中央汇金2026-04-07持0.49%后退出。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-shenhua",
+    "inst-hksccnom",
+    "inst-csrc",
+    "co-chinalife",
+    "inst-cnhui"
+   ]
+  },
+  {
+   "id": "F6",
+   "title": "八年序列：高股息+盈利稳定，2022年净利峰值696亿元",
+   "text": "2019-2025归母净利432.50/391.70/500.84/696.48/596.94/586.71/528.49亿元，2026前三季444.03亿元。年末股价由2019年18.25元升至2026年52.00元；股息率长期4.8%-9.2%，2022年达9.196%；PE由7.9升至20.7。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-shenhua"
+   ]
+  },
+  {
+   "id": "F7",
+   "title": "流动性与beta：日均成交16.89亿、换手0.22%、实测beta异常低",
+   "text": "近120日日均成交额16.89亿元、换手率0.22%、流通市值8813亿元。相对沪深300 beta实测：2024-01-01至2026-11-20为0.080(n=687，相关0.057)，2019年起为0.378(n=1905，相关0.248)。该数值显著低于典型公用事业股，系本窗口内个股与指数低相关所致，如实记录实测值及样本窗口，不作推断。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-shenhua"
+   ]
+  },
+  {
+   "id": "F8",
+   "title": "多源交叉：控制链、持股、H股状态经工商+定期报告+行情+媒体核验",
+   "text": "69.97%在穿透股东、实控人、十大股东三接口一致；归母净利经利润表与问财一致(2023年596.94亿元、2025年528.49亿元)；H股上市状态经香港登记、moomoo报价、月报与配售公告交叉。口径差：69.97%(总股本) vs 63.684%(A股流通)。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-shenhua",
+    "co-ceic",
+    "co-hk-shenhua"
+   ]
+  },
+  {
+   "id": "F9",
+   "title": "境外层：H股01088持续上市，2026-12完成1.77亿股新H股配售",
+   "text": "香港登记编号35673466，类型注册非香港公司、备注上市公司，状态仍注册；H股代理人为HKSCC NOMINEES持15.54%。2026-11-26公告配售最多1.77亿新H股，12月1日完成，每股38.10港元、净筹67.26亿港元；11月底H股3,377,482,000股。moomoo 2026-12快照约38.5港元。另美股OTC代码CSUAY。无私有化/退市迹象。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-hk-shenhua",
+    "inst-hksccnom",
+    "co-shenhua"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "capital-network",
+   "title": "资本网络十项工序明细",
+   "kicker": "调查记录",
+   "blocks": [
+    {
+     "title": "工序1 向上穿透到底",
+     "text": "国务院国资委→(90%)国家能源投资集团→(69.97%直接+0.05%经资本控股)中国神华；另经中国国新100%→国新投资0.92%+国新宏盛0.73%，国资委合计权益64.668%。工商登记股东仅国家能源集团100%(认缴1986851.9955万元)，为设立发起人口径。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ],
+     "entity_ids": [
+      "gov-sasac",
+      "co-ceic",
+      "co-shenhua"
+     ]
+    },
+    {
+     "title": "工序2 全量对外投资（一级94家 / 参控股5425家）",
+     "text": "按属性：煤炭-准能、神东、包头能源；铁路-包神、新朔、蒙东、铁路装备；电力-国源电力、神东电力、国电电力42.5264%；港口航运-珠海港务、神华航运；煤化工-神华煤化工、包头煤化工；销售-国能销售及区域公司；金融牌照-神华融资租赁51%、集团财务公司(集团口径60%)、商业保理；一级基金-绿色低碳基金、新能源产业基金39.9202%、陕西科技成果基金26.087%、央企乡村基金2.9721%。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ],
+     "entity_ids": [
+      "co-zhunneng",
+      "co-baoshen",
+      "co-coalchem",
+      "co-lease",
+      "co-newenergyfund"
+     ]
+    },
+    {
+     "title": "工序3 横向集团矩阵",
+     "text": "集团成员3335家。兄弟上市平台：国电电力600795.SH(集团口径50.68%)、龙源电力001289.SZ/0916.HK(55.05%)。关键未上市平台：国家能源集团财务、国能资本控股、宁夏煤业、大渡河水电、国能新朔铁路。集团口径比例不可写成上市主体持股。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ],
+     "entity_ids": [
+      "co-guodian",
+      "co-longyuan",
+      "co-finance"
+     ]
+    },
+    {
+     "title": "工序4 个人股东拓扑",
+     "text": "十大股东无自然人，无牛散；以9名董监高person实体连任职/薪酬边。张长岩被快查最终受益人接口认定为人事财务控制人型最终受益人(非股权型)，与隆基的股权实控人性质不同。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ],
+     "entity_ids": [
+      "per-zzy",
+      "per-jl",
+      "per-lzm",
+      "per-wxz"
+     ]
+    },
+    {
+     "title": "工序5 十大股东类型拆分（2026-09-30）",
+     "text": "国资控股69.97%；H股代理人15.54%；证金2.01%；险资合计约2.05%(国寿1.27%、太平0.53%+0.25%)；国新系1.65%；陆股通0.39%；私募0.26%。历史：中央汇金0.49%(2026-04-07后退前十)。总股本口径69.97%与A股流通口径63.684%并存，已记录差异。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ],
+     "entity_ids": [
+      "co-shenhua",
+      "inst-hksccnom",
+      "co-chinalife",
+      "co-taiping"
+     ],
+     "table": {
+      "headers": [
+       "排名",
+       "股东",
+       "类型/股份性质",
+       "持股(%)",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "1",
+         "国家能源投资集团",
+         "控股股东/受限+流通A股",
+         "69.97"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "2",
+         "HKSCC NOMINEES LIMITED",
+         "H股代理人",
+         "15.54"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "3",
+         "中国证券金融股份有限公司",
+         "证金/一般法人",
+         "2.01"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "4",
+         "中国人寿-传统-普通保险产品",
+         "险资",
+         "1.27"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "5",
+         "国新投资有限公司",
+         "国资平台",
+         "0.92"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "6",
+         "国新宏盛投资(北京)",
+         "国资平台",
+         "0.73"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "7",
+         "太平人寿-传统-普通保险产品",
+         "险资",
+         "0.53"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "8",
+         "香港中央结算有限公司",
+         "陆股通",
+         "0.39"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "9",
+         "国丰兴华-鸿鹄志远私募基金",
+         "私募",
+         "0.26"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "10",
+         "太平人寿保险有限公司",
+         "险资",
+         "0.25"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "工序6 八年序列（2019-2026）",
+     "text": "股价/PE/PB/股息率取本地行情库年末最后交易日，归母净利取年报口径；2026为前三季累计值(非全年)。2022年归母净利696.48亿元为区间峰值，2024年末股价43.48元、2026年52.00元。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ],
+     "entity_ids": [
+      "co-shenhua"
+     ],
+     "table": {
+      "headers": [
+       "年度",
+       "年末收盘价(元)",
+       "PE(TTM)",
+       "PB",
+       "股息率(%)",
+       "归母净利(亿元)",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "18.25",
+         "7.9",
+         "1.0463",
+         "4.8219",
+         "432.5"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "18.01",
+         "9.0",
+         "1.0001",
+         "6.9961",
+         "391.7"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "22.52",
+         "9.7",
+         "1.2204",
+         "8.0373",
+         "500.84"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "27.62",
+         "8.0",
+         "1.4073",
+         "9.1962",
+         "696.48"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "31.35",
+         "10.6",
+         "1.5696",
+         "8.134",
+         "596.94"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "43.48",
+         "15.0",
+         "2.0817",
+         "5.1978",
+         "586.71"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "40.5",
+         "15.6",
+         "2.0289",
+         "8.0",
+         "528.49"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "52.0",
+         "20.7",
+         "2.537",
+         "3.8654",
+         "444.03"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-MOO",
+         "S-PLAC",
+         "S-MTH",
+         "S-YH"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "工序7 流动性实测",
+     "text": "近120个交易日：日均成交额16.89亿元、平均换手率0.22%、流通市值8813亿元。股东户数、质押率未在本次数据源中返回，列为缺口。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ],
+     "entity_ids": [
+      "co-shenhua"
+     ]
+    },
+    {
+     "title": "工序8 beta/相关（相对沪深300）",
+     "text": "本地行情库SH601088日收益对SH000300：2024-01-01至2026-11-20 beta=0.080、相关系数=0.057、n=687；2019-01-01至2026-11-20 beta=0.378、相关系数=0.248、n=1901。输入为后复权收盘价。低值与低相关为实测结果，未作原因推断。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ],
+     "entity_ids": [
+      "co-shenhua"
+     ]
+    },
+    {
+     "title": "工序9 多源交叉验证",
+     "text": "69.97%三接口一致；归母净利利润表与问财一致；H股状态经香港登记(仍注册/上市公司)、moomoo实时报价、11月证券月报(3,377,482,000股)、配售完成公告(1.77亿股@38.10港元)四源交叉。冲突以登记/定期报告优先，69.97%与63.684%口径差如实记录。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ],
+     "entity_ids": [
+      "co-shenhua",
+      "co-hk-shenhua"
+     ]
+    },
+    {
+     "title": "工序10 境外/港股层下探",
+     "text": "H股01088.HK持续上市未私有化：香港登记编号35673466仍注册，HKSCC NOMINEES持15.54%；2026-12完成新H股配售净筹67.26亿港元；moomoo 2026-12快照约38.5港元，Yahoo显示市值约1.21万亿港元、TTM PE 12.59；美股OTC CSUAY。再下层BVI/开曼SPV与有限合伙LP未公开，为边界。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-MOO",
+      "S-PLAC",
+      "S-MTH",
+      "S-YH"
+     ],
+     "entity_ids": [
+      "co-hk-shenhua",
+      "inst-hksccnom"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "question": "实际控制人是谁？",
+   "answer": "国务院国资委，合计权益64.668%；直接控股方为国家能源投资集团(69.97%)。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "Q2",
+   "question": "与隆基绿能的控制结构有何不同？",
+   "answer": "神华为国资委控股的央企，控股股东持股69.97%；隆基为自然人共同实控且无持股超25%的一方。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "Q3",
+   "question": "有哪些兄弟上市平台？",
+   "answer": "国电电力600795.SH(集团口径50.68%)与龙源电力001289.SZ/0916.HK(55.05%)；均为集团口径，非上市主体直接持股。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "Q4",
+   "question": "十大股东结构如何？",
+   "answer": "国资控股69.97%、H股代理人15.54%、证金2.01%、险资约2.05%、国新系1.65%、陆股通0.39%、私募0.26%；无自然人牛散。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "Q5",
+   "question": "H股是否私有化或退市？",
+   "answer": "否。01088.HK持续上市，2026-12完成1.77亿股新H股配售，moomoo与香港登记均显示正常。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "id": "Q6",
+   "question": "股息率与八年盈利特征？",
+   "answer": "股息率长期4.8%-9.2%；归母净利2019-2025持续为正，2022年696.48亿元为峰值，2026前三季444.03亿元。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  }
+ ],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2004-11-08",
+   "title": "公司设立",
+   "text": "中国神华能源股份有限公司成立，注册资本1986851.9955万元。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-shenhua"
+   ]
+  },
+  {
+   "date": "2005-03-22",
+   "title": "香港登记",
+   "text": "在香港注册为非香港公司，编号35673466，备注上市公司，对应H股01088。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-hk-shenhua"
+   ]
+  },
+  {
+   "date": "2022-12-31",
+   "title": "净利峰值",
+   "text": "2022年报归母净利696.48亿元，股息率9.196%(年末口径)，为区间最高。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-shenhua"
+   ]
+  },
+  {
+   "date": "2024-12-20",
+   "title": "张长岩任执行董事",
+   "text": "张长岩自2024年12月起任执行董事，2026年10月起任党委书记。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "per-zzy"
+   ]
+  },
+  {
+   "date": "2025-03-31",
+   "title": "2025年报披露",
+   "text": "2025年报归母净利528.49亿元，营收2949.16亿元。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-shenhua"
+   ]
+  },
+  {
+   "date": "2026-04-07",
+   "title": "中央汇金退出前十",
+   "text": "2026-04-07中央汇金持0.49%列第7，其后退出前十大股东。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "inst-cnhui"
+   ]
+  },
+  {
+   "date": "2026-09-23",
+   "title": "董事会换届",
+   "text": "张梦娇、叶礼德出任独立非执行董事。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "per-zm j",
+    "per-yl d"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "最新股东快照",
+   "text": "国家能源集团69.97%、HKSCC代理人15.54%、证金2.01%、国寿1.27%。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-shenhua"
+   ]
+  },
+  {
+   "date": "2026-10-24",
+   "title": "三季报",
+   "text": "2026前三季营收2960.31亿元、归母净利444.03亿元。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-shenhua"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "title": "公告配售新H股",
+   "text": "与中金、中信证券订立配售协议，拟配售最多1.77亿股新H股。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-hk-shenhua"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "title": "完成H股配售",
+   "text": "每股38.10港元配售1.77亿股新H股完成，净筹67.26亿港元；H股上市状态延续。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ],
+   "entity_ids": [
+    "co-hk-shenhua"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "国资委合计权益",
+   "value": "64.668%",
+   "detail": "快查实控人接口，2026-12-05",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "label": "控股股东持股",
+   "value": "69.97%",
+   "detail": "国家能源集团直接持股，2026-09-30总股本口径",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "label": "2022归母净利峰值",
+   "value": "696.48亿元",
+   "detail": "2022年年报，快查利润表口径",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "label": "近120日日均成交额",
+   "value": "16.89亿元",
+   "detail": "本地行情库实测，2026-11-20止",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  },
+  {
+   "label": "相对沪深300 beta",
+   "value": "0.080",
+   "detail": "2024-01-01至2026-11-20，n=687，相关0.057(实测低值)",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-MOO",
+    "S-PLAC",
+    "S-MTH",
+    "S-YH"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1037 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国建筑 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（一司一档·独立圆心）",
+  "root_id": "co-cscec",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "国资委—中国建筑集团(100%)—股份(57.7494%,穿透58.34%,含国新宏盛0.59%)央企绝对控股; 汇金资产1.41%/陆股通1.91%; 对外投资total=205以高速公路/基建SPV为主; 中建系含中海地产等上市平台。",
+  "core_ids": [
+   "co-cscec",
+   "gov-sasac",
+   "inv-cscec-grp"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cscec",
+   "name": "中国建筑股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A股上市建筑央企(601668.SH); 实控国务院国资委(经中国建筑集团)",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG",
+    "S-601668-WEB",
+    "S-601668-MKT"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px5.62/PE5.8/PB0.9678/股息率2.9897%; 2020:px4.97/PE4.8/PB0.7454/股息率3.7223%; 2021:px5.0/PE4.1/PB0.6577/股息率4.294%; 2022:px5.43/PE4.0/PB0.6299/股息率4.6048%; 2023:px4.81/PE3.9/PB0.4951/股息率5.2555%; 2024:px6.0/PE5.0/PB0.5582/股息率4.5252%; 2025:px5.13/PE4.7/PB0.4396/股息率5.2924%; 2026:px4.75/PE6.6/PB0.3921/股息率5.7221%",
+     "sources": [
+      "S-601668-MKT"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:-11.57%; 2021:0.6%; 2022:8.6%; 2023:-11.42%; 2024:24.74%; 2025:-14.5%; 2026:-7.41%",
+     "sources": [
+      "S-601668-MKT"
+     ]
+    }
+   ],
+   "short_name": "中国建筑"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "终极实控人; 持中建集团100%, 穿透合计58.3394%",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国资委→中建集团100%→股份57.7494%,穿透58.34%",
+     "sources": [
+      "S-601668-REG"
+     ]
+    }
+   ],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "inv-cscec-grp",
+   "name": "中国建筑集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "控股股东; 国有独资; 直接持股份57.7494%",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份57.7494%; 国资委持集团100%",
+     "sources": [
+      "S-601668-REG"
+     ]
+    }
+   ],
+   "short_name": "中建集团"
+  },
+  {
+   "id": "inv-guoxin-hs",
+   "name": "国新宏盛投资(北京)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 2,
+   "summary": "中国国新全资, 持股份0.59%",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份0.59%",
+     "sources": [
+      "S-601668-REG"
+     ]
+    }
+   ],
+   "short_name": "国新宏盛"
+  },
+  {
+   "id": "inv-huijin-asset",
+   "name": "中央汇金资产管理有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 2,
+   "summary": "中央汇金全资; 持股份1.41%",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国务院→中投→汇金→汇金资产1.41%",
+     "sources": [
+      "S-601668-REG"
+     ]
+    }
+   ],
+   "short_name": "汇金资产"
+  },
+  {
+   "id": "inv-hkscc-cscec",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "陆股通持1.91%",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "陆股通"
+  },
+  {
+   "id": "co-hubei-hanjiang",
+   "name": "湖北汉江和襄高速公路有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股1%高速公路SPV(注册资本1亿)",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "汉江和襄高速"
+  },
+  {
+   "id": "co-gansu-cscec",
+   "name": "甘肃中建基础设施建设发展有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股34%基建平台",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "甘肃中建基建"
+  },
+  {
+   "id": "co-jiangxi-yinan",
+   "name": "江西中建弋南高速公路有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "控股51%高速SPV",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "弋南高速"
+  },
+  {
+   "id": "co-cscec-deyang",
+   "name": "中建(德阳)轨道工程建设有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股轨道工程",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中建德阳轨道"
+  },
+  {
+   "id": "co-cscec-digital",
+   "name": "中建数字科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股数字科技,注册资本6.05亿",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中建数字科技"
+  },
+  {
+   "id": "co-guangdong-shennan",
+   "name": "广东深南铁路有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股2.3528%铁路(注册资本127.5亿)",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "深南铁路"
+  },
+  {
+   "id": "co-shandong-luzhong",
+   "name": "山东鲁中高速铁路有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股2.7469%高铁",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "鲁中高铁"
+  },
+  {
+   "id": "co-jiangsu-ningyan",
+   "name": "江苏宁盐高速公路有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股1.165%高速(注册资本150.8亿)",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "宁盐高速"
+  },
+  {
+   "id": "co-cscec-jinan",
+   "name": "中建(济南)投资建设有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股0.1%投资建设",
+   "aliases": [],
+   "sources": [
+    "S-601668-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中建济南投建"
+  },
+  {
+   "id": "co-zhonghai",
+   "name": "中海地产(00688.HK)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 3,
+   "summary": "中建集团地产上市平台(中国海外发展)",
+   "aliases": [],
+   "sources": [
+    "S-601668-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中海地产"
+  },
+  {
+   "id": "co-cscec-hk",
+   "name": "中国建筑兴业集团有限公司(00830.HK)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "中建集团港澳上市平台",
+   "aliases": [],
+   "sources": [
+    "S-601668-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中建兴业"
+  },
+  {
+   "id": "co-xibu-build",
+   "name": "西部建设(002302.SZ)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "中建系混凝土上市平台",
+   "aliases": [],
+   "sources": [
+    "S-601668-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "西部建设"
+  },
+  {
+   "id": "p-zhengxuexuan",
+   "name": "郑学选",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 4,
+   "summary": "董事长; 兼中建集团董事长/党组书记; 教授级高工、博士",
+   "aliases": [],
+   "sources": [
+    "S-601668-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、董事; 中建集团董事长、党组书记",
+     "sources": [
+      "S-601668-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2019-05-07 至 2027-08-29",
+     "sources": [
+      "S-601668-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "684000元",
+     "sources": [
+      "S-601668-REG"
+     ]
+    },
+    {
+     "label": "政治身份",
+     "value": "二十届中央委员会候补委员",
+     "sources": [
+      "S-601668-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、董事",
+   "career": [
+    {
+     "date": "2019-05-07",
+     "title": "董事长（现任）",
+     "text": "历任中建阿尔及利亚公司董事长、股份人力资源部总经理/副总裁/总裁; 2021-11任中建集团党组书记/董事长。",
+     "sources": [
+      "S-601668-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-wenbing",
+   "name": "文兵",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "总裁; 兼中建集团总经理; 教授级高级建筑师",
+   "aliases": [],
+   "sources": [
+    "S-601668-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事、总裁; 中建集团董事、总经理",
+     "sources": [
+      "S-601668-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-04-29 至 2027-08-29",
+     "sources": [
+      "S-601668-REG"
+     ]
+    },
+    {
+     "label": "直接持股/薪酬",
+     "value": "未取得, candidate",
+     "sources": [
+      "S-601668-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事、总裁",
+   "career": [
+    {
+     "date": "2024-04-29",
+     "title": "总裁（现任）",
+     "text": "历任中国建筑设计院院长、中国建设科技集团党委书记/董事长; 2024-04任中建集团总经理。",
+     "sources": [
+      "S-601668-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liulixin",
+   "name": "刘立新",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 2,
+   "summary": "董秘; 教授级高工",
+   "aliases": [],
+   "sources": [
+    "S-601668-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书、助理总裁、首席信息官",
+     "sources": [
+      "S-601668-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-04-09 起",
+     "sources": [
+      "S-601668-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "551900元",
+     "sources": [
+      "S-601668-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事会秘书、助理总裁、首席信息官",
+   "career": [
+    {
+     "date": "2025-04-09",
+     "title": "董事会秘书（现任）",
+     "text": "历任中建一局五公司董事长、股份市场与项目管理部总经理。",
+     "sources": [
+      "S-601668-PER"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "cr1",
+   "from": "gov-sasac",
+   "to": "inv-cscec-grp",
+   "type": "ownership",
+   "label": "国资委持中建集团100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "cr2",
+   "from": "inv-cscec-grp",
+   "to": "co-cscec",
+   "type": "ownership",
+   "label": "中建集团持股份57.7494%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 57.7494
+  },
+  {
+   "id": "cr3",
+   "from": "gov-sasac",
+   "to": "co-cscec",
+   "type": "ownership",
+   "label": "国资委穿透合计58.3394%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 58.3394
+  },
+  {
+   "id": "cr4",
+   "from": "inv-guoxin-hs",
+   "to": "co-cscec",
+   "type": "investment",
+   "label": "国新宏盛持0.59%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 0.59
+  },
+  {
+   "id": "cr5",
+   "from": "inv-huijin-asset",
+   "to": "co-cscec",
+   "type": "investment",
+   "label": "汇金资产持1.41%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 1.41
+  },
+  {
+   "id": "hr_inv-hkscc-cscec",
+   "from": "inv-hkscc-cscec",
+   "to": "co-cscec",
+   "type": "investment",
+   "label": "陆股通持1.91%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 1.91
+  },
+  {
+   "id": "or_co-hubei-hanjiang",
+   "from": "co-cscec",
+   "to": "co-hubei-hanjiang",
+   "type": "investment",
+   "label": "持1.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 1.0
+  },
+  {
+   "id": "or_co-gansu-cscec",
+   "from": "co-cscec",
+   "to": "co-gansu-cscec",
+   "type": "investment",
+   "label": "持34.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 34.0
+  },
+  {
+   "id": "or_co-jiangxi-yinan",
+   "from": "co-cscec",
+   "to": "co-jiangxi-yinan",
+   "type": "ownership",
+   "label": "持51.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 51.0
+  },
+  {
+   "id": "or_co-cscec-deyang",
+   "from": "co-cscec",
+   "to": "co-cscec-deyang",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-cscec-digital",
+   "from": "co-cscec",
+   "to": "co-cscec-digital",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-guangdong-shennan",
+   "from": "co-cscec",
+   "to": "co-guangdong-shennan",
+   "type": "investment",
+   "label": "持2.3528%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 2.3528
+  },
+  {
+   "id": "or_co-shandong-luzhong",
+   "from": "co-cscec",
+   "to": "co-shandong-luzhong",
+   "type": "investment",
+   "label": "持2.7469%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 2.7469
+  },
+  {
+   "id": "or_co-jiangsu-ningyan",
+   "from": "co-cscec",
+   "to": "co-jiangsu-ningyan",
+   "type": "investment",
+   "label": "持1.165%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 1.165
+  },
+  {
+   "id": "or_co-cscec-jinan",
+   "from": "co-cscec",
+   "to": "co-cscec-jinan",
+   "type": "investment",
+   "label": "持0.1%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "percent": 0.1
+  },
+  {
+   "id": "sr_co-zhonghai",
+   "from": "gov-sasac",
+   "to": "co-zhonghai",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 中海地产",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-WEB"
+   ]
+  },
+  {
+   "id": "sr_co-cscec-hk",
+   "from": "gov-sasac",
+   "to": "co-cscec-hk",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 中建兴业",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-WEB"
+   ]
+  },
+  {
+   "id": "sr_co-xibu-build",
+   "from": "gov-sasac",
+   "to": "co-xibu-build",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 西部建设",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-WEB"
+   ]
+  },
+  {
+   "id": "pr_p-zhengxuexuan",
+   "from": "p-zhengxuexuan",
+   "to": "co-cscec",
+   "type": "employment",
+   "label": "郑学选·董事长、董事",
+   "date": "2019-05-07",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-PER"
+   ]
+  },
+  {
+   "id": "pr_p-wenbing",
+   "from": "p-wenbing",
+   "to": "co-cscec",
+   "type": "employment",
+   "label": "文兵·董事、总裁",
+   "date": "2024-04-29",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-PER"
+   ]
+  },
+  {
+   "id": "pr_p-liulixin",
+   "from": "p-liulixin",
+   "to": "co-cscec",
+   "type": "employment",
+   "label": "刘立新·董事会秘书、助理总裁、首席信息官",
+   "date": "2025-04-09",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601668-PER"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-601668-REG",
+   "title": "快查企业数据引擎：中国建筑股份有限公司穿透股东/对外投资/十大股东/董监高（工商登记口径）",
+   "url": "#source-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "快查穿透total=12, 对外投资total=205, 董监高total=12"
+  },
+  {
+   "id": "S-601668-MKT",
+   "title": "本地行情库 market.duckdb：中国建筑 8年年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "excerpt": "daily_bars + valuation_daily 预生成快照"
+  },
+  {
+   "id": "S-601668-WEB",
+   "title": "中国建筑集团/中海地产相关（新浪财经央企报道）",
+   "url": "https://finance.sina.com.cn/enterprise/central/2025-11-08/doc-infwsynu4881818.shtml",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "新浪财经",
+   "excerpt": "中建集团旗下中海地产等地产/施工平台"
+  },
+  {
+   "id": "S-601668-PER",
+   "title": "快查上市企业董监高（职务/任职起止/履历/薪酬/持股，公开披露口径）",
+   "url": "#source-PERSON-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "个人维度仅采公开披露/官方登记; 未采集隐私字段"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "向上穿透：国资委—中建集团—股份央企绝对控股",
+   "text": "国资委持中建集团100%,集团直接持股份57.7494%,国资委穿透58.3394%(含国新宏盛0.59%); 汇金资产1.41%、陆股通1.91%。",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "entity_ids": [
+    "co-cscec",
+    "gov-sasac",
+    "inv-cscec-grp"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "向下全量对外投资total=205：高速公路/基建SPV网络",
+   "text": "以基建投资SPV为主:汉江和襄高速1%、甘肃中建基建34%、弋南高速51%、中建德阳轨道100%、中建数字科技100%、深南铁路2.3528%、鲁中高铁2.7469%、宁盐高速1.165%、中建济南投建0.1%。",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "entity_ids": [
+    "co-cscec",
+    "co-cscec-digital",
+    "co-gansu-cscec"
+   ]
+  },
+  {
+   "id": "f-group",
+   "title": "横向集团矩阵：中建系上市平台(中海地产/中建兴业/西部建设)",
+   "text": "中建集团旗下中海地产(00688.HK)为地产旗舰,中建兴业(00830.HK)港澳平台,西部建设(002302.SZ)混凝土平台。",
+   "sources": [
+    "S-601668-REG",
+    "S-601668-WEB"
+   ],
+   "entity_ids": [
+    "co-cscec",
+    "co-zhonghai",
+    "co-xibu-build"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型：中建集团绝对控股+汇金/陆股通",
+   "text": "中建集团57.7494%(国有法人),汇金资产1.41%,陆股通1.91%,国新宏盛0.59%; 无自然人进入前十。",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "entity_ids": [
+    "co-cscec",
+    "inv-hkscc-cscec"
+   ]
+  },
+  {
+   "id": "f-oversea",
+   "title": "境外层：中建股份香港主体与中海地产港股平台",
+   "text": "快查显示中国建筑股份有限公司香港企业主体(注册1984年); 集团旗下中海地产(00688.HK)/中建兴业(00830.HK)为境外上市平台; 本轮未取港股股东名册明细,下层为数据边界。",
+   "sources": [
+    "S-601668-REG",
+    "S-601668-WEB"
+   ],
+   "entity_ids": [
+    "co-cscec",
+    "co-zhonghai"
+   ]
+  },
+  {
+   "id": "f-xverify",
+   "title": "多源交叉：中建集团控股与上市平台媒体确认",
+   "text": "快查穿透中建集团57.7494%/国资委58.34%与建筑央企属性一致; 中海地产等平台经新浪财经央企报道确认。",
+   "sources": [
+    "S-601668-REG",
+    "S-601668-WEB"
+   ],
+   "entity_ids": [
+    "co-cscec"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy",
+   "title": "个人维度隐私边界声明",
+   "text": "本档案个人维度仅采公开披露/官方登记(上市公司董监高法定披露、公开履历、权威报道),逐条标注来源与访问日期; 未采集身份证号、住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容、非公开健康/财务信息; 敏感判断标candidate待核,符合《个人信息保护法》合理范围,仅用于尽职调查必要范围。",
+   "sources": [
+    "S-601668-PER"
+   ],
+   "entity_ids": [
+    "co-cscec"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px5.62/PE5.8/PB0.9678/股息率2.9897%; 2020:px4.97/PE4.8/PB0.7454/股息率3.7223%; 2021:px5.0/PE4.1/PB0.6577/股息率4.294%; 2022:px5.43/PE4.0/PB0.6299/股息率4.6048%; 2023:px4.81/PE3.9/PB0.4951/股息率5.2555%; 2024:px6.0/PE5.0/PB0.5582/股息率4.5252%; 2025:px5.13/PE4.7/PB0.4396/股息率5.2924%; 2026:px4.75/PE6.6/PB0.3921/股息率5.7221%。由收盘价自算年度收益率: 2020:-11.57%; 2021:0.6%; 2022:8.6%; 2023:-11.42%; 2024:24.74%; 2025:-14.5%; 2026:-7.41%。流动性: 日均成交额10.43亿元, 换手率0.556%, 自由流通市值2008.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-601668-MKT"
+   ],
+   "entity_ids": [
+    "co-cscec"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "id": "q-auto-15",
+   "question": "实际控制人是谁?",
+   "answer": "国务院国资委,经中建集团(100%)持有股份57.7494%,穿透58.34%。",
+   "sources": [
+    "S-601668-REG"
+   ]
+  },
+  {
+   "id": "q-auto-16",
+   "question": "集团旗下有哪些上市平台?",
+   "answer": "中国建筑(601668)、中海地产(00688.HK)、中建兴业(00830.HK)、西部建设(002302.SZ)等。",
+   "sources": [
+    "S-601668-REG",
+    "S-601668-WEB"
+   ]
+  }
+ ],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2007-12-10",
+   "title": "中国建筑股份有限公司设立",
+   "text": "注册地北京。",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "entity_ids": [
+    "co-cscec"
+   ]
+  },
+  {
+   "date": "2009-07-29",
+   "title": "A股上市(601668.SH)",
+   "text": "上交所上市。",
+   "sources": [
+    "S-601668-WEB"
+   ],
+   "entity_ids": [
+    "co-cscec"
+   ]
+  },
+  {
+   "date": "2019-05-07",
+   "title": "郑学选任董事长",
+   "text": "任期至2027-08-29。",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "entity_ids": [
+    "p-zhengxuexuan"
+   ]
+  },
+  {
+   "date": "2024-04-29",
+   "title": "文兵任总裁",
+   "text": "任期至2027-08-29。",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "entity_ids": [
+    "p-wenbing"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "十大股东报告期",
+   "text": "中建集团57.7494%,汇金1.41%。",
+   "sources": [
+    "S-601668-REG"
+   ],
+   "entity_ids": [
+    "co-cscec"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "4.75–6.0元",
+   "sources": [
+    "S-601668-MKT"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8; 缺失年份如实留空"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 6.6 / PB 0.3921 / 股息率 5.7221%",
+   "sources": [
+    "S-601668-MKT"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额10.43亿元 · 换手率0.556% · 自由流通市值2008.0亿元",
+   "sources": [
+    "S-601668-MKT"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ]
+}

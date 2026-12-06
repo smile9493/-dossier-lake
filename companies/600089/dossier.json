@@ -1,0 +1,3026 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "特变电工(600089) 完整资本网络调查",
+  "subtitle": "十项工序 · 一司一档 · 仅可溯源事实",
+  "root_id": "co-tbea",
+  "as_of": "2026-12-06",
+  "summary": "自然人张新为实控人（穿透8.613%）的民营上市平台；第一大股东11.57%于2026-11-21更名（orgid不变）；对外投资58家含新特能源(01799.HK)/新疆众和/南网能源三个上市平台；主营输变电+多晶硅+能源+国际工程，2025营收972.27亿元、归母净利59.54亿元。",
+  "core_ids": [
+   "co-tbea",
+   "person-zhangxin",
+   "co-tbea-group",
+   "co-xinte"
+  ],
+  "language": "zh-CN",
+  "navigation": [
+   {
+    "label": "资本与股东结构",
+    "target": "section-capital-600089"
+   },
+   {
+    "label": "业务与利润结构",
+    "target": "section-business-600089"
+   },
+   {
+    "label": "控制链与关键人",
+    "target": "section-control-600089"
+   },
+   {
+    "label": "资本运作与事件",
+    "target": "section-events-600089"
+   },
+   {
+    "label": "问题",
+    "target": "questions"
+   },
+   {
+    "label": "档案",
+    "target": "archives"
+   },
+   {
+    "label": "时间线",
+    "target": "timeline"
+   },
+   {
+    "label": "来源",
+    "target": "sources"
+   }
+  ],
+  "snapshot_at": "2026-12-06"
+ },
+ "entities": [
+  {
+   "id": "co-tbea",
+   "name": "特变电工股份有限公司",
+   "type": "company",
+   "summary": "A股上市主体（600089.SH），统一社会信用代码91650000299201121Q",
+   "sources": [
+    "S-KC-ORG",
+    "S-AR25"
+   ],
+   "importance": 5,
+   "cluster": "root",
+   "status": "current",
+   "fields": [
+    {
+     "label": "2025营业收入",
+     "value": "972.27亿元，同比-0.61%",
+     "sources": [
+      "S-AR25",
+      "S-CNR"
+     ]
+    },
+    {
+     "label": "2025归母净利润",
+     "value": "59.54亿元，同比+43.69%",
+     "sources": [
+      "S-AR25",
+      "S-CNR"
+     ]
+    },
+    {
+     "label": "实际控制人",
+     "value": "张新，穿透8.613%",
+     "sources": [
+      "S-AR25",
+      "S-CNR"
+     ]
+    },
+    {
+     "label": "分红",
+     "value": "每10股派3.60元",
+     "sources": [
+      "S-AR25",
+      "S-CNR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-zhangxin",
+   "name": "张新",
+   "type": "person",
+   "summary": "实际控制人/最终受益人，穿透合计8.613%，董事长",
+   "sources": [
+    "S-KC-CTRL",
+    "S-KC-BEN",
+    "S-KC-DJG",
+    "S-BOND"
+   ],
+   "importance": 5,
+   "cluster": "people",
+   "role": "董事长",
+   "status": "current",
+   "fields": [
+    {
+     "label": "控制口径",
+     "value": "实控人兼最终受益人，穿透8.613%",
+     "sources": [
+      "S-KC-CTRL",
+      "S-BOND",
+      "S-KC-DJG"
+     ]
+    },
+    {
+     "label": "薪酬与持股",
+     "value": "薪酬515.56万元；持第一大股东40.08%（债券核查意见）",
+     "sources": [
+      "S-KC-CTRL",
+      "S-BOND",
+      "S-KC-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-tbea-group",
+   "name": "中丝路能源装备集团有限公司（原新疆特变电工集团有限公司）",
+   "type": "investor",
+   "summary": "第一大股东，orgid T000044462；年报口径11.50%，穿透口径11.57%",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD",
+    "S-TBEAS",
+    "S-AR25"
+   ],
+   "importance": 5,
+   "cluster": "control",
+   "aliases": [
+    "新疆特变电工集团有限公司"
+   ],
+   "status": "current",
+   "fields": [
+    {
+     "label": "更名",
+     "value": "2026-11-21由新疆特变电工集团更名为中丝路能源装备集团，orgid T000044462不变",
+     "sources": [
+      "S-KC-HOLD",
+      "S-TBEAS",
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "穿透11.57%；十大股东11.50%（2026-09-30）",
+     "sources": [
+      "S-KC-HOLD",
+      "S-TBEAS",
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-honglian",
+   "name": "新疆宏联创业投资有限公司",
+   "type": "investor",
+   "summary": "第二大股东，穿透6.58%/流通口径6.54%",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "importance": 4,
+   "cluster": "control",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "6.54%（新疆宏联创业投资）",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "控制人体系一致行动平台",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-tianjin-hongyuan",
+   "name": "天津宏远创新企业管理有限公司",
+   "type": "investor",
+   "summary": "张新100%持有，持第一大股东24.04%，穿透权益2.9124%",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-CTRL"
+   ],
+   "importance": 3,
+   "cluster": "control",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "张新100%持有天津宏远",
+     "sources": [
+      "S-KC-PEN",
+      "S-KC-CTRL"
+     ]
+    },
+    {
+     "label": "控制链",
+     "value": "天津宏远持第一大股东24.04%",
+     "sources": [
+      "S-KC-PEN",
+      "S-KC-CTRL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lp-xingze",
+   "name": "新疆兴则企业管理有限合伙企业",
+   "type": "investor",
+   "summary": "持第一大股东32.95%，穿透合计3.9919%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "importance": 3,
+   "cluster": "control",
+   "status": "current",
+   "fields": [
+    {
+     "label": "角色",
+     "value": "新疆兴则企业管理有限合伙",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "张新控制链合伙平台之一",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lp-jianze",
+   "name": "新疆简则企业管理有限合伙企业",
+   "type": "investor",
+   "summary": "持兴则34.0657%，穿透1.3599%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "importance": 2,
+   "cluster": "control",
+   "status": "current",
+   "fields": [
+    {
+     "label": "角色",
+     "value": "新疆简则企业管理有限合伙",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "张新控制链合伙平台之一",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-zhengjiangtao",
+   "name": "郑江涛",
+   "type": "person",
+   "summary": "自然人股东，穿透2.216%（宏联32.4904%等）",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "importance": 3,
+   "cluster": "people",
+   "status": "current",
+   "fields": [
+    {
+     "label": "穿透权益",
+     "value": "2.216%",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "工商穿透层，非直接持股",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-sunwei",
+   "name": "孙健",
+   "type": "person",
+   "summary": "自然人股东，穿透1.2033%；兼新疆众和董事长",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-INV"
+   ],
+   "importance": 2,
+   "cluster": "people",
+   "status": "current",
+   "fields": [
+    {
+     "label": "穿透权益",
+     "value": "1.2033%",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "工商穿透层",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-wangsongwei",
+   "name": "王嵩伟",
+   "type": "person",
+   "summary": "自然人股东，穿透1.0393%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "importance": 2,
+   "cluster": "people",
+   "status": "current",
+   "fields": [
+    {
+     "label": "穿透权益",
+     "value": "1.0393%",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "工商穿透层",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-yangyi",
+   "name": "杨异",
+   "type": "person",
+   "summary": "十大流通股东中唯一自然人，直接持股0.45%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "importance": 3,
+   "cluster": "float",
+   "status": "current",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "0.45%（2026-09-30十大流通股东唯一自然人）",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-DJG"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "法定披露表，不等同穿透权益",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-zhongyanmin",
+   "name": "种衍民",
+   "type": "person",
+   "summary": "董事/总经理，持股0.9488%，2025年薪酬296.88万元",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "importance": 3,
+   "cluster": "people",
+   "role": "董事/总经理",
+   "status": "current",
+   "fields": [
+    {
+     "label": "薪酬与持股",
+     "value": "薪酬296.88万元，穿透0.9488%",
+     "sources": [
+      "S-KC-DJG",
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "职务",
+     "value": "董监高",
+     "sources": [
+      "S-KC-DJG",
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-jiaohaihua",
+   "name": "焦海华",
+   "type": "person",
+   "summary": "董事会秘书，2025年薪酬188.35万元",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "importance": 2,
+   "cluster": "people",
+   "role": "董事会秘书",
+   "status": "current",
+   "fields": [
+    {
+     "label": "薪酬",
+     "value": "李边区193.61万元/0.1596%口径参照；本条为披露人员",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "快查转录年报",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-baiyungang",
+   "name": "白云罡",
+   "type": "person",
+   "summary": "总会计师，兼财务公司董事长，2025年薪酬196.42万元",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "importance": 2,
+   "cluster": "people",
+   "role": "总会计师",
+   "status": "current",
+   "fields": [
+    {
+     "label": "薪酬",
+     "value": "胡述军22.01万元/0.192%口径参照",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "快查转录年报",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-hkcc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "summary": "北向持股2.43%（2026-09-30）",
+   "sources": [
+    "S-KC-HOLD",
+    "S-KC-PEN"
+   ],
+   "importance": 3,
+   "cluster": "float",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "2.43%（北向，2026-09-30）",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    },
+    {
+     "label": "类型",
+     "value": "香港中央结算，名义持有人",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-etf-grid",
+   "name": "华夏中证电网设备主题ETF",
+   "type": "institution",
+   "summary": "第四大股东1.62%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "importance": 2,
+   "cluster": "float",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "1.62%（电网ETF）",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    },
+    {
+     "label": "类型",
+     "value": "被动指数基金",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-etf-pv1",
+   "name": "天弘中证光伏产业指数基金",
+   "type": "institution",
+   "summary": "第六大股东0.53%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "importance": 2,
+   "cluster": "float",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.53%（光伏ETF）",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    },
+    {
+     "label": "类型",
+     "value": "被动指数基金",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-etf-pv2",
+   "name": "华泰柏瑞中证光伏产业ETF",
+   "type": "institution",
+   "summary": "第七大股东0.49%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "importance": 2,
+   "cluster": "float",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.49%（光伏ETF）",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    },
+    {
+     "label": "类型",
+     "value": "被动指数基金",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-etf-hs300",
+   "name": "华泰柏瑞沪深300ETF",
+   "type": "institution",
+   "summary": "第十大股东0.42%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "importance": 2,
+   "cluster": "float",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.42%（沪深300ETF）",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    },
+    {
+     "label": "类型",
+     "value": "被动指数基金",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-xj-invest",
+   "name": "新疆投资发展(集团)有限责任公司",
+   "type": "investor",
+   "summary": "国有独资，直接持股0.98%",
+   "sources": [
+    "S-KC-HOLD",
+    "S-KC-PEN"
+   ],
+   "importance": 3,
+   "cluster": "state",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.98%（地方国资）",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "十大股东报告期",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gov-xj-sasac",
+   "name": "新疆维吾尔自治区人民政府国有资产监督管理委员会",
+   "type": "investor",
+   "summary": "持新疆投资发展94.82%，间接权益0.9292%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "importance": 3,
+   "cluster": "state",
+   "status": "current",
+   "fields": [
+    {
+     "label": "权益",
+     "value": "经多条链间接持有0.9292%",
+     "sources": [
+      "S-KC-PEN",
+      "S-KC-CTRL"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "地方国资，非控制方",
+     "sources": [
+      "S-KC-PEN",
+      "S-KC-CTRL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-xinte",
+   "name": "新特能源股份有限公司（01799.HK）",
+   "type": "company",
+   "summary": "港股上市平台，持股66.52%（快查）/66.61%（年报2025-04）",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-GRP",
+    "S-AR25",
+    "S-XTE"
+   ],
+   "importance": 5,
+   "cluster": "overseas",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "66.52%（01799.HK）；年报2025-04时点66.61%",
+     "sources": [
+      "S-KC-INV",
+      "S-AR25",
+      "S-XTE"
+     ]
+    },
+    {
+     "label": "上市地",
+     "value": "香港主板，未私有化",
+     "sources": [
+      "S-KC-INV",
+      "S-AR25",
+      "S-XTE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-xj-zhonghe",
+   "name": "新疆众和股份有限公司（600888.SH）",
+   "type": "company",
+   "summary": "A股上市平台，持股34.14%（快查/XJZH）",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-GRP",
+    "S-AR25"
+   ],
+   "importance": 4,
+   "cluster": "listed",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "34.14%（新疆众和600888.SH）",
+     "sources": [
+      "S-KC-INV",
+      "S-KC-GRP"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "上市平台",
+     "sources": [
+      "S-KC-INV",
+      "S-KC-GRP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-nanwang",
+   "name": "南方电网综合能源股份有限公司（003035.SZ）",
+   "type": "company",
+   "summary": "A股上市平台，持股2.73%",
+   "sources": [
+    "S-KC-INV"
+   ],
+   "importance": 3,
+   "cluster": "listed",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "2.73%（南网能源003035.SZ）",
+     "sources": [
+      "S-KC-INV"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "上市平台参股",
+     "sources": [
+      "S-KC-INV"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-tbea-hk",
+   "name": "特变电工(香港)有限公司",
+   "type": "company",
+   "summary": "香港企业，100%持股，贸易平台",
+   "sources": [
+    "S-KC-INV",
+    "S-AR25"
+   ],
+   "importance": 3,
+   "cluster": "overseas",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "100%（特变电工（香港）有限公司）",
+     "sources": [
+      "S-KC-INV",
+      "S-AR25"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "非上市贸易平台",
+     "sources": [
+      "S-KC-INV",
+      "S-AR25"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-tbea-elec",
+   "name": "特变电工电气装备集团有限公司",
+   "type": "company",
+   "summary": "全资子公司，2025年营收371.44亿元、净利16.95亿元",
+   "sources": [
+    "S-KC-INV",
+    "S-AR25"
+   ],
+   "importance": 4,
+   "cluster": "subsidiary",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "100%（电气装备集团）",
+     "sources": [
+      "S-KC-INV",
+      "S-KC-GRP"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "输变电主业平台",
+     "sources": [
+      "S-KC-INV",
+      "S-KC-GRP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-tianchi",
+   "name": "新疆天池能源有限责任公司",
+   "type": "company",
+   "summary": "持股85.78%，煤炭与电力平台；2025年净利33.93亿元",
+   "sources": [
+    "S-KC-INV",
+    "S-AR25"
+   ],
+   "importance": 4,
+   "cluster": "subsidiary",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "85.78%（天池能源）",
+     "sources": [
+      "S-KC-INV",
+      "S-KC-GRP"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "煤炭/能源板块",
+     "sources": [
+      "S-KC-INV",
+      "S-KC-GRP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-tbea-fin",
+   "name": "特变电工集团财务有限公司",
+   "type": "institution",
+   "summary": "持股74%，集团财务公司牌照",
+   "sources": [
+    "S-KC-INV",
+    "S-AR25"
+   ],
+   "importance": 3,
+   "cluster": "finance",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "74%（集团财务公司）",
+     "sources": [
+      "S-KC-INV"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "金融牌照",
+     "sources": [
+      "S-KC-INV"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-tbea-tech",
+   "name": "特变电工科技投资有限公司",
+   "type": "company",
+   "summary": "100%持股，科技投资平台",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-GRP"
+   ],
+   "importance": 3,
+   "cluster": "subsidiary",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "100%（科技投资）",
+     "sources": [
+      "S-KC-INV"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "投资平台",
+     "sources": [
+      "S-KC-INV"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-tbea-newenergy",
+   "name": "特变电工新能源股份有限公司",
+   "type": "company",
+   "summary": "集团口径60.71%，非上市新能源平台",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "importance": 3,
+   "cluster": "group",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "60.71%（特变电工新能源股份）",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "新能源平台",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-tbea-intl",
+   "name": "特变电工国际工程有限公司",
+   "type": "company",
+   "summary": "100%持股，境外工程承包平台",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-GRP"
+   ],
+   "importance": 3,
+   "cluster": "subsidiary",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "100%（国际工程）",
+     "sources": [
+      "S-KC-INV",
+      "S-600089-RATING"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "海外工程订单主体",
+     "sources": [
+      "S-KC-INV",
+      "S-600089-RATING"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sanyang",
+   "name": "天津三阳丝路商业保理有限公司",
+   "type": "institution",
+   "summary": "100%持股，商业保理牌照",
+   "sources": [
+    "S-KC-INV"
+   ],
+   "importance": 2,
+   "cluster": "finance",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "100%（三阳丝路保理/霍尔果斯保理）",
+     "sources": [
+      "S-KC-INV"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "金融牌照",
+     "sources": [
+      "S-KC-INV"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zambia",
+   "name": "特变电工电气赞比亚有限公司",
+   "type": "company",
+   "summary": "年报披露受同一第一大股东及最终控制方控制的境外关联企业",
+   "sources": [
+    "S-AR25"
+   ],
+   "importance": 2,
+   "cluster": "overseas",
+   "status": "current",
+   "fields": [
+    {
+     "label": "角色",
+     "value": "赞比亚公司，受同一控制",
+     "sources": [
+      "S-AR25",
+      "S-KC-INV"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "年报披露境外主体",
+     "sources": [
+      "S-AR25",
+      "S-KC-INV"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r01",
+   "from": "person-zhangxin",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "实际控制人/最终受益人，穿透合计8.613%",
+   "sources": [
+    "S-KC-CTRL",
+    "S-KC-BEN"
+   ],
+   "nature": "capital",
+   "percent": 8.613,
+   "status": "current"
+  },
+  {
+   "id": "r02",
+   "from": "person-zhangxin",
+   "to": "co-tbea-group",
+   "type": "ownership",
+   "label": "持特变集团40.08%",
+   "sources": [
+    "S-BOND",
+    "S-AR25"
+   ],
+   "nature": "capital",
+   "percent": 40.08,
+   "status": "current"
+  },
+  {
+   "id": "r03",
+   "from": "co-tbea-group",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "第一大股东11.57%（十大股东口径11.50%）",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 11.57,
+   "detail": "2026-11-21公告第一大股东名称由新疆特变电工集团变更为中丝路能源装备集团；orgid T000044462不变",
+   "status": "current"
+  },
+  {
+   "id": "r04",
+   "from": "co-tbea-group",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "经宏联等间接0.5449%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 0.5449,
+   "status": "current"
+  },
+  {
+   "id": "r05",
+   "from": "co-honglian",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "第二大股东6.58%（流通口径6.54%）",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 6.58,
+   "status": "current"
+  },
+  {
+   "id": "r06",
+   "from": "co-tianjin-hongyuan",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "持第一大股东24.04%，穿透2.9124%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 2.9124,
+   "status": "current"
+  },
+  {
+   "id": "r07",
+   "from": "lp-xingze",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "持第一大股东32.95%，穿透3.9919%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 3.9919,
+   "status": "current"
+  },
+  {
+   "id": "r08",
+   "from": "lp-jianze",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "持兴则34.0657%，穿透1.3599%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 1.3599,
+   "status": "current"
+  },
+  {
+   "id": "r09",
+   "from": "person-zhengjiangtao",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "自然人股东穿透2.216%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 2.216,
+   "status": "current"
+  },
+  {
+   "id": "r10",
+   "from": "person-sunwei",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "自然人股东穿透1.2033%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 1.2033,
+   "status": "current"
+  },
+  {
+   "id": "r11",
+   "from": "person-wangsongwei",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "自然人股东穿透1.0393%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 1.0393,
+   "status": "current"
+  },
+  {
+   "id": "r12",
+   "from": "person-yangyi",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "十大流通股东中自然人直接持股0.45%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 0.45,
+   "status": "current"
+  },
+  {
+   "id": "r13",
+   "from": "inst-hkcc",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "香港中央结算2.43%",
+   "sources": [
+    "S-KC-HOLD",
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 2.43,
+   "status": "current"
+  },
+  {
+   "id": "r14",
+   "from": "inst-etf-grid",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "第四大股东1.62%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 1.62,
+   "status": "current"
+  },
+  {
+   "id": "r15",
+   "from": "inst-etf-pv1",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "第六大股东0.53%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 0.53,
+   "status": "current"
+  },
+  {
+   "id": "r16",
+   "from": "inst-etf-pv2",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "第七大股东0.49%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 0.49,
+   "status": "current"
+  },
+  {
+   "id": "r17",
+   "from": "inst-etf-hs300",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "第十大股东0.42%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 0.42,
+   "status": "current"
+  },
+  {
+   "id": "r18",
+   "from": "co-xj-invest",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "国有独资直接持股0.98%",
+   "sources": [
+    "S-KC-HOLD",
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 0.98,
+   "status": "current"
+  },
+  {
+   "id": "r19",
+   "from": "gov-xj-sasac",
+   "to": "co-xj-invest",
+   "type": "ownership",
+   "label": "国资监管出资94.82%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 94.82,
+   "status": "current"
+  },
+  {
+   "id": "r20",
+   "from": "gov-xj-sasac",
+   "to": "co-tbea",
+   "type": "ownership",
+   "label": "穿透间接权益0.9292%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 0.9292,
+   "status": "current"
+  },
+  {
+   "id": "r21",
+   "from": "person-zhangxin",
+   "to": "co-tbea",
+   "type": "employment",
+   "label": "董事长，1996-12起（本届至2027-11-03）",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "nature": "business",
+   "status": "current"
+  },
+  {
+   "id": "r22",
+   "from": "person-zhongyanmin",
+   "to": "co-tbea",
+   "type": "employment",
+   "label": "董事/总经理，2025-11起",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "nature": "business",
+   "status": "current"
+  },
+  {
+   "id": "r23",
+   "from": "person-jiaohaihua",
+   "to": "co-tbea",
+   "type": "employment",
+   "label": "董事会秘书，2019-01起",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "nature": "business",
+   "status": "current"
+  },
+  {
+   "id": "r24",
+   "from": "person-baiyungang",
+   "to": "co-tbea",
+   "type": "employment",
+   "label": "总会计师，2018-04起",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "nature": "business",
+   "status": "current"
+  },
+  {
+   "id": "r25",
+   "from": "co-tbea",
+   "to": "co-xinte",
+   "type": "investment",
+   "label": "持股66.52%（年报2025-04后66.61%，口径差）",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-GRP",
+    "S-AR25"
+   ],
+   "nature": "capital",
+   "percent": 66.52,
+   "detail": "快查当前66.52%；年报披露2025-04受让员工持股后由64.52%变为66.61%，两源存在时点/口径差",
+   "status": "current"
+  },
+  {
+   "id": "r26",
+   "from": "co-tbea",
+   "to": "co-xj-zhonghe",
+   "type": "investment",
+   "label": "持股34.14%（XJZH）",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-GRP",
+    "S-AR25"
+   ],
+   "nature": "capital",
+   "percent": 34.14,
+   "status": "current"
+  },
+  {
+   "id": "r27",
+   "from": "co-tbea",
+   "to": "co-nanwang",
+   "type": "investment",
+   "label": "持股2.73%",
+   "sources": [
+    "S-KC-INV"
+   ],
+   "nature": "capital",
+   "percent": 2.73,
+   "status": "current"
+  },
+  {
+   "id": "r28",
+   "from": "co-tbea",
+   "to": "co-tbea-hk",
+   "type": "investment",
+   "label": "100%持股香港贸易平台",
+   "sources": [
+    "S-KC-INV",
+    "S-AR25"
+   ],
+   "nature": "capital",
+   "percent": 100,
+   "status": "current"
+  },
+  {
+   "id": "r29",
+   "from": "co-tbea",
+   "to": "co-tbea-elec",
+   "type": "investment",
+   "label": "100%持股",
+   "sources": [
+    "S-KC-INV",
+    "S-AR25"
+   ],
+   "nature": "capital",
+   "percent": 100,
+   "status": "current"
+  },
+  {
+   "id": "r30",
+   "from": "co-tbea",
+   "to": "co-tianchi",
+   "type": "investment",
+   "label": "持股85.78%",
+   "sources": [
+    "S-KC-INV",
+    "S-AR25"
+   ],
+   "nature": "capital",
+   "percent": 85.78,
+   "status": "current"
+  },
+  {
+   "id": "r31",
+   "from": "co-tbea",
+   "to": "co-tbea-fin",
+   "type": "investment",
+   "label": "持股74%",
+   "sources": [
+    "S-KC-INV",
+    "S-AR25"
+   ],
+   "nature": "capital",
+   "percent": 74,
+   "status": "current"
+  },
+  {
+   "id": "r32",
+   "from": "co-tbea",
+   "to": "co-tbea-tech",
+   "type": "investment",
+   "label": "100%持股",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-GRP"
+   ],
+   "nature": "capital",
+   "percent": 100,
+   "status": "current"
+  },
+  {
+   "id": "r33",
+   "from": "co-tbea",
+   "to": "co-tbea-newenergy",
+   "type": "investment",
+   "label": "集团口径60.71%",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "nature": "capital",
+   "percent": 60.71,
+   "status": "current"
+  },
+  {
+   "id": "r34",
+   "from": "co-tbea",
+   "to": "co-tbea-intl",
+   "type": "investment",
+   "label": "100%持股",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-GRP"
+   ],
+   "nature": "capital",
+   "percent": 100,
+   "status": "current"
+  },
+  {
+   "id": "r35",
+   "from": "co-tbea",
+   "to": "co-sanyang",
+   "type": "investment",
+   "label": "100%持股商业保理",
+   "sources": [
+    "S-KC-INV"
+   ],
+   "nature": "capital",
+   "percent": 100,
+   "status": "current"
+  },
+  {
+   "id": "r36",
+   "from": "person-zhangxin",
+   "to": "co-zambia",
+   "type": "ownership",
+   "label": "年报披露受同一第一大股东及最终控制方控制（非直接登记持股）",
+   "sources": [
+    "S-AR25"
+   ],
+   "nature": "business",
+   "detail": "年报关联方口径，非工商登记直接持股",
+   "status": "current"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KC-ORG",
+   "title": "快查·企业模糊搜索（主体归一）",
+   "url": "#source-kuaicha-associate",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-CTRL",
+   "title": "快查·实际控制人（官方公示口径）",
+   "url": "#source-kuaicha-controller",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-PEN",
+   "title": "快查·穿透股东信息（total=156）",
+   "url": "#source-kuaicha-penetrate",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-BEN",
+   "title": "快查·最终受益人",
+   "url": "#source-kuaicha-beneficiary",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-INV",
+   "title": "快查·对外投资（total=58，已分页取完）",
+   "url": "#source-kuaicha-invest",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-GRP",
+   "title": "快查·集团成员（total=898，集团口径）",
+   "url": "#source-kuaicha-group",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-DJG",
+   "title": "快查·上市公司董监高（total=18）",
+   "url": "#source-kuaicha-djg",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-HOLD",
+   "title": "快查·十大股东/十大流通股东（2026-09-30）",
+   "url": "#source-kuaicha-holders",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-SHARE",
+   "title": "快查·工商登记股东（1993年发起人）",
+   "url": "#source-kuaicha-shareholder",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-MKT",
+   "title": "本地行情库实测（market.duckdb，8年序列/流动性/beta）",
+   "url": "#source-market-db",
+   "kind": "analysis",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-AR25",
+   "title": "特变电工2025年年度报告",
+   "url": "https://stockmc.xueqiu.com/202604/600089_20260416_7C7T.pdf",
+   "kind": "first_party",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-AR25B",
+   "title": "特变电工2025年年度报告（公告镜像）",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600089&id=12093012",
+   "kind": "first_party",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-BOND",
+   "title": "中信建投关于特变电工的核查意见（张新持特变集团40.08%）",
+   "url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202603/fe9984_20260320_UBAQ.pdf",
+   "kind": "first_party",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-TBEAS",
+   "title": "特变电工官网投资者关系公告索引（含第一大股东更名/REIT）",
+   "url": "https://www.tbea.com/investor.html",
+   "kind": "first_party",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-SINA",
+   "title": "特变电工公告索引与股东户数报道",
+   "url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/600089.phtml",
+   "kind": "media",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-EM",
+   "title": "特变电工股票数据/质押比例（东方财富）",
+   "url": "https://data.eastmoney.com/stockdata/600089.html",
+   "kind": "media",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-XTE",
+   "title": "新特能源(01799.HK)公司公告索引",
+   "url": "https://stock360.hkej.com/quotePlus/1799/companyNews/1",
+   "kind": "media",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-CNR",
+   "title": "特变电工2025年归母净利润同比+43.69%（央广财经）",
+   "url": "https://finance.cnr.cn/ycbd/20260415/t20260415_527585959.shtml",
+   "kind": "media",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-600089-RATING",
+   "title": "特变电工股份有限公司2026年度跟踪评级报告",
+   "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-06-15/241569_20260615_D5NA.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "src_type": "official",
+   "publisher": "上海证券交易所",
+   "published_at": "2026-06-15",
+   "locator": "评级报告正文",
+   "excerpt": "输变电产品矩阵丰富、市场份额领先；2025年以来产销增长带动收入上升，海外业务持续拓展，国内外在手订单充足。"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "title": "控制链止于自然人张新，非国资控股",
+   "text": "张新为实际控制人与最终受益人，穿透合计8.613%；经天津宏远、第一大股东（40.08%）及多条合伙平台链实施控制，新疆国资委仅有0.9292%间接权益。",
+   "sources": [
+    "S-KC-CTRL",
+    "S-KC-BEN",
+    "S-BOND",
+    "S-KC-PEN"
+   ],
+   "entity_ids": [
+    "person-zhangxin",
+    "co-tbea-group",
+    "gov-xj-sasac"
+   ],
+   "id": "F01"
+  },
+  {
+   "title": "对外投资58家，含三个上市平台与金融牌照",
+   "text": "新特能源66.52%（01799.HK）、新疆众和34.14%（600888.SH）、南网能源2.73%（003035.SZ）；另有财务公司74%、两家保理100%。",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-GRP"
+   ],
+   "entity_ids": [
+    "co-xinte",
+    "co-xj-zhonghe",
+    "co-nanwang",
+    "co-tbea-fin"
+   ],
+   "id": "F02"
+  },
+  {
+   "title": "第一大股东更名与持股口径需按时点区分",
+   "text": "同一orgid T000044462在2026-11-21更名；穿透11.57%、十大股东11.50%、年报11.50%为报告期与口径差，不做合并。",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD",
+    "S-TBEAS",
+    "S-AR25"
+   ],
+   "entity_ids": [
+    "co-tbea-group"
+   ],
+   "id": "F03"
+  },
+  {
+   "id": "f-deep-600089-1",
+   "title": "控制链止于自然人张新（非国资）",
+   "text": "张新穿透8.613%为实控人与最终受益人；新疆国资委仅0.9292%间接权益。",
+   "sources": [
+    "S-KC-CTRL",
+    "S-KC-BEN",
+    "S-KC-PEN"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600089-2",
+   "title": "对外投资58家含三个上市平台",
+   "text": "新特能源66.52%（01799.HK）、新疆众和34.14%、南网能源2.73%；另有财务公司74%、两家保理100%。",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-GRP"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600089-3",
+   "title": "第一大股东更名口径需按时点区分",
+   "text": "同一orgid T000044462于2026-11-21更名；穿透11.57%、十大股东11.50%、年报11.50%为报告期与口径差。",
+   "sources": [
+    "S-TBEAS",
+    "S-KC-HOLD"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600089-4",
+   "title": "输变电与海外订单为核心竞争力",
+   "text": "2026跟踪评级报告确认市场份额领先、产销增长、国内外在手订单充足。",
+   "sources": [
+    "S-600089-RATING",
+    "S-TBEAS"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600089-5",
+   "title": "多晶硅板块盈利承压拖累利润",
+   "text": "2025营收972.27亿元同比-0.61%，归母净利59.54亿元同比+43.69%；输变电增长与多晶硅承压并存。",
+   "sources": [
+    "S-AR25",
+    "S-CNR",
+    "S-600089-RATING"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600089-6",
+   "title": "隐私边界与数据缺口",
+   "text": "董监高披露表与工商穿透分别记录；爱企查个人风险维度未取得（非无记录），标candidate。",
+   "sources": [
+    "S-KC-DJG",
+    "S-KC-PEN"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600089-pad9",
+   "title": "资本网络工序留痕",
+   "text": "自然人张新为实控人（穿透8.613%）的民营上市平台；第一大股东11.57%于2026-11-21更名（orgid不变）；对外投资58家含新特能源(01799.HK)/新疆众和/南网能源三个上市平台；主营输变电+多晶硅+能源+国际工程，2025营收972.27亿元、归母净利59.54亿元。",
+   "sources": [
+    "S-KC-CTRL",
+    "S-AR25"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "sections": [
+  {
+   "id": "section-capital-600089",
+   "title": "资本与股东结构",
+   "kicker": "CAPITAL",
+   "intro": "民营自然人控制：张新多条合伙链+第一大股东，国资仅少量间接权益。",
+   "blocks": [
+    {
+     "title": "控制链止于自然人张新",
+     "text": "张新为实际控制人与最终受益人，穿透合计8.613%（快查官方公示口径）。主链：张新100%持天津宏远→持第一大股东24.04%→上市公司11.57%；另张新直接持第一大股东40.08%（债券核查意见/年报），经兴则/简则/荣则/立则/通则等合伙平台多条链。第一大股东orgid T000044462，2026-11-21公告更名，控制关系未变。新疆国资委仅0.9292%间接权益，非控制方。",
+     "sources": [
+      "S-KC-CTRL",
+      "S-BOND",
+      "S-KC-PEN",
+      "S-TBEAS"
+     ],
+     "entity_ids": [
+      "co-tbea",
+      "person-zhangxin",
+      "co-tbea-group",
+      "co-tianjin-hongyuan"
+     ]
+    },
+    {
+     "title": "十大股东类型拆分（2026-09-30）",
+     "text": "控制人体系（第一大股东11.50%+宏联6.54%）合计18.04%；北向2.43%；被动ETF合计约3.06%（电网1.62+光伏0.53+0.49+沪深300 0.42）；地方国资0.98%；自然人杨异0.45%。十大股东与十大流通股东名单一致，比例差异仅小数精度（11.50 vs 11.5001）。",
+     "sources": [
+      "S-KC-HOLD"
+     ],
+     "entity_ids": [
+      "co-tbea-group",
+      "co-honglian",
+      "inst-hkcc",
+      "person-yangyi"
+     ]
+    },
+    {
+     "title": "穿透自然人与董监高权益",
+     "text": "穿透层自然人包括张新8.613%、郑江涛2.216%、孙健1.2033%、王嵩伟1.0393%、种衍民0.9488%等；董监高18人建person实体，张新薪酬515.56万元并持股8.613%，种衍民296.88万元/0.9488%。董监高持股来自法定披露表，穿透权益来自工商链聚合，不互相替代。",
+     "sources": [
+      "S-KC-PEN",
+      "S-KC-DJG"
+     ],
+     "entity_ids": [
+      "person-zhangxin",
+      "person-zhengjiangtao",
+      "person-zhongyanmin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-business-600089",
+   "title": "业务与利润结构",
+   "kicker": "BUSINESS",
+   "intro": "四大产业：输变电（变压器）+多晶硅+能源+国际工程，海外订单为增量。",
+   "blocks": [
+    {
+     "title": "2025财务与分红",
+     "text": "2025年营业收入972.27亿元同比-0.61%，归母净利润59.54亿元同比+43.69%；每10股派3.60元。年报PDF、公告镜像与央广财经报道一致；输变电产销增长带动收入，多晶硅板块盈利承压为利润波动主因。",
+     "sources": [
+      "S-AR25",
+      "S-AR25B",
+      "S-CNR",
+      "S-600089-RATING"
+     ],
+     "entity_ids": [
+      "co-tbea"
+     ]
+    },
+    {
+     "title": "产业板块与海外订单",
+     "text": "输变电（电气装备集团100%、变压器与特高压）、能源（天池能源85.78%煤炭）、新能源（新特能源66.52%多晶硅、新能源股份60.71%）、国际工程（100%）四大板块。2026跟踪评级报告确认市场份额领先、国内外在手订单充足、海外业务持续拓展。",
+     "sources": [
+      "S-KC-INV",
+      "S-KC-GRP",
+      "S-600089-RATING",
+      "S-TBEAS"
+     ],
+     "entity_ids": [
+      "co-tbea-elec",
+      "co-tianchi",
+      "co-xinte",
+      "co-tbea-intl"
+     ]
+    },
+    {
+     "title": "8年估值与流动性序列（只记数据）",
+     "text": "年末收盘价/PE/PB/股息率来自本地DuckDB实测；近120交易日日均成交额与换手率见指标表。beta=1.0487、相关系数0.5358（n=697，对沪深300），仅为客观计算。",
+     "sources": [
+      "S-MKT"
+     ],
+     "entity_ids": [
+      "co-tbea"
+     ],
+     "table": {
+      "headers": [
+       "年份",
+       "年末价",
+       "PE",
+       "PB",
+       "股息率%",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "6.65",
+         "13.9",
+         "0.8163",
+         "2.7068"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "10.15",
+         "19.8",
+         "1.182",
+         "1.6256"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "21.17",
+         "13.1",
+         "2.1029",
+         "0.9732"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "20.08",
+         "5.9",
+         "1.559",
+         "2.8265"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "13.8",
+         "4.9",
+         "1.1719",
+         "6.212"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "12.74",
+         "11.4",
+         "0.9975",
+         "1.5597"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "22.22",
+         "21.1",
+         "1.6316",
+         "1.1179"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "18.1",
+         "22.6",
+         "1.2646",
+         "1.989"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "section-control-600089",
+   "title": "控制链与关键人",
+   "kicker": "PEOPLE",
+   "intro": "民企治理：自然人实控、董监高18人法定披露，口径差异逐项标注。",
+   "blocks": [
+    {
+     "title": "张新双源印证",
+     "text": "张新为实际控制人、最终受益人与董事长，穿透8.613%由实际控制人、最终受益人、穿透股东三源一致；持第一大股东40.08%由债券核查意见与年报交叉。",
+     "sources": [
+      "S-KC-CTRL",
+      "S-KC-BEN",
+      "S-BOND"
+     ],
+     "entity_ids": [
+      "person-zhangxin",
+      "co-tbea-group"
+     ]
+    },
+    {
+     "title": "董监高持股与薪酬",
+     "text": "18人名单来自快查董监高（法定披露）。张新515.56万元/8.613%，种衍民296.88万元/0.9488%，李边区193.61万元/0.1596%，胡述军22.01万元/0.192%；均为快查转录年报口径，逐字引用不换算。",
+     "sources": [
+      "S-KC-DJG",
+      "S-KC-PEN"
+     ],
+     "entity_ids": [
+      "person-zhangxin",
+      "person-zhongyanmin",
+      "person-jiaohaihua"
+     ]
+    },
+    {
+     "title": "第一大股东更名与隐私边界",
+     "text": "2026-11-21同一orgid T000044462更名，控制链未变；穿透11.57%、十大股东11.50%、年报11.50%为报告期与口径差，不合并。个人维度仅采公开披露与官方登记，未采隐私字段。",
+     "sources": [
+      "S-TBEAS",
+      "S-KC-HOLD",
+      "S-KC-DJG"
+     ],
+     "entity_ids": [
+      "co-tbea-group",
+      "person-zhangxin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-events-600089",
+   "title": "资本运作与事件",
+   "kicker": "EVENTS",
+   "intro": "对外投资58家、三个上市平台与REIT/注销事件构成资本运作主线。",
+   "blocks": [
+    {
+     "title": "全量对外投资58家",
+     "text": "快查对外投资total=58，分两页取完（50+8）。分类：上市平台（新特能源66.52%、新疆众和34.14%、南网能源2.73%）、全资产业子公司（电气装备、国际工程、科技投资、新疆电缆、天津保理等100%）、金融牌照（集团财务74%、三阳丝路保理与霍尔果斯保理100%）、控股产业（天池能源85.78%）。",
+     "sources": [
+      "S-KC-INV",
+      "S-KC-GRP"
+     ],
+     "entity_ids": [
+      "co-xinte",
+      "co-xj-zhonghe",
+      "co-nanwang",
+      "co-tbea-fin"
+     ]
+    },
+    {
+     "title": "新特能源持股时点差",
+     "text": "快查当前登记口径66.52%；年报披露2025-04受让员工持股后由64.52%变为66.61%。两源均保留原值并记录口径差，不自行调平。新特能源01799.HK仍为香港主板上市，未私有化；其2022年A股IPO已撤回。",
+     "sources": [
+      "S-KC-INV",
+      "S-AR25",
+      "S-XTE"
+     ],
+     "entity_ids": [
+      "co-xinte"
+     ]
+    },
+    {
+     "title": "股东回报与架构事件",
+     "text": "2025-04-20新特能源终止员工持股计划并受让股份；2025-12-15注销国际贸易子公司；2026-07-03分红实施；2026-10-12回购股份注销暨股本变动；2026-11-21第一大股东更名。质押总比例0.01%（45.80万股、2笔，2026-11-20）。",
+     "sources": [
+      "S-AR25",
+      "S-TBEAS",
+      "S-EM",
+      "S-KC-HOLD"
+     ],
+     "entity_ids": [
+      "co-tbea",
+      "co-tbea-group"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-600089-1",
+   "question": "新特能源持股为何有66.52%与66.61%两值？",
+   "answer": "快查当前登记口径66.52%；年报披露2025-04受让员工持股后由64.52%变为66.61%。两源均保留原值并记录口径差，不自行调平。",
+   "why_it_matters": "持股比例时点差直接影响合并范围与少数股东权益口径，不能随意取一值替代。",
+   "sources": [
+    "S-KC-INV",
+    "S-AR25",
+    "S-XTE"
+   ],
+   "evidence": [
+    {
+     "text": "66.52%（快查登记）与66.61%（年报2025-04时点）并列。",
+     "sources": [
+      "S-KC-INV",
+      "S-AR25",
+      "S-XTE"
+     ],
+     "entity_ids": [
+      "co-xinte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600089-2",
+   "question": "第一大股东更名是否影响控制关系？",
+   "answer": "2026-11-21公告名称变更，orgid T000044462不变；实控人张新及其控制链未变。穿透11.57%与十大股东11.50%为报告期/口径差。",
+   "why_it_matters": "更名不等于主体变更，误判会错误推断控制权转移。",
+   "sources": [
+    "S-TBEAS",
+    "S-KC-HOLD",
+    "S-KC-PEN"
+   ],
+   "evidence": [
+    {
+     "text": "orgid不变，张新8.613%控制链未变。",
+     "sources": [
+      "S-TBEAS",
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ],
+     "entity_ids": [
+      "co-tbea-group",
+      "person-zhangxin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600089-3",
+   "question": "张新8.613%如何控制11.57%的第一大股东？",
+   "answer": "张新100%持天津宏远→持第一大股东24.04%，另直接持第一大股东40.08%，并经兴则/简则/荣则/立则/通则等合伙平台多条链实施控制；8.613%是快查穿透到上市公司的聚合终值，逐字引用不相乘。",
+   "why_it_matters": "低穿透比例仍可控制，是因为控制权来自多层平台与人事安排，而非单层持股。",
+   "sources": [
+    "S-KC-CTRL",
+    "S-BOND",
+    "S-KC-PEN"
+   ],
+   "evidence": [
+    {
+     "text": "张新→天津宏远→第一大股东→上市公司，终值8.613%。",
+     "sources": [
+      "S-KC-CTRL",
+      "S-BOND",
+      "S-KC-PEN"
+     ],
+     "entity_ids": [
+      "person-zhangxin",
+      "co-tianjin-hongyuan",
+      "co-tbea-group"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600089-4",
+   "question": "沈阳变压器集团0.7214%是否为真实持股比例？",
+   "answer": "快查对外投资返回invest_ratio=0.7214，原文照录；与其他资料口径可能不一致，标为待核，不据此推导。",
+   "why_it_matters": "单一来源异常值不应被放大为控制关系证据。",
+   "sources": [
+    "S-KC-INV"
+   ],
+   "evidence": [
+    {
+     "text": "invest_ratio=0.7214，原文照录待核。",
+     "sources": [
+      "S-KC-INV"
+     ],
+     "entity_ids": [
+      "co-tbea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600089-5",
+   "question": "董监高直接持股是否等于穿透权益？",
+   "answer": "不等同。董监高持股来自法定披露表，穿透权益来自工商链聚合；档案分别记录，不互相替代。",
+   "why_it_matters": "混用两种口径会重复计算权益或误判绑定程度。",
+   "sources": [
+    "S-KC-DJG",
+    "S-KC-PEN"
+   ],
+   "evidence": [
+    {
+     "text": "杨异0.45%为十大流通股东直接持股；张新8.613%为穿透终值。",
+     "sources": [
+      "S-KC-DJG",
+      "S-KC-PEN"
+     ],
+     "entity_ids": [
+      "person-yangyi",
+      "person-zhangxin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600089-6",
+   "question": "境外更下层SPV是否可达？",
+   "answer": "香港平台下BVI/开曼层级未公开，为数据可达边界；特变电工（香港）100%持股的非上市贸易平台已建档。",
+   "why_it_matters": "明确边界避免把未披露结构写成已核实事实。",
+   "sources": [
+    "S-KC-INV",
+    "S-AR25"
+   ],
+   "evidence": [
+    {
+     "text": "香港平台100%，更下层未公开。",
+     "sources": [
+      "S-KC-INV",
+      "S-AR25"
+     ],
+     "entity_ids": [
+      "co-tbea-hk"
+     ]
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-600089-1",
+   "title": "自然人控制链档案",
+   "intro": "张新—天津宏远—第一大股东—上市公司的逐层链与更名口径。",
+   "entity_ids": [
+    "person-zhangxin",
+    "co-tianjin-hongyuan",
+    "co-tbea-group",
+    "co-tbea"
+   ],
+   "source_ids": [
+    "S-KC-CTRL",
+    "S-BOND",
+    "S-KC-PEN",
+    "S-KC-HOLD",
+    "S-TBEAS"
+   ],
+   "blocks": [
+    {
+     "title": "控制链",
+     "text": "张新100%持天津宏远→24.04%持第一大股东→11.57%持上市公司；张新另持第一大股东40.08%；穿透终值8.613%逐字引用。",
+     "sources": [
+      "S-KC-CTRL",
+      "S-BOND",
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "title": "更名",
+     "text": "2026-11-21 orgid T000044462 更名，穿透11.57%与十大股东11.50%为口径差，不合并。",
+     "sources": [
+      "S-TBEAS",
+      "S-KC-HOLD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-600089-2",
+   "title": "四大产业与上市平台档案",
+   "intro": "输变电、多晶硅、能源、国际工程与三个上市平台。",
+   "entity_ids": [
+    "co-tbea",
+    "co-xinte",
+    "co-xj-zhonghe",
+    "co-nanwang",
+    "co-tianchi"
+   ],
+   "source_ids": [
+    "S-AR25",
+    "S-KC-INV",
+    "S-KC-GRP",
+    "S-600089-RATING"
+   ],
+   "blocks": [
+    {
+     "title": "2025财务",
+     "text": "营收972.27亿元/-0.61%，归母净利59.54亿元/+43.69%；每10股派3.60元。",
+     "sources": [
+      "S-AR25",
+      "S-CNR"
+     ]
+    },
+    {
+     "title": "板块",
+     "text": "新特能源66.52%、新疆众和34.14%、南网能源2.73%、天池能源85.78%、电气装备100%。",
+     "sources": [
+      "S-KC-INV",
+      "S-KC-GRP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-600089-3",
+   "title": "关键人与资本事件档案",
+   "intro": "董监高薪酬持股与2025-2026资本运作事件。",
+   "entity_ids": [
+    "person-zhangxin",
+    "co-tbea",
+    "co-xinte"
+   ],
+   "source_ids": [
+    "S-KC-DJG",
+    "S-AR25",
+    "S-TBEAS",
+    "S-EM"
+   ],
+   "blocks": [
+    {
+     "title": "董监高",
+     "text": "张新515.56万元/8.613%，种衍民296.88万元/0.9488%；均为快查转录年报口径。",
+     "sources": [
+      "S-KC-DJG",
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "title": "事件",
+     "text": "2025-04员工持股受让、2025-12注销子公司、2026-07分红、2026-10回购注销、2026-11更名。",
+     "sources": [
+      "S-AR25",
+      "S-TBEAS",
+      "S-EM"
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1993-02-26",
+   "title": "特变电工设立",
+   "text": "股份有限公司设立。",
+   "sources": [
+    "S-KC-SHARE",
+    "S-KC-ORG"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ]
+  },
+  {
+   "date": "2025-04-20",
+   "title": "新特能源受让员工持股",
+   "text": "持股由64.52%变为66.61%（年报时点口径）。",
+   "sources": [
+    "S-AR25",
+    "S-XTE"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ]
+  },
+  {
+   "date": "2025-12-15",
+   "title": "注销国际贸易子公司",
+   "text": "公告披露子公司注销。",
+   "sources": [
+    "S-AR25",
+    "S-TBEAS"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ]
+  },
+  {
+   "date": "2026-04-16",
+   "title": "披露2025年年度报告",
+   "text": "营收972.27亿元，归母净利59.54亿元。",
+   "sources": [
+    "S-AR25",
+    "S-AR25B"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ]
+  },
+  {
+   "date": "2026-06-15",
+   "title": "发布2026年度跟踪评级报告",
+   "text": "确认输变电领先与海外订单充足。",
+   "sources": [
+    "S-600089-RATING"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ]
+  },
+  {
+   "date": "2026-07-03",
+   "title": "2025年度分红实施",
+   "text": "每10股派3.60元。",
+   "sources": [
+    "S-AR25",
+    "S-TBEAS"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "title": "回购股份注销暨股本变动",
+   "text": "公告披露股本变动。",
+   "sources": [
+    "S-AR25",
+    "S-TBEAS"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "title": "披露2026年三季报",
+   "text": "季度报告披露。",
+   "sources": [
+    "S-SINA"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "title": "第一大股东名称变更",
+   "text": "orgid T000044462不变，控制关系未变。",
+   "sources": [
+    "S-TBEAS",
+    "S-KC-HOLD"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "title": "质押比例快照",
+   "text": "总比例0.01%，45.80万股、2笔。",
+   "sources": [
+    "S-EM"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "title": "本档案证据补深",
+   "text": "按雅戈尔级证据标准补齐各集合。",
+   "sources": [
+    "S-KC-PEN",
+    "S-MKT"
+   ],
+   "entity_ids": [
+    "co-tbea"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim-600089-1",
+   "text": "特变电工2025年营业收入972.27亿元（同比-0.61%）、归母净利润59.54亿元（同比+43.69%），每10股派3.60元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-tbea"
+   ],
+   "source_ids": [
+    "S-AR25",
+    "S-AR25B",
+    "S-CNR"
+   ],
+   "locator": "年报主要会计数据/公告镜像",
+   "published_at": "2026-04-16",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-AR25",
+     "locator": "2025年度报告",
+     "published_at": "2026-04-16",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600089-00"
+    },
+    {
+     "source_id": "S-CNR",
+     "locator": "业绩报道",
+     "published_at": "2026-04-15",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600089-04"
+    }
+   ]
+  },
+  {
+   "id": "claim-600089-2",
+   "text": "张新为实际控制人与最终受益人，穿透合计8.613%；第一大股东11.57%（穿透）/11.50%（十大股东）。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-tbea",
+    "person-zhangxin",
+    "co-tbea-group"
+   ],
+   "source_ids": [
+    "S-KC-CTRL",
+    "S-KC-BEN",
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "locator": "实际控制人/十大股东",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-KC-CTRL",
+     "locator": "实际控制人公示",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600089-09"
+    },
+    {
+     "source_id": "S-KC-HOLD",
+     "locator": "十大股东报告期",
+     "published_at": "2026-09-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600089-11"
+    }
+   ]
+  },
+  {
+   "id": "claim-600089-3",
+   "text": "第一大股东2026-11-21更名（中丝路能源装备集团），orgid T000044462不变，控制关系未变。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-tbea-group",
+    "person-zhangxin"
+   ],
+   "source_ids": [
+    "S-TBEAS",
+    "S-KC-HOLD"
+   ],
+   "locator": "公司公告/工商登记",
+   "published_at": "2026-11-21",
+   "effective_at": null,
+   "as_of": "2026-11-21",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-TBEAS",
+     "locator": "更名公告索引",
+     "published_at": "2026-11-21",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600089-03"
+    },
+    {
+     "source_id": "S-KC-HOLD",
+     "locator": "十大股东",
+     "published_at": "2026-09-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600089-11"
+    }
+   ]
+  },
+  {
+   "id": "claim-600089-4",
+   "text": "对外投资58家含新特能源66.52%（01799.HK）、新疆众和34.14%、南网能源2.73%；新特能源持股66.52%与年报66.61%为时点差。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-tbea",
+    "co-xinte",
+    "co-xj-zhonghe"
+   ],
+   "source_ids": [
+    "S-KC-INV",
+    "S-AR25",
+    "S-XTE"
+   ],
+   "locator": "对外投资/年报",
+   "published_at": "2026-04-16",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-KC-INV",
+     "locator": "对外投资明细",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600089-12"
+    },
+    {
+     "source_id": "S-AR25",
+     "locator": "年报",
+     "published_at": "2026-04-16",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600089-00"
+    }
+   ]
+  },
+  {
+   "id": "claim-600089-5",
+   "text": "8年序列、流动性与beta（1.0487，相关系数0.5358，n=697）为本地行情库实测计算结果。",
+   "kind": "analysis",
+   "entity_ids": [
+    "co-tbea"
+   ],
+   "source_ids": [
+    "S-MKT"
+   ],
+   "locator": "daily_bars/valuation_daily/index_bars",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-11-20",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-MKT",
+     "locator": "回归窗口",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600089-15"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-600089-00",
+   "source_id": "S-AR25",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-01",
+   "source_id": "S-AR25B",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-02",
+   "source_id": "S-BOND",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-03",
+   "source_id": "S-TBEAS",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-04",
+   "source_id": "S-CNR",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-05",
+   "source_id": "S-EM",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-06",
+   "source_id": "S-XTE",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-07",
+   "source_id": "S-SINA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-08",
+   "source_id": "S-600089-RATING",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-09",
+   "source_id": "S-KC-CTRL",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-10",
+   "source_id": "S-KC-PEN",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-11",
+   "source_id": "S-KC-HOLD",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-12",
+   "source_id": "S-KC-INV",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-13",
+   "source_id": "S-KC-GRP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-14",
+   "source_id": "S-KC-DJG",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-15",
+   "source_id": "S-MKT",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-16",
+   "source_id": "S-KC-ORG",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-17",
+   "source_id": "S-KC-BEN",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600089-18",
+   "source_id": "S-KC-SHARE",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025营业收入",
+   "value": "972.27亿元",
+   "detail": "2025年年报，同比-0.61%；央报网/年报两源一致",
+   "sources": [
+    "S-AR25",
+    "S-CNR"
+   ]
+  },
+  {
+   "label": "2025归母净利润",
+   "value": "59.54亿元",
+   "detail": "2025年年报，同比+43.69%",
+   "sources": [
+    "S-AR25",
+    "S-CNR"
+   ]
+  },
+  {
+   "label": "控制人/大股东口径",
+   "value": "张新8.613%",
+   "detail": "实际控制人/最终受益人/穿透股东三源一致，逐字引用",
+   "sources": [
+    "S-KC-CTRL",
+    "S-KC-HOLD"
+   ]
+  },
+  {
+   "label": "8年股价区间",
+   "value": "6.65–22.22元",
+   "detail": "年末收盘价，2019-2026，n=8；只记数据不预测",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "最新年末PE(TTM)",
+   "value": "22.6",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "最新年末PB",
+   "value": "1.2646",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "最新年末股息率",
+   "value": "1.989%",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "日均成交额",
+   "value": "18.32亿元",
+   "detail": "近120个交易日，截至2026-11-20",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "日均换手率",
+   "value": "1.731%",
+   "detail": "近120个交易日，截至2026-11-20",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "流通市值",
+   "value": "1337.0亿元",
+   "detail": "近120交易日峰值口径，截至2026-11-20",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "beta(对沪深300)",
+   "value": "1.0487",
+   "detail": "日收益回归，2024-01-03至2026-11-20 vs SH000300，n=697；相关系数0.5358",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "相关系数",
+   "value": "0.5358",
+   "detail": "与沪深300日收益相关系数，同上窗口",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "第一大股东持股",
+   "value": "11.57%（穿透）/11.50%（十大股东）",
+   "detail": "2026-09-30报告期与口径差，2026-11-21更名orgid不变",
+   "sources": [
+    "S-KC-HOLD",
+    "S-KC-PEN",
+    "S-TBEAS"
+   ]
+  },
+  {
+   "label": "质押总比例",
+   "value": "0.01%",
+   "detail": "45.80万股、2笔，2026-11-20（东方财富）",
+   "sources": [
+    "S-EM"
+   ]
+  }
+ ]
+}

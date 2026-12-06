@@ -1,0 +1,1231 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "泸州老窖 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（ETF成分扩散）",
+  "root_id": "co-000568",
+  "as_of": "2026-12-04",
+  "summary": "泸州老窖股份有限公司(000568.SZ)，穿透股东18家、对外投资32家。实控人为泸州市国有资产监督管理委员会（间接持股45.8887%），第一大集团股东泸州老窖集团有限责任公司(26.1275%)、第二大股东泸州市兴泸投资集团有限公司(24.86%)。对外投资覆盖文化旅游、科技创新、生物科技、白酒产业链等。",
+  "core_ids": [
+   "co-000568"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-000568",
+   "name": "泸州老窖股份有限公司",
+   "short_name": "泸州老窖",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A股白酒上市公司，000568.SZ，实控人泸州市国资委",
+   "aliases": [
+    "泸州老窖",
+    "000568.SZ"
+   ],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-luzhou-sasac",
+   "name": "泸州市国有资产监督管理委员会",
+   "short_name": "泸州市国资委",
+   "type": "institution",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "泸州老窖实际控制人",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-lzlj-group",
+   "name": "泸州老窖集团有限责任公司",
+   "short_name": "泸州老窖集团",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "第一大集团股东，持股26.1275%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-xinglu",
+   "name": "泸州市兴泸投资集团有限公司",
+   "short_name": "兴泸投资",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 4,
+   "summary": "第二大股东，持股24.86%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-lzlj-fazhan",
+   "name": "泸州发展控股集团有限公司",
+   "short_name": "泸州发展控股",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 3,
+   "summary": "持股6.0093%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-sc-czt",
+   "name": "四川省财政厅",
+   "short_name": "四川省财政厅",
+   "type": "institution",
+   "status": "current",
+   "cluster": "root",
+   "importance": 3,
+   "summary": "持股5.0987%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-csfc",
+   "name": "中国证券金融股份有限公司",
+   "short_name": "中证金融",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 3,
+   "summary": "持股1.51%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hkcc",
+   "name": "香港中央结算有限公司",
+   "short_name": "港股通",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 3,
+   "summary": "持股1.48%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hkex",
+   "name": "香港交易及结算所有限公司",
+   "short_name": "港交所",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "持股1.48%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ruizhong",
+   "name": "瑞众人寿保险有限责任公司",
+   "short_name": "瑞众人寿",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "持股1.36%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jiuzhou",
+   "name": "九州启航(北京)股权投资基金(有限合伙)",
+   "short_name": "九州启航",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "持股0.816%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sse",
+   "name": "上海证券交易所(中国证券博物馆)",
+   "short_name": "上交所",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "持股0.755%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-szse",
+   "name": "深圳证券交易所",
+   "short_name": "深交所",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "持股0.755%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-mof",
+   "name": "中华人民共和国财政部",
+   "short_name": "财政部",
+   "type": "institution",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "持股0.544%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-baoxian",
+   "name": "中国保险保障基金有限责任公司",
+   "short_name": "保险保障基金",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "持股0.544%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-csdc",
+   "name": "中国证券登记结算有限责任公司",
+   "short_name": "中证登",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "持股0.4739%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-hkgov",
+   "name": "香港特别行政区政府",
+   "short_name": "香港特区政府",
+   "type": "institution",
+   "status": "current",
+   "cluster": "root",
+   "importance": 1,
+   "summary": "持股0.0913%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jindu",
+   "name": "四川金舵投资有限责任公司",
+   "short_name": "四川金舵",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 1,
+   "summary": "持股0.0775%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jpmorgan",
+   "name": "摩根大通集团",
+   "short_name": "摩根大通",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 1,
+   "summary": "持股0.0623%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ctt",
+   "name": "泸州老窖文化旅游发展有限公司",
+   "short_name": "泸州老窖文旅",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 3,
+   "summary": "对外投资40%，文旅板块",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-tech",
+   "name": "泸州老窖科技创新有限公司",
+   "short_name": "泸州老窖科创",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 3,
+   "summary": "对外投资40%，科技创新板块",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-postdoc",
+   "name": "泸州老窖博士后工作站科创有限公司",
+   "short_name": "博士后科创",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "对外投资40%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-newretail",
+   "name": "泸州老窖新零售有限公司",
+   "short_name": "泸州老窖新零售",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "对外投资40%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ctt-zhonglv",
+   "name": "中旅泸州老窖文化旅游发展有限公司",
+   "short_name": "中旅老窖文旅",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "对外投资40%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sanrenxuan",
+   "name": "泸州三人炫酒业有限公司",
+   "short_name": "三人炫酒业",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 1,
+   "summary": "对外投资5%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-gujiu",
+   "name": "国久大数据股份有限公司",
+   "short_name": "国久股份",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "对外投资10%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sichuan-fazhan",
+   "name": "四川发展酒业投资有限公司",
+   "short_name": "四川发展酒业",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "对外投资42%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-baonuo",
+   "name": "泸州保诺生物科技有限公司",
+   "short_name": "保诺生物",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "对外投资100%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-lvyou",
+   "name": "泸州老窖旅游文化有限责任公司",
+   "short_name": "老窖旅游文化",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "对外投资83.3333%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-dianshang",
+   "name": "泸州老窖电子商务股份有限公司",
+   "short_name": "老窖电商",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "对外投资83%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jinsanjiao",
+   "name": "四川中国白酒金三角品牌运营发展股份有限公司",
+   "short_name": "金三角品牌",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 1,
+   "summary": "对外投资0.8333%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yangsheng",
+   "name": "泸州老窖养生酒业有限责任公司",
+   "short_name": "养生酒业",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "对外投资100%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-pinchuang",
+   "name": "泸州品创科技有限公司",
+   "short_name": "品创科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 2,
+   "summary": "对外投资100%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-guocao",
+   "name": "泸州老窖国窖文化旅行社有限责任公司",
+   "short_name": "国窖旅行社",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 1,
+   "summary": "对外投资83.3333%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-changong",
+   "name": "泸州老窖浓香永盛酒业销售有限公司",
+   "short_name": "浓香永盛",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 1,
+   "summary": "对外投资10%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-shengtong",
+   "name": "泸州老窖盛世龙腾酒业销售有限公司",
+   "short_name": "盛世龙腾",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 1,
+   "summary": "对外投资10%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yongsheng",
+   "name": "泸州老窖永盛酒业销售有限公司",
+   "short_name": "永盛酒业",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 1,
+   "summary": "对外投资90%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-guotai-junan",
+   "name": "国泰君安投资管理股份有限公司",
+   "short_name": "国泰君安投资",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 1,
+   "summary": "对外投资0.856%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-915105",
+   "name": "91510500733411050R",
+   "short_name": "白酒制造企业",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 1,
+   "summary": "对外投资20%",
+   "aliases": [],
+   "sources": [
+    "S-000568"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r1",
+   "from": "gov-luzhou-sasac",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 45.8887,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r2",
+   "from": "co-lzlj-group",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "直接持股",
+   "percent": 26.1275,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r3",
+   "from": "co-xinglu",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "直接持股",
+   "percent": 24.86,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r4",
+   "from": "co-lzlj-fazhan",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 6.0093,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r5",
+   "from": "gov-sc-czt",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 5.0987,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r6",
+   "from": "co-csfc",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "直接持股",
+   "percent": 1.51,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r7",
+   "from": "co-hkcc",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "直接持股",
+   "percent": 1.48,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r8",
+   "from": "co-hkex",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 1.48,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r9",
+   "from": "co-ruizhong",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "直接持股",
+   "percent": 1.36,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r10",
+   "from": "co-jiuzhou",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 0.816,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r11",
+   "from": "co-sse",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 0.755,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r12",
+   "from": "co-szse",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 0.755,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r13",
+   "from": "gov-mof",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 0.544,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": "co-baoxian",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 0.544,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r15",
+   "from": "co-csdc",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 0.4739,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r16",
+   "from": "gov-hkgov",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 0.0913,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r17",
+   "from": "co-jindu",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "直接持股",
+   "percent": 0.0775,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r18",
+   "from": "co-jpmorgan",
+   "to": "co-000568",
+   "type": "ownership",
+   "label": "间接持股",
+   "percent": 0.0623,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r19",
+   "from": "co-000568",
+   "to": "co-ctt",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 40.0,
+   "date": "2025-08-15",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r20",
+   "from": "co-000568",
+   "to": "co-tech",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 40.0,
+   "date": "2022-12-13",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r21",
+   "from": "co-000568",
+   "to": "co-postdoc",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 40.0,
+   "date": "2022-03-10",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r22",
+   "from": "co-000568",
+   "to": "co-newretail",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 40.0,
+   "date": "2021-05-26",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r23",
+   "from": "co-000568",
+   "to": "co-ctt-zhonglv",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 40.0,
+   "date": "2020-09-11",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r24",
+   "from": "co-000568",
+   "to": "co-sanrenxuan",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 5.0,
+   "date": "2020-03-13",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r25",
+   "from": "co-000568",
+   "to": "co-gujiu",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 10.0,
+   "date": "2016-10-13",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r26",
+   "from": "co-000568",
+   "to": "co-sichuan-fazhan",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 42.0,
+   "date": "2015-11-24",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r27",
+   "from": "co-000568",
+   "to": "co-baonuo",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 100.0,
+   "date": "2015-09-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r28",
+   "from": "co-000568",
+   "to": "co-lvyou",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 83.3333,
+   "date": "2015-06-10",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r29",
+   "from": "co-000568",
+   "to": "co-dianshang",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 83.0,
+   "date": "2014-07-28",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r30",
+   "from": "co-000568",
+   "to": "co-jinsanjiao",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 0.8333,
+   "date": "2013-02-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r31",
+   "from": "co-000568",
+   "to": "co-yangsheng",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 100.0,
+   "date": "2011-09-27",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r32",
+   "from": "co-000568",
+   "to": "co-pinchuang",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 100.0,
+   "date": "2009-01-21",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r33",
+   "from": "co-000568",
+   "to": "co-guocao",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 83.3333,
+   "date": "2007-12-29",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r34",
+   "from": "co-000568",
+   "to": "co-changong",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 10.0,
+   "date": "2005-12-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r35",
+   "from": "co-000568",
+   "to": "co-shengtong",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 10.0,
+   "date": "2005-12-29",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r36",
+   "from": "co-000568",
+   "to": "co-yongsheng",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 90.0,
+   "date": "2003-04-25",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r37",
+   "from": "co-000568",
+   "to": "co-guotai-junan",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 0.856,
+   "date": "2001-12-31",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  },
+  {
+   "id": "r38",
+   "from": "co-000568",
+   "to": "co-915105",
+   "type": "investment",
+   "label": "对外投资",
+   "percent": 20.0,
+   "date": "2001-11-26",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-000568"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-000568",
+   "title": "快查 持股穿透+对外投资(2026-12-04)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f1",
+   "title": "实控人穿透",
+   "text": "泸州老窖实际控制人为泸州市国有资产监督管理委员会，间接持股45.8887%。穿透路径包括：泸州市国资委→泸州市兴泸投资集团(90%)→泸州老窖(24.86%)；泸州市国资委→泸州老窖集团(67%)→泸州老窖(26.05%)；泸州市国资委→泸州发展控股(100%)→泸州老窖集团(23%)→泸州老窖(5.9915%)等。",
+   "sources": [
+    "S-000568"
+   ],
+   "entity_ids": [
+    "co-000568",
+    "gov-luzhou-sasac"
+   ]
+  },
+  {
+   "id": "f2",
+   "title": "股东结构",
+   "text": "穿透股东共18家，前五大股东：泸州市国资委(45.8887%)、泸州老窖集团(26.1275%)、兴泸投资(24.86%)、泸州发展控股(6.0093%)、四川省财政厅(5.0987%)。前三大合计持股超96%，股权高度集中。",
+   "sources": [
+    "S-000568"
+   ],
+   "entity_ids": [
+    "co-000568"
+   ]
+  },
+  {
+   "id": "f3",
+   "title": "对外投资布局",
+   "text": "对外投资32家，覆盖文旅(4家)、科技创新(3家)、生物科技(1家)、白酒销售(4家)、大数据(1家)等。控股型投资包括保诺生物(100%)、养生酒业(100%)、品创科技(100%)等。",
+   "sources": [
+    "S-000568"
+   ],
+   "entity_ids": [
+    "co-000568"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

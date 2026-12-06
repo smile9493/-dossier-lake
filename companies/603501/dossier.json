@@ -1,0 +1,1482 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "豪威集团｜资本网络调查",
+  "subtitle": "实控人虞仁荣控制链与半导体投资布局",
+  "root_id": "co-root",
+  "as_of": "2026-12-04",
+  "summary": "豪威集团(原韦尔股份)为全球前三CIS设计公司，实控人虞仁荣穿透持股30.0025%；北向8.98%、青岛国资约3.56%；2026年1月完成A+H双平台；对外投资52家，以全资半导体设计子公司群为主。",
+  "core_ids": [
+   "co-root"
+  ],
+  "language": "zh-CN"
+ },
+ "entities": [
+  {
+   "id": "co-root",
+   "name": "豪威集成电路(集团)股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "原韦尔股份(603501.SH)，2019年收购北京豪威(OmniVision)后转型为全球前三的图像传感器(CIS)设计公司，2025年6月更名豪威集团，2026年1月H股上市(0501.HK)。实控人虞仁荣。",
+   "short_name": "豪威集团",
+   "aliases": [
+    "韦尔股份",
+    "韦尔",
+    "OmniVision"
+   ],
+   "status": "current",
+   "fields": [
+    {
+     "label": "A股代码",
+     "value": "603501.SH",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "H股代码",
+     "value": "0501.HK",
+     "sources": [
+      "S5"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "9131000066244468X3",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "高文宝",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "126097.03万人民币",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2007-05-15",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册地",
+     "value": "中国(上海)自由贸易试验区龙东大道3000号",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "所属行业",
+     "value": "计算机、通信和其他电子设备制造业",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "员工人数",
+     "value": "6160",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025年实现营业总收入288.55亿元，同比增长12.14%；归母净利润40.45亿元，同比增长21.73%；基本每股收益3.37元。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-03-30"
+    },
+    {
+     "text": "2025年半导体设计业务收入238.00亿元。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-03-31"
+    },
+    {
+     "text": "2026年前三季度营业收入221.49亿元，同比增长1.68%；归母净利润22.99亿元，同比下降28.39%；研发费用22.29亿元。",
+     "sources": [
+      "S4"
+     ],
+     "date": "2026-11-16"
+    },
+    {
+     "text": "2026年上半年营业收入140.25亿元，同比增长0.49%；归母净利润12.20亿元，同比下降39.85%。",
+     "sources": [
+      "S4"
+     ],
+     "date": "2026-09-26"
+    },
+    {
+     "text": "2026年一季度营业收入64.14亿元，同比下降0.9%；归母净利润5.03亿元，同比下降41.9%；毛利率29.38%。",
+     "sources": [
+      "S4"
+     ],
+     "date": "2026-05-06"
+    },
+    {
+     "text": "2025年上半年营业收入139.56亿元，同比增长15.42%；归母净利润20.28亿元，同比增长48.34%。",
+     "sources": [
+      "S4"
+     ],
+     "date": "2025-08-29"
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S5"
+   ]
+  },
+  {
+   "id": "p-yurenrong",
+   "name": "虞仁荣",
+   "type": "person",
+   "importance": 1,
+   "summary": "豪威集团实控人，直接持股24.12%，通过绍兴韦豪基金等平台穿透合计30.0025%。宁波东方理工大学捐赠人。",
+   "fields": [
+    {
+     "label": "直接持股比例",
+     "value": "24.12%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "穿透合计持股",
+     "value": "30.0025%",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "直接持有豪威集团303,472,250股(24.12%)；通过青岛清恩→上海清恩→绍兴韦豪基金穿透至豪威集团的间接持股合计5.8903%。",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "date": "2026-12-04"
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "inv-weihou",
+   "name": "绍兴市韦豪股权投资基金合伙企业(有限合伙)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "虞仁荣控制的员工/投资持股平台，持股5.89%；GP为上海清恩资产管理合伙企业。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "5.89%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "GP",
+     "value": "上海清恩资产管理合伙企业(有限合伙)",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2017-12-12",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-qingien-sh",
+   "name": "上海清恩资产管理合伙企业(有限合伙)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "绍兴韦豪基金GP，虞仁荣持股91.67%；自身直接持股豪威集团5.8737%。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "5.8737%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-qingien-qd",
+   "name": "青岛清恩资产管理有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "上海清恩GP，虞仁荣持股91.67%。",
+   "fields": [],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "北向资金通道，持股8.98%(113,042,586股)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "8.98%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hkscc-nom",
+   "name": "香港中央结算(代理人)有限公司(HKSCC Nominees)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "H股名义持有人，持股4.03%(50,739,939股)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "4.03%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-dongFang",
+   "name": "宁波东方理工大学教育基金会",
+   "type": "investor",
+   "importance": 1,
+   "summary": "虞仁荣捐资创办的东方理工大学相关基金会，持股5.66%(71,200,100股)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "5.66%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hr",
+   "name": "青岛海丝民合半导体投资中心(有限合伙)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "青岛国资背景半导体基金，持股1.78%；GP青岛民和德元，穿透至青岛市国资委1.5054%。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "1.78%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-rongtong",
+   "name": "青岛融通民和投资中心(有限合伙)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "青岛国资背景基金，持股1.78%(22,375,676股)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "1.78%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inst-qdggzw",
+   "name": "青岛市人民政府国有资产监督管理委员会",
+   "type": "institution",
+   "importance": 1,
+   "summary": "通过青岛城投集团等路径穿透持有豪威集团约1.5508%。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "1.5508%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-cdtz",
+   "name": "青岛城市建设投资(集团)有限责任公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "青岛市国资委持股84.5745%的城投平台，间接参与豪威集团持股。",
+   "fields": [],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-majianqiu",
+   "name": "马剑秋",
+   "type": "person",
+   "importance": 1,
+   "summary": "个人股东，持股0.57%(7,207,900股)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "0.57%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inst-yurenrong-edu",
+   "name": "宁波市虞仁荣教育基金会",
+   "type": "institution",
+   "importance": 1,
+   "summary": "虞仁荣教育基金会，持股0.48%(6,090,410股)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "0.48%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-haowei-north",
+   "name": "豪威北方集成电路有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "豪威集团全资子公司(100%)，天津，集成电路设计。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2022-05-12",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-anhao",
+   "name": "安豪微电子(浙江)有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，浙江，集成电路设计。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2022-05-11",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-puxin",
+   "name": "豪威璞芯(上海)微电子有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，上海，微电子。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2022-01-07",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-xinghao",
+   "name": "兴豪通信技术(浙江)有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股45.8532%，浙江，通信/集成电路。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "45.8532%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2022-05-26",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-huahui",
+   "name": "华慧豪威(西安)科技有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股40%，陕西，半导体。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "40%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2025-08-28",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-chuangyuan",
+   "name": "重庆创元智航科技有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股24%，重庆，AI/集成电路设计。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "24%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2025-11-14",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-xinzhuo",
+   "name": "芯卓科技(浙江)有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股4.0966%，浙江，半导体材料/设备。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "4.0966%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2023-02-23",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-shenji",
+   "name": "安徽神玑技术有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股2.3165%，安徽，集成电路设计。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "2.3165%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2025-06-17",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-weidao",
+   "name": "绍兴豪威微显示技术股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股99%，浙江绍兴，微显示/集成电路制造，注册资本10.1亿元。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "99%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2022-12-12",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-dahe",
+   "name": "上海道禾产新私募投资基金合伙企业(有限合伙)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "豪威集团参股的私募股权基金(71.2251%)，上海。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "71.2251%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-bjhaowei",
+   "name": "北京豪威科技有限公司(OmniVision)",
+   "type": "company",
+   "importance": 1,
+   "summary": "2019年被韦尔股份收购的全球前三CIS设计公司，构成豪威集团核心资产；现为集团体内业务不再单独持股。",
+   "fields": [],
+   "status": "historical",
+   "facts": [
+    {
+     "text": "2019年完成对北京豪威科技有限公司(全球前三大图像传感器芯片设计公司)的收购。",
+     "sources": [
+      "S6"
+     ],
+     "date": "2019-12-31"
+    }
+   ],
+   "sources": [
+    "S6"
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r01",
+   "from": "p-yurenrong",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "直接持股24.12%",
+   "percent": 24.12,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r02",
+   "from": "inv-weihou",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "绍兴韦豪基金持股5.89%",
+   "percent": 5.89,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r03",
+   "from": "inv-qingien-sh",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "上海清恩直接持股5.8737%",
+   "percent": 5.8737,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r04",
+   "from": "inv-qingien-qd",
+   "to": "inv-qingien-sh",
+   "type": "ownership",
+   "label": "青岛清恩持上海清恩99.723%",
+   "percent": 99.723,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r05",
+   "from": "p-yurenrong",
+   "to": "inv-qingien-qd",
+   "type": "ownership",
+   "label": "虞仁荣持青岛清恩91.67%",
+   "percent": 91.67,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r06",
+   "from": "p-yurenrong",
+   "to": "inv-weihou",
+   "type": "ownership",
+   "label": "虞仁荣穿透持绍兴韦豪99.723%",
+   "percent": 99.723,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r07",
+   "from": "inv-hkscc",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "北向资金持股8.98%",
+   "percent": 8.98,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r08",
+   "from": "inv-hkscc-nom",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "H股名义持有人持股4.03%",
+   "percent": 4.03,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r09",
+   "from": "inv-dongFang",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "东方理工教育基金会持股5.66%",
+   "percent": 5.66,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r10",
+   "from": "inv-hr",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "青岛海丝民合持股1.78%",
+   "percent": 1.78,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r11",
+   "from": "inv-rongtong",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "青岛融通民和持股1.78%",
+   "percent": 1.78,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r12",
+   "from": "inst-qdggzw",
+   "to": "inv-hr",
+   "type": "ownership",
+   "label": "青岛国资穿透青岛海丝民合99.9999%",
+   "percent": 99.9999,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r13",
+   "from": "inst-qdggzw",
+   "to": "inv-cdtz",
+   "type": "ownership",
+   "label": "青岛国资委持青岛城投100%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": "inv-cdtz",
+   "to": "inv-hr",
+   "type": "ownership",
+   "label": "青岛城投持青岛海丝民合84.5745%",
+   "percent": 84.5745,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r15",
+   "from": "inv-majianqiu",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "个人股东马剑秋0.57%",
+   "percent": 0.57,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r16",
+   "from": "inst-yurenrong-edu",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "虞仁荣教育基金会0.48%",
+   "percent": 0.48,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r17",
+   "from": "co-root",
+   "to": "co-haowei-north",
+   "type": "investment",
+   "label": "全资子公司",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r18",
+   "from": "co-root",
+   "to": "co-anhao",
+   "type": "investment",
+   "label": "全资子公司",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r19",
+   "from": "co-root",
+   "to": "co-puxin",
+   "type": "investment",
+   "label": "全资子公司",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r20",
+   "from": "co-root",
+   "to": "co-xinghao",
+   "type": "investment",
+   "label": "持股45.8532%",
+   "percent": 45.8532,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r21",
+   "from": "co-root",
+   "to": "co-huahui",
+   "type": "investment",
+   "label": "持股40%",
+   "percent": 40.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r22",
+   "from": "co-root",
+   "to": "co-chuangyuan",
+   "type": "investment",
+   "label": "持股24%",
+   "percent": 24.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r23",
+   "from": "co-root",
+   "to": "co-xinzhuo",
+   "type": "investment",
+   "label": "持股4.0966%",
+   "percent": 4.0966,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r24",
+   "from": "co-root",
+   "to": "co-shenji",
+   "type": "investment",
+   "label": "持股2.3165%",
+   "percent": 2.3165,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r25",
+   "from": "co-root",
+   "to": "co-weidao",
+   "type": "investment",
+   "label": "持股99%",
+   "percent": 99.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r26",
+   "from": "co-root",
+   "to": "inv-dahe",
+   "type": "investment",
+   "label": "参股道禾产新基金71.2251%",
+   "percent": 71.2251,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r27",
+   "from": "co-root",
+   "to": "co-bjhaowei",
+   "type": "investment",
+   "label": "2019年收购北京豪威构成核心资产",
+   "percent": null,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S6"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "同花顺·快查-工商穿透(股东/对外投资)",
+   "url": "https://open.kuaicha365.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S2",
+   "title": "企查查-实际控制人",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S3",
+   "title": "豪威集团2025年年度报告(巨潮资讯)",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225055209.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S4",
+   "title": "豪威集团2026年定期业绩公告(财联社/新浪财经)",
+   "url": "https://www.cls.cn/detail/2130484",
+   "kind": "media",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S5",
+   "title": "豪威集团H股上市公告(东方财富)",
+   "url": "https://wap.eastmoney.com/a/202512313607032193.html",
+   "kind": "media",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S6",
+   "title": "证券日报-韦尔股份更名报道",
+   "url": "https://www.zqrb.cn/gscy/gongsi/2025-06-16/A1750064129607.html",
+   "kind": "media",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S7",
+   "title": "本地行情库 market.duckdb 实测(年度序列/流动性)",
+   "url": "#source-S7",
+   "kind": "analysis",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f1",
+   "title": "实控人虞仁荣穿透持股30.0025%",
+   "text": "虞仁荣直接持股24.12%(303,472,250股)，通过青岛清恩→上海清恩→绍兴韦豪基金穿透合计30.0025%，为唯一实控人；宁波东方理工大学教育基金会(虞仁荣捐资创办)另持5.66%。",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "entity_ids": [
+    "co-root",
+    "p-yurenrong"
+   ]
+  },
+  {
+   "id": "f2",
+   "title": "2025年营收288.55亿(+12.14%)、归母40.45亿(+21.73%)",
+   "text": "2026年起业绩承压：前三季归母22.99亿(-28.39%)，主因CIS周期下行与研发投入加大(前三季研发费用22.29亿)。",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f3",
+   "title": "A+H双平台：2026-01-12 H股上市募资近48亿港元",
+   "text": "2025年6月更名豪威集团，2026年1月12日登陆港交所(0501.HK)，此前2023年11月已在瑞士发行GDR。",
+   "sources": [
+    "S5",
+    "S6"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f4",
+   "title": "股东结构：北向8.98%+H股名义4.03%+国资平台1.78%",
+   "text": "香港中央结算(北向)8.98%、HKSCC Nominees(H股)4.03%、青岛国资两只基金合计约3.56%(穿透青岛市国资委约1.5508%)；回购专户0.7%、华夏半导体芯片ETF 0.57%。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f5",
+   "title": "对外投资52家：全资半导体设计子公司群+产业基金",
+   "text": "豪威北方/安豪微电子/豪威璞芯三家100%全资，另有绍兴豪威微显示99%、兴豪通信45.85%、华慧豪威西安40%、重庆创元智航24%等新设平台，参股道禾产新基金71.23%。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "sec-overview",
+   "title": "公司概览",
+   "blocks": [
+    {
+     "title": "主营业务",
+     "text": "图像传感器(CIS)设计全球前三(2019年收购北京豪威/OmniVision后确立)，业务覆盖手机、汽车、AI眼镜与新兴消费电子；2025年更名豪威集成电路(集团)股份有限公司，突出集成电路设计集团定位。",
+     "sources": [
+      "S3",
+      "S6"
+     ]
+    },
+    {
+     "title": "年度序列(2019-2026,年末口径)",
+     "text": "2019股价143.4元/PE 4422.6；2020年231.1元；2021年310.77元(高点)；2022年77.09元(-75%周期底)；2023年106.71元；2024年104.41元；2025年125.9元；2026年83.91元。PB从2021年18.03回落至2026年3.20。",
+     "sources": [
+      "S7"
+     ],
+     "table": {
+      "headers": [
+       "年度",
+       "收盘价(元)",
+       "PE",
+       "PB",
+       "股息率"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "143.40",
+         "4422.6",
+         "16.21",
+         "0.0662"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "231.10",
+         "97.5",
+         "19.39",
+         "0.0301"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "310.77",
+         "60.4",
+         "18.03",
+         "0.1006"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "77.09",
+         "29.4",
+         "4.72",
+         "0.4996"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "106.71",
+         "—",
+         "6.19",
+         "0.0765"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "104.41",
+         "49.5",
+         "5.72",
+         "0.3210"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "125.90",
+         "36.6",
+         "5.64",
+         "0.4903"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "83.91",
+         "33.7",
+         "3.20",
+         "0.5947"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "流动性实测",
+     "text": "日均成交额19.68亿元，日均换手率1.767%，自由流通市值1341亿元(本地行情库实测口径)。",
+     "sources": [
+      "S7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sec-network",
+   "title": "资本网络",
+   "blocks": [
+    {
+     "title": "控制链：虞仁荣→持股平台→豪威集团",
+     "text": "虞仁荣直接持股24.12%，并持青岛清恩91.67%→上海清恩99.723%→绍兴韦豪基金99.723%→豪威集团5.89%，穿透合计30.0025%(企查查与快查双库一致)。",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "title": "股东结构拆分",
+     "text": "实控人系30.00%；北向8.98%；虞仁荣系基金5.89%+东方理工基金会5.66%+虞仁荣教育基金会0.48%；H股名义4.03%；青岛国资系约3.56%；回购专户0.70%；华夏半导体芯片ETF 0.57%；个人股东0.57%。",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "title": "向下投资：全资子公司群与新设平台",
+     "text": "豪威北方(天津,100%)、安豪微电子(浙江,100%)、豪威璞芯(上海,100%)为全资设计子公司；2022年后新设绍兴豪威微显示(99%,注册资本10.1亿)、兴豪通信(45.85%)、华慧豪威西安(40%,2025-08)、重庆创元智航(24%,2025-11)、安徽神玑(2.32%,2025-06)等，覆盖微显示/通信/AI设计方向。",
+     "sources": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "question": "虞仁荣合计控制多少股权？",
+   "answer": "直接24.12%+绍兴韦豪基金5.8903%=穿透合计30.0025%(快查穿透链与企查查实控人结论一致)。",
+   "why_it_matters": "控制链是判断公司治理与虞仁荣系资本运作的起点。",
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "2026年业绩为何下滑？",
+   "answer": "前三季营收221.49亿(+1.68%)但归母22.99亿(-28.39%)，研发费用22.29亿高增+CIS周期下行共同压制利润(据定期报告与研报转述)。",
+   "why_it_matters": "区分收入韧性与利润率压力。",
+   "sources": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "A+H后股东结构如何变化？",
+   "answer": "H股名义持有人HKSCC Nominees持4.03%，北向8.98%；H股募资近48亿港元投向研发与产业链(据上市公告)。",
+   "why_it_matters": "双平台资本结构影响后续融资与股权稀释。",
+   "sources": [
+    "S1",
+    "S5"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2007-05-15",
+   "title": "公司前身设立",
+   "text": "上海韦尔半导体股份有限公司前身设立于上海自贸区。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2017-05-04",
+   "title": "A股上市",
+   "text": "韦尔股份在上交所上市(603501.SH)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S5"
+   ]
+  },
+  {
+   "date": "2019-12-31",
+   "title": "完成收购北京豪威",
+   "text": "完成对全球前三大图像传感器设计公司北京豪威(OmniVision)的收购，转型CIS设计。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S6"
+   ]
+  },
+  {
+   "date": "2023-11-01",
+   "title": "GDR瑞士上市",
+   "text": "全球存托凭证在瑞士证券交易所上市。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S5"
+   ]
+  },
+  {
+   "date": "2025-06-16",
+   "title": "更名豪威集团",
+   "text": "公司名称变更为豪威集成电路(集团)股份有限公司，英文名OmniVision Integrated Circuits (Group) Co., Ltd.。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S6"
+   ]
+  },
+  {
+   "date": "2025-06-27",
+   "title": "递交H股上市申请",
+   "text": "向香港联交所递交H股发行上市申请。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S5"
+   ]
+  },
+  {
+   "date": "2026-01-12",
+   "title": "H股上市",
+   "text": "豪威集团登陆港交所(0501.HK)，最高募资总额近48亿港元。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S5"
+   ]
+  },
+  {
+   "date": "2026-03-30",
+   "title": "2025年报披露",
+   "text": "2025年营收288.55亿元(+12.14%)，归母净利润40.45亿元(+21.73%)，拟10派1元。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "date": "2026-09-26",
+   "title": "2026年中报",
+   "text": "2026H1营收140.25亿元(+0.49%)，归母净利润12.20亿元(-39.85%)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S4"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "288.55亿元",
+   "detail": "同比+12.14%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "40.45亿元",
+   "detail": "同比+21.73%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "实控人穿透持股",
+   "value": "30.0025%",
+   "detail": "虞仁荣",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "label": "自由流通市值",
+   "value": "1341亿元",
+   "detail": "本地行情库实测",
+   "sources": [
+    "S7"
+   ]
+  }
+ ]
+}

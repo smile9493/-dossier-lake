@@ -1,0 +1,1255 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国电信 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（一司一档·独立圆心）",
+  "root_id": "co-chinatelecom",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "国资委—中国电信集团(100%)—股份(63.9%,穿透65.2%,含国网英大0.48%/国新0.82%); 广东省广晟5.24%/浙江财开2.34%/江苏国信1.05%/福建投资1.01%地方国资参股; H股结算代理人15.08%; 对外投资total=184以云/AI/量子/安全科技子公司为主。",
+  "core_ids": [
+   "co-chinatelecom",
+   "gov-sasac",
+   "inv-ctg-group"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-chinatelecom",
+   "name": "中国电信股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H上市电信运营商(601728.SH/00728.HK); 实控国务院国资委(经中国电信集团)",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG",
+    "S-601728-WEB",
+    "S-601728-MKT"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:pxNone; 2020:pxNone; 2021:px4.33/PE15.6/PB0.9296; 2022:px4.19/PE14.1/PB0.8978/股息率6.9212%; 2023:px5.41/PE16.4/PB1.1269/股息率4.0518%; 2024:px7.22/PE20.2/PB1.4733/股息率3.5609%; 2025:px6.3/PE16.7/PB1.2584/股息率4.3476%; 2026:px7.34/PE23.5/PB1.4479/股息率3.4251%",
+     "sources": [
+      "S-601728-MKT"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2022:-3.23%; 2023:29.12%; 2024:33.46%; 2025:-12.74%; 2026:16.51%",
+     "sources": [
+      "S-601728-MKT"
+     ]
+    }
+   ],
+   "short_name": "中国电信"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "终极实控人; 持中国电信集团100%, 穿透合计65.2%",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国资委→电信集团100%→股份63.9%,穿透65.2%",
+     "sources": [
+      "S-601728-REG"
+     ]
+    }
+   ],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "inv-ctg-group",
+   "name": "中国电信集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "控股股东; 国有独资; 直接持股份63.9%",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份63.9%; 国资委持集团100%",
+     "sources": [
+      "S-601728-REG"
+     ]
+    }
+   ],
+   "short_name": "中国电信集团"
+  },
+  {
+   "id": "gov-guangdong",
+   "name": "广东省人民政府/广东省财政厅",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "经广晟控股持5.24%(穿透4.716%+0.524%)",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "广东省政府→广晟90%→股份5.24%",
+     "sources": [
+      "S-601728-REG"
+     ]
+    }
+   ],
+   "short_name": "广东省国资"
+  },
+  {
+   "id": "gov-zhejiang",
+   "name": "浙江省财政厅",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 2,
+   "summary": "经浙江省财开集团持2.34%",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "浙江财政厅→财开集团100%→股份2.34%",
+     "sources": [
+      "S-601728-REG"
+     ]
+    }
+   ],
+   "short_name": "浙江省财政厅"
+  },
+  {
+   "id": "gov-jiangsu",
+   "name": "江苏省人民政府国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 2,
+   "summary": "经江苏省国信集团持1.05%",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "江苏国资委→国信集团100%→股份1.05%",
+     "sources": [
+      "S-601728-REG"
+     ]
+    }
+   ],
+   "short_name": "江苏省国资委"
+  },
+  {
+   "id": "gov-fujian",
+   "name": "福建省人民政府国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 2,
+   "summary": "经福建省投资开发集团持1.01%",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "福建国资委→投资开发集团→股份1.01%",
+     "sources": [
+      "S-601728-REG"
+     ]
+    }
+   ],
+   "short_name": "福建省国资委"
+  },
+  {
+   "id": "inv-hk-agent-ct",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 4,
+   "summary": "H股结算代理人持15.08%",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "H股结算代理人"
+  },
+  {
+   "id": "inv-guangsheng",
+   "name": "广东省广晟控股集团有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 3,
+   "summary": "持股份5.24%",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "广晟控股"
+  },
+  {
+   "id": "inv-zj-fin",
+   "name": "浙江省财开集团有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股份2.34%",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "浙江财开"
+  },
+  {
+   "id": "inv-js-guoxin",
+   "name": "江苏省国信集团有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股份1.05%",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "江苏国信"
+  },
+  {
+   "id": "inv-fj-invest",
+   "name": "福建省投资开发集团有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股份1.01%",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "福建投资开发"
+  },
+  {
+   "id": "co-tianyi-cloud",
+   "name": "天翼云科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 4,
+   "summary": "云计算核心平台(集团/股份体系)",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "天翼云"
+  },
+  {
+   "id": "co-ct-ai",
+   "name": "中电信人工智能科技(北京)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "持88.9725%AI平台(注册资本33.7亿)",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "电信AI"
+  },
+  {
+   "id": "co-ct-quantum",
+   "name": "中电信量子信息科技集团有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "100%持股量子科技(注册资本30亿)",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "量子科技集团"
+  },
+  {
+   "id": "co-tianyi-video",
+   "name": "天翼视联科技股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股视频科技",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "天翼视联"
+  },
+  {
+   "id": "co-ct-翼金",
+   "name": "中电信翼金科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股金融科技",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "翼金科技"
+  },
+  {
+   "id": "co-ct-yikang",
+   "name": "中电信翼康科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股健康科技",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "翼康科技"
+  },
+  {
+   "id": "co-ct-zhengzheng",
+   "name": "中电信数政科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股数字政务",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "数政科技"
+  },
+  {
+   "id": "co-tianyi-security",
+   "name": "天翼安全科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股网络安全",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "天翼安全"
+  },
+  {
+   "id": "co-tiantong-sat",
+   "name": "天通卫星科技(深圳)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股卫星通信",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "天通卫星"
+  },
+  {
+   "id": "co-hefei-suanli",
+   "name": "合肥市数算科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股21.6449%算力",
+   "aliases": [],
+   "sources": [
+    "S-601728-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "合肥数算"
+  },
+  {
+   "id": "co-ct-service",
+   "name": "中国通信服务股份有限公司(00552.HK)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "集团港股工程服务上市平台",
+   "aliases": [],
+   "sources": [
+    "S-601728-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中通服"
+  },
+  {
+   "id": "p-keruiwen",
+   "name": "柯瑞文",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 4,
+   "summary": "董事长/CEO; 兼电信集团董事长; 高级工程师、工商管理博士",
+   "aliases": [],
+   "sources": [
+    "S-601728-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、执行董事、CEO; 电信集团董事长",
+     "sources": [
+      "S-601728-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2012-05-30 至 2029-05-19",
+     "sources": [
+      "S-601728-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "751100元",
+     "sources": [
+      "S-601728-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、执行董事、首席执行官",
+   "career": [
+    {
+     "date": "2012-05-30",
+     "title": "董事长（现任）",
+     "text": "历任江西省电信总经理、集团市场部经理、人力资源部主任、集团副总经理/总经理。",
+     "sources": [
+      "S-601728-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liuguiqing",
+   "name": "刘桂清",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "总裁/COO; 兼电信集团董事/总经理; 教授级高工、工学博士",
+   "aliases": [],
+   "sources": [
+    "S-601728-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总裁、执行董事、COO; 电信集团董事、总经理",
+     "sources": [
+      "S-601728-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2019-08-19 至 2029-05-19",
+     "sources": [
+      "S-601728-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "732600元",
+     "sources": [
+      "S-601728-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "总裁、执行董事、首席运营官",
+   "career": [
+    {
+     "date": "2019-08-19",
+     "title": "总裁（现任）",
+     "text": "历任中国联通湖南/江苏分公司总经理、电信集团副总经理/总法律顾问。",
+     "sources": [
+      "S-601728-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liyinghui",
+   "name": "李英辉",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "执行副总裁/财务总监; 正高级会计师",
+   "aliases": [],
+   "sources": [
+    "S-601728-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行副总裁、执行董事、财务总监",
+     "sources": [
+      "S-601728-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2022-04-26 至 2029-05-19",
+     "sources": [
+      "S-601728-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "675700元",
+     "sources": [
+      "S-601728-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行副总裁、执行董事、财务总监",
+   "career": [
+    {
+     "date": "2022-04-26",
+     "title": "执行副总裁（现任）",
+     "text": "历任华能集团财务部副主任、财务与资产管理部主任。",
+     "sources": [
+      "S-601728-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-tangke",
+   "name": "唐珂",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 2,
+   "summary": "执行副总裁; 高级会计师、经济学硕士",
+   "aliases": [],
+   "sources": [
+    "S-601728-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行副总裁、执行董事; 电信集团董事",
+     "sources": [
+      "S-601728-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2021-11-29 至 2029-05-19",
+     "sources": [
+      "S-601728-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "682400元",
+     "sources": [
+      "S-601728-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行副总裁、执行董事",
+   "career": [
+    {
+     "date": "2021-11-29",
+     "title": "执行副总裁（现任）",
+     "text": "历任电信安徽/广东分公司总经理、集团财务部总经理、集团副总经理。",
+     "sources": [
+      "S-601728-PER"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "cr1",
+   "from": "gov-sasac",
+   "to": "inv-ctg-group",
+   "type": "ownership",
+   "label": "国资委持中国电信集团100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "cr2",
+   "from": "inv-ctg-group",
+   "to": "co-chinatelecom",
+   "type": "ownership",
+   "label": "电信集团持股份63.9%(控股股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 63.9
+  },
+  {
+   "id": "cr3",
+   "from": "gov-sasac",
+   "to": "co-chinatelecom",
+   "type": "ownership",
+   "label": "国资委穿透合计65.2%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 65.2
+  },
+  {
+   "id": "cr4",
+   "from": "gov-guangdong",
+   "to": "co-chinatelecom",
+   "type": "investment",
+   "label": "广东省国资经广晟持5.24%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 5.24
+  },
+  {
+   "id": "cr5",
+   "from": "gov-zhejiang",
+   "to": "co-chinatelecom",
+   "type": "investment",
+   "label": "浙江财开持2.34%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 2.34
+  },
+  {
+   "id": "cr6",
+   "from": "gov-jiangsu",
+   "to": "co-chinatelecom",
+   "type": "investment",
+   "label": "江苏国信持1.05%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 1.05
+  },
+  {
+   "id": "cr7",
+   "from": "gov-fujian",
+   "to": "co-chinatelecom",
+   "type": "investment",
+   "label": "福建投资开发持1.01%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 1.01
+  },
+  {
+   "id": "hr_inv-hk-agent-ct",
+   "from": "inv-hk-agent-ct",
+   "to": "co-chinatelecom",
+   "type": "investment",
+   "label": "H股结算代理人持15.08%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 15.08
+  },
+  {
+   "id": "hr_inv-guangsheng",
+   "from": "inv-guangsheng",
+   "to": "co-chinatelecom",
+   "type": "investment",
+   "label": "广晟控股持5.24%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 5.24
+  },
+  {
+   "id": "hr_inv-zj-fin",
+   "from": "inv-zj-fin",
+   "to": "co-chinatelecom",
+   "type": "investment",
+   "label": "浙江财开持2.34%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 2.34
+  },
+  {
+   "id": "hr_inv-js-guoxin",
+   "from": "inv-js-guoxin",
+   "to": "co-chinatelecom",
+   "type": "investment",
+   "label": "江苏国信持1.05%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 1.05
+  },
+  {
+   "id": "hr_inv-fj-invest",
+   "from": "inv-fj-invest",
+   "to": "co-chinatelecom",
+   "type": "investment",
+   "label": "福建投资开发持1.01%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 1.01
+  },
+  {
+   "id": "or_co-tianyi-cloud",
+   "from": "co-chinatelecom",
+   "to": "co-tianyi-cloud",
+   "type": "ownership",
+   "label": "持None%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ]
+  },
+  {
+   "id": "or_co-ct-ai",
+   "from": "co-chinatelecom",
+   "to": "co-ct-ai",
+   "type": "ownership",
+   "label": "持88.9725%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 88.9725
+  },
+  {
+   "id": "or_co-ct-quantum",
+   "from": "co-chinatelecom",
+   "to": "co-ct-quantum",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-tianyi-video",
+   "from": "co-chinatelecom",
+   "to": "co-tianyi-video",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-ct-翼金",
+   "from": "co-chinatelecom",
+   "to": "co-ct-翼金",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-ct-yikang",
+   "from": "co-chinatelecom",
+   "to": "co-ct-yikang",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-ct-zhengzheng",
+   "from": "co-chinatelecom",
+   "to": "co-ct-zhengzheng",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-tianyi-security",
+   "from": "co-chinatelecom",
+   "to": "co-tianyi-security",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-tiantong-sat",
+   "from": "co-chinatelecom",
+   "to": "co-tiantong-sat",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-hefei-suanli",
+   "from": "co-chinatelecom",
+   "to": "co-hefei-suanli",
+   "type": "investment",
+   "label": "持21.6449%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "percent": 21.6449
+  },
+  {
+   "id": "sr_co-ct-service",
+   "from": "gov-sasac",
+   "to": "co-ct-service",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 中通服",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-WEB"
+   ]
+  },
+  {
+   "id": "pr_p-keruiwen",
+   "from": "p-keruiwen",
+   "to": "co-chinatelecom",
+   "type": "employment",
+   "label": "柯瑞文·董事长、执行董事、首席执行官",
+   "date": "2012-05-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-PER"
+   ]
+  },
+  {
+   "id": "pr_p-liuguiqing",
+   "from": "p-liuguiqing",
+   "to": "co-chinatelecom",
+   "type": "employment",
+   "label": "刘桂清·总裁、执行董事、首席运营官",
+   "date": "2019-08-19",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-PER"
+   ]
+  },
+  {
+   "id": "pr_p-liyinghui",
+   "from": "p-liyinghui",
+   "to": "co-chinatelecom",
+   "type": "employment",
+   "label": "李英辉·执行副总裁、执行董事、财务总监",
+   "date": "2022-04-26",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-PER"
+   ]
+  },
+  {
+   "id": "pr_p-tangke",
+   "from": "p-tangke",
+   "to": "co-chinatelecom",
+   "type": "employment",
+   "label": "唐珂·执行副总裁、执行董事",
+   "date": "2021-11-29",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601728-PER"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-601728-REG",
+   "title": "快查企业数据引擎：中国电信股份有限公司穿透股东/对外投资/十大股东/董监高（工商登记口径）",
+   "url": "#source-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "快查穿透total=21, 对外投资total=184, 董监高total=14"
+  },
+  {
+   "id": "S-601728-MKT",
+   "title": "本地行情库 market.duckdb：中国电信 8年年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "excerpt": "daily_bars + valuation_daily 预生成快照"
+  },
+  {
+   "id": "S-601728-WEB",
+   "title": "中国电信股份有限公司官网/上交所公司信息",
+   "url": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=601728",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "上海证券交易所",
+   "excerpt": "中国电信A+H上市,集团有限公司为控股股东"
+  },
+  {
+   "id": "S-601728-PER",
+   "title": "快查上市企业董监高（职务/任职起止/履历/薪酬/持股，公开披露口径）",
+   "url": "#source-PERSON-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "个人维度仅采公开披露/官方登记; 未采集隐私字段"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "向上穿透：国资委—中国电信集团—股份 + 地方国资参股",
+   "text": "国资委持电信集团100%,集团持股份63.9%,国资委穿透65.2%(含国网英大0.48%/国新宏盛0.82%); 广东省广晟5.24%、浙江财开2.34%、江苏国信1.05%、福建投资1.01%等地方国资参股。",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "entity_ids": [
+    "co-chinatelecom",
+    "gov-sasac",
+    "inv-ctg-group"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "向下全量对外投资total=184：云/AI/量子/安全科技矩阵",
+   "text": "控股天翼云; 持中电信AI 88.9725%、量子科技集团100%(30亿)、天翼视联100%、翼金/翼康/数政科技100%、天翼安全100%、天通卫星100%; 参股合肥数算21.6449%。",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "entity_ids": [
+    "co-chinatelecom",
+    "co-tianyi-cloud",
+    "co-ct-ai"
+   ]
+  },
+  {
+   "id": "f-group",
+   "title": "横向集团矩阵：中通服等港股平台",
+   "text": "中国电信集团旗下中国通信服务(00552.HK)为工程服务港股上市平台; 云/AI/量子科技为主要未上市平台。",
+   "sources": [
+    "S-601728-REG",
+    "S-601728-WEB"
+   ],
+   "entity_ids": [
+    "co-chinatelecom",
+    "co-ct-service"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型：央企集团绝对控股+地方国资+H股",
+   "text": "电信集团63.9%,H股结算代理人15.08%,广东省广晟5.24%,浙江省财开2.34%,江苏省国信1.05%,福建省投资1.01%; 无自然人进入前十。",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "entity_ids": [
+    "co-chinatelecom",
+    "inv-hk-agent-ct"
+   ]
+  },
+  {
+   "id": "f-oversea",
+   "title": "境外层：00728.HK + 中通服港股平台",
+   "text": "中国电信A+H(00728.HK); 集团旗下中通服(00552.HK); H股经香港中央结算(代理人)持15.08%,下层CCASS不公开为边界。",
+   "sources": [
+    "S-601728-REG",
+    "S-601728-WEB"
+   ],
+   "entity_ids": [
+    "co-chinatelecom",
+    "co-ct-service",
+    "inv-hk-agent-ct"
+   ]
+  },
+  {
+   "id": "f-xverify",
+   "title": "多源交叉：电信集团控股与A+H上市上交所确认",
+   "text": "快查穿透电信集团63.9%/国资委65.2%与上交所公司信息(601728 A+H)一致; H股00728经结算代理人15.08%记录。",
+   "sources": [
+    "S-601728-REG",
+    "S-601728-WEB"
+   ],
+   "entity_ids": [
+    "co-chinatelecom"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy",
+   "title": "个人维度隐私边界声明",
+   "text": "本档案个人维度仅采公开披露/官方登记(上市公司董监高法定披露、公开履历、权威报道),逐条标注来源与访问日期; 未采集身份证号、住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容、非公开健康/财务信息; 敏感判断标candidate待核,符合《个人信息保护法》合理范围,仅用于尽职调查必要范围。",
+   "sources": [
+    "S-601728-PER"
+   ],
+   "entity_ids": [
+    "co-chinatelecom"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:pxNone; 2020:pxNone; 2021:px4.33/PE15.6/PB0.9296; 2022:px4.19/PE14.1/PB0.8978/股息率6.9212%; 2023:px5.41/PE16.4/PB1.1269/股息率4.0518%; 2024:px7.22/PE20.2/PB1.4733/股息率3.5609%; 2025:px6.3/PE16.7/PB1.2584/股息率4.3476%; 2026:px7.34/PE23.5/PB1.4479/股息率3.4251%。由收盘价自算年度收益率: 2022:-3.23%; 2023:29.12%; 2024:33.46%; 2025:-12.74%; 2026:16.51%。流动性: 日均成交额8.11亿元, 换手率0.167%, 自由流通市值5698.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-601728-MKT"
+   ],
+   "entity_ids": [
+    "co-chinatelecom"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "id": "q-auto-1",
+   "question": "实际控制人是谁?",
+   "answer": "国务院国资委,经中国电信集团(100%)持有股份63.9%,穿透65.2%。",
+   "sources": [
+    "S-601728-REG"
+   ]
+  },
+  {
+   "id": "q-auto-2",
+   "question": "有哪些地方国资参股?",
+   "answer": "广东省广晟5.24%、浙江财开2.34%、江苏国信1.05%、福建投资开发1.01%。",
+   "sources": [
+    "S-601728-REG"
+   ]
+  }
+ ],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2002-09-10",
+   "title": "中国电信股份有限公司设立",
+   "text": "注册地北京。",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "entity_ids": [
+    "co-chinatelecom"
+   ]
+  },
+  {
+   "date": "2003-11-01",
+   "title": "H股上市(00728.HK)",
+   "text": "港交所上市。",
+   "sources": [
+    "S-601728-WEB"
+   ],
+   "entity_ids": [
+    "co-chinatelecom"
+   ]
+  },
+  {
+   "date": "2021-08-20",
+   "title": "A股上市(601728.SH)",
+   "text": "上交所上市,完成A+H。",
+   "sources": [
+    "S-601728-WEB"
+   ],
+   "entity_ids": [
+    "co-chinatelecom"
+   ]
+  },
+  {
+   "date": "2023-05-26",
+   "title": "中电信量子信息科技集团成立",
+   "text": "注册资本30亿,布局量子科技。",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "entity_ids": [
+    "co-ct-quantum"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "十大股东报告期",
+   "text": "电信集团63.9%,H股结算15.08%,广晟5.24%。",
+   "sources": [
+    "S-601728-REG"
+   ],
+   "entity_ids": [
+    "co-chinatelecom"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "4.19–7.34元",
+   "sources": [
+    "S-601728-MKT"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=6; 缺失年份如实留空"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 23.5 / PB 1.4479 / 股息率 3.4251%",
+   "sources": [
+    "S-601728-MKT"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额8.11亿元 · 换手率0.167% · 自由流通市值5698.0亿元",
+   "sources": [
+    "S-601728-MKT"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ]
+}

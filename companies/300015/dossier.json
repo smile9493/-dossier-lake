@@ -1,0 +1,1102 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "爱尔眼科｜资本网络调查",
+  "subtitle": "陈邦爱尔医疗平台控制链与医院网络布局",
+  "root_id": "co-root",
+  "as_of": "2026-12-04",
+  "summary": "爱尔眼科为全球最大眼科医疗集团，实控人陈邦穿透43.0796%(爱尔医疗投资集团平台)；2025年营收223.53亿(+6.53%)、归母32.4亿(-8.9%)，拟赴港上市；对外投资432家，医院网络超800家。",
+  "core_ids": [
+   "co-root"
+  ],
+  "language": "zh-CN"
+ },
+ "entities": [
+  {
+   "id": "co-root",
+   "name": "爱尔眼科医院集团股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全球最大眼科医疗集团(医院网络超800家)，实控人陈邦穿透43.0796%；2025年营收223.53亿元(+6.53%)、归母32.4亿元(-8.9%)，拟赴港上市。",
+   "short_name": "爱尔眼科",
+   "aliases": [
+    "Aier"
+   ],
+   "status": "current",
+   "fields": [
+    {
+     "label": "A股代码",
+     "value": "300015.SZ",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91430000745928604G",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "陈邦",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "928100.02万人民币",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2003-01-24",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册地",
+     "value": "长沙市天心区芙蓉南路一段188号爱尔大厦",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "所属行业",
+     "value": "卫生(眼科医疗)",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "员工人数",
+     "value": "42817",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "前身",
+     "value": "长沙爱尔眼科医院集团有限公司",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025年营业收入223.53亿元，同比增长6.53%；归母净利润32.4亿元，同比下降8.9%；扣非归母净利润同比下降。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-04-24"
+    },
+    {
+     "text": "2026年一季度营收63.96亿元(+6.15%)，归母净利润11.81亿元(+12.46%)，业绩超预期。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-04-24"
+    },
+    {
+     "text": "拟赴港上市(H股)，医院网络超800家。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-04-24"
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "id": "p-chenbang",
+   "name": "陈邦",
+   "type": "person",
+   "importance": 1,
+   "summary": "爱尔眼科创始人、实际控制人；直接持股15.53%，通过爱尔医疗投资集团(持79.9931%)穿透合计43.0796%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "15.53%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "穿透合计",
+     "value": "43.0796%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "QCC实控人口径",
+     "value": "43.0796%",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "p-lili",
+   "name": "李力",
+   "type": "person",
+   "importance": 1,
+   "summary": "爱尔眼科联合创始人、第二大股东；直接持股3.47%，通过爱尔医疗投资集团(持20.0069%)穿透合计10.3604%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "3.47%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "穿透合计",
+     "value": "10.3604%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-aier-invest",
+   "name": "爱尔医疗投资集团有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "爱尔眼科控股股东，直接持股34.44%；陈邦持79.9931%、李力持20.0069%，拉萨注册。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "34.44%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2007-09-13",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册地",
+     "value": "拉萨经开区",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "北向资金通道，持股1.35%。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "1.35%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hk-gov",
+   "name": "香港特别行政区政府",
+   "type": "institution",
+   "importance": 1,
+   "summary": "通过港交所穿透持股0.0833%。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "0.0833%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-jpm",
+   "name": "摩根大通集团",
+   "type": "investor",
+   "importance": 1,
+   "summary": "通过港交所穿透持股0.0568%。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "0.0568%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-aier-cs",
+   "name": "长沙爱尔眼科医院有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本1亿元，长沙，眼科医院(2026-09新设)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2026-09-24",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-aier-sz",
+   "name": "深圳滨海爱尔眼科医院",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本2.6亿元，广东深圳，眼科医院(2025-03新设)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2025-03-06",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-aier-hainan",
+   "name": "海南康目佳医药有限责任公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本1000万元，海南，医药/医疗器械批发。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2025-02-18",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-aier-zj",
+   "name": "湛江爱尔卓越眼科医院有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股85%，注册资本3600万元，广东湛江，眼科医院。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "85%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2025-01-17",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-aier-sjz",
+   "name": "石家庄爱尔卓越眼科医院有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本2210万元，河北石家庄，眼科医院。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2024-12-19",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-aier-jz",
+   "name": "荆州爱尔卓越眼科医院有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股85%，注册资本1500万元，湖北荆州，眼科医院。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "85%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2024-11-19",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-aier-dg",
+   "name": "东莞爱尔卓越眼科医院有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股85%，注册资本1800万元，广东东莞，眼科医院。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "85%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2024-08-19",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-aier-sd",
+   "name": "广东顺德容桂爱尔眼科医院有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股70%，注册资本1200万元，广东顺德，眼科医院。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "70%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2024-10-14",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-aier-fund",
+   "name": "共青城坚持盛启创业投资合伙企业(有限合伙)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "参股28.486%，注册资本7.02亿元，江西共青城，创投基金(硬核坚果GP)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "28.486%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2026-05-19",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r01",
+   "from": "inv-aier-invest",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "爱尔医疗投资集团直接持股34.44%",
+   "percent": 34.44,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r02",
+   "from": "p-chenbang",
+   "to": "inv-aier-invest",
+   "type": "ownership",
+   "label": "陈邦持爱尔医疗投资集团79.9931%",
+   "percent": 79.9931,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r03",
+   "from": "p-chenbang",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "陈邦直接持股15.53%",
+   "percent": 15.53,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r04",
+   "from": "p-chenbang",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "陈邦穿透持股27.5496%(爱尔医疗路径)",
+   "percent": 27.5496,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r05",
+   "from": "p-lili",
+   "to": "inv-aier-invest",
+   "type": "ownership",
+   "label": "李力持爱尔医疗投资集团20.0069%",
+   "percent": 20.0069,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r06",
+   "from": "p-lili",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "李力直接持股3.47%",
+   "percent": 3.47,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r07",
+   "from": "p-lili",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "李力穿透持股6.8904%(爱尔医疗路径)",
+   "percent": 6.8904,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r08",
+   "from": "inv-hkscc",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "北向资金持股1.35%",
+   "percent": 1.35,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r09",
+   "from": "inv-hk-gov",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "香港特区政府穿透持股0.0833%",
+   "percent": 0.0833,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r10",
+   "from": "inv-jpm",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "摩根大通穿透持股0.0568%",
+   "percent": 0.0568,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r11",
+   "from": "co-root",
+   "to": "co-aier-cs",
+   "type": "investment",
+   "label": "全资子公司长沙爱尔眼科医院",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r12",
+   "from": "co-root",
+   "to": "co-aier-sz",
+   "type": "investment",
+   "label": "全资子公司深圳滨海爱尔",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r13",
+   "from": "co-root",
+   "to": "co-aier-hainan",
+   "type": "investment",
+   "label": "全资子公司海南康目佳医药",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": "co-root",
+   "to": "co-aier-zj",
+   "type": "investment",
+   "label": "持股湛江爱尔卓越85%",
+   "percent": 85.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r15",
+   "from": "co-root",
+   "to": "co-aier-sjz",
+   "type": "investment",
+   "label": "全资子公司石家庄爱尔卓越",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r16",
+   "from": "co-root",
+   "to": "co-aier-jz",
+   "type": "investment",
+   "label": "持股荆州爱尔卓越85%",
+   "percent": 85.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r17",
+   "from": "co-root",
+   "to": "co-aier-dg",
+   "type": "investment",
+   "label": "持股东莞爱尔卓越85%",
+   "percent": 85.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r18",
+   "from": "co-root",
+   "to": "co-aier-sd",
+   "type": "investment",
+   "label": "持股顺德容桂爱尔70%",
+   "percent": 70.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r19",
+   "from": "co-root",
+   "to": "co-aier-fund",
+   "type": "investment",
+   "label": "参股共青城坚持盛启创投基金28.486%",
+   "percent": 28.486,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "同花顺·快查-工商穿透(股东/对外投资)",
+   "url": "https://open.kuaicha365.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S2",
+   "title": "企查查-实际控制人",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S3",
+   "title": "爱尔眼科2025年年报(东方财富/新华网)",
+   "url": "https://www.news.cn/finance/20260424/c5c2a769f416427d908d43a8f1829e02/c.html",
+   "kind": "media",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S4",
+   "title": "本地行情库 market.duckdb 实测(年度序列/流动性)",
+   "url": "#source-S4",
+   "kind": "analysis",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f1",
+   "title": "实控人陈邦穿透43.0796%",
+   "text": "陈邦直接持股15.53%，通过爱尔医疗投资集团(持79.9931%，直接持爱尔眼科34.44%)穿透27.5496%，合计43.0796%(企查查确认)。",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "entity_ids": [
+    "co-root",
+    "p-chenbang"
+   ]
+  },
+  {
+   "id": "f2",
+   "title": "2025年营收223.53亿(+6.53%)、归母32.4亿(-8.9%)",
+   "text": "2026Q1营收63.96亿(+6.15%)、归母11.81亿(+12.46%)超预期；拟赴港上市。",
+   "sources": [
+    "S3"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f3",
+   "title": "股东结构：陈邦43.08%+李力10.36%+北向1.35%",
+   "text": "陈邦43.0796%(直接15.53%+爱尔医疗27.55%)为实控人；李力10.3604%(直接3.47%+爱尔医疗6.89%)；北向1.35%。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f4",
+   "title": "对外投资432家：医院网络超800家",
+   "text": "长沙/深圳滨海爱尔(100%)、海南康目佳医药(100%)为全资平台；湛江/荆州/东莞爱尔卓越(85%)、顺德容桂(70%)为控股医院；共青城坚持盛启创投基金(28.486%)为参股基金。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "sec-overview",
+   "title": "公司概览",
+   "blocks": [
+    {
+     "title": "主营业务",
+     "text": "眼科医疗集团(医院+门诊+视光+并购基金体外孵化再并入模式)，医院网络超800家；实控人陈邦，长沙总部，拟赴港上市。",
+     "sources": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "title": "年度序列(2019-2026,年末口径)",
+     "text": "2019股价39.56元/PE 91.1；2020年74.89元(高点)；2021年42.28元；2022年31.07元；2023年15.82元；2024年13.25元；2025年10.98元；2026年8.95元。PB从2020年32.49回落至2026年3.66。",
+     "sources": [
+      "S4"
+     ],
+     "table": {
+      "headers": [
+       "年度",
+       "收盘价(元)",
+       "PE",
+       "PB",
+       "股息率"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "39.56",
+         "91.1",
+         "19.01",
+         "0.3890"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "74.89",
+         "182.2",
+         "32.49",
+         "0.1505"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "42.28",
+         "104.8",
+         "20.75",
+         "0.2705"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "31.07",
+         "83.3",
+         "13.73",
+         "0.2909"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "15.82",
+         "44.1",
+         "7.89",
+         "0.4863"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "13.25",
+         "34.1",
+         "6.06",
+         "1.1286"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "10.98",
+         "31.8",
+         "4.56",
+         "1.4525"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "8.95",
+         "34.3",
+         "3.66",
+         "2.0109"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "流动性实测",
+     "text": "日均成交额6.73亿元，日均换手率0.99%，自由流通市值734亿元(本地行情库实测口径)。",
+     "sources": [
+      "S4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sec-network",
+   "title": "资本网络",
+   "blocks": [
+    {
+     "title": "控制链：陈邦→爱尔医疗投资集团→爱尔眼科",
+     "text": "陈邦直接持股15.53%，持爱尔医疗投资集团79.9931%(爱尔医疗直接持爱尔眼科34.44%)，穿透合计43.0796%为实控人。",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "title": "股东结构拆分",
+     "text": "陈邦43.0796%；李力10.3604%(直接3.47%+爱尔医疗6.89%)；北向1.35%；香港特区政府0.0833%。",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "title": "向下投资：医院网络超800家(432家对外投资)",
+     "text": "长沙/深圳滨海爱尔(100%)、海南康目佳医药(100%)为全资平台；湛江/荆州/东莞爱尔卓越(85%)、顺德容桂(70%)为控股医院；共青城坚持盛启创投基金(28.486%)为参股基金(体外孵化模式)。",
+     "sources": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "question": "陈邦如何控制爱尔眼科？",
+   "answer": "直接持股15.53%+持爱尔医疗投资集团79.9931%(爱尔医疗直接持爱尔眼科34.44%)穿透27.5496%，合计43.0796%(企查查确认)。",
+   "why_it_matters": "医疗投资平台是爱尔系体外孵化模式的核心。",
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "2025年归母为何下滑？",
+   "answer": "营收223.53亿(+6.53%)但归母32.4亿(-8.9%)，2026Q1归母+12.46%已回暖(屈视光业务攀升)。",
+   "why_it_matters": "区分收入增长与利润率波动。",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "医院网络如何扩张？",
+   "answer": "对外投资432家：全资(长沙/深圳滨海/海南康目佳)+控股85%(湛江/荆州/东莞卓越)+参股基金28.486%(共青城坚持盛启)，体外孵化再并入。",
+   "why_it_matters": "并购基金模式是爱尔扩张核心。",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2003-01-24",
+   "title": "公司前身设立",
+   "text": "长沙爱尔眼科医院集团有限公司在长沙设立。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2009-10-30",
+   "title": "A股上市",
+   "text": "爱尔眼科在深交所创业板上市(300015.SZ)，为首批创业板公司。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2026-04-24",
+   "title": "2025年报披露+拟赴港上市",
+   "text": "2025年营收223.53亿元(+6.53%)，归母净利润32.4亿元(-8.9%)；拟赴港上市(H股)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "date": "2026-05-12",
+   "title": "2026年一季报点评",
+   "text": "26Q1营收63.96亿(+6.15%)、归母11.81亿(+12.46%)，高毛利屈视光业务攀升牵引业绩回暖。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S3"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "223.53亿元",
+   "detail": "同比+6.53%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "32.4亿元",
+   "detail": "同比-8.9%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "实控人穿透持股",
+   "value": "43.0796%",
+   "detail": "陈邦",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "label": "自由流通市值",
+   "value": "734亿元",
+   "detail": "本地行情库实测",
+   "sources": [
+    "S4"
+   ]
+  }
+ ]
+}

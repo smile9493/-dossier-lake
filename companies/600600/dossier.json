@@ -1,0 +1,919 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "青岛啤酒｜资本网络调查",
+  "subtitle": "青岛市国资委控制链与三地上市股东结构",
+  "root_id": "co-root",
+  "as_of": "2026-12-04",
+  "summary": "青岛啤酒为百年啤酒龙头，A+H+美股OTC三地上市，实控人青岛市国资委(穿透32.91%)；2025年营收324.73亿(+1.04%)、归母45.88亿(+5.60%)；青岛本部五厂制造网络。",
+  "core_ids": [
+   "co-root"
+  ],
+  "language": "zh-CN"
+ },
+ "entities": [
+  {
+   "id": "co-root",
+   "name": "青岛啤酒股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "百年啤酒龙头，A+H+美股OTC三地上市，实控人青岛市国资委(穿透32.91%)。2025年营收324.73亿元(+1.04%)、归母净利润45.88亿元(+5.60%)。",
+   "short_name": "青岛啤酒",
+   "aliases": [
+    "青啤",
+    "TSG"
+   ],
+   "status": "current",
+   "fields": [
+    {
+     "label": "A股代码",
+     "value": "600600.SH",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "H股代码",
+     "value": "0168.HK",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "美股OTC代码",
+     "value": "TSGTY",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91370200163615667J",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "姜宗祥",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "136419.51万人民币",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1995-12-27",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册地",
+     "value": "青岛市市北区登州路56号",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "所属行业",
+     "value": "酒的制造",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "员工人数",
+     "value": "29257",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025年营业收入324.73亿元，同比增长1.04%；归母净利润45.88亿元，同比增长5.60%；扣非归母净利润41.3亿元，同比增长4.53%。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-03-26"
+    },
+    {
+     "text": "2025年核心大单品销量创新高，成本红利助盈利提升。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-03-26"
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "id": "inv-qdggzw",
+   "name": "青岛市人民政府国有资产监督管理委员会",
+   "type": "institution",
+   "importance": 1,
+   "summary": "实际控制人，直接持股32.8855%(青岛啤酒集团32.66%+国信系0.2255%)。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "32.8855%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "QCC口径总持股",
+     "value": "32.91%",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "inv-qdpj-group",
+   "name": "青岛啤酒集团有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "青岛市国资委100%控股(国有独资)，直接持股32.66%，青啤最大股东。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "32.66%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1997-04-21",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hkex",
+   "name": "香港交易及结算所有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "H股相关持股45.72%(HKSCC Nominees名义持有人44.9%+香港中央结算0.82%)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "45.72%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hkscc-nom",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "H股名义持有人，直接持股44.9%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "44.9%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hk-gov",
+   "name": "香港特别行政区政府",
+   "type": "institution",
+   "importance": 1,
+   "summary": "通过港交所(持6.17%)穿透持股2.8209%。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "2.8209%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-jpm",
+   "name": "摩根大通集团",
+   "type": "investor",
+   "importance": 1,
+   "summary": "通过港交所穿透持股1.9248%。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "1.9248%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-gxyz",
+   "name": "青岛国信发展(集团)有限责任公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "青岛市国资委100%控股的城投平台，穿透持股0.25%(经国信产融→国信金融控股)。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "0.25%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2008-07-17",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-gxrz",
+   "name": "青岛国信产融控股(集团)有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "国信集团100%控股，穿透持股0.25%。",
+   "fields": [],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-gxjr",
+   "name": "青岛国信金融控股有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "直接持股0.25%，国信系金融平台。",
+   "fields": [],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-qdpj-1",
+   "name": "青岛啤酒股份有限公司青岛啤酒一厂",
+   "type": "company",
+   "importance": 1,
+   "summary": "分公司(1998年设立)，青岛本部主厂。",
+   "fields": [],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-qdpj-2",
+   "name": "青岛啤酒股份有限公司青岛啤酒二厂",
+   "type": "company",
+   "importance": 1,
+   "summary": "分公司(1998年设立)，李沧区，员工694人。",
+   "fields": [],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-qdpj-3",
+   "name": "青岛啤酒股份有限公司青岛啤酒三厂",
+   "type": "company",
+   "importance": 1,
+   "summary": "分公司，青岛本部工厂群之一。",
+   "fields": [],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-qdpj-4",
+   "name": "青岛啤酒股份有限公司青岛啤酒四厂",
+   "type": "company",
+   "importance": 1,
+   "summary": "分公司(1998年设立)，李沧区，员工253人。",
+   "fields": [],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-qdpj-5",
+   "name": "青岛啤酒股份有限公司青岛啤酒五厂",
+   "type": "company",
+   "importance": 1,
+   "summary": "分公司(2012年设立)，崂山区，员工434人。",
+   "fields": [],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-qdpj-mkt",
+   "name": "青岛啤酒股份有限公司青岛营销分公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "销售分公司(1996年设立)，青岛市南区，员工149人。",
+   "fields": [],
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r01",
+   "from": "inv-qdggzw",
+   "to": "inv-qdpj-group",
+   "type": "ownership",
+   "label": "青岛国资委持青岛啤酒集团100%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r02",
+   "from": "inv-qdpj-group",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "青岛啤酒集团直接持股32.66%",
+   "percent": 32.66,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r03",
+   "from": "inv-qdggzw",
+   "to": "inv-gxyz",
+   "type": "ownership",
+   "label": "青岛国资委持国信集团100%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r04",
+   "from": "inv-gxyz",
+   "to": "inv-gxrz",
+   "type": "ownership",
+   "label": "国信集团持国信产融100%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r05",
+   "from": "inv-gxrz",
+   "to": "inv-gxjr",
+   "type": "ownership",
+   "label": "国信产融持国信金融控股100%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r06",
+   "from": "inv-gxjr",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "国信金融控股直接持股0.25%",
+   "percent": 0.25,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r07",
+   "from": "inv-hkex",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "H股相关持股45.72%",
+   "percent": 45.72,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r08",
+   "from": "inv-hkscc-nom",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "HKSCC Nominees名义持有人44.9%",
+   "percent": 44.9,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r09",
+   "from": "inv-hk-gov",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "香港特区政府穿透持股2.8209%",
+   "percent": 2.8209,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r10",
+   "from": "inv-jpm",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "摩根大通穿透持股1.9248%",
+   "percent": 1.9248,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r11",
+   "from": "co-root",
+   "to": "co-qdpj-1",
+   "type": "investment",
+   "label": "青岛啤酒一厂(分公司)",
+   "percent": null,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r12",
+   "from": "co-root",
+   "to": "co-qdpj-2",
+   "type": "investment",
+   "label": "青岛啤酒二厂(分公司)",
+   "percent": null,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r13",
+   "from": "co-root",
+   "to": "co-qdpj-3",
+   "type": "investment",
+   "label": "青岛啤酒三厂(分公司)",
+   "percent": null,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": "co-root",
+   "to": "co-qdpj-4",
+   "type": "investment",
+   "label": "青岛啤酒四厂(分公司)",
+   "percent": null,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r15",
+   "from": "co-root",
+   "to": "co-qdpj-5",
+   "type": "investment",
+   "label": "青岛啤酒五厂(分公司)",
+   "percent": null,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r16",
+   "from": "co-root",
+   "to": "co-qdpj-mkt",
+   "type": "investment",
+   "label": "青岛营销分公司",
+   "percent": null,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "同花顺·快查-工商穿透(股东)",
+   "url": "https://open.kuaicha365.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S2",
+   "title": "企查查-实际控制人",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S3",
+   "title": "青岛啤酒2025年年报(东方财富/界面新闻)",
+   "url": "https://www.jiemian.com/article/14169436.html",
+   "kind": "media",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S4",
+   "title": "本地行情库 market.duckdb 实测(年度序列/流动性)",
+   "url": "#source-S4",
+   "kind": "analysis",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f1",
+   "title": "实控人青岛市国资委穿透32.91%",
+   "text": "青岛啤酒集团直接持股32.66%(青岛市国资委100%控股)，加国信系0.2255%，穿透合计32.8855%(QCC口径32.91%)。",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f2",
+   "title": "2025年营收324.73亿(+1.04%)、归母45.88亿(+5.60%)",
+   "text": "核心大单品销量创新高，成本红利助盈利提升；扣非归母41.3亿元(+4.53%)。",
+   "sources": [
+    "S3"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f3",
+   "title": "A+H+美股OTC三地上市，H股相关持股45.72%",
+   "text": "HKSCC Nominees名义持有人44.9%+香港中央结算0.82%；香港特区政府经港交所穿透2.8209%，摩根大通1.9248%。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f4",
+   "title": "青岛本部五厂+营销分公司制造销售网络",
+   "text": "青岛啤酒一厂至五厂为青岛本部制造基地(1998-2012年设立)，青岛营销分公司负责销售。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "sec-overview",
+   "title": "公司概览",
+   "blocks": [
+    {
+     "title": "主营业务",
+     "text": "百年啤酒品牌，主打青岛啤酒经典/纯生/1903等；A+H+美股OTC三地上市，青岛市国资委实控。",
+     "sources": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "title": "年度序列(2019-2026,年末口径)",
+     "text": "2019股价51.0元/PE 36.1；2020年99.4元；2021年99.0元；2022年107.5元(高点)；2023年74.75元；2024年80.92元；2025年61.20元；2026年53.58元。PB从2020年6.37回落至2026年2.25。",
+     "sources": [
+      "S4"
+     ],
+     "table": {
+      "headers": [
+       "年度",
+       "收盘价(元)",
+       "PE",
+       "PB",
+       "股息率"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "51.00",
+         "36.1",
+         "3.46",
+         "0.9412"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "99.40",
+         "60.4",
+         "6.37",
+         "0.5430"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "99.00",
+         "47.7",
+         "5.77",
+         "0.7577"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "107.50",
+         "38.5",
+         "5.63",
+         "1.0234"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "74.75",
+         "23.4",
+         "3.63",
+         "2.4081"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "80.92",
+         "25.4",
+         "3.70",
+         "2.4716"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "61.20",
+         "18.0",
+         "2.66",
+         "3.5948"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "53.58",
+         "16.7",
+         "2.25",
+         "4.3860"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "流动性实测",
+     "text": "日均成交额3.22亿元，日均换手率0.843%，自由流通市值436亿元(本地行情库实测口径)。",
+     "sources": [
+      "S4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sec-network",
+   "title": "资本网络",
+   "blocks": [
+    {
+     "title": "控制链：青岛市国资委→青岛啤酒集团→青岛啤酒",
+     "text": "青岛市国资委持青岛啤酒集团100%(国有独资)，啤酒集团直接持股32.66%；国信系(国资委→国信集团→国信产融→国信金融控股)另持0.25%。实控人穿透32.8855%。",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "title": "股东结构拆分",
+     "text": "实控人系(青岛国资委穿透)32.8855%；H股相关45.72%(名义持有人44.9%)；香港特区政府2.8209%；摩根大通1.9248%；青岛中央结算0.82%。",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "title": "向下投资：青岛本部五厂制造网络",
+     "text": "青岛啤酒一厂至五厂为青岛本部制造基地(1998-2012年设立)，营销分公司负责全国销售；H股结构下港股流通盘大。",
+     "sources": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "question": "青岛市国资系合计控制多少？",
+   "answer": "青岛啤酒集团32.66%(国资委100%控股)+国信系0.25%，穿透合计32.8855%(QCC口径32.91%)。",
+   "why_it_matters": "国资控制是百年品牌治理的基础。",
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "H股占比为何高？",
+   "answer": "H股相关持股45.72%(名义持有人44.9%)，为A+H结构下港股流通盘大的体现。",
+   "why_it_matters": "双平台结构影响估值与流动性。",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "2025年盈利为何跑赢营收？",
+   "answer": "营收+1.04%但归母+5.60%，核心大单品销量创新高+成本红利(据年报与研报转述)。",
+   "why_it_matters": "量价与成本结构决定利润弹性。",
+   "sources": [
+    "S3"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1995-12-27",
+   "title": "公司设立",
+   "text": "青岛啤酒股份有限公司设立(青岛啤酒厂改制)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "1993-08-27",
+   "title": "H股上市",
+   "text": "青岛啤酒在香港联交所上市(0168.HK)，为首家H股上市内地企业。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2001-06-15",
+   "title": "A股上市",
+   "text": "青岛啤酒在上交所上市(600600.SH)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2026-03-26",
+   "title": "2025年报披露",
+   "text": "2025年营收324.73亿元(+1.04%)，归母净利润45.88亿元(+5.60%)，核心大单品销量创新高。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S3"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "324.73亿元",
+   "detail": "同比+1.04%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "45.88亿元",
+   "detail": "同比+5.60%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "实控人穿透持股",
+   "value": "32.8855%",
+   "detail": "青岛市国资委",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "label": "自由流通市值",
+   "value": "436亿元",
+   "detail": "本地行情库实测",
+   "sources": [
+    "S4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,767 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "联影医疗 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（ETF成分扩散）",
+  "root_id": "co-ui",
+  "as_of": "2026-12-04",
+  "summary": "薛敏24.04%(经麻城影源→影升+博蒂科→联影技术集团)+联影技术集团20.33%+上海联和投资16.38%；湖北联影智造5亿+设备租赁4.5亿+聚源曜辉17.7亿(中芯聚源GP)。",
+  "core_ids": [
+   "co-ui",
+   "co-macheng-yingyuan",
+   "person-xue-min"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-ui",
+   "name": "上海联影医疗科技股份有限公司",
+   "short_name": "联影医疗",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "医学影像设备龙头上市公司(688271.SH)",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-macheng-yingyuan",
+   "name": "麻城市影源企业管理中心",
+   "short_name": "麻城影源",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ui-sh",
+   "importance": 5,
+   "summary": "薛敏100%持,穿透24.04%(经影升4.85%+经博蒂科→联影技术集团19.19%)",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-xue-min",
+   "name": "薛敏",
+   "short_name": "薛敏",
+   "type": "person",
+   "status": "current",
+   "cluster": "ui-sh",
+   "importance": 5,
+   "summary": "创始人/实控人24.04%(经麻城影源→影升4.85%+经麻城影源→博蒂科→联影技术集团19.19%)",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-tech-group",
+   "name": "联影医疗技术集团有限公司",
+   "short_name": "联影技术集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ui-sh",
+   "importance": 4,
+   "summary": "持20.33%(麻城影源98.33%持→博蒂科96%→联影技术集团)",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-botike",
+   "name": "上海博蒂科投资合伙企业(有限合伙)",
+   "short_name": "博蒂科合伙",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ui-sh",
+   "importance": 4,
+   "summary": "持19.52%(经联影技术集团20.33%)",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-yingsheng",
+   "name": "上海影升投资合伙企业(有限合伙)",
+   "short_name": "影升投资",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ui-sh",
+   "importance": 3,
+   "summary": "持7.30%(麻城影源66.39%持)",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sh-lianhe",
+   "name": "上海联和投资有限公司",
+   "short_name": "上海联和投资",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ui-sh",
+   "importance": 4,
+   "summary": "持16.38%(上海国资委100%持)",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-sh-sasac-ui",
+   "name": "上海市国有资产监督管理委员会",
+   "short_name": "上海市国资委",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ui-sh",
+   "importance": 3,
+   "summary": "实控人16.38%(经联和投资100%)",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-yiduan",
+   "name": "上海易端投资有限公司",
+   "short_name": "易端投资",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ui-sh",
+   "importance": 2,
+   "summary": "持3.03%(陈宇80%持)",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-chen-yu",
+   "name": "陈宇",
+   "short_name": "陈宇",
+   "type": "person",
+   "status": "current",
+   "cluster": "ui-sh",
+   "importance": 2,
+   "summary": "经易端投资80%→2.42%",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-zhongke",
+   "name": "上海中科道富投资合伙企业(有限合伙)",
+   "short_name": "中科道富",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ui-sh",
+   "importance": 2,
+   "summary": "持2.92%(仰印/保览GP)",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-jiaxing",
+   "name": "嘉兴聚源曜辉股权投资合伙企业(有限合伙)",
+   "short_name": "聚源曜辉基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ui-fund",
+   "importance": 4,
+   "summary": "28.25%/17.7亿,2026-08,股权投资(中芯聚源GP)",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-hubei",
+   "name": "湖北联影智造科技有限公司",
+   "short_name": "湖北联影智造",
+   "type": "company",
+   "status": "current",
+   "cluster": "ui-sub",
+   "importance": 4,
+   "summary": "100%/5亿,2026-04,医疗器械制造/集成电路",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-beijing-tech",
+   "name": "北京联影医疗技术发展有限公司",
+   "short_name": "北京联影技术发展",
+   "type": "company",
+   "status": "current",
+   "cluster": "ui-sub",
+   "importance": 3,
+   "summary": "100%/1000万,2025-06,医疗器械技术推广",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-zhengzhou",
+   "name": "联影(郑州)医疗科技有限公司",
+   "short_name": "郑州联影",
+   "type": "company",
+   "status": "current",
+   "cluster": "ui-sub",
+   "importance": 3,
+   "summary": "100%/200万,2024-11,医疗器械制造/维修",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-lease",
+   "name": "上海联影医疗设备租赁有限公司",
+   "short_name": "联影设备租赁",
+   "type": "company",
+   "status": "current",
+   "cluster": "ui-sub",
+   "importance": 3,
+   "summary": "100%/4.5亿,2024-07,医疗设备租赁/销售",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-zhiyu",
+   "name": "上海联影智宇科技有限公司",
+   "short_name": "联影智宇",
+   "type": "company",
+   "status": "current",
+   "cluster": "ui-sub",
+   "importance": 2,
+   "summary": "100%/200万,2024-06,技术服务/仪器仪表",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-wuhan-tuotuo",
+   "name": "武汉联拓新材料有限公司",
+   "short_name": "武汉联拓新材料",
+   "type": "company",
+   "status": "current",
+   "cluster": "ui-sub",
+   "importance": 2,
+   "summary": "46%/6000万,2022-12,电子元器件/新材料",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ui-beijing-tech2",
+   "name": "北京联影医疗科技有限公司",
+   "short_name": "北京联影医疗科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "ui-sub",
+   "importance": 3,
+   "summary": "100%/1000万,2022-04,医疗器械制造/租赁/维修",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-lianren-health",
+   "name": "联仁健康医疗大数据科技股份有限公司",
+   "short_name": "联仁健康",
+   "type": "institution",
+   "status": "current",
+   "cluster": "ui-invest",
+   "importance": 2,
+   "summary": "1%参股25亿,2019-11,医疗大数据/互联网医院",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sz-high-perf",
+   "name": "深圳高性能医疗器械国家研究院有限公司",
+   "short_name": "深圳高性能研究院",
+   "type": "institution",
+   "status": "current",
+   "cluster": "ui-invest",
+   "importance": 2,
+   "summary": "20.83%参股1.2亿,2019-09,医疗器械研究/检测",
+   "aliases": [],
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-u-1",
+   "from": "person-xue-min",
+   "to": "co-macheng-yingyuan",
+   "type": "ownership",
+   "label": "薛敏持麻城影源100%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-2",
+   "from": "co-macheng-yingyuan",
+   "to": "co-ui-yingsheng",
+   "type": "ownership",
+   "label": "麻城影源66.39%持影升投资",
+   "percent": 66.3881,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-3",
+   "from": "co-ui-yingsheng",
+   "to": "co-ui",
+   "type": "ownership",
+   "label": "影升投资持7.30%",
+   "percent": 7.3,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-4",
+   "from": "person-xue-min",
+   "to": "co-ui",
+   "type": "ownership",
+   "label": "薛敏穿透(经影升)4.85%",
+   "percent": 4.8463,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-5",
+   "from": "co-macheng-yingyuan",
+   "to": "co-ui-botike",
+   "type": "ownership",
+   "label": "麻城影源98.33%持博蒂科合伙",
+   "percent": 98.3266,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-6",
+   "from": "co-ui-botike",
+   "to": "co-ui-tech-group",
+   "type": "ownership",
+   "label": "博蒂科96%持联影技术集团",
+   "percent": 96.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-7",
+   "from": "co-ui-tech-group",
+   "to": "co-ui",
+   "type": "ownership",
+   "label": "联影技术集团持20.33%",
+   "percent": 20.33,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-8",
+   "from": "person-xue-min",
+   "to": "co-ui",
+   "type": "ownership",
+   "label": "薛敏穿透(经技术集团)19.19%",
+   "percent": 19.1909,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-9",
+   "from": "co-macheng-yingyuan",
+   "to": "co-ui",
+   "type": "ownership",
+   "label": "麻城影源穿透24.04%",
+   "percent": 24.0365,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-10",
+   "from": "gov-sh-sasac-ui",
+   "to": "co-sh-lianhe",
+   "type": "ownership",
+   "label": "上海国资委100%持联和投资",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-11",
+   "from": "co-sh-lianhe",
+   "to": "co-ui",
+   "type": "ownership",
+   "label": "联和投资持16.38%",
+   "percent": 16.38,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-12",
+   "from": "gov-sh-sasac-ui",
+   "to": "co-ui",
+   "type": "ownership",
+   "label": "上海国资委穿透16.38%",
+   "percent": 16.38,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-13",
+   "from": "person-chen-yu",
+   "to": "co-ui-yiduan",
+   "type": "ownership",
+   "label": "陈宇持易端投资80%",
+   "percent": 80.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-14",
+   "from": "co-ui-yiduan",
+   "to": "co-ui",
+   "type": "ownership",
+   "label": "易端投资持3.03%",
+   "percent": 3.03,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-15",
+   "from": "person-chen-yu",
+   "to": "co-ui",
+   "type": "ownership",
+   "label": "陈宇穿透2.42%",
+   "percent": 2.424,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-16",
+   "from": "co-ui-zhongke",
+   "to": "co-ui",
+   "type": "ownership",
+   "label": "中科道富持2.92%",
+   "percent": 2.92,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-17",
+   "from": "co-ui",
+   "to": "co-ui-jiaxing",
+   "type": "investment",
+   "label": "聚源曜辉基金28.25%/17.7亿",
+   "percent": 28.2486,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-18",
+   "from": "co-ui",
+   "to": "co-ui-hubei",
+   "type": "ownership",
+   "label": "湖北联影智造100%/5亿",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-19",
+   "from": "co-ui",
+   "to": "co-ui-beijing-tech",
+   "type": "ownership",
+   "label": "北京联影技术发展100%/1000万",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-20",
+   "from": "co-ui",
+   "to": "co-ui-zhengzhou",
+   "type": "ownership",
+   "label": "郑州联影100%/200万",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-21",
+   "from": "co-ui",
+   "to": "co-ui-lease",
+   "type": "ownership",
+   "label": "联影设备租赁100%/4.5亿",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-22",
+   "from": "co-ui",
+   "to": "co-ui-zhiyu",
+   "type": "ownership",
+   "label": "联影智宇100%/200万",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-23",
+   "from": "co-ui",
+   "to": "co-ui-wuhan-tuotuo",
+   "type": "investment",
+   "label": "武汉联拓新材料46%/6000万",
+   "percent": 46.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-24",
+   "from": "co-ui",
+   "to": "co-ui-beijing-tech2",
+   "type": "ownership",
+   "label": "北京联影医疗科技100%/1000万",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-25",
+   "from": "co-ui",
+   "to": "co-lianren-health",
+   "type": "investment",
+   "label": "联仁健康1%/25亿",
+   "percent": 1.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-u-26",
+   "from": "co-ui",
+   "to": "co-sz-high-perf",
+   "type": "investment",
+   "label": "深圳高性能研究院20.83%/1.2亿",
+   "percent": 20.8333,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-688271-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-688271-KUAICHA",
+   "title": "快查 持股穿透+对外投资(2026-12-04)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ui-structure",
+   "title": "薛敏24.04%(经麻城影源→影升4.85%+博蒂科→联影技术集团19.19%)+联影技术集团20.33%+上海联和投资16.38%",
+   "text": "联影医疗由薛敏经麻城影源企业管理中心穿透24.04%(经影升投资4.85%+经博蒂科→联影技术集团19.19%)；联影技术集团20.33%(博蒂科96%持)；上海联和投资16.38%(上海国资委100%持)；影升投资7.30%；易端投资3.03%(陈宇80%持→2.42%)；中科道富2.92%。",
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-macheng-yingyuan",
+    "person-xue-min",
+    "co-ui-tech-group",
+    "co-sh-lianhe"
+   ]
+  },
+  {
+   "id": "f-ui-portfolio",
+   "title": "湖北联影智造5亿+设备租赁4.5亿+聚源曜辉17.7亿(中芯聚源GP)+区域子公司矩阵",
+   "text": "对外投资24条：湖北联影智造(100%/5亿,2026-04,医疗器械/集成电路制造)、上海联影设备租赁(100%/4.5亿,2024-07)、北京联影技术发展(100%/1000万,2025-06)、郑州联影(100%/200万)、联影智宇(100%/200万)、武汉联拓新材料(46%/6000万)、北京联影医疗科技(100%/1000万)；嘉兴聚源曜辉基金(28.25%/17.7亿,中芯聚源GP)；联仁健康(1%/25亿,医疗大数据)；深圳高性能医疗器械研究院(20.83%/1.2亿)。",
+   "sources": [
+    "S-688271-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-ui-hubei",
+    "co-ui-lease",
+    "co-ui-jiaxing"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

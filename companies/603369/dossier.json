@@ -1,0 +1,742 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "今世缘 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（ETF成分扩散）",
+  "root_id": "co-jsy",
+  "as_of": "2026-12-04",
+  "summary": "涟水县政府46%+周素明3.33%+今生缘/吉缘贸易各3.30%(刘永前经随缘穿透1.32%)；今世缘投资管理25亿+华泰金斯瑞10亿+领益基石10亿+紫金弘云健康14.5亿+互联科技100%。",
+  "core_ids": [
+   "co-jsy",
+   "co-jsy-group",
+   "gov-lianshui"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-jsy",
+   "name": "江苏今世缘酒业股份有限公司",
+   "short_name": "今世缘",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "苏酒龙头上市公司(603369.SH)",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-group",
+   "name": "今世缘集团有限公司",
+   "short_name": "今世缘集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-sh",
+   "importance": 5,
+   "summary": "第一大股东46.00%(涟水县政府100%持)",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-lianshui",
+   "name": "江苏省涟水县人民政府",
+   "short_name": "涟水县政府",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-sh",
+   "importance": 4,
+   "summary": "实控人46.00%(经安东控股集团100%→今世缘集团46%)",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-ando",
+   "name": "江苏安东控股集团有限公司",
+   "short_name": "安东控股集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-sh",
+   "importance": 3,
+   "summary": "涟水县政府100%持,持今世缘集团100%→46%",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-zhou-sm",
+   "name": "周素明",
+   "short_name": "周素明",
+   "type": "person",
+   "status": "current",
+   "cluster": "jsy-sh",
+   "importance": 3,
+   "summary": "持3.33%",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-jinsheng",
+   "name": "涟水今生缘贸易有限公司",
+   "short_name": "今生缘贸易",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-sh",
+   "importance": 2,
+   "summary": "持3.30%",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-jyuan",
+   "name": "涟水吉缘贸易有限公司",
+   "short_name": "吉缘贸易",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-sh",
+   "importance": 3,
+   "summary": "持3.30%(刘永前经随缘39.85%→吉缘1.315%)",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-suiyuan",
+   "name": "涟水随缘企业管理中心(有限合伙)",
+   "short_name": "随缘企管",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-sh",
+   "importance": 2,
+   "summary": "持39.85%(刘永前持,经吉缘3.3%→1.315%)",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-liu-yq",
+   "name": "刘永前",
+   "short_name": "刘永前",
+   "type": "person",
+   "status": "current",
+   "cluster": "jsy-sh",
+   "importance": 2,
+   "summary": "持随缘39.85%→穿透1.315%",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-mingda",
+   "name": "上海铭大实业(集团)有限公司",
+   "short_name": "上海铭大",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-sh",
+   "importance": 2,
+   "summary": "持1.93%(姜蔚持)",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-yang-d",
+   "name": "羊栋",
+   "short_name": "羊栋",
+   "type": "person",
+   "status": "current",
+   "cluster": "jsy-sh",
+   "importance": 2,
+   "summary": "持1.46%",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-wu-jf",
+   "name": "吴建峰",
+   "short_name": "吴建峰",
+   "type": "person",
+   "status": "current",
+   "cluster": "jsy-sh",
+   "importance": 2,
+   "summary": "持1.44%",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-touzi",
+   "name": "江苏今世缘投资管理有限公司",
+   "short_name": "今世缘投资管理",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-fund",
+   "importance": 4,
+   "summary": "100%/25亿,2018-06,投资管理平台",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-huaxi",
+   "name": "南京华泰金斯瑞生物医药创业投资合伙企业(有限合伙)",
+   "short_name": "华泰金斯瑞基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-fund",
+   "importance": 3,
+   "summary": "15%/10亿,2023-01,生物医药(华泰紫金GP)",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-yongxin",
+   "name": "淮安永鑫融慧二号新兴产业创业投资基金合伙企业(有限合伙)",
+   "short_name": "永鑫融慧基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-fund",
+   "importance": 3,
+   "summary": "15%/2亿,2024-02,新兴产业(苏州永鑫开元GP)",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-lingyi",
+   "name": "南京领益基石股权投资合伙企业(有限合伙)",
+   "short_name": "领益基石基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-fund",
+   "importance": 3,
+   "summary": "21%/10亿,2020-12,创业投资(西藏天玑基石GP)",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-zijin-yun",
+   "name": "江苏紫金弘云健康产业投资合伙企业(有限合伙)",
+   "short_name": "紫金弘云健康基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-fund",
+   "importance": 3,
+   "summary": "10.34%/14.5亿,2019-03,健康产业(华泰紫金GP)",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-dahealth",
+   "name": "南京华泰大健康一号股权投资合伙企业(有限合伙)",
+   "short_name": "华泰大健康基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-fund",
+   "importance": 3,
+   "summary": "13.70%/14.6亿,2016-12,大健康(华泰紫金GP)",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-zijing",
+   "name": "苏州紫荆华创创业投资合伙企业(有限合伙)",
+   "short_name": "紫荆华创基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "jsy-fund",
+   "importance": 2,
+   "summary": "19.10%/8000万,2017-08,创业投资",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-hulian",
+   "name": "江苏今世缘互联科技有限公司",
+   "short_name": "今世缘互联科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "jsy-sub",
+   "importance": 3,
+   "summary": "100%/2000万,2023-02,数字化/AI/物联网",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-gaogou-sale",
+   "name": "江苏高沟酒业销售有限公司",
+   "short_name": "高沟酒业销售",
+   "type": "company",
+   "status": "current",
+   "cluster": "jsy-sub",
+   "importance": 3,
+   "summary": "100%/1000万,2022-07,白酒销售/食品互联网销售",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-jsy-yinliao",
+   "name": "江苏今世缘饮料有限公司",
+   "short_name": "今世缘饮料",
+   "type": "company",
+   "status": "current",
+   "cluster": "jsy-sub",
+   "importance": 2,
+   "summary": "100%/1000万,2017-06,食品生产/饮料",
+   "aliases": [],
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-j-1",
+   "from": "gov-lianshui",
+   "to": "co-jsy-ando",
+   "type": "ownership",
+   "label": "涟水县政府100%持安东控股",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-2",
+   "from": "co-jsy-ando",
+   "to": "co-jsy-group",
+   "type": "ownership",
+   "label": "安东控股100%持今世缘集团",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-3",
+   "from": "co-jsy-group",
+   "to": "co-jsy",
+   "type": "ownership",
+   "label": "今世缘集团持46.00%",
+   "percent": 46.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-4",
+   "from": "gov-lianshui",
+   "to": "co-jsy",
+   "type": "ownership",
+   "label": "涟水县政府穿透46.00%",
+   "percent": 46.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-5",
+   "from": "person-zhou-sm",
+   "to": "co-jsy",
+   "type": "ownership",
+   "label": "周素明持3.33%",
+   "percent": 3.33,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-6",
+   "from": "co-jsy-jinsheng",
+   "to": "co-jsy",
+   "type": "ownership",
+   "label": "今生缘贸易持3.30%",
+   "percent": 3.3,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-7",
+   "from": "co-jsy-jyuan",
+   "to": "co-jsy",
+   "type": "ownership",
+   "label": "吉缘贸易持3.30%",
+   "percent": 3.3,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-8",
+   "from": "person-liu-yq",
+   "to": "co-jsy-suiyuan",
+   "type": "ownership",
+   "label": "刘永前持随缘39.85%",
+   "percent": 39.8485,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-9",
+   "from": "co-jsy-suiyuan",
+   "to": "co-jsy-jyuan",
+   "type": "ownership",
+   "label": "随缘持吉缘39.85%",
+   "percent": 39.8485,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-10",
+   "from": "person-liu-yq",
+   "to": "co-jsy",
+   "type": "ownership",
+   "label": "刘永前穿透1.32%",
+   "percent": 1.315,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-11",
+   "from": "co-jsy-mingda",
+   "to": "co-jsy",
+   "type": "ownership",
+   "label": "上海铭大持1.93%",
+   "percent": 1.93,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-12",
+   "from": "person-yang-d",
+   "to": "co-jsy",
+   "type": "ownership",
+   "label": "羊栋持1.46%",
+   "percent": 1.46,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-13",
+   "from": "person-wu-jf",
+   "to": "co-jsy",
+   "type": "ownership",
+   "label": "吴建峰持1.44%",
+   "percent": 1.44,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-14",
+   "from": "co-jsy",
+   "to": "co-jsy-touzi",
+   "type": "ownership",
+   "label": "今世缘投资管理100%/25亿",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-15",
+   "from": "co-jsy",
+   "to": "co-jsy-huaxi",
+   "type": "investment",
+   "label": "华泰金斯瑞基金15%/10亿",
+   "percent": 15.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-16",
+   "from": "co-jsy",
+   "to": "co-jsy-yongxin",
+   "type": "investment",
+   "label": "永鑫融慧基金15%/2亿",
+   "percent": 15.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-17",
+   "from": "co-jsy",
+   "to": "co-jsy-lingyi",
+   "type": "investment",
+   "label": "领益基石基金21%/10亿",
+   "percent": 21.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-18",
+   "from": "co-jsy",
+   "to": "co-jsy-zijin-yun",
+   "type": "investment",
+   "label": "紫金弘云健康基金10.34%/14.5亿",
+   "percent": 10.3448,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-19",
+   "from": "co-jsy",
+   "to": "co-jsy-dahealth",
+   "type": "investment",
+   "label": "华泰大健康基金13.70%/14.6亿",
+   "percent": 13.7033,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-20",
+   "from": "co-jsy",
+   "to": "co-jsy-zijing",
+   "type": "investment",
+   "label": "紫荆华创基金19.10%/8000万",
+   "percent": 19.1,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-21",
+   "from": "co-jsy",
+   "to": "co-jsy-hulian",
+   "type": "ownership",
+   "label": "今世缘互联科技100%/2000万",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-22",
+   "from": "co-jsy",
+   "to": "co-jsy-gaogou-sale",
+   "type": "ownership",
+   "label": "高沟酒业销售100%/1000万",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-j-23",
+   "from": "co-jsy",
+   "to": "co-jsy-yinliao",
+   "type": "ownership",
+   "label": "今世缘饮料100%/1000万",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-603369-KUAICHA"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-603369-KUAICHA",
+   "title": "快查 持股穿透+对外投资(2026-12-04)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-jsy-structure",
+   "title": "涟水县政府46%+周素明3.33%+今生缘/吉缘贸易各3.30%(刘永前经随缘穿透1.32%)",
+   "text": "今世缘由涟水县政府46.00%控股(经安东控股集团100%→今世缘集团46%)，周素明3.33%；涟水今生缘贸易3.30%、涟水吉缘贸易3.30%(刘永前经随缘企管39.85%→吉缘穿透1.32%)；上海铭大1.93%(姜蔚持)、羊栋1.46%、吴建峰1.44%。地方国资+管理层自然人结构。",
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-jsy-group",
+    "gov-lianshui",
+    "person-zhou-sm",
+    "co-jsy-jyuan"
+   ]
+  },
+  {
+   "id": "f-jsy-portfolio",
+   "title": "今世缘投资管理25亿+华泰金斯瑞10亿+领益基石10亿+紫金弘云健康14.5亿+互联科技100%",
+   "text": "对外投资37条：今世缘投资管理(100%/25亿,2018-06)、南京华泰金斯瑞生物医药基金(15%/10亿,2023-01,华泰紫金GP)、淮安永鑫融慧新兴产业基金(15%/2亿,2024-02)、南京领益基石基金(21%/10亿,2020-12)、紫金弘云健康基金(10.34%/14.5亿,2019-03)、华泰大健康基金(13.70%/14.6亿,2016-12)、紫荆华创基金(19.10%/8000万,2017-08)；今世缘互联科技(100%/2000万,2023-02,数字化/AI)、高沟酒业销售(100%/1000万)、今世缘饮料(100%/1000万)。",
+   "sources": [
+    "S-603369-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-jsy-touzi",
+    "co-jsy-huaxi",
+    "co-jsy-lingyi",
+    "co-jsy-hulian"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

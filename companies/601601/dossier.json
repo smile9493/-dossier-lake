@@ -1,0 +1,1241 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国太平洋保险 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（一司一档·独立圆心）",
+  "root_id": "co-cpic",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "无控股股东/实控人(权威媒体确认); 上海国资22.92%(申能14.05%/上海国资经营6.34%)+央企国资19.17%(宝武系华宝13.35%/烟草系海烟4.87%)+H股结算28.82%; 对外投资total=30含太保寿险/产险/健康险/资产/科技; A+H+G三地上市。",
+  "core_ids": [
+   "co-cpic",
+   "gov-sh-sasac",
+   "inv-shenergy"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cpic",
+   "name": "中国太平洋保险(集团)股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H+G上市综合保险集团(601601.SH/02601.HK/CPIC); 无单一控股股东/实控人",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG",
+    "S-601601-WEB",
+    "S-601601-MKT"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px37.84/PE12.2/PB2.0143/股息率2.6427%; 2020:px38.4/PE15.1/PB1.8221/股息率2.8701%; 2021:px27.12/PE9.4/PB1.182/股息率4.4025%; 2022:px24.52/PE9.7/PB1.0633/股息率4.0783%; 2023:px23.78/PE8.3/PB0.9591/股息率4.2893%; 2024:px34.08/PE7.7/PB1.1995/股息率2.993%; 2025:px41.91/PE7.7/PB1.4188/股息率2.577%; 2026:px32.98/PE7.2/PB0.961/股息率4.7605%",
+     "sources": [
+      "S-601601-MKT"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:1.48%; 2021:-29.37%; 2022:-9.59%; 2023:-3.02%; 2024:43.31%; 2025:22.98%; 2026:-21.31%",
+     "sources": [
+      "S-601601-MKT"
+     ]
+    }
+   ],
+   "short_name": "中国太保"
+  },
+  {
+   "id": "gov-sh-sasac",
+   "name": "上海市国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "主要国资股东方(穿透22.92%),非控股股东; 经申能集团/上海国资经营/久事等",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG",
+    "S-601601-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "上海国资穿透合计约22.92%",
+     "sources": [
+      "S-601601-REG",
+      "S-601601-WEB"
+     ]
+    }
+   ],
+   "short_name": "上海市国资委"
+  },
+  {
+   "id": "gov-sasac-cpic",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 4,
+   "summary": "央企国资股东方(穿透19.17%); 经宝武系华宝投资13.35%/烟草系海烟4.87%等",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国务院国资委穿透约19.17%",
+     "sources": [
+      "S-601601-REG"
+     ]
+    }
+   ],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "inv-shenergy",
+   "name": "申能(集团)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "上海市国资委全资; 第一大股东持14.05%",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG",
+    "S-601601-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份14.05%",
+     "sources": [
+      "S-601601-REG",
+      "S-601601-WEB"
+     ]
+    }
+   ],
+   "short_name": "申能集团"
+  },
+  {
+   "id": "inv-huabao",
+   "name": "华宝投资有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 4,
+   "summary": "中国宝武全资; 持13.35%",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "宝武→华宝100%→股份13.35%",
+     "sources": [
+      "S-601601-REG"
+     ]
+    }
+   ],
+   "short_name": "华宝投资"
+  },
+  {
+   "id": "inv-sh-asset",
+   "name": "上海国有资产经营有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "上海国际集团全资; 持6.34%",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份6.34%",
+     "sources": [
+      "S-601601-REG"
+     ]
+    }
+   ],
+   "short_name": "上海国资经营"
+  },
+  {
+   "id": "inv-haiyan",
+   "name": "上海海烟投资管理有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "中国烟草系; 持4.87%",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "烟草→上海烟草→海烟4.87%",
+     "sources": [
+      "S-601601-REG"
+     ]
+    }
+   ],
+   "short_name": "上海海烟"
+  },
+  {
+   "id": "inv-swissre",
+   "name": "瑞士再保险股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "外资战投; 关联董事John Robert Dacey任集团CFO",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "瑞士再保险CFO任太保非执行董事",
+     "sources": [
+      "S-601601-REG"
+     ]
+    }
+   ],
+   "short_name": "瑞士再保险"
+  },
+  {
+   "id": "inv-hk-agent-cpic",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 4,
+   "summary": "H股结算代理人持28.82%",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "H股结算代理人"
+  },
+  {
+   "id": "inv-hkscc-cpic",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "陆股通持2.76%",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "陆股通"
+  },
+  {
+   "id": "inv-csf-cpic",
+   "name": "中国证券金融股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "证金持1.47%",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "证金"
+  },
+  {
+   "id": "inv-yunhe",
+   "name": "云南合和(集团)股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "烟草系持0.95%",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "云南合和"
+  },
+  {
+   "id": "co-cpic-life",
+   "name": "中国太平洋人寿保险股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 4,
+   "summary": "控股寿险子公司; 注册资本86.28亿",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "太保寿险"
+  },
+  {
+   "id": "co-cpic-property",
+   "name": "中国太平洋财产保险股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 4,
+   "summary": "控股财险子公司; 注册资本199.48亿",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "太保产险"
+  },
+  {
+   "id": "co-cpic-health",
+   "name": "太平洋健康保险股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "持85.051%健康险",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "太平洋健康险"
+  },
+  {
+   "id": "co-cpic-asset",
+   "name": "太平洋资产管理有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "持80%保险资管",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "太保资产"
+  },
+  {
+   "id": "co-cpic-tech",
+   "name": "太保科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股科技平台",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "太保科技"
+  },
+  {
+   "id": "co-cpic-online",
+   "name": "太平洋保险在线服务科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股在线服务",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "太保在线"
+  },
+  {
+   "id": "co-sh-health",
+   "name": "上海市健康养老发展(集团)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股20%养老平台",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "上海健康养老"
+  },
+  {
+   "id": "co-zhiji-auto",
+   "name": "智己汽车科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股1.9185%",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "智己汽车"
+  },
+  {
+   "id": "inv-nj-health-fund",
+   "name": "南京太保二期大健康产业基金管理合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "参股59.96%大健康基金",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "太保二期大健康基金"
+  },
+  {
+   "id": "inv-cpic-healthfund",
+   "name": "太保大健康产业私募投资基金(上海)合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "参股15.1485%",
+   "aliases": [],
+   "sources": [
+    "S-601601-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "太保大健康基金"
+  },
+  {
+   "id": "p-fufan",
+   "name": "傅帆",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 4,
+   "summary": "董事长; 曾任上海国际集团总经理/上海国资经营董事长",
+   "aliases": [],
+   "sources": [
+    "S-601601-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、执行董事; 太保资产董事",
+     "sources": [
+      "S-601601-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2020-06-14 至 2027-02-28",
+     "sources": [
+      "S-601601-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "1235000元",
+     "sources": [
+      "S-601601-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、执行董事",
+   "career": [
+    {
+     "date": "2020-06-14",
+     "title": "董事长（现任）",
+     "text": "历任上投摩根基金副总、上海国际信托总经理、上海国资经营董事长、上海国际集团总经理、太保总裁。",
+     "sources": [
+      "S-601601-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-huangdinan",
+   "name": "黄迪南",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 4,
+   "summary": "申能集团董事长; 教授级高工",
+   "aliases": [],
+   "sources": [
+    "S-601601-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长、非执行董事; 申能集团董事长",
+     "sources": [
+      "S-601601-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2019-06-25 至 2027-02-28",
+     "sources": [
+      "S-601601-REG"
+     ]
+    },
+    {
+     "label": "直接持股/薪酬",
+     "value": "未取得, candidate",
+     "sources": [
+      "S-601601-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "副董事长、非执行董事",
+   "career": [
+    {
+     "date": "2019-06-25",
+     "title": "副董事长（现任）",
+     "text": "历任上海汽轮机厂总经理、上海电气集团总裁/董事长。",
+     "sources": [
+      "S-601601-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zhaoyonggang",
+   "name": "赵永刚",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "总裁; 经济师",
+   "aliases": [],
+   "sources": [
+    "S-601601-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、总裁",
+     "sources": [
+      "S-601601-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-01-29 至 2027-02-28",
+     "sources": [
+      "S-601601-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "1375000元",
+     "sources": [
+      "S-601601-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行董事、总裁",
+   "career": [
+    {
+     "date": "2024-01-29",
+     "title": "总裁（现任）",
+     "text": "历任太保寿险黑龙江/河南分公司总经理、集团副总裁。",
+     "sources": [
+      "S-601601-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-dacey",
+   "name": "John Robert Dacey",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "瑞士再保险集团首席财务官(外资战投关联董事)",
+   "aliases": [],
+   "sources": [
+    "S-601601-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非执行董事; 瑞士再保险集团CFO",
+     "sources": [
+      "S-601601-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2021-04-07 至 2027-02-28",
+     "sources": [
+      "S-601601-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "200000元",
+     "sources": [
+      "S-601601-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "非执行董事",
+   "career": [
+    {
+     "date": "2021-04-07",
+     "title": "非执行董事（现任）",
+     "text": "曾任麦肯锡合伙人、安盛保险亚太区副董事长、丰泰保险首席策略官。",
+     "sources": [
+      "S-601601-PER"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "cr1",
+   "from": "gov-sh-sasac",
+   "to": "inv-shenergy",
+   "type": "ownership",
+   "label": "国资委持申能集团100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "cr2",
+   "from": "inv-shenergy",
+   "to": "co-cpic",
+   "type": "investment",
+   "label": "申能集团持14.05%(第一大股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG",
+    "S-601601-WEB"
+   ],
+   "percent": 14.05
+  },
+  {
+   "id": "cr3",
+   "from": "inv-huabao",
+   "to": "co-cpic",
+   "type": "investment",
+   "label": "华宝投资持13.35%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 13.35
+  },
+  {
+   "id": "cr4",
+   "from": "inv-sh-asset",
+   "to": "co-cpic",
+   "type": "investment",
+   "label": "上海国资经营持6.34%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 6.34
+  },
+  {
+   "id": "cr5",
+   "from": "inv-haiyan",
+   "to": "co-cpic",
+   "type": "investment",
+   "label": "上海海烟持4.87%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 4.87
+  },
+  {
+   "id": "cr6",
+   "from": "gov-sh-sasac",
+   "to": "co-cpic",
+   "type": "ownership",
+   "label": "上海国资穿透合计22.92%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 22.92
+  },
+  {
+   "id": "cr7",
+   "from": "gov-sasac-cpic",
+   "to": "co-cpic",
+   "type": "ownership",
+   "label": "央企国资穿透19.17%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 19.17
+  },
+  {
+   "id": "cr8",
+   "from": "inv-swissre",
+   "to": "co-cpic",
+   "type": "business",
+   "label": "外资战投董事席位:瑞士再保险CFO任非执行董事",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG",
+    "S-601601-PER"
+   ]
+  },
+  {
+   "id": "hr_inv-hk-agent-cpic",
+   "from": "inv-hk-agent-cpic",
+   "to": "co-cpic",
+   "type": "investment",
+   "label": "H股结算代理人持28.82%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 28.82
+  },
+  {
+   "id": "hr_inv-hkscc-cpic",
+   "from": "inv-hkscc-cpic",
+   "to": "co-cpic",
+   "type": "investment",
+   "label": "陆股通持2.76%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 2.76
+  },
+  {
+   "id": "hr_inv-csf-cpic",
+   "from": "inv-csf-cpic",
+   "to": "co-cpic",
+   "type": "investment",
+   "label": "证金持1.47%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 1.47
+  },
+  {
+   "id": "hr_inv-yunhe",
+   "from": "inv-yunhe",
+   "to": "co-cpic",
+   "type": "investment",
+   "label": "云南合和持0.95%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 0.95
+  },
+  {
+   "id": "or_co-cpic-life",
+   "from": "co-cpic",
+   "to": "co-cpic-life",
+   "type": "ownership",
+   "label": "持None%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ]
+  },
+  {
+   "id": "or_co-cpic-property",
+   "from": "co-cpic",
+   "to": "co-cpic-property",
+   "type": "ownership",
+   "label": "持None%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ]
+  },
+  {
+   "id": "or_co-cpic-health",
+   "from": "co-cpic",
+   "to": "co-cpic-health",
+   "type": "ownership",
+   "label": "持85.051%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 85.051
+  },
+  {
+   "id": "or_co-cpic-asset",
+   "from": "co-cpic",
+   "to": "co-cpic-asset",
+   "type": "ownership",
+   "label": "持80.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 80.0
+  },
+  {
+   "id": "or_co-cpic-tech",
+   "from": "co-cpic",
+   "to": "co-cpic-tech",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-cpic-online",
+   "from": "co-cpic",
+   "to": "co-cpic-online",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-sh-health",
+   "from": "co-cpic",
+   "to": "co-sh-health",
+   "type": "investment",
+   "label": "持20.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 20.0
+  },
+  {
+   "id": "or_co-zhiji-auto",
+   "from": "co-cpic",
+   "to": "co-zhiji-auto",
+   "type": "investment",
+   "label": "持1.9185%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 1.9185
+  },
+  {
+   "id": "or_inv-nj-health-fund",
+   "from": "co-cpic",
+   "to": "inv-nj-health-fund",
+   "type": "investment",
+   "label": "持59.96%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 59.96
+  },
+  {
+   "id": "or_inv-cpic-healthfund",
+   "from": "co-cpic",
+   "to": "inv-cpic-healthfund",
+   "type": "investment",
+   "label": "持15.1485%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "percent": 15.1485
+  },
+  {
+   "id": "pr_p-fufan",
+   "from": "p-fufan",
+   "to": "co-cpic",
+   "type": "employment",
+   "label": "傅帆·董事长、执行董事",
+   "date": "2020-06-14",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-PER"
+   ]
+  },
+  {
+   "id": "pr_p-huangdinan",
+   "from": "p-huangdinan",
+   "to": "co-cpic",
+   "type": "employment",
+   "label": "黄迪南·副董事长、非执行董事",
+   "date": "2019-06-25",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-PER"
+   ]
+  },
+  {
+   "id": "pr_p-zhaoyonggang",
+   "from": "p-zhaoyonggang",
+   "to": "co-cpic",
+   "type": "employment",
+   "label": "赵永刚·执行董事、总裁",
+   "date": "2024-01-29",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-PER"
+   ]
+  },
+  {
+   "id": "pr_p-dacey",
+   "from": "p-dacey",
+   "to": "co-cpic",
+   "type": "employment",
+   "label": "John Robert Dacey·非执行董事",
+   "date": "2021-04-07",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601601-PER"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-601601-REG",
+   "title": "快查企业数据引擎：中国太平洋保险(集团)股份有限公司穿透股东/对外投资/十大股东/董监高（工商登记口径）",
+   "url": "#source-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "快查穿透total=26, 对外投资total=30, 董监高total=22"
+  },
+  {
+   "id": "S-601601-MKT",
+   "title": "本地行情库 market.duckdb：中国太保 8年年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "excerpt": "daily_bars + valuation_daily 预生成快照"
+  },
+  {
+   "id": "S-601601-WEB",
+   "title": "中国太平洋保险官网主要股东 + 维瑞评级（无控股股东/实控人）",
+   "url": "https://www.cpic.com.cn/ir/gpxx/zygdjj/?subMenu=2&inSub=2",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中国太平洋保险/维瑞评级",
+   "excerpt": "国有背景股份制公司,无单一控股股东或实际控制人; 上海/香港/伦敦三地上市"
+  },
+  {
+   "id": "S-601601-PER",
+   "title": "快查上市企业董监高（职务/任职起止/履历/薪酬/持股，公开披露口径）",
+   "url": "#source-PERSON-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "个人维度仅采公开披露/官方登记; 未采集隐私字段"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "股权结构：无控股股东/实控人,上海国资与央企国资双主股东",
+   "text": "权威评级确认太保无单一控股股东或实际控制人; 上海国资穿透22.92%(申能14.05%+上海国资经营6.34%+久事1.52%+上海国际集团1.01%),央企国资穿透19.17%(宝武系华宝投资13.35%+烟草系海烟4.87%+云南合和0.95%)。",
+   "sources": [
+    "S-601601-REG",
+    "S-601601-WEB"
+   ],
+   "entity_ids": [
+    "co-cpic",
+    "inv-shenergy",
+    "inv-huabao"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "向下全量对外投资total=30：保险全牌照+资管+科技+基金",
+   "text": "控股太保寿险/太保产险; 持太平洋健康险85.051%、太保资产80%、太保科技100%、太保在线100%; 参股智己汽车1.9185%、上海健康养老20%、太保二期大健康基金59.96%、太保大健康基金15.1485%。",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "entity_ids": [
+    "co-cpic",
+    "co-cpic-health",
+    "co-cpic-asset"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型：H股结算为主+上海/央企国资+外资战投",
+   "text": "香港中央结算代理人28.82%(H股)、申能14.05%、华宝投资13.35%、上海国资经营6.34%、海烟4.87%、陆股通2.76%、证金1.47%; 董事含瑞士再保险CFO反映外资战投参与。",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "entity_ids": [
+    "co-cpic",
+    "inv-hk-agent-cpic",
+    "inv-swissre"
+   ]
+  },
+  {
+   "id": "f-person",
+   "title": "个人维度：董监高画像与外资董事",
+   "text": "傅帆董事长薪酬123.5万,赵永刚总裁137.5万,黄迪南副董事长(申能集团董事长),瑞士再保险CFO Dacey任非执行董事; 薪酬/持股来自快查年报口径转录(单源标candidate),未采隐私字段。",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "entity_ids": [
+    "p-fufan",
+    "p-zhaoyonggang",
+    "p-dacey"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-oversea",
+   "title": "境外层：A+H+G三地上市 + 外资股东董事",
+   "text": "太保在上海(601601)、香港(02601)、伦敦(G股CPIC)三地上市; H股经香港中央结算(代理人)持28.82%; 外资战投瑞士再保险通过董事席位参与治理; 下层CCASS不公开为边界。",
+   "sources": [
+    "S-601601-REG",
+    "S-601601-WEB"
+   ],
+   "entity_ids": [
+    "co-cpic",
+    "inv-hk-agent-cpic",
+    "inv-swissre"
+   ]
+  },
+  {
+   "id": "f-xverify",
+   "title": "多源交叉：无实控人结论双源确认",
+   "text": "维瑞评级与快查穿透均显示股权分散(上海国资22.92%+央企国资19.17%+H股28.82%),无单一控股股东; 与官网主要股东页一致。",
+   "sources": [
+    "S-601601-REG",
+    "S-601601-WEB"
+   ],
+   "entity_ids": [
+    "co-cpic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy",
+   "title": "个人维度隐私边界声明",
+   "text": "本档案个人维度仅采公开披露/官方登记(上市公司董监高法定披露、公开履历、权威报道),逐条标注来源与访问日期; 未采集身份证号、住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容、非公开健康/财务信息; 敏感判断标candidate待核,符合《个人信息保护法》合理范围,仅用于尽职调查必要范围。",
+   "sources": [
+    "S-601601-PER"
+   ],
+   "entity_ids": [
+    "co-cpic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px37.84/PE12.2/PB2.0143/股息率2.6427%; 2020:px38.4/PE15.1/PB1.8221/股息率2.8701%; 2021:px27.12/PE9.4/PB1.182/股息率4.4025%; 2022:px24.52/PE9.7/PB1.0633/股息率4.0783%; 2023:px23.78/PE8.3/PB0.9591/股息率4.2893%; 2024:px34.08/PE7.7/PB1.1995/股息率2.993%; 2025:px41.91/PE7.7/PB1.4188/股息率2.577%; 2026:px32.98/PE7.2/PB0.961/股息率4.7605%。由收盘价自算年度收益率: 2020:1.48%; 2021:-29.37%; 2022:-9.59%; 2023:-3.02%; 2024:43.31%; 2025:22.98%; 2026:-21.31%。流动性: 日均成交额14.99亿元, 换手率0.703%, 自由流通市值2342.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-601601-MKT"
+   ],
+   "entity_ids": [
+    "co-cpic"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "id": "q-auto-1",
+   "question": "有实际控制人吗?",
+   "answer": "无单一控股股东或实际控制人; 上海国资约22.92%、央企国资约19.17%、H股结算约28.82%。",
+   "sources": [
+    "S-601601-REG",
+    "S-601601-WEB"
+   ]
+  },
+  {
+   "id": "q-auto-2",
+   "question": "主要国资股东有哪些?",
+   "answer": "申能集团14.05%、华宝投资(宝武系)13.35%、上海国资经营6.34%、上海海烟4.87%。",
+   "sources": [
+    "S-601601-REG"
+   ]
+  }
+ ],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "1991-05-13",
+   "title": "中国太平洋保险设立",
+   "text": "注册地上海。",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "entity_ids": [
+    "co-cpic"
+   ]
+  },
+  {
+   "date": "2007-12-01",
+   "title": "A股上市(601601.SH)",
+   "text": "上交所上市。",
+   "sources": [
+    "S-601601-WEB"
+   ],
+   "entity_ids": [
+    "co-cpic"
+   ]
+  },
+  {
+   "date": "2009-01-01",
+   "title": "H股上市(02601.HK)",
+   "text": "实现A+H。",
+   "sources": [
+    "S-601601-WEB"
+   ],
+   "entity_ids": [
+    "co-cpic"
+   ]
+  },
+  {
+   "date": "2020-06-14",
+   "title": "傅帆任董事长",
+   "text": "任期至2027-02-28。",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "entity_ids": [
+    "p-fufan"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "十大股东报告期",
+   "text": "H股结算28.82%,申能14.05%,华宝13.35%。",
+   "sources": [
+    "S-601601-REG"
+   ],
+   "entity_ids": [
+    "co-cpic"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "23.78–41.91元",
+   "sources": [
+    "S-601601-MKT"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8; 缺失年份如实留空"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 7.2 / PB 0.961 / 股息率 4.7605%",
+   "sources": [
+    "S-601601-MKT"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额14.99亿元 · 换手率0.703% · 自由流通市值2342.0亿元",
+   "sources": [
+    "S-601601-MKT"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ]
+}

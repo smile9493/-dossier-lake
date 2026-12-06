@@ -1,0 +1,4757 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "万华化学集团股份有限公司｜资本网络深度调查",
+  "subtitle": "600309.SH · 一司一档 · 十项工序",
+  "root_id": "p600309-root",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "全球MDI龙头（600309.SH），实控人烟台市国资委（穿透19.5437%），第一大股东烟台国丰持股21.65%；集团无其他A股上市平台，境外经万华国际控股及日本/韩国/新加坡/印尼/美国/加拿大/澳大利亚/匈牙利等主体布局；2025年营收2032.35亿元、归母净利125.27亿元。",
+  "language": "zh-CN",
+  "navigation": [],
+  "core_ids": [
+   "p600309-root"
+  ]
+ },
+ "entities": [
+  {
+   "id": "p600309-root",
+   "name": "万华化学集团股份有限公司",
+   "type": "company",
+   "summary": "全球MDI龙头（600309.SH），实控人烟台市国资委（穿透19.5437%），第一大股东烟台国丰持股21.65%；集团无其他A股上市平台，境外经万华国际控股及日本/韩国/新加坡/印尼/美国/加拿大/澳大利亚/匈牙利等主体布局；2025年营收2032.35亿元、归母净利125.27亿元。",
+   "sources": [
+    "S-600309-REG",
+    "S-600309-TOP10",
+    "S-600309-AR",
+    "S-600309-MKT"
+   ],
+   "status": "current",
+   "importance": 5,
+   "short_name": "万华化学",
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600309.SH",
+     "sources": [
+      "S-600309-TOP10"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91370000163044841F",
+     "sources": [
+      "S-600309-REG"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1998-12-16",
+     "sources": [
+      "S-600309-REG"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "313047.1626万元人民币",
+     "sources": [
+      "S-600309-REG"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "廖增太",
+     "sources": [
+      "S-600309-REG"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "山东省烟台市经济技术开发区重庆大街59号",
+     "sources": [
+      "S-600309-REG"
+     ]
+    },
+    {
+     "label": "所属集团",
+     "value": "烟台国丰投资控股集团 / 烟台市国资委体系",
+     "sources": [
+      "S-600309-GROUP",
+      "S-600309-CTRL"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025年营业收入 2032.35亿元，归母净利润 125.27亿元（同比-3.88%（年报））。",
+     "sources": [
+      "S-600309-AR",
+      "S-600309-WEB"
+     ],
+     "date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "id": "p600309-ctrl",
+   "name": "烟台市人民政府国有资产监督管理委员会",
+   "type": "institution",
+   "summary": "烟台市国资委；快查实际控制人认定，数据_source=官方公示",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 5
+  },
+  {
+   "id": "p600309-plat",
+   "name": "烟台国丰投资控股集团有限公司",
+   "type": "investor",
+   "summary": "第一大股东，直接持股21.65%",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-TOP10",
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 5
+  },
+  {
+   "id": "p600309-fb",
+   "name": "廖增太",
+   "type": "person",
+   "summary": "直接持股0.4127%，经中诚投资→万信投资/中凯信间接持有｜最终受益人（快查口径：无穿透>25%自然人，以人事财务控制人视同）",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 4,
+   "fields": [
+    {
+     "label": "认定依据",
+     "value": "快查判词：未能穿透识别出拥有或超过25%股权/表决权的自然人，将人事财务控制人视同最终受益人",
+     "sources": [
+      "S-600309-CTRL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-h0",
+   "name": "烟台国丰投资控股集团有限公司",
+   "type": "institution",
+   "summary": "一般法人，2026-09-30 持股 21.65%",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "importance": 4
+  },
+  {
+   "id": "p600309-h1",
+   "name": "烟台中诚投资股份有限公司",
+   "type": "institution",
+   "summary": "一般法人，2026-09-30 持股 10.55%",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "importance": 4
+  },
+  {
+   "id": "p600309-h2",
+   "name": "宁波市中凯信创业投资股份有限公司",
+   "type": "institution",
+   "summary": "一般法人，2026-09-30 持股 9.64%",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "importance": 4
+  },
+  {
+   "id": "p600309-h3",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "summary": "一般法人(北向)，2026-09-30 持股 5.4%",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "importance": 4
+  },
+  {
+   "id": "p600309-h4",
+   "name": "Prime Partner International Limited",
+   "type": "institution",
+   "summary": "一般法人(境外)，2026-09-30 持股 2.8%",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "importance": 4
+  },
+  {
+   "id": "p600309-h5",
+   "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+   "type": "institution",
+   "summary": "保险账号，2026-09-30 持股 1.4%",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-h6",
+   "name": "阿布达比投资局-自有资金",
+   "type": "institution",
+   "summary": "QFII，2026-09-30 持股 0.85%",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-h7",
+   "name": "上海高毅资产管理合伙企业(有限合伙)-高毅晓峰2号致信基金",
+   "type": "institution",
+   "summary": "阳光私募，2026-09-30 持股 0.83%",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-h8",
+   "name": "中国对外经济贸易信托有限公司-外贸信托-高毅晓峰鸿远集合资金信托计划",
+   "type": "institution",
+   "summary": "阳光私募，2026-09-30 持股 0.61%",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-h9",
+   "name": "全国社保基金一一四组合",
+   "type": "institution",
+   "summary": "社保基金，2026-09-30 持股 0.56%",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-p0",
+   "name": "廖增太",
+   "type": "person",
+   "summary": "董事长、党委书记｜董事会",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 4,
+   "role": "董事长、党委书记",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "742200元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "0.4127%",
+     "sources": [
+      "S-600309-DJG",
+      "S-600309-TOP10"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2008-03-28",
+     "title": "董事长、党委书记",
+     "text": "1963年生，国务院特殊津贴专家，十四届全国人大代表；曾任烟台合成革总厂技术员、万华总裁，现任董事长兼党委书记。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p1",
+   "name": "寇光武",
+   "type": "person",
+   "summary": "总裁、董事｜董事会/高管",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 4,
+   "role": "总裁、董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "3026600元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "0.4127%",
+     "sources": [
+      "S-600309-DJG",
+      "S-600309-TOP10"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2009-08-12",
+     "title": "总裁、董事",
+     "text": "1966年生，1986年入职烟台合成革厂，历任总会计师、常务副总裁，2019年任总裁；全国劳动模范。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p2",
+   "name": "华卫琦",
+   "type": "person",
+   "summary": "常务副总裁、董事｜董事会/高管",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 4,
+   "role": "常务副总裁、董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "2562600元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2019-03-07",
+     "title": "常务副总裁、董事",
+     "text": "1972年生，化工博士，2001年入职，主持MDI技术多次更新换代，累计申请国内外发明专利60余件。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p3",
+   "name": "王浩",
+   "type": "person",
+   "summary": "董事｜董事会",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 4,
+   "role": "董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "104600元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-05-15",
+     "title": "董事",
+     "text": "1977年生，原烟台市国资委主任，2025年4月起任烟台国丰投资控股集团党委书记、董事长。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p4",
+   "name": "齐贵山",
+   "type": "person",
+   "summary": "董事｜董事会",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "100000元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-05-15",
+     "title": "董事",
+     "text": "1983年生，烟台国丰投资控股集团副总经理，2025年5月起任万华化学董事。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p5",
+   "name": "王清春",
+   "type": "person",
+   "summary": "董事｜董事会",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "本科",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "169100元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2022-04-11",
+     "title": "董事",
+     "text": "1980年生，资产评估师，烟台市国资委派驻市管企业外部董事总召集人。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p6",
+   "name": "丛浩",
+   "type": "person",
+   "summary": "职工董事、党委副书记、工会主席｜董事会",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "职工董事、党委副书记、工会主席",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "本科",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "1021800元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-22",
+     "title": "职工董事、党委副书记、工会主席",
+     "text": "1970年生，曾任烟台市财政局纪检组长、万华化学纪委书记。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p7",
+   "name": "李君涛",
+   "type": "person",
+   "summary": "独立董事｜董事会",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "独立董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-22",
+     "title": "独立董事",
+     "text": "1979年生，厦门大学能源学院教授，入选全球前2%顶尖科学家终身榜单。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p8",
+   "name": "武常岐",
+   "type": "person",
+   "summary": "独立董事｜董事会",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "独立董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "229300元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2022-04-11",
+     "title": "独立董事",
+     "text": "1955年生，北京大学光华管理学院教授，兼任申万宏源集团独立董事。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p9",
+   "name": "马玉国",
+   "type": "person",
+   "summary": "独立董事｜董事会",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "独立董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "225200元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2023-05-12",
+     "title": "独立董事",
+     "text": "1972年生，北京大学化学与分子工程学院教授、副教务长。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p10",
+   "name": "王化成",
+   "type": "person",
+   "summary": "独立董事｜董事会",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "独立董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "225200元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2022-04-11",
+     "title": "独立董事",
+     "text": "1963年生，中国人民大学退休教授，兼任中信银行独立董事。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p11",
+   "name": "李立民",
+   "type": "person",
+   "summary": "高级副总裁、董秘、财务负责人｜高管",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "高级副总裁、董秘、财务负责人",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "2070100元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2019-04-20",
+     "title": "高级副总裁、董秘、财务负责人",
+     "text": "1975年生，中国注册会计师，2006年入职，2018年起任副总裁。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p12",
+   "name": "袁帅",
+   "type": "person",
+   "summary": "副总裁｜高管",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "副总裁",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "886300元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-04-12",
+     "title": "副总裁",
+     "text": "1985年生，2012年入职，2025年任副总裁兼万华蓬莱公司董事长。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p13",
+   "name": "白海涛",
+   "type": "person",
+   "summary": "副总裁｜高管",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "副总裁",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "本科",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "1465300元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-04-12",
+     "title": "副总裁",
+     "text": "1978年生，兼任营养科技、烯烃、环保科技、烟台聚氨酯等公司董事长。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p14",
+   "name": "聂存良",
+   "type": "person",
+   "summary": "副总裁｜高管",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "副总裁",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "本科",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "1377900元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-04-12",
+     "title": "副总裁",
+     "text": "1971年生，兼任工程建设管理中心总经理、烟台万华化工设计院董事长。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-p15",
+   "name": "陈毅峰",
+   "type": "person",
+   "summary": "高级副总裁、安全总监｜高管",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "高级副总裁、安全总监",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "2304700元",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2023-05-25",
+     "title": "高级副总裁、安全总监",
+     "text": "1966年生，教授级高工，2021年起任高级副总裁、安全总监。",
+     "sources": [
+      "S-600309-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600309-inv0",
+   "name": "万华化学集团(烟台)烯烃有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv1",
+   "name": "万华化学集团电池科技有限公司",
+   "type": "company",
+   "summary": "产业子公司/新能源，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv2",
+   "name": "万华化学集团石化销售有限公司",
+   "type": "company",
+   "summary": "销售平台，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv3",
+   "name": "万华化学集团营养科技有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 80%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv4",
+   "name": "万华化学(福建)有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 80%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv5",
+   "name": "万融新材料(福建)有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 80%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv6",
+   "name": "万华化学(宁波)有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv7",
+   "name": "万华化学(四川)有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv8",
+   "name": "万华化学(广东)有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv9",
+   "name": "万华化学(宁夏)有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv10",
+   "name": "万华化学(北京)有限公司",
+   "type": "company",
+   "summary": "研发/销售，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv11",
+   "name": "上海万华实业发展有限公司",
+   "type": "company",
+   "summary": "投资平台，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv12",
+   "name": "烟台新益投资有限公司",
+   "type": "company",
+   "summary": "投资平台，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv13",
+   "name": "烟台辰丰投资有限公司",
+   "type": "company",
+   "summary": "投资平台，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv14",
+   "name": "烟台新源投资有限公司",
+   "type": "company",
+   "summary": "投资平台，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv15",
+   "name": "万华国际控股有限公司",
+   "type": "company",
+   "summary": "境外平台(香港)，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv16",
+   "name": "万华化学集团电子材料有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv17",
+   "name": "万华化学集团环保科技有限公司",
+   "type": "company",
+   "summary": "环保，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv18",
+   "name": "万华化学集团能源有限公司",
+   "type": "company",
+   "summary": "能源，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv19",
+   "name": "万华化学集团物资有限公司",
+   "type": "company",
+   "summary": "物资，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv20",
+   "name": "万华化学集团设备运维管理有限公司",
+   "type": "company",
+   "summary": "运维，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv21",
+   "name": "上海乐橘科技有限公司",
+   "type": "company",
+   "summary": "一级参股，持股 11.7426%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv22",
+   "name": "烟台万华化工设计院有限公司",
+   "type": "company",
+   "summary": "设计，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv23",
+   "name": "万华化学(宁波)码头有限公司",
+   "type": "company",
+   "summary": "物流码头，持股 55%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv24",
+   "name": "烟台港万华工业园码头有限公司",
+   "type": "company",
+   "summary": "物流码头，持股 50%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv25",
+   "name": "万华化学(烟台)氯碱热电有限公司",
+   "type": "company",
+   "summary": "能源，持股 60%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv26",
+   "name": "万华化学(宁波)热电有限公司",
+   "type": "company",
+   "summary": "能源，持股 51%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv27",
+   "name": "万华化学(宁波)氯碱有限公司",
+   "type": "company",
+   "summary": "参股，持股 26.8393%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv28",
+   "name": "林德气体(烟台)有限公司",
+   "type": "company",
+   "summary": "参股，持股 10%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv29",
+   "name": "华陆工程科技有限责任公司",
+   "type": "company",
+   "summary": "参股，持股 30%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv30",
+   "name": "中核山东核能有限公司",
+   "type": "company",
+   "summary": "参股/核电，持股 25%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv31",
+   "name": "中国核能/华能新能源等电力平台",
+   "type": "company",
+   "summary": "参股，持股 20%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv32",
+   "name": "浙江宝万碳纤维有限公司",
+   "type": "company",
+   "summary": "参股，持股 49%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv33",
+   "name": "万华晟达(山东)交通科技有限公司",
+   "type": "company",
+   "summary": "控股，持股 71.7849%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv34",
+   "name": "河海新能源集团有限公司",
+   "type": "company",
+   "summary": "参股，持股 30%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv35",
+   "name": "万华河海新能源发展(烟台)有限公司",
+   "type": "company",
+   "summary": "控股，持股 70%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv36",
+   "name": "烟台市再生水有限责任公司",
+   "type": "company",
+   "summary": "参股，持股 31%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv37",
+   "name": "红塔创新投资股份有限公司",
+   "type": "company",
+   "summary": " financial/创投，持股 5%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv38",
+   "name": "红塔创新(青岛)股权投资管理有限公司",
+   "type": "company",
+   "summary": "基金管理，持股 10%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv39",
+   "name": "三亚星旅启明基金合伙企业(有限合伙)",
+   "type": "company",
+   "summary": "一级基金(LP)，持股 0%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv40",
+   "name": "沈阳同泽企业管理中心合伙企业(有限合伙)",
+   "type": "company",
+   "summary": "一级基金(LP)，持股 0.6137%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv41",
+   "name": "华神新材料(河南)有限公司",
+   "type": "company",
+   "summary": "控股，持股 55%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv42",
+   "name": "华神新材料(宁波)有限公司",
+   "type": "company",
+   "summary": "控股，持股 60%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv43",
+   "name": "新疆巨力化学有限公司",
+   "type": "company",
+   "summary": "控股，持股 70%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv44",
+   "name": "烟台巨力精细化工股份有限公司",
+   "type": "company",
+   "summary": "控股，持股 70%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv45",
+   "name": "远安兴华矿业有限公司",
+   "type": "company",
+   "summary": "参股/矿业，持股 20%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv46",
+   "name": "铜陵万桥矿业有限公司",
+   "type": "company",
+   "summary": "参股/矿业，持股 40.4%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv47",
+   "name": "连江龙源万华新能源有限公司",
+   "type": "company",
+   "summary": "参股/风电，持股 10%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv48",
+   "name": "华能(龙口)新能源科技发展有限公司",
+   "type": "company",
+   "summary": "参股/风电，持股 20%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv49",
+   "name": "华能(海阳)光伏新能源有限公司",
+   "type": "company",
+   "summary": "参股/光伏，持股 20%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv50",
+   "name": "万华绿能(东明)清洁能源有限公司",
+   "type": "company",
+   "summary": "合营/能源，持股 50%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv51",
+   "name": "万迪新材料科技(烟台)有限公司",
+   "type": "company",
+   "summary": "控股，持股 70%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv52",
+   "name": "烟台万旭新材料有限公司",
+   "type": "company",
+   "summary": "控股，持股 51%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv53",
+   "name": "烟台万华高压新材料有限公司",
+   "type": "company",
+   "summary": "控股，持股 65%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv54",
+   "name": "烟台万美新材料有限公司",
+   "type": "company",
+   "summary": "控股，持股 70%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv55",
+   "name": "烟台华兴硅材料有限公司",
+   "type": "company",
+   "summary": "控股，持股 51%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv56",
+   "name": "湖北兴华硅材料有限公司",
+   "type": "company",
+   "summary": "参股，持股 49%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv57",
+   "name": "烟台华兴磷化工有限公司",
+   "type": "company",
+   "summary": "控股，持股 51%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv58",
+   "name": "远安兴华磷化工有限公司",
+   "type": "company",
+   "summary": "参股，持股 49%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv59",
+   "name": "烟台万华电气新材料有限公司",
+   "type": "company",
+   "summary": "控股，持股 52%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv60",
+   "name": "万华化学集团(蓬莱)高性能材料有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv61",
+   "name": "万华化学(蓬莱)有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 80%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv62",
+   "name": "万华化学(烟台)精细化工有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv63",
+   "name": "万华化学(烟台)聚氨酯有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv64",
+   "name": "烟台万华新材料科技有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv65",
+   "name": "万华化学(烟台)容威聚氨酯有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 80%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv66",
+   "name": "万华化学(佛山)容威聚氨酯有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 80%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv67",
+   "name": "万华化学销售(珠海)有限公司",
+   "type": "company",
+   "summary": "销售，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv68",
+   "name": "万华化学(四川)销售有限公司",
+   "type": "company",
+   "summary": "销售，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv69",
+   "name": "万华化学集团(深圳)技术有限公司",
+   "type": "company",
+   "summary": "研发，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv70",
+   "name": "万华化学(莱阳)销售有限公司",
+   "type": "company",
+   "summary": "销售，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv71",
+   "name": "万华城发(烟台)物流服务有限公司",
+   "type": "company",
+   "summary": "物流，持股 95%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv72",
+   "name": "烟台兴华能源有限公司",
+   "type": "company",
+   "summary": "能源，持股 70%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv73",
+   "name": "万华化学(烟台)贸易有限公司",
+   "type": "company",
+   "summary": "贸易，持股 100%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600309-inv74",
+   "name": "北京机科国创轻量化科学研究院有限公司",
+   "type": "company",
+   "summary": "参股/科研，持股 1.8824%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv75",
+   "name": "福州福华混凝土有限公司",
+   "type": "company",
+   "summary": "参股，持股 34%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv76",
+   "name": "华瑞新制桶(烟台)有限公司",
+   "type": "company",
+   "summary": "参股，持股 32%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-inv77",
+   "name": "烟台冰轮环保科技有限公司",
+   "type": "company",
+   "summary": "参股，持股 20%",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-os0",
+   "name": "万华国际控股有限公司",
+   "type": "company",
+   "summary": "香港注册，100%持有；快查集团成员显示存续，年报列为境外投资主体，未见其自身上市",
+   "sources": [
+    "S-600309-REG",
+    "S-600309-AR"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-os1",
+   "name": "万华化学（日本）株式会社/韩国有限公司/新加坡有限公司",
+   "type": "company",
+   "summary": "年报披露境外子公司，税率分别为23.2%/9%/17%，非上市经营主体",
+   "sources": [
+    "S-600309-REG",
+    "S-600309-AR"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-os2",
+   "name": "万华化学印尼有限公司/美国有限公司/加拿大有限公司/澳大利亚有限公司/哥伦比亚有限公司/匈牙利控股有限公司",
+   "type": "company",
+   "summary": "年报披露境外子公司，无公开上市平台，未发现私有化/退市事件",
+   "sources": [
+    "S-600309-REG",
+    "S-600309-AR"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600309-hkc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "summary": "陆股通持股名义持有人（北向快照）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "importance": 3
+  }
+ ],
+ "relationships": [
+  {
+   "id": "p600309-r-ctrl-plat",
+   "from": "p600309-ctrl",
+   "to": "p600309-plat",
+   "type": "ownership",
+   "label": "直接/间接持有 21.65%",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 21.65
+  },
+  {
+   "id": "p600309-r-plat-root",
+   "from": "p600309-plat",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持有上市主体 21.65%",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 21.65
+  },
+  {
+   "id": "p600309-r-ctrl-root",
+   "from": "p600309-ctrl",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "穿透合计持有 19.5437%（最终控制）",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 19.5437
+  },
+  {
+   "id": "p600309-r-fb",
+   "from": "p600309-fb",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "直接持股0.4127%，经中诚投资→万信投资/中凯信间接持有（最终受益人认定）",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-h0",
+   "from": "p600309-h0",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持股 21.65%（一般法人）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 21.65
+  },
+  {
+   "id": "p600309-r-h1",
+   "from": "p600309-h1",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持股 10.55%（一般法人）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 10.55
+  },
+  {
+   "id": "p600309-r-h2",
+   "from": "p600309-h2",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持股 9.64%（一般法人）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 9.64
+  },
+  {
+   "id": "p600309-r-h3",
+   "from": "p600309-h3",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持股 5.4%（一般法人(北向)）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 5.4
+  },
+  {
+   "id": "p600309-r-h4",
+   "from": "p600309-h4",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持股 2.8%（一般法人(境外)）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 2.8
+  },
+  {
+   "id": "p600309-r-h5",
+   "from": "p600309-h5",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持股 1.4%（保险账号）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 1.4
+  },
+  {
+   "id": "p600309-r-h6",
+   "from": "p600309-h6",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持股 0.85%（QFII）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.85
+  },
+  {
+   "id": "p600309-r-h7",
+   "from": "p600309-h7",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持股 0.83%（阳光私募）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.83
+  },
+  {
+   "id": "p600309-r-h8",
+   "from": "p600309-h8",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持股 0.61%（阳光私募）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.61
+  },
+  {
+   "id": "p600309-r-h9",
+   "from": "p600309-h9",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持股 0.56%（社保基金）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.56
+  },
+  {
+   "id": "p600309-r-p0",
+   "from": "p600309-p0",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "董事长、党委书记（2008-03-28起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p1",
+   "from": "p600309-p1",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "总裁、董事（2009-08-12起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p2",
+   "from": "p600309-p2",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "常务副总裁、董事（2019-03-07起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p3",
+   "from": "p600309-p3",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "董事（2025-05-15起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p4",
+   "from": "p600309-p4",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "董事（2025-05-15起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p5",
+   "from": "p600309-p5",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "董事（2022-04-11起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p6",
+   "from": "p600309-p6",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "职工董事、党委副书记、工会主席（2026-06-22起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p7",
+   "from": "p600309-p7",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "独立董事（2026-06-22起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p8",
+   "from": "p600309-p8",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "独立董事（2022-04-11起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p9",
+   "from": "p600309-p9",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "独立董事（2023-05-12起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p10",
+   "from": "p600309-p10",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "独立董事（2022-04-11起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p11",
+   "from": "p600309-p11",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "高级副总裁、董秘、财务负责人（2019-04-20起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p12",
+   "from": "p600309-p12",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "副总裁（2025-04-12起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p13",
+   "from": "p600309-p13",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "副总裁（2025-04-12起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p14",
+   "from": "p600309-p14",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "副总裁（2025-04-12起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-p15",
+   "from": "p600309-p15",
+   "to": "p600309-root",
+   "type": "employment",
+   "label": "高级副总裁、安全总监（2023-05-25起）",
+   "sources": [
+    "S-600309-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600309-r-inv0",
+   "from": "p600309-root",
+   "to": "p600309-inv0",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv1",
+   "from": "p600309-root",
+   "to": "p600309-inv1",
+   "type": "investment",
+   "label": "持股 100%（产业子公司/新能源）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv2",
+   "from": "p600309-root",
+   "to": "p600309-inv2",
+   "type": "investment",
+   "label": "持股 100%（销售平台）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv3",
+   "from": "p600309-root",
+   "to": "p600309-inv3",
+   "type": "investment",
+   "label": "持股 80%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 80.0
+  },
+  {
+   "id": "p600309-r-inv4",
+   "from": "p600309-root",
+   "to": "p600309-inv4",
+   "type": "investment",
+   "label": "持股 80%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 80.0
+  },
+  {
+   "id": "p600309-r-inv5",
+   "from": "p600309-root",
+   "to": "p600309-inv5",
+   "type": "investment",
+   "label": "持股 80%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 80.0
+  },
+  {
+   "id": "p600309-r-inv6",
+   "from": "p600309-root",
+   "to": "p600309-inv6",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv7",
+   "from": "p600309-root",
+   "to": "p600309-inv7",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv8",
+   "from": "p600309-root",
+   "to": "p600309-inv8",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv9",
+   "from": "p600309-root",
+   "to": "p600309-inv9",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv10",
+   "from": "p600309-root",
+   "to": "p600309-inv10",
+   "type": "investment",
+   "label": "持股 100%（研发/销售）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv11",
+   "from": "p600309-root",
+   "to": "p600309-inv11",
+   "type": "investment",
+   "label": "持股 100%（投资平台）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv12",
+   "from": "p600309-root",
+   "to": "p600309-inv12",
+   "type": "investment",
+   "label": "持股 100%（投资平台）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv13",
+   "from": "p600309-root",
+   "to": "p600309-inv13",
+   "type": "investment",
+   "label": "持股 100%（投资平台）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv14",
+   "from": "p600309-root",
+   "to": "p600309-inv14",
+   "type": "investment",
+   "label": "持股 100%（投资平台）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv15",
+   "from": "p600309-root",
+   "to": "p600309-inv15",
+   "type": "investment",
+   "label": "持股 100%（境外平台(香港)）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv16",
+   "from": "p600309-root",
+   "to": "p600309-inv16",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv17",
+   "from": "p600309-root",
+   "to": "p600309-inv17",
+   "type": "investment",
+   "label": "持股 100%（环保）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv18",
+   "from": "p600309-root",
+   "to": "p600309-inv18",
+   "type": "investment",
+   "label": "持股 100%（能源）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv19",
+   "from": "p600309-root",
+   "to": "p600309-inv19",
+   "type": "investment",
+   "label": "持股 100%（物资）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv20",
+   "from": "p600309-root",
+   "to": "p600309-inv20",
+   "type": "investment",
+   "label": "持股 100%（运维）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv21",
+   "from": "p600309-root",
+   "to": "p600309-inv21",
+   "type": "investment",
+   "label": "持股 11.7426%（一级参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 11.7426
+  },
+  {
+   "id": "p600309-r-inv22",
+   "from": "p600309-root",
+   "to": "p600309-inv22",
+   "type": "investment",
+   "label": "持股 100%（设计）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv23",
+   "from": "p600309-root",
+   "to": "p600309-inv23",
+   "type": "investment",
+   "label": "持股 55%（物流码头）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 55.0
+  },
+  {
+   "id": "p600309-r-inv24",
+   "from": "p600309-root",
+   "to": "p600309-inv24",
+   "type": "investment",
+   "label": "持股 50%（物流码头）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 50.0
+  },
+  {
+   "id": "p600309-r-inv25",
+   "from": "p600309-root",
+   "to": "p600309-inv25",
+   "type": "investment",
+   "label": "持股 60%（能源）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 60.0
+  },
+  {
+   "id": "p600309-r-inv26",
+   "from": "p600309-root",
+   "to": "p600309-inv26",
+   "type": "investment",
+   "label": "持股 51%（能源）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 51.0
+  },
+  {
+   "id": "p600309-r-inv27",
+   "from": "p600309-root",
+   "to": "p600309-inv27",
+   "type": "investment",
+   "label": "持股 26.8393%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 26.8393
+  },
+  {
+   "id": "p600309-r-inv28",
+   "from": "p600309-root",
+   "to": "p600309-inv28",
+   "type": "investment",
+   "label": "持股 10%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 10.0
+  },
+  {
+   "id": "p600309-r-inv29",
+   "from": "p600309-root",
+   "to": "p600309-inv29",
+   "type": "investment",
+   "label": "持股 30%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 30.0
+  },
+  {
+   "id": "p600309-r-inv30",
+   "from": "p600309-root",
+   "to": "p600309-inv30",
+   "type": "investment",
+   "label": "持股 25%（参股/核电）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 25.0
+  },
+  {
+   "id": "p600309-r-inv31",
+   "from": "p600309-root",
+   "to": "p600309-inv31",
+   "type": "investment",
+   "label": "持股 20%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 20.0
+  },
+  {
+   "id": "p600309-r-inv32",
+   "from": "p600309-root",
+   "to": "p600309-inv32",
+   "type": "investment",
+   "label": "持股 49%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 49.0
+  },
+  {
+   "id": "p600309-r-inv33",
+   "from": "p600309-root",
+   "to": "p600309-inv33",
+   "type": "investment",
+   "label": "持股 71.7849%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 71.7849
+  },
+  {
+   "id": "p600309-r-inv34",
+   "from": "p600309-root",
+   "to": "p600309-inv34",
+   "type": "investment",
+   "label": "持股 30%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 30.0
+  },
+  {
+   "id": "p600309-r-inv35",
+   "from": "p600309-root",
+   "to": "p600309-inv35",
+   "type": "investment",
+   "label": "持股 70%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 70.0
+  },
+  {
+   "id": "p600309-r-inv36",
+   "from": "p600309-root",
+   "to": "p600309-inv36",
+   "type": "investment",
+   "label": "持股 31%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 31.0
+  },
+  {
+   "id": "p600309-r-inv37",
+   "from": "p600309-root",
+   "to": "p600309-inv37",
+   "type": "investment",
+   "label": "持股 5%（ financial/创投）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 5.0
+  },
+  {
+   "id": "p600309-r-inv38",
+   "from": "p600309-root",
+   "to": "p600309-inv38",
+   "type": "investment",
+   "label": "持股 10%（基金管理）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 10.0
+  },
+  {
+   "id": "p600309-r-inv39",
+   "from": "p600309-root",
+   "to": "p600309-inv39",
+   "type": "investment",
+   "label": "持股 0%（一级基金(LP)）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.0
+  },
+  {
+   "id": "p600309-r-inv40",
+   "from": "p600309-root",
+   "to": "p600309-inv40",
+   "type": "investment",
+   "label": "持股 0.6137%（一级基金(LP)）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.6137
+  },
+  {
+   "id": "p600309-r-inv41",
+   "from": "p600309-root",
+   "to": "p600309-inv41",
+   "type": "investment",
+   "label": "持股 55%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 55.0
+  },
+  {
+   "id": "p600309-r-inv42",
+   "from": "p600309-root",
+   "to": "p600309-inv42",
+   "type": "investment",
+   "label": "持股 60%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 60.0
+  },
+  {
+   "id": "p600309-r-inv43",
+   "from": "p600309-root",
+   "to": "p600309-inv43",
+   "type": "investment",
+   "label": "持股 70%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 70.0
+  },
+  {
+   "id": "p600309-r-inv44",
+   "from": "p600309-root",
+   "to": "p600309-inv44",
+   "type": "investment",
+   "label": "持股 70%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 70.0
+  },
+  {
+   "id": "p600309-r-inv45",
+   "from": "p600309-root",
+   "to": "p600309-inv45",
+   "type": "investment",
+   "label": "持股 20%（参股/矿业）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 20.0
+  },
+  {
+   "id": "p600309-r-inv46",
+   "from": "p600309-root",
+   "to": "p600309-inv46",
+   "type": "investment",
+   "label": "持股 40.4%（参股/矿业）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 40.4
+  },
+  {
+   "id": "p600309-r-inv47",
+   "from": "p600309-root",
+   "to": "p600309-inv47",
+   "type": "investment",
+   "label": "持股 10%（参股/风电）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 10.0
+  },
+  {
+   "id": "p600309-r-inv48",
+   "from": "p600309-root",
+   "to": "p600309-inv48",
+   "type": "investment",
+   "label": "持股 20%（参股/风电）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 20.0
+  },
+  {
+   "id": "p600309-r-inv49",
+   "from": "p600309-root",
+   "to": "p600309-inv49",
+   "type": "investment",
+   "label": "持股 20%（参股/光伏）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 20.0
+  },
+  {
+   "id": "p600309-r-inv50",
+   "from": "p600309-root",
+   "to": "p600309-inv50",
+   "type": "investment",
+   "label": "持股 50%（合营/能源）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 50.0
+  },
+  {
+   "id": "p600309-r-inv51",
+   "from": "p600309-root",
+   "to": "p600309-inv51",
+   "type": "investment",
+   "label": "持股 70%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 70.0
+  },
+  {
+   "id": "p600309-r-inv52",
+   "from": "p600309-root",
+   "to": "p600309-inv52",
+   "type": "investment",
+   "label": "持股 51%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 51.0
+  },
+  {
+   "id": "p600309-r-inv53",
+   "from": "p600309-root",
+   "to": "p600309-inv53",
+   "type": "investment",
+   "label": "持股 65%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 65.0
+  },
+  {
+   "id": "p600309-r-inv54",
+   "from": "p600309-root",
+   "to": "p600309-inv54",
+   "type": "investment",
+   "label": "持股 70%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 70.0
+  },
+  {
+   "id": "p600309-r-inv55",
+   "from": "p600309-root",
+   "to": "p600309-inv55",
+   "type": "investment",
+   "label": "持股 51%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 51.0
+  },
+  {
+   "id": "p600309-r-inv56",
+   "from": "p600309-root",
+   "to": "p600309-inv56",
+   "type": "investment",
+   "label": "持股 49%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 49.0
+  },
+  {
+   "id": "p600309-r-inv57",
+   "from": "p600309-root",
+   "to": "p600309-inv57",
+   "type": "investment",
+   "label": "持股 51%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 51.0
+  },
+  {
+   "id": "p600309-r-inv58",
+   "from": "p600309-root",
+   "to": "p600309-inv58",
+   "type": "investment",
+   "label": "持股 49%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 49.0
+  },
+  {
+   "id": "p600309-r-inv59",
+   "from": "p600309-root",
+   "to": "p600309-inv59",
+   "type": "investment",
+   "label": "持股 52%（控股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 52.0
+  },
+  {
+   "id": "p600309-r-inv60",
+   "from": "p600309-root",
+   "to": "p600309-inv60",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv61",
+   "from": "p600309-root",
+   "to": "p600309-inv61",
+   "type": "investment",
+   "label": "持股 80%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 80.0
+  },
+  {
+   "id": "p600309-r-inv62",
+   "from": "p600309-root",
+   "to": "p600309-inv62",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv63",
+   "from": "p600309-root",
+   "to": "p600309-inv63",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv64",
+   "from": "p600309-root",
+   "to": "p600309-inv64",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv65",
+   "from": "p600309-root",
+   "to": "p600309-inv65",
+   "type": "investment",
+   "label": "持股 80%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 80.0
+  },
+  {
+   "id": "p600309-r-inv66",
+   "from": "p600309-root",
+   "to": "p600309-inv66",
+   "type": "investment",
+   "label": "持股 80%（产业子公司）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 80.0
+  },
+  {
+   "id": "p600309-r-inv67",
+   "from": "p600309-root",
+   "to": "p600309-inv67",
+   "type": "investment",
+   "label": "持股 100%（销售）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv68",
+   "from": "p600309-root",
+   "to": "p600309-inv68",
+   "type": "investment",
+   "label": "持股 100%（销售）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv69",
+   "from": "p600309-root",
+   "to": "p600309-inv69",
+   "type": "investment",
+   "label": "持股 100%（研发）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv70",
+   "from": "p600309-root",
+   "to": "p600309-inv70",
+   "type": "investment",
+   "label": "持股 100%（销售）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv71",
+   "from": "p600309-root",
+   "to": "p600309-inv71",
+   "type": "investment",
+   "label": "持股 95%（物流）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 95.0
+  },
+  {
+   "id": "p600309-r-inv72",
+   "from": "p600309-root",
+   "to": "p600309-inv72",
+   "type": "investment",
+   "label": "持股 70%（能源）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 70.0
+  },
+  {
+   "id": "p600309-r-inv73",
+   "from": "p600309-root",
+   "to": "p600309-inv73",
+   "type": "investment",
+   "label": "持股 100%（贸易）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600309-r-inv74",
+   "from": "p600309-root",
+   "to": "p600309-inv74",
+   "type": "investment",
+   "label": "持股 1.8824%（参股/科研）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 1.8824
+  },
+  {
+   "id": "p600309-r-inv75",
+   "from": "p600309-root",
+   "to": "p600309-inv75",
+   "type": "investment",
+   "label": "持股 34%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 34.0
+  },
+  {
+   "id": "p600309-r-inv76",
+   "from": "p600309-root",
+   "to": "p600309-inv76",
+   "type": "investment",
+   "label": "持股 32%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 32.0
+  },
+  {
+   "id": "p600309-r-inv77",
+   "from": "p600309-root",
+   "to": "p600309-inv77",
+   "type": "investment",
+   "label": "持股 20%（参股）",
+   "sources": [
+    "S-600309-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 20.0
+  },
+  {
+   "id": "p600309-r-os0",
+   "from": "p600309-root",
+   "to": "p600309-os0",
+   "type": "investment",
+   "label": "香港注册，100%持有；快查集团成员显示存续，年报列为境外投资主体，未见其自身上市",
+   "sources": [
+    "S-600309-REG",
+    "S-600309-AR"
+   ],
+   "status": "current",
+   "nature": "capital"
+  },
+  {
+   "id": "p600309-r-os1",
+   "from": "p600309-root",
+   "to": "p600309-os1",
+   "type": "investment",
+   "label": "年报披露境外子公司，税率分别为23.2%/9%/17%，非上市经营主体",
+   "sources": [
+    "S-600309-REG",
+    "S-600309-AR"
+   ],
+   "status": "current",
+   "nature": "capital"
+  },
+  {
+   "id": "p600309-r-os2",
+   "from": "p600309-root",
+   "to": "p600309-os2",
+   "type": "investment",
+   "label": "年报披露境外子公司，无公开上市平台，未发现私有化/退市事件",
+   "sources": [
+    "S-600309-REG",
+    "S-600309-AR"
+   ],
+   "status": "current",
+   "nature": "capital"
+  },
+  {
+   "id": "p600309-r-hkc",
+   "from": "p600309-hkc",
+   "to": "p600309-root",
+   "type": "ownership",
+   "label": "持股 5.4%（2026-09-30 报告期）",
+   "sources": [
+    "S-600309-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 5.4
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-600309-REG",
+   "title": "同花顺快查 工商穿透/对外投资/集团成员（万华化学集团股份有限公司）",
+   "url": "#source-600309-REG",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_penetrate_holder_info / basic_get_invest_abroad / basic_get_group_member"
+  },
+  {
+   "id": "S-600309-TOP10",
+   "title": "同花顺快查 十大股东（万华化学集团股份有限公司，2026-09-30）",
+   "url": "#source-600309-TOP10",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_stock_ten_hold"
+  },
+  {
+   "id": "S-600309-DJG",
+   "title": "同花顺快查 上市公司董监高（万华化学集团股份有限公司）",
+   "url": "#source-600309-DJG",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_main_person_djg"
+  },
+  {
+   "id": "S-600309-CTRL",
+   "title": "同花顺快查 实际控制人/最终受益人（万华化学集团股份有限公司）",
+   "url": "#source-600309-CTRL",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_actual_controller / basic_get_corp_final_beneficiary"
+  },
+  {
+   "id": "S-600309-GROUP",
+   "title": "同花顺快查 集团成员（烟台国丰投资控股集团 / 烟台市国资委体系）",
+   "url": "#source-600309-GROUP",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_group_member"
+  },
+  {
+   "id": "S-600309-MKT",
+   "title": "本地行情库 8年序列+流动性+beta（600309.SH）",
+   "url": "#source-600309-MKT",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "publisher": "本地 DuckDB market.duckdb 实测",
+   "locator": "daily_bars / valuation_daily / index_bars(SH000300)"
+  },
+  {
+   "id": "S-600309-AR",
+   "title": "万华化学集团股份有限公司2025年年度报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225130793.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "巨潮资讯网 cninfo",
+   "locator": "2025年年度报告/摘要"
+  },
+  {
+   "id": "S-600309-WEB",
+   "title": "万华化学2025年度财务决算报告/业绩快报（cninfo）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225130782.PDF",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "财经媒体/公告转载"
+  }
+ ],
+ "findings": [
+  {
+   "id": "p600309-f0",
+   "title": "控制链",
+   "text": "烟台市国资委经国丰(90.2713%)穿透持有万华化学19.5437%，为官方公示实际控制人；无自然人控股。",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-TOP10",
+    "S-600309-AR"
+   ],
+   "entity_ids": [
+    "p600309-root",
+    "p600309-ctrl"
+   ]
+  },
+  {
+   "id": "p600309-f1",
+   "title": "股东结构",
+   "text": "前三大法人合计41.84%为地方国资/员工持股平台，北向5.4%，机构与QFII分散。",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-TOP10",
+    "S-600309-AR"
+   ],
+   "entity_ids": [
+    "p600309-root",
+    "p600309-ctrl"
+   ]
+  },
+  {
+   "id": "p600309-f2",
+   "title": "资本网络",
+   "text": "一级对外投资79家，以化工主业子公司为主，另含新能源、新材料、码头物流与一级基金LP。",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-TOP10",
+    "S-600309-AR"
+   ],
+   "entity_ids": [
+    "p600309-root",
+    "p600309-ctrl"
+   ]
+  },
+  {
+   "id": "p600309-f3",
+   "title": "境外层",
+   "text": "香港万华国际控股+九家境外经营主体均非上市平台，境外上市/私有化事件为零。",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-TOP10",
+    "S-600309-AR"
+   ],
+   "entity_ids": [
+    "p600309-root",
+    "p600309-ctrl"
+   ]
+  },
+  {
+   "id": "p600309-f4",
+   "title": "业绩口径",
+   "text": "2025年营收11.62%增长但归母净利-3.88%，年报口径一致，未做趋势预测。",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-TOP10",
+    "S-600309-AR"
+   ],
+   "entity_ids": [
+    "p600309-root",
+    "p600309-ctrl"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "capital-network-600309",
+   "title": "资本网络十项工序",
+   "kicker": "CAPITAL NETWORK",
+   "intro": "全球MDI龙头（600309.SH），实控人烟台市国资委（穿透19.5437%），第一大股东烟台国丰持股21.65%；集团无其他A股上市平台，境外经万华国际控股及日本/韩国/新加坡/印尼/美国/加拿大/澳大利亚/匈牙利等主体布局；2025年营收2032.35亿元、归母净利125.27亿元。",
+   "blocks": [
+    {
+     "title": "1 · 向上穿透到国资委/自然人",
+     "text": "快查穿透：烟台国丰投资控股集团直接持股21.65%；烟台市国资委持有国丰90.2713%，穿透到上市主体19.5437%，实际控制人认定为烟台市国资委（官方公示）。最终受益人快查认定为董事长廖增太（0.4127%，人事财务控制人视同）——两条口径并列记录，不互相替代。自然人李建奎0.6279%、丁建生0.4964%经万诚/万信投资间接持有。",
+     "sources": [
+      "S-600309-CTRL",
+      "S-600309-REG",
+      "S-600309-TOP10"
+     ],
+     "entity_ids": [
+      "p600309-root",
+      "p600309-ctrl",
+      "p600309-plat"
+     ]
+    },
+    {
+     "title": "2 · 向下全量对外投资",
+     "text": "快查 basic_get_invest_abroad 分页拉取 page1=50、page2=29，共79家一级对外投资；按上市持股/控股平台/产业子公司/金融牌照/一级基金分类登记。下表为完整清单（比例来自工商登记，认缴口径）。",
+     "sources": [
+      "S-600309-REG"
+     ],
+     "entity_ids": [
+      "p600309-root"
+     ],
+     "table": {
+      "headers": [
+       "被投企业",
+       "持股比例",
+       "分类",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "万华化学集团(烟台)烯烃有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学集团电池科技有限公司",
+         "100%",
+         "产业子公司/新能源"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学集团石化销售有限公司",
+         "100%",
+         "销售平台"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学集团营养科技有限公司",
+         "80%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(福建)有限公司",
+         "80%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万融新材料(福建)有限公司",
+         "80%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(宁波)有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(四川)有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(广东)有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(宁夏)有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(北京)有限公司",
+         "100%",
+         "研发/销售"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "上海万华实业发展有限公司",
+         "100%",
+         "投资平台"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台新益投资有限公司",
+         "100%",
+         "投资平台"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台辰丰投资有限公司",
+         "100%",
+         "投资平台"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台新源投资有限公司",
+         "100%",
+         "投资平台"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华国际控股有限公司",
+         "100%",
+         "境外平台(香港)"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学集团电子材料有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学集团环保科技有限公司",
+         "100%",
+         "环保"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学集团能源有限公司",
+         "100%",
+         "能源"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学集团物资有限公司",
+         "100%",
+         "物资"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学集团设备运维管理有限公司",
+         "100%",
+         "运维"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "上海乐橘科技有限公司",
+         "11.7426%",
+         "一级参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台万华化工设计院有限公司",
+         "100%",
+         "设计"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(宁波)码头有限公司",
+         "55%",
+         "物流码头"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台港万华工业园码头有限公司",
+         "50%",
+         "物流码头"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(烟台)氯碱热电有限公司",
+         "60%",
+         "能源"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(宁波)热电有限公司",
+         "51%",
+         "能源"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(宁波)氯碱有限公司",
+         "26.8393%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "林德气体(烟台)有限公司",
+         "10%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "华陆工程科技有限责任公司",
+         "30%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "中核山东核能有限公司",
+         "25%",
+         "参股/核电"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "中国核能/华能新能源等电力平台",
+         "20%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "浙江宝万碳纤维有限公司",
+         "49%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华晟达(山东)交通科技有限公司",
+         "71.7849%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "河海新能源集团有限公司",
+         "30%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华河海新能源发展(烟台)有限公司",
+         "70%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台市再生水有限责任公司",
+         "31%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "红塔创新投资股份有限公司",
+         "5%",
+         " financial/创投"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "红塔创新(青岛)股权投资管理有限公司",
+         "10%",
+         "基金管理"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "三亚星旅启明基金合伙企业(有限合伙)",
+         "0%",
+         "一级基金(LP)"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "沈阳同泽企业管理中心合伙企业(有限合伙)",
+         "0.6137%",
+         "一级基金(LP)"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "华神新材料(河南)有限公司",
+         "55%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "华神新材料(宁波)有限公司",
+         "60%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "新疆巨力化学有限公司",
+         "70%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台巨力精细化工股份有限公司",
+         "70%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "远安兴华矿业有限公司",
+         "20%",
+         "参股/矿业"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "铜陵万桥矿业有限公司",
+         "40.4%",
+         "参股/矿业"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "连江龙源万华新能源有限公司",
+         "10%",
+         "参股/风电"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "华能(龙口)新能源科技发展有限公司",
+         "20%",
+         "参股/风电"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "华能(海阳)光伏新能源有限公司",
+         "20%",
+         "参股/光伏"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华绿能(东明)清洁能源有限公司",
+         "50%",
+         "合营/能源"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万迪新材料科技(烟台)有限公司",
+         "70%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台万旭新材料有限公司",
+         "51%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台万华高压新材料有限公司",
+         "65%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台万美新材料有限公司",
+         "70%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台华兴硅材料有限公司",
+         "51%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "湖北兴华硅材料有限公司",
+         "49%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台华兴磷化工有限公司",
+         "51%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "远安兴华磷化工有限公司",
+         "49%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台万华电气新材料有限公司",
+         "52%",
+         "控股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学集团(蓬莱)高性能材料有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(蓬莱)有限公司",
+         "80%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(烟台)精细化工有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(烟台)聚氨酯有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台万华新材料科技有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(烟台)容威聚氨酯有限公司",
+         "80%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(佛山)容威聚氨酯有限公司",
+         "80%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学销售(珠海)有限公司",
+         "100%",
+         "销售"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(四川)销售有限公司",
+         "100%",
+         "销售"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学集团(深圳)技术有限公司",
+         "100%",
+         "研发"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(莱阳)销售有限公司",
+         "100%",
+         "销售"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华城发(烟台)物流服务有限公司",
+         "95%",
+         "物流"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台兴华能源有限公司",
+         "70%",
+         "能源"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "万华化学(烟台)贸易有限公司",
+         "100%",
+         "贸易"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "北京机科国创轻量化科学研究院有限公司",
+         "1.8824%",
+         "参股/科研"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "福州福华混凝土有限公司",
+         "34%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "华瑞新制桶(烟台)有限公司",
+         "32%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       },
+       {
+        "cells": [
+         "烟台冰轮环保科技有限公司",
+         "20%",
+         "参股"
+        ],
+        "sources": [
+         "S-600309-REG"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "3 · 横向集团矩阵",
+     "text": "快查集团成员口径返回116家，含万华化学(四川/福建/宁波/广东/宁夏)等产业公司、万华国际控股(香港)及多家新能源/新材料平台；集团内未见第二家A股上市公司，故兄弟上市平台为零（如实记录）。",
+     "sources": [
+      "S-600309-GROUP",
+      "S-600309-CTRL"
+     ],
+     "entity_ids": [
+      "p600309-ctrl"
+     ]
+    },
+    {
+     "title": "4 · 个人股东拓扑与董监高 person 实体",
+     "text": "十大股东中自然人仅为间接持股（李建奎、丁建生等经万诚/万信/中凯信穿透），无直接进入前十的牛散；董监高16人全部建 person 实体，含任职起止、学历、报告期薪酬与直接持股，来源为快查董监高表与2026-06-23公告。",
+     "sources": [
+      "S-600309-DJG",
+      "S-600309-TOP10"
+     ],
+     "entity_ids": [
+      "p600309-fb",
+      "p600309-p0"
+     ]
+    },
+    {
+     "title": "5 · 十大股东类型拆分",
+     "text": "2026-09-30十大股东结构：地方国资法人3家合计41.84%（国丰21.65+中诚10.55+中凯信9.64）、北向5.4%、境外法人2.8%、险资1.4%、QFII 0.85%、阳光私募1.44%、社保0.56%，其余为 ETF/证金等历史席位。",
+     "sources": [
+      "S-600309-TOP10"
+     ],
+     "entity_ids": [
+      "p600309-root"
+     ],
+     "table": {
+      "headers": [
+       "股东",
+       "比例",
+       "类型",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "烟台国丰投资控股集团有限公司",
+         "21.65%",
+         "一般法人"
+        ],
+        "sources": [
+         "S-600309-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "烟台中诚投资股份有限公司",
+         "10.55%",
+         "一般法人"
+        ],
+        "sources": [
+         "S-600309-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "宁波市中凯信创业投资股份有限公司",
+         "9.64%",
+         "一般法人"
+        ],
+        "sources": [
+         "S-600309-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "香港中央结算有限公司",
+         "5.4%",
+         "一般法人(北向)"
+        ],
+        "sources": [
+         "S-600309-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "Prime Partner International Limited",
+         "2.8%",
+         "一般法人(境外)"
+        ],
+        "sources": [
+         "S-600309-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+         "1.4%",
+         "保险账号"
+        ],
+        "sources": [
+         "S-600309-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "阿布达比投资局-自有资金",
+         "0.85%",
+         "QFII"
+        ],
+        "sources": [
+         "S-600309-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "上海高毅资产管理合伙企业(有限合伙)-高毅晓峰2号致信基金",
+         "0.83%",
+         "阳光私募"
+        ],
+        "sources": [
+         "S-600309-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "中国对外经济贸易信托有限公司-外贸信托-高毅晓峰鸿远集合资金信托计划",
+         "0.61%",
+         "阳光私募"
+        ],
+        "sources": [
+         "S-600309-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "全国社保基金一一四组合",
+         "0.56%",
+         "社保基金"
+        ],
+        "sources": [
+         "S-600309-TOP10"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "6 · 8年年度序列（只记数据，不预测）",
+     "text": "序列来自本地 DuckDB 实测，年份/年末价/PE(TTM)/PB/股息率(%)：",
+     "sources": [
+      "S-600309-MKT"
+     ],
+     "entity_ids": [
+      "p600309-root"
+     ],
+     "table": {
+      "headers": [
+       "年份",
+       "年末价",
+       "PE",
+       "PB",
+       "股息率%",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "56.17",
+         "18.6",
+         "4.3717",
+         "3.5606"
+        ],
+        "sources": [
+         "S-600309-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "91.04",
+         "37.7",
+         "6.5044",
+         "1.4279"
+        ],
+        "sources": [
+         "S-600309-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "101.0",
+         "13.1",
+         "4.9551",
+         "1.2871"
+        ],
+        "sources": [
+         "S-600309-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "92.65",
+         "15.5",
+         "3.9297",
+         "2.6983"
+        ],
+        "sources": [
+         "S-600309-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "76.82",
+         "15.7",
+         "2.8628",
+         "2.0828"
+        ],
+        "sources": [
+         "S-600309-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "71.35",
+         "14.7",
+         "2.4036",
+         "3.0063"
+        ],
+        "sources": [
+         "S-600309-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "76.68",
+         "21.6",
+         "2.2828",
+         "0.9548"
+        ],
+        "sources": [
+         "S-600309-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "69.22",
+         "11.4",
+         "1.8631",
+         "2.976"
+        ],
+        "sources": [
+         "S-600309-MKT"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "7 · 流动性实测（含窗口）",
+     "text": "近120交易日：日均成交额 23.97 亿元；日均换手率 1.062%；流通市值 2469.0 亿元。股东户数/质押率见年报与快查披露，未取得统一口径的不填。",
+     "sources": [
+      "S-600309-MKT",
+      "S-600309-AR",
+      "S-600309-TOP10"
+     ],
+     "entity_ids": [
+      "p600309-root"
+     ]
+    },
+    {
+     "title": "8 · beta/相关系数（只记计算结果）",
+     "text": "相对沪深300（SH000300）日收益回归：beta 0.889，相关系数 0.516，样本窗口 2024-01-01 至 2026-11-20，n=697。仅为客观计算结果，不含配置含义。",
+     "sources": [
+      "S-600309-MKT"
+     ],
+     "entity_ids": [
+      "p600309-root"
+     ]
+    },
+    {
+     "title": "9 · 关键数字两源交叉",
+     "text": "关键数字两源一致：①营收2032.35亿、归母净利125.27亿——cninfo 2025年报 vs 财务决算报告/业绩快报；②国丰持股21.65%——快查十大股东 vs 2025年报股东表；③实际控制人烟台市国资委——快查实际控制人认定 vs 穿透股东链。口径差：快查「最终受益人=廖增太」为人事财务控制人视同口径，非>25%股权自然人，已按判词原文标注。",
+     "sources": [
+      "S-600309-AR",
+      "S-600309-WEB",
+      "S-600309-TOP10",
+      "S-600309-REG",
+      "S-600309-CTRL"
+     ],
+     "entity_ids": [
+      "p600309-root"
+     ]
+    },
+    {
+     "title": "10 · 境外平台下探",
+     "text": "境外层：香港万华国际控股为100%持股平台（快查集团成员+年报）；日本/韩国/新加坡/印尼/美国/加拿大/澳大利亚/哥伦比亚/匈牙利等经营主体均见2025年报子公司清单，均为非上市经营公司，未发现私有化/退市事件；更下层 BVI/开曼SPV 未公开，为数据边界。",
+     "sources": [
+      "S-600309-REG",
+      "S-600309-AR",
+      "S-600309-WEB"
+     ],
+     "entity_ids": [
+      "p600309-root"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "p600309-q0",
+   "question": "万华化学的实际控制人是谁？",
+   "answer": "烟台市人民政府国有资产监督管理委员会，经烟台国丰投资控股集团穿透持有19.5437%（快查实际控制人认定+穿透股东）。",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-TOP10",
+    "S-600309-AR",
+    "S-600309-REG"
+   ]
+  },
+  {
+   "id": "p600309-q1",
+   "question": "最终受益人为何是自然人廖增太？",
+   "answer": "快查判词明确：未能穿透识别出拥有或超过25%股权/表决权的自然人，将人事财务控制人视同最终受益人；其为董事长并间接持股0.4127%。",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-TOP10",
+    "S-600309-AR",
+    "S-600309-REG"
+   ]
+  },
+  {
+   "id": "p600309-q2",
+   "question": "北向持股是多少？",
+   "answer": "香港中央结算有限公司2026-09-30持股5.4%（十大股东表，快照口径）。",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-TOP10",
+    "S-600309-AR",
+    "S-600309-REG"
+   ]
+  },
+  {
+   "id": "p600309-q3",
+   "question": "有多少家对外投资企业？",
+   "answer": "工商登记一级对外投资共79家，已分页全量拉取并分类登记。",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-TOP10",
+    "S-600309-AR",
+    "S-600309-REG"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1998-12-16",
+   "title": "公司成立",
+   "text": "烟台万华聚氨酯股份有限公司成立（快查工商登记）。",
+   "sources": [
+    "S-600309-AR",
+    "S-600309-REG",
+    "S-600309-TOP10"
+   ],
+   "entity_ids": [
+    "p600309-root"
+   ]
+  },
+  {
+   "date": "2001-01-05",
+   "title": "上交所上市",
+   "text": "公司股票在上交所挂牌，代码600309（公司官网投资者关系）。",
+   "sources": [
+    "S-600309-AR",
+    "S-600309-REG",
+    "S-600309-TOP10"
+   ],
+   "entity_ids": [
+    "p600309-root"
+   ]
+  },
+  {
+   "date": "2019-03-07",
+   "title": "高管换届",
+   "text": "华卫琦任常务副总裁、董事（快查董监高表）。",
+   "sources": [
+    "S-600309-AR",
+    "S-600309-REG",
+    "S-600309-TOP10"
+   ],
+   "entity_ids": [
+    "p600309-root"
+   ]
+  },
+  {
+   "date": "2025-04-12",
+   "title": "高管调整",
+   "text": "袁帅、白海涛、聂存良任副总裁（2026-06-23公告）。",
+   "sources": [
+    "S-600309-AR",
+    "S-600309-REG",
+    "S-600309-TOP10"
+   ],
+   "entity_ids": [
+    "p600309-root"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "年度业绩",
+   "text": "2025年报披露营收2032.35亿元、归母净利润125.27亿元（cninfo）。",
+   "sources": [
+    "S-600309-AR",
+    "S-600309-REG",
+    "S-600309-TOP10"
+   ],
+   "entity_ids": [
+    "p600309-root"
+   ]
+  },
+  {
+   "date": "2026-04-21",
+   "title": "年报披露",
+   "text": "2025年年度报告及摘要披露，拟派现金红利39.13亿元（cninfo）。",
+   "sources": [
+    "S-600309-AR",
+    "S-600309-REG",
+    "S-600309-TOP10"
+   ],
+   "entity_ids": [
+    "p600309-root"
+   ]
+  },
+  {
+   "date": "2026-06-23",
+   "title": "董事会换届",
+   "text": "廖增太续任董事长，李立民任高级副总裁/董秘/财务负责人（快查董监高表）。",
+   "sources": [
+    "S-600309-AR",
+    "S-600309-REG",
+    "S-600309-TOP10"
+   ],
+   "entity_ids": [
+    "p600309-root"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025营收",
+   "value": "2032.35亿元",
+   "detail": "2025年年报，合并口径",
+   "sources": [
+    "S-600309-AR",
+    "S-600309-WEB"
+   ]
+  },
+  {
+   "label": "2025归母净利",
+   "value": "125.27亿元",
+   "detail": "同比-3.88%（年报）",
+   "sources": [
+    "S-600309-AR",
+    "S-600309-WEB"
+   ]
+  },
+  {
+   "label": "实控人穿透持股",
+   "value": "19.5437%",
+   "detail": "快查工商穿透，报告期口径",
+   "sources": [
+    "S-600309-CTRL",
+    "S-600309-REG"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "p600309-c1",
+   "text": "万华化学集团股份有限公司2025年营业收入 2032.35亿元、归母净利润 125.27亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "p600309-root"
+   ],
+   "source_ids": [
+    "S-600309-AR",
+    "S-600309-WEB"
+   ],
+   "locator": "万华化学集团股份有限公司2025年年度报告",
+   "published_at": "2026-01-01",
+   "effective_at": "2025-01-01",
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600309-AR",
+     "locator": "主要会计数据表",
+     "published_at": "2026-01-01",
+     "accessed_at": "2026-12-06"
+    },
+    {
+     "source_id": "S-600309-WEB",
+     "locator": "业绩公告转载",
+     "published_at": "2026-01-01",
+     "accessed_at": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "p600309-c2",
+   "text": "第一大股东/控股平台持股 21.65%，实际控制人为烟台市人民政府国有资产监督管理委员会。",
+   "kind": "fact",
+   "entity_ids": [
+    "p600309-root",
+    "p600309-plat",
+    "p600309-ctrl"
+   ],
+   "source_ids": [
+    "S-600309-TOP10",
+    "S-600309-CTRL"
+   ],
+   "locator": "十大股东表 + 实际控制人认定",
+   "published_at": "2026-01-01",
+   "effective_at": "2026-01-01",
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600309-TOP10",
+     "locator": "十大股东 2026-09-30",
+     "published_at": "2026-01-01",
+     "accessed_at": "2026-12-06"
+    },
+    {
+     "source_id": "S-600309-CTRL",
+     "locator": "实际控制人 equity_chain",
+     "published_at": "2026-01-01",
+     "accessed_at": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "p600309-c3",
+   "text": "8年序列与流动性/beta为本地行情库实测计算（beta 0.889, corr 0.516, n=697）。",
+   "kind": "analysis",
+   "entity_ids": [
+    "p600309-root"
+   ],
+   "source_ids": [
+    "S-600309-MKT"
+   ],
+   "locator": "daily_bars/valuation_daily/index_bars",
+   "published_at": "2026-01-01",
+   "effective_at": "2024-01-01",
+   "as_of": "2026-11-20",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600309-MKT",
+     "locator": "序列与回归窗口",
+     "published_at": "2026-01-01",
+     "accessed_at": "2026-12-06"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [],
+ "assets": [],
+ "archives": []
+}

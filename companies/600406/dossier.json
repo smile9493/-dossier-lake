@@ -1,0 +1,3639 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "国电南瑞科技股份有限公司｜资本网络深度调查",
+  "subtitle": "600406.SH · 一司一档 · 十项工序",
+  "root_id": "p600406-root",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "电网自动化与二次设备龙头（600406.SH），控股股东国网电力科学研究院持股56.91%，实际控制人国务院国资委（穿透59.3719%）；自然人沈国荣持股2.41%为最大个人股东；2025年营收662.29亿元、归母净利82.79亿元。",
+  "language": "zh-CN",
+  "navigation": [],
+  "core_ids": [
+   "p600406-root"
+  ]
+ },
+ "entities": [
+  {
+   "id": "p600406-root",
+   "name": "国电南瑞科技股份有限公司",
+   "type": "company",
+   "summary": "电网自动化与二次设备龙头（600406.SH），控股股东国网电力科学研究院持股56.91%，实际控制人国务院国资委（穿透59.3719%）；自然人沈国荣持股2.41%为最大个人股东；2025年营收662.29亿元、归母净利82.79亿元。",
+   "sources": [
+    "S-600406-REG",
+    "S-600406-TOP10",
+    "S-600406-AR",
+    "S-600406-MKT"
+   ],
+   "status": "current",
+   "importance": 5,
+   "short_name": "国电南瑞",
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600406.SH",
+     "sources": [
+      "S-600406-TOP10"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91320191726079387X",
+     "sources": [
+      "S-600406-REG"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2001-02-28",
+     "sources": [
+      "S-600406-REG"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "803208.8259万元人民币",
+     "sources": [
+      "S-600406-REG"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "郑宗强",
+     "sources": [
+      "S-600406-REG"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "南京市江宁经济技术开发区诚信大道19号2幢",
+     "sources": [
+      "S-600406-REG"
+     ]
+    },
+    {
+     "label": "所属集团",
+     "value": "国家电网有限公司 / 南瑞集团（国网电力科学研究院）",
+     "sources": [
+      "S-600406-GROUP",
+      "S-600406-CTRL"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025年营业收入 662.29亿元，归母净利润 82.79亿元（同比+8.79%（年报））。",
+     "sources": [
+      "S-600406-AR",
+      "S-600406-WEB"
+     ],
+     "date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "id": "p600406-ctrl",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "institution",
+   "summary": "国务院国资委；官方公示口径，穿透合计59.3719%",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 5
+  },
+  {
+   "id": "p600406-plat",
+   "name": "国网电力科学研究院有限公司",
+   "type": "investor",
+   "summary": "控股股东/第一大股东，直接持股56.91%",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-TOP10",
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 5
+  },
+  {
+   "id": "p600406-fb",
+   "name": "郑宗强",
+   "type": "person",
+   "summary": "董事长、党委书记；无穿透>25%自然人，快查以人事财务控制人视同最终受益人｜最终受益人（快查口径：无穿透>25%自然人，以人事财务控制人视同）",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 4,
+   "fields": [
+    {
+     "label": "认定依据",
+     "value": "快查人事财务控制人视同口径",
+     "sources": [
+      "S-600406-CTRL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-h0",
+   "name": "国网电力科学研究院有限公司",
+   "type": "institution",
+   "summary": "一般法人，2026-09-30 持股 56.91%",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "importance": 4
+  },
+  {
+   "id": "p600406-h1",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "summary": "一般法人(北向)，2026-09-30 持股 8.02%",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "importance": 4
+  },
+  {
+   "id": "p600406-h2",
+   "name": "沈国荣",
+   "type": "person",
+   "summary": "个人，2026-09-30 持股 2.41%",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "importance": 4
+  },
+  {
+   "id": "p600406-h3",
+   "name": "国新宏盛投资(北京)有限公司",
+   "type": "institution",
+   "summary": "一般法人，2026-09-30 持股 0.97%",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "importance": 4
+  },
+  {
+   "id": "p600406-h4",
+   "name": "华能国际电力开发公司",
+   "type": "institution",
+   "summary": "一般法人，2026-09-30 持股 0.83%",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "importance": 4
+  },
+  {
+   "id": "p600406-h5",
+   "name": "招商证券股份有限公司-华夏中证电网设备主题ETF",
+   "type": "institution",
+   "summary": "证券投资基金，2026-09-30 持股 0.81%",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-h6",
+   "name": "中国人民人寿保险股份有限公司-传统-普通保险产品",
+   "type": "institution",
+   "summary": "保险账号，2026-09-30 持股 0.58%",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-h7",
+   "name": "国电电力发展股份有限公司",
+   "type": "institution",
+   "summary": "一般法人，2026-09-30 持股 0.53%",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-h8",
+   "name": "中国诚通控股集团有限公司",
+   "type": "institution",
+   "summary": "一般法人，2026-09-30 持股 0.5%",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-h9",
+   "name": "太平人寿保险有限公司-传统-普通保险产品-022L-CT001沪",
+   "type": "institution",
+   "summary": "保险账号，2026-09-30 持股 0.38%",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-p0",
+   "name": "郑宗强",
+   "type": "person",
+   "summary": "董事长、党委书记｜董事会",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 4,
+   "role": "董事长、党委书记",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "495200元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2023-08-23",
+     "title": "董事长、党委书记",
+     "text": "1969年生，研究员级高工，历任南瑞集团总经理，现任国网电科院院长、国电南瑞董事长。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p1",
+   "name": "罗汉武",
+   "type": "person",
+   "summary": "副董事长、总经理｜董事会/高管",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 4,
+   "role": "副董事长、总经理",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-12-30",
+     "title": "副董事长、总经理",
+     "text": "1975年生，正高级工程师，曾任国网蒙东电力副总经理、国网青海电力总经理。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p2",
+   "name": "胡晓非",
+   "type": "person",
+   "summary": "职工董事、党委副书记、工会主席｜董事会",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 4,
+   "role": "职工董事、党委副书记、工会主席",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "本科",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-03",
+     "title": "职工董事、党委副书记、工会主席",
+     "text": "1973年生，曾任国网安徽电力副总经理。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p3",
+   "name": "陈春武",
+   "type": "person",
+   "summary": "董事｜董事会",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 4,
+   "role": "董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-12-30",
+     "title": "董事",
+     "text": "1969年生，国网系统专职外部董事。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p4",
+   "name": "严伟",
+   "type": "person",
+   "summary": "董事、南瑞继保党委书记｜董事会",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "董事、南瑞继保党委书记",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "1293000元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2022-05-24",
+     "title": "董事、南瑞继保党委书记",
+     "text": "1975年生，研究员级高工，曾任南京南瑞继保副总经理。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p5",
+   "name": "姚国平",
+   "type": "person",
+   "summary": "董事｜董事会",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-01-23",
+     "title": "董事",
+     "text": "1967年生，国网电科院专职外部董事、外部董事召集人。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p6",
+   "name": "杨爱勤",
+   "type": "person",
+   "summary": "董事｜董事会",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-01-23",
+     "title": "董事",
+     "text": "1964年生，副教授，国网大学原副校长。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p7",
+   "name": "杨雄胜",
+   "type": "person",
+   "summary": "独立董事｜董事会",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "独立董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "150000元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-05-20",
+     "title": "独立董事",
+     "text": "1960年生，南京大学教授、博士生导师，财政部会计名家。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p8",
+   "name": "曾洋",
+   "type": "person",
+   "summary": "独立董事｜董事会",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "独立董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "150000元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-05-20",
+     "title": "独立董事",
+     "text": "1970年生，南京大学法学院教授、博士生导师。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p9",
+   "name": "胡敏强",
+   "type": "person",
+   "summary": "独立董事｜董事会",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "独立董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "150000元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2023-01-19",
+     "title": "独立董事",
+     "text": "1961年生，南京师范大学教授，国务院特殊津贴专家。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p10",
+   "name": "窦晓波",
+   "type": "person",
+   "summary": "独立董事｜董事会",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "独立董事",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "博士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "150000元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2021-05-25",
+     "title": "独立董事",
+     "text": "1979年生，东南大学教授、博士生导师，兼任威腾电气独立董事。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p11",
+   "name": "胡顺靖",
+   "type": "person",
+   "summary": "董事会秘书｜高管",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "董事会秘书",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "866000元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-03-20",
+     "title": "董事会秘书",
+     "text": "1975年生，正高级会计师，现任投资者关系管理中心主任。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p12",
+   "name": "华定忠",
+   "type": "person",
+   "summary": "副总经理｜高管",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "副总经理",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "958700元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-01-23",
+     "title": "副总经理",
+     "text": "1968年生，曾任北京中电普华总经理、南瑞集团副总经理。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p13",
+   "name": "蒋元晨",
+   "type": "person",
+   "summary": "副总经理｜高管",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "副总经理",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "993100元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-01-23",
+     "title": "副总经理",
+     "text": "1972年生，研究员级高工，曾任江苏瑞中数据董事长。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p14",
+   "name": "刘昊",
+   "type": "person",
+   "summary": "副总经理｜高管",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "副总经理",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "967400元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-01-23",
+     "title": "副总经理",
+     "text": "1981年生，正高级工程师，曾任国网山东日照供电公司总经理。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p15",
+   "name": "庞腊成",
+   "type": "person",
+   "summary": "副总经理｜高管",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "副总经理",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "1083400元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-01-23",
+     "title": "副总经理",
+     "text": "1972年生，曾任中国电科院配电自动化所所长。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-p16",
+   "name": "李芳",
+   "type": "person",
+   "summary": "总会计师｜高管",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "importance": 2,
+   "role": "总会计师",
+   "fields": [
+    {
+     "label": "学历",
+     "value": "硕士",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "777400元",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-04-07",
+     "title": "总会计师",
+     "text": "1975年生，正高级会计师，曾任英大国际信托总会计师。",
+     "sources": [
+      "S-600406-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p600406-inv0",
+   "name": "深圳南瑞科技有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv1",
+   "name": "南京南瑞瑞腾科技有限责任公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv2",
+   "name": "宁夏宁东智慧能源有限责任公司",
+   "type": "company",
+   "summary": "参股/配售电，持股 20%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-inv3",
+   "name": "南京南瑞工业控制技术有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv4",
+   "name": "南京南瑞智慧交通科技有限公司",
+   "type": "company",
+   "summary": "控股，持股 51%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv5",
+   "name": "汕头南瑞鲁能控制系统有限公司",
+   "type": "company",
+   "summary": "控股，持股 60%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv6",
+   "name": "天津渤钢贰拾叁号企业管理合伙企业(有限合伙)",
+   "type": "company",
+   "summary": "一级基金(LP)，持股 0.0283%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-inv7",
+   "name": "南京南瑞半导体有限公司",
+   "type": "company",
+   "summary": "控股/芯片，持股 64.4551%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv8",
+   "name": "国网瑞嘉(天津)智能机器人有限公司",
+   "type": "company",
+   "summary": "控股，持股 60%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv9",
+   "name": "国联智慧能源交通技术创新中心(苏州)有限公司",
+   "type": "company",
+   "summary": "参股，持股 10%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-inv10",
+   "name": "河北雄安南瑞能源科技有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv11",
+   "name": "铜川银河配售电有限责任公司",
+   "type": "company",
+   "summary": "参股，持股 20%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-inv12",
+   "name": "重庆长耀售电有限责任公司",
+   "type": "company",
+   "summary": "参股，持股 20%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-inv13",
+   "name": "北京南瑞消防科技有限公司",
+   "type": "company",
+   "summary": "控股，持股 51%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv14",
+   "name": "南京南瑞网络安全技术有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv15",
+   "name": "苏州国电南瑞电气技术有限公司",
+   "type": "company",
+   "summary": "合营，持股 50%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv16",
+   "name": "国网南京综合能源服务有限公司",
+   "type": "company",
+   "summary": "参股，持股 20%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-inv17",
+   "name": "国网苏州综合能源服务有限公司",
+   "type": "company",
+   "summary": "参股，持股 19.0476%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-inv18",
+   "name": "华数(厦门)信息有限公司",
+   "type": "company",
+   "summary": "参股，持股 20%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-inv19",
+   "name": "南京南瑞信息通信科技有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv20",
+   "name": "南京南瑞水利水电科技有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv21",
+   "name": "北京南瑞捷鸿科技有限公司",
+   "type": "company",
+   "summary": "控股，持股 51%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv22",
+   "name": "南瑞工程技术有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv23",
+   "name": "南京南瑞氢电智联科技有限公司",
+   "type": "company",
+   "summary": "控股，持股 51%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv24",
+   "name": "中电普瑞电力工程有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv25",
+   "name": "南瑞航天(北京)电气控制技术有限公司",
+   "type": "company",
+   "summary": "合营，持股 50%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv26",
+   "name": "中电普瑞科技有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv27",
+   "name": "北京南瑞普瑞用电技术有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv28",
+   "name": "国电南瑞(北京)控制系统有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv29",
+   "name": "北京国电富通科技发展有限责任公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv30",
+   "name": "福建南瑞网能科技有限责任公司",
+   "type": "company",
+   "summary": "控股，持股 56%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv31",
+   "name": "南瑞智能配电技术有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv32",
+   "name": "安徽南瑞中天电力电子有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv33",
+   "name": "安徽南瑞继远电网技术有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv34",
+   "name": "南京南瑞新能源科技有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv35",
+   "name": "北京科东电力控制系统有限责任公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv36",
+   "name": "南京南瑞继保电气有限公司",
+   "type": "company",
+   "summary": "核心控股子公司，持股 87%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv37",
+   "name": "国电南瑞三能电力仪表(南京)有限公司",
+   "type": "company",
+   "summary": "参股，持股 40.48%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-inv38",
+   "name": "国电南瑞能源有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv39",
+   "name": "北京南瑞数字技术有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv40",
+   "name": "国电南瑞南京控制系统有限公司",
+   "type": "company",
+   "summary": "产业子公司，持股 100%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-inv41",
+   "name": "南瑞继保国际发展有限公司",
+   "type": "company",
+   "summary": "境外平台(香港)，持股 87%",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-sib0",
+   "name": "国网英大股份有限公司(600517.SH)",
+   "type": "company",
+   "summary": "集团兄弟上市/关键平台：集团上市平台，金融/信托（集团口径 55.75%）",
+   "sources": [
+    "S-600406-GROUP"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-sib1",
+   "name": "国网信息通信产业集团有限公司",
+   "type": "company",
+   "summary": "集团兄弟上市/关键平台：集团关键未上市平台（集团口径 100%）",
+   "sources": [
+    "S-600406-GROUP"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-sib2",
+   "name": "国网电力科学研究院有限公司（南瑞集团）",
+   "type": "company",
+   "summary": "集团兄弟上市/关键平台：直接控股股东（集团口径 100%）",
+   "sources": [
+    "S-600406-GROUP"
+   ],
+   "status": "current",
+   "importance": 3
+  },
+  {
+   "id": "p600406-os0",
+   "name": "南瑞继保国际发展有限公司",
+   "type": "company",
+   "summary": "香港企业，经南京南瑞继保87%持有；快查对外投资登记，未上市",
+   "sources": [
+    "S-600406-REG",
+    "S-600406-AR"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-os1",
+   "name": "NARI-RELAY SELECTRIC (NIGERIA) LIMITED / NR ELECTRIC INTERNATIONAL COMPANY LIMITED",
+   "type": "company",
+   "summary": "2025年报境外子公司，非上市",
+   "sources": [
+    "S-600406-REG",
+    "S-600406-AR"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-os2",
+   "name": "NR Energy Solutions India Pvt. Ltd / PT. NR ELECTRIC JAKARTA / NR ELECTRIC MALAYSIA SDN. BHD.",
+   "type": "company",
+   "summary": "2025年报境外子公司，非上市",
+   "sources": [
+    "S-600406-REG",
+    "S-600406-AR"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-os3",
+   "name": "NR ELECTRIC UK LIMITED / NARI BRASIL HOLDING LTDA / PT. Nari Indonesia Forever / NR ECUADOR S.A.",
+   "type": "company",
+   "summary": "2025年报境外子公司，非上市；无私有化/退市事件，更下层SPV未公开",
+   "sources": [
+    "S-600406-REG",
+    "S-600406-AR"
+   ],
+   "status": "current",
+   "importance": 2
+  },
+  {
+   "id": "p600406-hkc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "summary": "陆股通持股名义持有人（北向快照）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "importance": 3
+  }
+ ],
+ "relationships": [
+  {
+   "id": "p600406-r-ctrl-plat",
+   "from": "p600406-ctrl",
+   "to": "p600406-plat",
+   "type": "ownership",
+   "label": "直接/间接持有 56.91%",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 56.91
+  },
+  {
+   "id": "p600406-r-plat-root",
+   "from": "p600406-plat",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持有上市主体 56.91%",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 56.91
+  },
+  {
+   "id": "p600406-r-ctrl-root",
+   "from": "p600406-ctrl",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "穿透合计持有 59.3719%（最终控制）",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 59.3719
+  },
+  {
+   "id": "p600406-r-fb",
+   "from": "p600406-fb",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "董事长、党委书记；无穿透>25%自然人，快查以人事财务控制人视同最终受益人（最终受益人认定）",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-h0",
+   "from": "p600406-h0",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持股 56.91%（一般法人）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 56.91
+  },
+  {
+   "id": "p600406-r-h1",
+   "from": "p600406-h1",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持股 8.02%（一般法人(北向)）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 8.02
+  },
+  {
+   "id": "p600406-r-h2",
+   "from": "p600406-h2",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持股 2.41%（个人）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 2.41
+  },
+  {
+   "id": "p600406-r-h3",
+   "from": "p600406-h3",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持股 0.97%（一般法人）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.97
+  },
+  {
+   "id": "p600406-r-h4",
+   "from": "p600406-h4",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持股 0.83%（一般法人）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.83
+  },
+  {
+   "id": "p600406-r-h5",
+   "from": "p600406-h5",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持股 0.81%（证券投资基金）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.81
+  },
+  {
+   "id": "p600406-r-h6",
+   "from": "p600406-h6",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持股 0.58%（保险账号）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.58
+  },
+  {
+   "id": "p600406-r-h7",
+   "from": "p600406-h7",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持股 0.53%（一般法人）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.53
+  },
+  {
+   "id": "p600406-r-h8",
+   "from": "p600406-h8",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持股 0.5%（一般法人）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.5
+  },
+  {
+   "id": "p600406-r-h9",
+   "from": "p600406-h9",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持股 0.38%（保险账号）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.38
+  },
+  {
+   "id": "p600406-r-p0",
+   "from": "p600406-p0",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "董事长、党委书记（2023-08-23起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p1",
+   "from": "p600406-p1",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "副董事长、总经理（2025-12-30起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p2",
+   "from": "p600406-p2",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "职工董事、党委副书记、工会主席（2026-12-03起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p3",
+   "from": "p600406-p3",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "董事（2025-12-30起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p4",
+   "from": "p600406-p4",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "董事、南瑞继保党委书记（2022-05-24起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p5",
+   "from": "p600406-p5",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "董事（2025-01-23起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p6",
+   "from": "p600406-p6",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "董事（2025-01-23起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p7",
+   "from": "p600406-p7",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "独立董事（2024-05-20起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p8",
+   "from": "p600406-p8",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "独立董事（2024-05-20起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p9",
+   "from": "p600406-p9",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "独立董事（2023-01-19起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p10",
+   "from": "p600406-p10",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "独立董事（2021-05-25起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p11",
+   "from": "p600406-p11",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "董事会秘书（2025-03-20起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p12",
+   "from": "p600406-p12",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "副总经理（2025-01-23起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p13",
+   "from": "p600406-p13",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "副总经理（2025-01-23起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p14",
+   "from": "p600406-p14",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "副总经理（2025-01-23起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p15",
+   "from": "p600406-p15",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "副总经理（2025-01-23起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-p16",
+   "from": "p600406-p16",
+   "to": "p600406-root",
+   "type": "employment",
+   "label": "总会计师（2025-04-07起）",
+   "sources": [
+    "S-600406-DJG"
+   ],
+   "status": "current",
+   "nature": "business"
+  },
+  {
+   "id": "p600406-r-inv0",
+   "from": "p600406-root",
+   "to": "p600406-inv0",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv1",
+   "from": "p600406-root",
+   "to": "p600406-inv1",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv2",
+   "from": "p600406-root",
+   "to": "p600406-inv2",
+   "type": "investment",
+   "label": "持股 20%（参股/配售电）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 20.0
+  },
+  {
+   "id": "p600406-r-inv3",
+   "from": "p600406-root",
+   "to": "p600406-inv3",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv4",
+   "from": "p600406-root",
+   "to": "p600406-inv4",
+   "type": "investment",
+   "label": "持股 51%（控股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 51.0
+  },
+  {
+   "id": "p600406-r-inv5",
+   "from": "p600406-root",
+   "to": "p600406-inv5",
+   "type": "investment",
+   "label": "持股 60%（控股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 60.0
+  },
+  {
+   "id": "p600406-r-inv6",
+   "from": "p600406-root",
+   "to": "p600406-inv6",
+   "type": "investment",
+   "label": "持股 0.0283%（一级基金(LP)）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 0.0283
+  },
+  {
+   "id": "p600406-r-inv7",
+   "from": "p600406-root",
+   "to": "p600406-inv7",
+   "type": "investment",
+   "label": "持股 64.4551%（控股/芯片）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 64.4551
+  },
+  {
+   "id": "p600406-r-inv8",
+   "from": "p600406-root",
+   "to": "p600406-inv8",
+   "type": "investment",
+   "label": "持股 60%（控股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 60.0
+  },
+  {
+   "id": "p600406-r-inv9",
+   "from": "p600406-root",
+   "to": "p600406-inv9",
+   "type": "investment",
+   "label": "持股 10%（参股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 10.0
+  },
+  {
+   "id": "p600406-r-inv10",
+   "from": "p600406-root",
+   "to": "p600406-inv10",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv11",
+   "from": "p600406-root",
+   "to": "p600406-inv11",
+   "type": "investment",
+   "label": "持股 20%（参股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 20.0
+  },
+  {
+   "id": "p600406-r-inv12",
+   "from": "p600406-root",
+   "to": "p600406-inv12",
+   "type": "investment",
+   "label": "持股 20%（参股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 20.0
+  },
+  {
+   "id": "p600406-r-inv13",
+   "from": "p600406-root",
+   "to": "p600406-inv13",
+   "type": "investment",
+   "label": "持股 51%（控股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 51.0
+  },
+  {
+   "id": "p600406-r-inv14",
+   "from": "p600406-root",
+   "to": "p600406-inv14",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv15",
+   "from": "p600406-root",
+   "to": "p600406-inv15",
+   "type": "investment",
+   "label": "持股 50%（合营）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 50.0
+  },
+  {
+   "id": "p600406-r-inv16",
+   "from": "p600406-root",
+   "to": "p600406-inv16",
+   "type": "investment",
+   "label": "持股 20%（参股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 20.0
+  },
+  {
+   "id": "p600406-r-inv17",
+   "from": "p600406-root",
+   "to": "p600406-inv17",
+   "type": "investment",
+   "label": "持股 19.0476%（参股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 19.0476
+  },
+  {
+   "id": "p600406-r-inv18",
+   "from": "p600406-root",
+   "to": "p600406-inv18",
+   "type": "investment",
+   "label": "持股 20%（参股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 20.0
+  },
+  {
+   "id": "p600406-r-inv19",
+   "from": "p600406-root",
+   "to": "p600406-inv19",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv20",
+   "from": "p600406-root",
+   "to": "p600406-inv20",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv21",
+   "from": "p600406-root",
+   "to": "p600406-inv21",
+   "type": "investment",
+   "label": "持股 51%（控股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 51.0
+  },
+  {
+   "id": "p600406-r-inv22",
+   "from": "p600406-root",
+   "to": "p600406-inv22",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv23",
+   "from": "p600406-root",
+   "to": "p600406-inv23",
+   "type": "investment",
+   "label": "持股 51%（控股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 51.0
+  },
+  {
+   "id": "p600406-r-inv24",
+   "from": "p600406-root",
+   "to": "p600406-inv24",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv25",
+   "from": "p600406-root",
+   "to": "p600406-inv25",
+   "type": "investment",
+   "label": "持股 50%（合营）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 50.0
+  },
+  {
+   "id": "p600406-r-inv26",
+   "from": "p600406-root",
+   "to": "p600406-inv26",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv27",
+   "from": "p600406-root",
+   "to": "p600406-inv27",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv28",
+   "from": "p600406-root",
+   "to": "p600406-inv28",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv29",
+   "from": "p600406-root",
+   "to": "p600406-inv29",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv30",
+   "from": "p600406-root",
+   "to": "p600406-inv30",
+   "type": "investment",
+   "label": "持股 56%（控股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 56.0
+  },
+  {
+   "id": "p600406-r-inv31",
+   "from": "p600406-root",
+   "to": "p600406-inv31",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv32",
+   "from": "p600406-root",
+   "to": "p600406-inv32",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv33",
+   "from": "p600406-root",
+   "to": "p600406-inv33",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv34",
+   "from": "p600406-root",
+   "to": "p600406-inv34",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv35",
+   "from": "p600406-root",
+   "to": "p600406-inv35",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv36",
+   "from": "p600406-root",
+   "to": "p600406-inv36",
+   "type": "investment",
+   "label": "持股 87%（核心控股子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 87.0
+  },
+  {
+   "id": "p600406-r-inv37",
+   "from": "p600406-root",
+   "to": "p600406-inv37",
+   "type": "investment",
+   "label": "持股 40.48%（参股）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 40.48
+  },
+  {
+   "id": "p600406-r-inv38",
+   "from": "p600406-root",
+   "to": "p600406-inv38",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv39",
+   "from": "p600406-root",
+   "to": "p600406-inv39",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv40",
+   "from": "p600406-root",
+   "to": "p600406-inv40",
+   "type": "investment",
+   "label": "持股 100%（产业子公司）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-inv41",
+   "from": "p600406-root",
+   "to": "p600406-inv41",
+   "type": "investment",
+   "label": "持股 87%（境外平台(香港)）",
+   "sources": [
+    "S-600406-REG"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 87.0
+  },
+  {
+   "id": "p600406-r-sib0",
+   "from": "p600406-ctrl",
+   "to": "p600406-sib0",
+   "type": "ownership",
+   "label": "集团口径持有 55.75%（集团成员归属，非本公司直接持股）",
+   "sources": [
+    "S-600406-GROUP",
+    "S-600406-CTRL"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 55.75
+  },
+  {
+   "id": "p600406-r-sib1",
+   "from": "p600406-ctrl",
+   "to": "p600406-sib1",
+   "type": "ownership",
+   "label": "集团口径持有 100%（集团成员归属，非本公司直接持股）",
+   "sources": [
+    "S-600406-GROUP",
+    "S-600406-CTRL"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-sib2",
+   "from": "p600406-ctrl",
+   "to": "p600406-sib2",
+   "type": "ownership",
+   "label": "集团口径持有 100%（集团成员归属，非本公司直接持股）",
+   "sources": [
+    "S-600406-GROUP",
+    "S-600406-CTRL"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 100.0
+  },
+  {
+   "id": "p600406-r-os0",
+   "from": "p600406-root",
+   "to": "p600406-os0",
+   "type": "investment",
+   "label": "香港企业，经南京南瑞继保87%持有；快查对外投资登记，未上市",
+   "sources": [
+    "S-600406-REG",
+    "S-600406-AR"
+   ],
+   "status": "current",
+   "nature": "capital"
+  },
+  {
+   "id": "p600406-r-os1",
+   "from": "p600406-root",
+   "to": "p600406-os1",
+   "type": "investment",
+   "label": "2025年报境外子公司，非上市",
+   "sources": [
+    "S-600406-REG",
+    "S-600406-AR"
+   ],
+   "status": "current",
+   "nature": "capital"
+  },
+  {
+   "id": "p600406-r-os2",
+   "from": "p600406-root",
+   "to": "p600406-os2",
+   "type": "investment",
+   "label": "2025年报境外子公司，非上市",
+   "sources": [
+    "S-600406-REG",
+    "S-600406-AR"
+   ],
+   "status": "current",
+   "nature": "capital"
+  },
+  {
+   "id": "p600406-r-os3",
+   "from": "p600406-root",
+   "to": "p600406-os3",
+   "type": "investment",
+   "label": "2025年报境外子公司，非上市；无私有化/退市事件，更下层SPV未公开",
+   "sources": [
+    "S-600406-REG",
+    "S-600406-AR"
+   ],
+   "status": "current",
+   "nature": "capital"
+  },
+  {
+   "id": "p600406-r-hkc",
+   "from": "p600406-hkc",
+   "to": "p600406-root",
+   "type": "ownership",
+   "label": "持股 8.02%（2026-09-30 报告期）",
+   "sources": [
+    "S-600406-TOP10"
+   ],
+   "status": "current",
+   "nature": "capital",
+   "percent": 8.02
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-600406-REG",
+   "title": "同花顺快查 工商穿透/对外投资/集团成员（国电南瑞科技股份有限公司）",
+   "url": "#source-600406-REG",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_penetrate_holder_info / basic_get_invest_abroad / basic_get_group_member"
+  },
+  {
+   "id": "S-600406-TOP10",
+   "title": "同花顺快查 十大股东（国电南瑞科技股份有限公司，2026-09-30）",
+   "url": "#source-600406-TOP10",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_stock_ten_hold"
+  },
+  {
+   "id": "S-600406-DJG",
+   "title": "同花顺快查 上市公司董监高（国电南瑞科技股份有限公司）",
+   "url": "#source-600406-DJG",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_main_person_djg"
+  },
+  {
+   "id": "S-600406-CTRL",
+   "title": "同花顺快查 实际控制人/最终受益人（国电南瑞科技股份有限公司）",
+   "url": "#source-600406-CTRL",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_actual_controller / basic_get_corp_final_beneficiary"
+  },
+  {
+   "id": "S-600406-GROUP",
+   "title": "同花顺快查 集团成员（国家电网有限公司 / 南瑞集团（国网电力科学研究院））",
+   "url": "#source-600406-GROUP",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_group_member"
+  },
+  {
+   "id": "S-600406-MKT",
+   "title": "本地行情库 8年序列+流动性+beta（600406.SH）",
+   "url": "#source-600406-MKT",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "publisher": "本地 DuckDB market.duckdb 实测",
+   "locator": "daily_bars / valuation_daily / index_bars(SH000300)"
+  },
+  {
+   "id": "S-600406-AR",
+   "title": "国电南瑞科技股份有限公司2025年年度报告摘要",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225258000.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "巨潮资讯网 cninfo",
+   "locator": "2025年年度报告/摘要"
+  },
+  {
+   "id": "S-600406-WEB",
+   "title": "国电南瑞2025年年度报告（公告转载）",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600406&id=12278691",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "财经媒体/公告转载"
+  }
+ ],
+ "findings": [
+  {
+   "id": "p600406-f0",
+   "title": "控制链",
+   "text": "国务院国资委经国家电网→国网电科院穿透持有59.3719%，控股平台直接持股56.91%。",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-TOP10",
+    "S-600406-AR"
+   ],
+   "entity_ids": [
+    "p600406-root",
+    "p600406-ctrl"
+   ]
+  },
+  {
+   "id": "p600406-f1",
+   "title": "个人股东",
+   "text": "中国工程院院士沈国荣直接持股2.41%，为唯一进入前十的自然人。",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-TOP10",
+    "S-600406-AR"
+   ],
+   "entity_ids": [
+    "p600406-root",
+    "p600406-ctrl"
+   ]
+  },
+  {
+   "id": "p600406-f2",
+   "title": "集团矩阵",
+   "text": "国家电网体系内上市平台含国电南瑞(600406)与国网英大(600517)。",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-TOP10",
+    "S-600406-AR"
+   ],
+   "entity_ids": [
+    "p600406-root",
+    "p600406-ctrl"
+   ]
+  },
+  {
+   "id": "p600406-f3",
+   "title": "对外投资",
+   "text": "一级对外投资42家，核心为南京南瑞继保电气(87%)，另有芯片、机器人、售电与基金LP。",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-TOP10",
+    "S-600406-AR"
+   ],
+   "entity_ids": [
+    "p600406-root",
+    "p600406-ctrl"
+   ]
+  },
+  {
+   "id": "p600406-f4",
+   "title": "境外层",
+   "text": "香港及七国境外主体均为非上市经营公司，无私有化/退市事件。",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-TOP10",
+    "S-600406-AR"
+   ],
+   "entity_ids": [
+    "p600406-root",
+    "p600406-ctrl"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "capital-network-600406",
+   "title": "资本网络十项工序",
+   "kicker": "CAPITAL NETWORK",
+   "intro": "电网自动化与二次设备龙头（600406.SH），控股股东国网电力科学研究院持股56.91%，实际控制人国务院国资委（穿透59.3719%）；自然人沈国荣持股2.41%为最大个人股东；2025年营收662.29亿元、归母净利82.79亿元。",
+   "blocks": [
+    {
+     "title": "1 · 向上穿透到国资委/自然人",
+     "text": "快查穿透与实控人认定：国务院国资委持有国家电网100%，国家电网持有国网电力科学研究院（南瑞集团）100%，国网电科院直接持国电南瑞56.91%；另有华能/国电电力/国新/诚通等央企 chains，国资委穿透合计59.3719%。最终受益人快查视同为董事长郑宗强（人事财务控制人口径）。",
+     "sources": [
+      "S-600406-CTRL",
+      "S-600406-REG",
+      "S-600406-TOP10"
+     ],
+     "entity_ids": [
+      "p600406-root",
+      "p600406-ctrl",
+      "p600406-plat"
+     ]
+    },
+    {
+     "title": "2 · 向下全量对外投资",
+     "text": "快查 basic_get_invest_abroad 分页拉取：total=42，page1 40条+page2空（接口分页返回），共登记42家一级对外投资；覆盖产业子公司、芯片、机器人、售电与基金LP。南瑞继保为最核心控股子公司（87%）。",
+     "sources": [
+      "S-600406-REG"
+     ],
+     "entity_ids": [
+      "p600406-root"
+     ],
+     "table": {
+      "headers": [
+       "被投企业",
+       "持股比例",
+       "分类",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "深圳南瑞科技有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南京南瑞瑞腾科技有限责任公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "宁夏宁东智慧能源有限责任公司",
+         "20%",
+         "参股/配售电"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南京南瑞工业控制技术有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南京南瑞智慧交通科技有限公司",
+         "51%",
+         "控股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "汕头南瑞鲁能控制系统有限公司",
+         "60%",
+         "控股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "天津渤钢贰拾叁号企业管理合伙企业(有限合伙)",
+         "0.0283%",
+         "一级基金(LP)"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南京南瑞半导体有限公司",
+         "64.4551%",
+         "控股/芯片"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "国网瑞嘉(天津)智能机器人有限公司",
+         "60%",
+         "控股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "国联智慧能源交通技术创新中心(苏州)有限公司",
+         "10%",
+         "参股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "河北雄安南瑞能源科技有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "铜川银河配售电有限责任公司",
+         "20%",
+         "参股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "重庆长耀售电有限责任公司",
+         "20%",
+         "参股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "北京南瑞消防科技有限公司",
+         "51%",
+         "控股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南京南瑞网络安全技术有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "苏州国电南瑞电气技术有限公司",
+         "50%",
+         "合营"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "国网南京综合能源服务有限公司",
+         "20%",
+         "参股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "国网苏州综合能源服务有限公司",
+         "19.0476%",
+         "参股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "华数(厦门)信息有限公司",
+         "20%",
+         "参股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南京南瑞信息通信科技有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南京南瑞水利水电科技有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "北京南瑞捷鸿科技有限公司",
+         "51%",
+         "控股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南瑞工程技术有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南京南瑞氢电智联科技有限公司",
+         "51%",
+         "控股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "中电普瑞电力工程有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南瑞航天(北京)电气控制技术有限公司",
+         "50%",
+         "合营"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "中电普瑞科技有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "北京南瑞普瑞用电技术有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "国电南瑞(北京)控制系统有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "北京国电富通科技发展有限责任公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "福建南瑞网能科技有限责任公司",
+         "56%",
+         "控股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南瑞智能配电技术有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "安徽南瑞中天电力电子有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "安徽南瑞继远电网技术有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南京南瑞新能源科技有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "北京科东电力控制系统有限责任公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南京南瑞继保电气有限公司",
+         "87%",
+         "核心控股子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "国电南瑞三能电力仪表(南京)有限公司",
+         "40.48%",
+         "参股"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "国电南瑞能源有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "北京南瑞数字技术有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "国电南瑞南京控制系统有限公司",
+         "100%",
+         "产业子公司"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       },
+       {
+        "cells": [
+         "南瑞继保国际发展有限公司",
+         "87%",
+         "境外平台(香港)"
+        ],
+        "sources": [
+         "S-600406-REG"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "3 · 横向集团矩阵",
+     "text": "快查集团成员口径返回10364家国家电网体系成员，上市平台包括国电南瑞(56.91%)与国网英大(55.75%)；关键未上市平台含国网信通产业集团、国网电科院、国网英大国际控股、中国电力财务公司等。",
+     "sources": [
+      "S-600406-GROUP",
+      "S-600406-CTRL"
+     ],
+     "entity_ids": [
+      "p600406-ctrl"
+     ]
+    },
+    {
+     "title": "4 · 个人股东拓扑与董监高 person 实体",
+     "text": "十大股东中自然人沈国荣（中国工程院院士）直接持股2.41%，为最大个人股东，与快查穿透股东及券商研报（2.405477%）交叉一致；董监高17人全部建 person 实体，含任职起止、学历、薪酬，来源快查董监高表。",
+     "sources": [
+      "S-600406-DJG",
+      "S-600406-TOP10"
+     ],
+     "entity_ids": [
+      "p600406-fb",
+      "p600406-p0"
+     ]
+    },
+    {
+     "title": "5 · 十大股东类型拆分",
+     "text": "2026-09-30十大股东：央企/国资法人合计约59.9%（国网电科院56.91+国新0.97+华能0.83+国电电力0.53+诚通0.5）、北向8.02%、个人2.41%、保险0.96%、ETF 0.81%，无证金席位（已退出前十）。",
+     "sources": [
+      "S-600406-TOP10"
+     ],
+     "entity_ids": [
+      "p600406-root"
+     ],
+     "table": {
+      "headers": [
+       "股东",
+       "比例",
+       "类型",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "国网电力科学研究院有限公司",
+         "56.91%",
+         "一般法人"
+        ],
+        "sources": [
+         "S-600406-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "香港中央结算有限公司",
+         "8.02%",
+         "一般法人(北向)"
+        ],
+        "sources": [
+         "S-600406-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "沈国荣",
+         "2.41%",
+         "个人"
+        ],
+        "sources": [
+         "S-600406-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "国新宏盛投资(北京)有限公司",
+         "0.97%",
+         "一般法人"
+        ],
+        "sources": [
+         "S-600406-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "华能国际电力开发公司",
+         "0.83%",
+         "一般法人"
+        ],
+        "sources": [
+         "S-600406-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "招商证券股份有限公司-华夏中证电网设备主题ETF",
+         "0.81%",
+         "证券投资基金"
+        ],
+        "sources": [
+         "S-600406-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "中国人民人寿保险股份有限公司-传统-普通保险产品",
+         "0.58%",
+         "保险账号"
+        ],
+        "sources": [
+         "S-600406-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "国电电力发展股份有限公司",
+         "0.53%",
+         "一般法人"
+        ],
+        "sources": [
+         "S-600406-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "中国诚通控股集团有限公司",
+         "0.5%",
+         "一般法人"
+        ],
+        "sources": [
+         "S-600406-TOP10"
+        ]
+       },
+       {
+        "cells": [
+         "太平人寿保险有限公司-传统-普通保险产品-022L-CT001沪",
+         "0.38%",
+         "保险账号"
+        ],
+        "sources": [
+         "S-600406-TOP10"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "6 · 8年年度序列（只记数据，不预测）",
+     "text": "序列来自本地 DuckDB 实测，年份/年末价/PE(TTM)/PB/股息率(%)：",
+     "sources": [
+      "S-600406-MKT"
+     ],
+     "entity_ids": [
+      "p600406-root"
+     ],
+     "table": {
+      "headers": [
+       "年份",
+       "年末价",
+       "PE",
+       "PB",
+       "股息率%",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "21.18",
+         "24.5",
+         "3.4591",
+         "1.7469"
+        ],
+        "sources": [
+         "S-600406-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "26.57",
+         "25.9",
+         "3.8609",
+         "1.0915"
+        ],
+        "sources": [
+         "S-600406-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "40.03",
+         "40.4",
+         "6.2447",
+         "0.8744"
+        ],
+        "sources": [
+         "S-600406-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "24.4",
+         "26.8",
+         "4.1232",
+         "1.4002"
+        ],
+        "sources": [
+         "S-600406-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "22.32",
+         "25.8",
+         "4.0534",
+         "1.4562"
+        ],
+        "sources": [
+         "S-600406-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "25.22",
+         "27.0",
+         "4.5032",
+         "2.6697"
+        ],
+        "sources": [
+         "S-600406-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "22.48",
+         "22.6",
+         "3.6686",
+         "2.5781"
+        ],
+        "sources": [
+         "S-600406-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "24.94",
+         "24.0",
+         "3.8102",
+         "2.5036"
+        ],
+        "sources": [
+         "S-600406-MKT"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "7 · 流动性实测（含窗口）",
+     "text": "近120交易日：日均成交额 12.88 亿元；日均换手率 0.688%；流通市值 2020.0 亿元。股东户数/质押率见年报与快查披露，未取得统一口径的不填。",
+     "sources": [
+      "S-600406-MKT",
+      "S-600406-AR",
+      "S-600406-TOP10"
+     ],
+     "entity_ids": [
+      "p600406-root"
+     ]
+    },
+    {
+     "title": "8 · beta/相关系数（只记计算结果）",
+     "text": "相对沪深300（SH000300）日收益回归：beta 0.513，相关系数 0.385，样本窗口 2024-01-01 至 2026-11-20，n=697。仅为客观计算结果，不含配置含义。",
+     "sources": [
+      "S-600406-MKT"
+     ],
+     "entity_ids": [
+      "p600406-root"
+     ]
+    },
+    {
+     "title": "9 · 关键数字两源交叉",
+     "text": "两源交叉：①营收662.29亿、归母净利82.79亿——cninfo年报摘要 vs 年报全文/新浪公告转载；②国网电科院56.91%——快查十大股东 vs 快查实际控制人链；③沈国荣2.41%——快查十大股东 vs 券商研报2.405477%（口径精度差，四舍五入）。口径差：某研报称国网电科院持股5.42%，与最新56.91%属不同报告期/口径，按登记与年报优先。",
+     "sources": [
+      "S-600406-AR",
+      "S-600406-WEB",
+      "S-600406-TOP10",
+      "S-600406-REG",
+      "S-600406-CTRL"
+     ],
+     "entity_ids": [
+      "p600406-root"
+     ]
+    },
+    {
+     "title": "10 · 境外平台下探",
+     "text": "境外平台：香港南瑞继保国际发展（87%）；2025年报披露尼日利亚、印度、印尼、马来西亚、英国、巴西、厄瓜多尔等境外子公司，均为非上市经营主体，未发现私有化/退市；BVI/开曼下层不公开为边界。",
+     "sources": [
+      "S-600406-REG",
+      "S-600406-AR",
+      "S-600406-WEB"
+     ],
+     "entity_ids": [
+      "p600406-root"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "p600406-q0",
+   "question": "国电南瑞的实际控制人是谁？",
+   "answer": "国务院国资委，经国家电网→国网电力科学研究院穿透持有59.3719%，国网电科院直接持股56.91%。",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-TOP10",
+    "S-600406-AR",
+    "S-600406-REG"
+   ]
+  },
+  {
+   "id": "p600406-q1",
+   "question": "最大个人股东是谁？",
+   "answer": "中国工程院院士沈国荣，直接持股2.41%（2026-09-30十大股东）。",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-TOP10",
+    "S-600406-AR",
+    "S-600406-REG"
+   ]
+  },
+  {
+   "id": "p600406-q2",
+   "question": "集团内还有哪些上市平台？",
+   "answer": "快查集团成员显示国网英大(600517.SH)为兄弟上市平台，持股口径55.75%。",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-TOP10",
+    "S-600406-AR",
+    "S-600406-REG"
+   ]
+  },
+  {
+   "id": "p600406-q3",
+   "question": "2025年业绩和分红？",
+   "answer": "营收662.29亿元(+14.53%)、归母净利82.79亿元(+8.79%)；现金分红49.68亿元，连续三年近60%。",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-TOP10",
+    "S-600406-AR",
+    "S-600406-REG"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2001-02-28",
+   "title": "公司成立",
+   "text": "国电南瑞科技股份有限公司设立（快查工商登记）。",
+   "sources": [
+    "S-600406-AR",
+    "S-600406-REG",
+    "S-600406-TOP10"
+   ],
+   "entity_ids": [
+    "p600406-root"
+   ]
+  },
+  {
+   "date": "2003-12-16",
+   "title": "重组注资",
+   "text": "2017-12-26完成向南瑞集团、国网电科院、沈国荣等发行股份购买资产（2025半年报回溯）。",
+   "sources": [
+    "S-600406-AR",
+    "S-600406-REG",
+    "S-600406-TOP10"
+   ],
+   "entity_ids": [
+    "p600406-root"
+   ]
+  },
+  {
+   "date": "2025-01-23",
+   "title": "高管换届",
+   "text": "华定忠、蒋元晨、刘昊、庞腊成任副总经理（快查董监高表）。",
+   "sources": [
+    "S-600406-AR",
+    "S-600406-REG",
+    "S-600406-TOP10"
+   ],
+   "entity_ids": [
+    "p600406-root"
+   ]
+  },
+  {
+   "date": "2025-12-30",
+   "title": "董事会调整",
+   "text": "罗汉武任副董事长、总经理（公告）。",
+   "sources": [
+    "S-600406-AR",
+    "S-600406-REG",
+    "S-600406-TOP10"
+   ],
+   "entity_ids": [
+    "p600406-root"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "年度业绩",
+   "text": "2025年报披露营收662.29亿元、归母净利82.79亿元，现金分红49.68亿元（cninfo）。",
+   "sources": [
+    "S-600406-AR",
+    "S-600406-REG",
+    "S-600406-TOP10"
+   ],
+   "entity_ids": [
+    "p600406-root"
+   ]
+  },
+  {
+   "date": "2026-04-30",
+   "title": "年报披露",
+   "text": "2025年年度报告及摘要披露（cninfo）。",
+   "sources": [
+    "S-600406-AR",
+    "S-600406-REG",
+    "S-600406-TOP10"
+   ],
+   "entity_ids": [
+    "p600406-root"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "title": "职工董事",
+   "text": "胡晓非任职工董事（公告）。",
+   "sources": [
+    "S-600406-AR",
+    "S-600406-REG",
+    "S-600406-TOP10"
+   ],
+   "entity_ids": [
+    "p600406-root"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025营收",
+   "value": "662.29亿元",
+   "detail": "2025年年报，合并口径",
+   "sources": [
+    "S-600406-AR",
+    "S-600406-WEB"
+   ]
+  },
+  {
+   "label": "2025归母净利",
+   "value": "82.79亿元",
+   "detail": "同比+8.79%（年报）",
+   "sources": [
+    "S-600406-AR",
+    "S-600406-WEB"
+   ]
+  },
+  {
+   "label": "实控人穿透持股",
+   "value": "59.3719%",
+   "detail": "快查工商穿透，报告期口径",
+   "sources": [
+    "S-600406-CTRL",
+    "S-600406-REG"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "p600406-c1",
+   "text": "国电南瑞科技股份有限公司2025年营业收入 662.29亿元、归母净利润 82.79亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "p600406-root"
+   ],
+   "source_ids": [
+    "S-600406-AR",
+    "S-600406-WEB"
+   ],
+   "locator": "国电南瑞科技股份有限公司2025年年度报告摘要",
+   "published_at": "2026-01-01",
+   "effective_at": "2025-01-01",
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600406-AR",
+     "locator": "主要会计数据表",
+     "published_at": "2026-01-01",
+     "accessed_at": "2026-12-06"
+    },
+    {
+     "source_id": "S-600406-WEB",
+     "locator": "业绩公告转载",
+     "published_at": "2026-01-01",
+     "accessed_at": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "p600406-c2",
+   "text": "第一大股东/控股平台持股 56.91%，实际控制人为国务院国有资产监督管理委员会。",
+   "kind": "fact",
+   "entity_ids": [
+    "p600406-root",
+    "p600406-plat",
+    "p600406-ctrl"
+   ],
+   "source_ids": [
+    "S-600406-TOP10",
+    "S-600406-CTRL"
+   ],
+   "locator": "十大股东表 + 实际控制人认定",
+   "published_at": "2026-01-01",
+   "effective_at": "2026-01-01",
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600406-TOP10",
+     "locator": "十大股东 2026-09-30",
+     "published_at": "2026-01-01",
+     "accessed_at": "2026-12-06"
+    },
+    {
+     "source_id": "S-600406-CTRL",
+     "locator": "实际控制人 equity_chain",
+     "published_at": "2026-01-01",
+     "accessed_at": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "p600406-c3",
+   "text": "8年序列与流动性/beta为本地行情库实测计算（beta 0.513, corr 0.385, n=697）。",
+   "kind": "analysis",
+   "entity_ids": [
+    "p600406-root"
+   ],
+   "source_ids": [
+    "S-600406-MKT"
+   ],
+   "locator": "daily_bars/valuation_daily/index_bars",
+   "published_at": "2026-01-01",
+   "effective_at": "2024-01-01",
+   "as_of": "2026-11-20",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600406-MKT",
+     "locator": "序列与回归窗口",
+     "published_at": "2026-01-01",
+     "accessed_at": "2026-12-06"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [],
+ "assets": [],
+ "archives": []
+}

@@ -1,0 +1,1197 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "国泰海通 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（一司一档·独立圆心）",
+  "root_id": "co-gtht",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "实控上海市国资委(穿透24.99%); 上海国际集团系合计18.88%为控股股东平台; 深圳国资3.47%/中国烟草2.24%参股; 2025-04吸收合并海通证券更名; 对外投资total=97含海富通51%/富国基金27.775%及多家资管/期货/创投子公司。",
+  "core_ids": [
+   "co-gtht",
+   "gov-sh-sasac",
+   "inv-sh-intl"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-gtht",
+   "name": "国泰海通证券股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H上市券商(601211.SH/02611.HK); 2025年由国泰君安吸收合并海通证券更名; 实控上海市国资委",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG",
+    "S-601211-WEB",
+    "S-601211-MKT"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px18.49/PE21.3/PB1.3831/股息率1.4873%; 2020:px17.53/PE14.1/PB1.2587/股息率2.1983%; 2021:px17.89/PE11.5/PB1.2013/股息率3.1261%; 2022:px13.59/PE10.3/PB0.8732/股息率5.0037%; 2023:px14.88/PE11.3/PB0.9076/股息率3.5618%; 2024:px18.65/PE16.2/PB1.1056/股息率2.9491%; 2025:px20.55/PE14.2/PB1.1629/股息率2.0754%; 2026:px16.6/PE9.5/PB0.8891/股息率3.8969%",
+     "sources": [
+      "S-601211-MKT"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:-5.19%; 2021:2.05%; 2022:-24.04%; 2023:9.49%; 2024:25.34%; 2025:10.19%; 2026:-19.22%",
+     "sources": [
+      "S-601211-MKT"
+     ]
+    }
+   ],
+   "short_name": "国泰海通"
+  },
+  {
+   "id": "gov-sh-sasac",
+   "name": "上海市国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "实际控制人; 穿透合计24.9932%(经上海国际集团/上海国盛/上海城投等多平台)",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG",
+    "S-601211-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国资委→上海国际集团100%; 穿透合计约24.99%",
+     "sources": [
+      "S-601211-REG",
+      "S-601211-WEB"
+     ]
+    }
+   ],
+   "short_name": "上海市国资委"
+  },
+  {
+   "id": "inv-sh-intl",
+   "name": "上海国际集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "控股股东平台; 直接3.88%+经上海国有资产经营14.37%+投资0.4282%+资产经营0.2023%=18.88%",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG",
+    "S-601211-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "上海国际集团系合计持18.8805%",
+     "sources": [
+      "S-601211-REG",
+      "S-601211-WEB"
+     ]
+    }
+   ],
+   "short_name": "上海国际集团"
+  },
+  {
+   "id": "inv-sh-asset",
+   "name": "上海国有资产经营有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 4,
+   "summary": "上海国际集团全资; 直接持股份14.37%",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份14.37%",
+     "sources": [
+      "S-601211-REG"
+     ]
+    }
+   ],
+   "short_name": "上海国资经营"
+  },
+  {
+   "id": "inv-sh-guosheng",
+   "name": "上海国盛(集团)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "上海市国资委全资; 持3.04%(另经光明食品穿透)",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持3.04%",
+     "sources": [
+      "S-601211-REG"
+     ]
+    }
+   ],
+   "short_name": "上海国盛"
+  },
+  {
+   "id": "gov-sz-sasac",
+   "name": "深圳市人民政府国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "经深圳市投资控股持3.47%",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "深圳国资委→深投控100%→股份3.47%",
+     "sources": [
+      "S-601211-REG"
+     ]
+    }
+   ],
+   "short_name": "深圳国资委"
+  },
+  {
+   "id": "gov-sasac-ht",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "经中国烟草→上海烟草→上海海烟投资持2.24%",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国资委→中国烟草100%→上海海烟2.24%",
+     "sources": [
+      "S-601211-REG"
+     ]
+    }
+   ],
+   "short_name": "国务院国资委(烟草系)"
+  },
+  {
+   "id": "inv-hk-agent-gtht",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 4,
+   "summary": "H股结算代理人持19.94%",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "H股结算代理人"
+  },
+  {
+   "id": "inv-ht-agent",
+   "name": "深圳投控香港投资控股有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持0.5864%",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "深投控香港"
+  },
+  {
+   "id": "inv-hkscc-gtht",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "陆股通持2.19%",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "陆股通"
+  },
+  {
+   "id": "inv-haiyan",
+   "name": "上海海烟投资管理有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "烟草系持2.24%",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "上海海烟"
+  },
+  {
+   "id": "co-gtht-assetmgmt",
+   "name": "上海国泰海通证券资产管理有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "100%持股资管子公司, 注册资本20亿元",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国泰海通资管"
+  },
+  {
+   "id": "co-gtht-zheng yu",
+   "name": "国泰海通证裕投资有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "100%持股另类投资子公司, 注册资本115亿元",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "证裕投资"
+  },
+  {
+   "id": "co-gtht-kaiyuan",
+   "name": "国泰海通开元投资有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "100%持股私募子公司, 注册资本55亿元",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "开元投资"
+  },
+  {
+   "id": "co-haiyan",
+   "name": "海富通基金管理有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "持51%基金公司(证监会核准变更主要股东)",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "海富通基金"
+  },
+  {
+   "id": "co-fuguo",
+   "name": "富国基金管理有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "持27.775%基金公司",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "富国基金"
+  },
+  {
+   "id": "co-gt-futures",
+   "name": "国泰君安期货有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "100%持股期货子公司, 注册资本75亿元",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国泰君安期货"
+  },
+  {
+   "id": "co-gtht-tech",
+   "name": "上海国智技术有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股33.3333%(2025设立)",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国智技术"
+  },
+  {
+   "id": "inv-sh-kc-fund",
+   "name": "上海科创中心一期股权投资基金合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "参股15.3327%基金",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "科创中心一期基金"
+  },
+  {
+   "id": "inv-zhongzheng-credit",
+   "name": "中证信用增进股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股5.45%",
+   "aliases": [],
+   "sources": [
+    "S-601211-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中证信用"
+  },
+  {
+   "id": "p-zhujian",
+   "name": "朱健",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 4,
+   "summary": "董事长; 曾任上海银行行长; 复旦法学硕士",
+   "aliases": [],
+   "sources": [
+    "S-601211-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、代总裁、执行董事; 金融科技委员会主任",
+     "sources": [
+      "S-601211-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-12-29 至 2028-04-02",
+     "sources": [
+      "S-601211-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "909500元",
+     "sources": [
+      "S-601211-REG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得, candidate",
+     "sources": [
+      "S-601211-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、代总裁、执行董事",
+   "career": [
+    {
+     "date": "2023-12-29",
+     "title": "董事长（现任）",
+     "text": "历任证监会上海监管局副局长、国泰君安副总裁、上海银行副董事长/行长。",
+     "sources": [
+      "S-601211-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zhoujie",
+   "name": "周杰",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 4,
+   "summary": "上海国际集团董事长; 原海通证券董事长",
+   "aliases": [],
+   "sources": [
+    "S-601211-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长、非执行董事; 上海国际集团董事长",
+     "sources": [
+      "S-601211-REG",
+      "S-601211-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-04-03 至 2028-04-02",
+     "sources": [
+      "S-601211-REG"
+     ]
+    },
+    {
+     "label": "直接持股/薪酬",
+     "value": "未取得, candidate",
+     "sources": [
+      "S-601211-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "副董事长、非执行董事",
+   "career": [
+    {
+     "date": "2025-04-03",
+     "title": "副董事长（现任）",
+     "text": "历任上海上实集团总裁、海通证券董事长; 现任上海国际集团董事长。",
+     "sources": [
+      "S-601211-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-niexiaogang",
+   "name": "聂小刚",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "副总裁/首席风险官/董秘; 清华工学硕士、复旦经济学博士",
+   "aliases": [],
+   "sources": [
+    "S-601211-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、副总裁、首席风险官、董秘",
+     "sources": [
+      "S-601211-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2021-06-28 至 2028-04-02",
+     "sources": [
+      "S-601211-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "660000元",
+     "sources": [
+      "S-601211-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行董事、副总裁、董秘",
+   "career": [
+    {
+     "date": "2021-06-28",
+     "title": "副总裁（现任）",
+     "text": "历任国泰君安投行部、创新投资总裁、证裕投资董事长。",
+     "sources": [
+      "S-601211-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-guanwei",
+   "name": "管蔚",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "上海国际集团副总经理/财务总监; 上海国有资产经营董事长",
+   "aliases": [],
+   "sources": [
+    "S-601211-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非执行董事; 上海国资经营董事长",
+     "sources": [
+      "S-601211-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2019-08-05 至 2028-04-02",
+     "sources": [
+      "S-601211-REG"
+     ]
+    },
+    {
+     "label": "兼任",
+     "value": "浦发银行董事、沪农商行董事",
+     "sources": [
+      "S-601211-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "非执行董事",
+   "career": [
+    {
+     "date": "2019-08-05",
+     "title": "非执行董事（现任）",
+     "text": "历任上海久事财务经理、上海地产财务总监、上海国际集团财务总监。",
+     "sources": [
+      "S-601211-PER"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "cr1",
+   "from": "gov-sh-sasac",
+   "to": "inv-sh-intl",
+   "type": "ownership",
+   "label": "国资委持上海国际集团100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "cr2",
+   "from": "inv-sh-intl",
+   "to": "inv-sh-asset",
+   "type": "ownership",
+   "label": "国际集团持国资经营100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "cr3",
+   "from": "inv-sh-asset",
+   "to": "co-gtht",
+   "type": "investment",
+   "label": "上海国资经营持14.37%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 14.37
+  },
+  {
+   "id": "cr4",
+   "from": "inv-sh-intl",
+   "to": "co-gtht",
+   "type": "ownership",
+   "label": "上海国际集团系合计18.8805%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG",
+    "S-601211-WEB"
+   ],
+   "percent": 18.8805
+  },
+  {
+   "id": "cr5",
+   "from": "inv-sh-guosheng",
+   "to": "co-gtht",
+   "type": "investment",
+   "label": "上海国盛持3.04%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 3.04
+  },
+  {
+   "id": "cr6",
+   "from": "gov-sh-sasac",
+   "to": "co-gtht",
+   "type": "ownership",
+   "label": "上海市国资委穿透合计24.9932%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 24.9932
+  },
+  {
+   "id": "cr7",
+   "from": "gov-sz-sasac",
+   "to": "co-gtht",
+   "type": "investment",
+   "label": "深圳国资经深投控持3.47%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 3.47
+  },
+  {
+   "id": "cr8",
+   "from": "gov-sasac-ht",
+   "to": "co-gtht",
+   "type": "investment",
+   "label": "烟草系持2.24%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 2.24
+  },
+  {
+   "id": "hr_inv-hk-agent-gtht",
+   "from": "inv-hk-agent-gtht",
+   "to": "co-gtht",
+   "type": "investment",
+   "label": "H股结算代理人持19.94%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 19.94
+  },
+  {
+   "id": "hr_inv-ht-agent",
+   "from": "inv-ht-agent",
+   "to": "co-gtht",
+   "type": "investment",
+   "label": "深投控香港持0.5864%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 0.5864
+  },
+  {
+   "id": "hr_inv-hkscc-gtht",
+   "from": "inv-hkscc-gtht",
+   "to": "co-gtht",
+   "type": "investment",
+   "label": "陆股通持2.19%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 2.19
+  },
+  {
+   "id": "hr_inv-haiyan",
+   "from": "inv-haiyan",
+   "to": "co-gtht",
+   "type": "investment",
+   "label": "上海海烟持2.24%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 2.24
+  },
+  {
+   "id": "or_co-gtht-assetmgmt",
+   "from": "co-gtht",
+   "to": "co-gtht-assetmgmt",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-gtht-zheng yu",
+   "from": "co-gtht",
+   "to": "co-gtht-zheng yu",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-gtht-kaiyuan",
+   "from": "co-gtht",
+   "to": "co-gtht-kaiyuan",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-haiyan",
+   "from": "co-gtht",
+   "to": "co-haiyan",
+   "type": "ownership",
+   "label": "持51.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 51.0
+  },
+  {
+   "id": "or_co-fuguo",
+   "from": "co-gtht",
+   "to": "co-fuguo",
+   "type": "ownership",
+   "label": "持27.775%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 27.775
+  },
+  {
+   "id": "or_co-gt-futures",
+   "from": "co-gtht",
+   "to": "co-gt-futures",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-gtht-tech",
+   "from": "co-gtht",
+   "to": "co-gtht-tech",
+   "type": "ownership",
+   "label": "持33.3333%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 33.3333
+  },
+  {
+   "id": "or_inv-sh-kc-fund",
+   "from": "co-gtht",
+   "to": "inv-sh-kc-fund",
+   "type": "investment",
+   "label": "持15.3327%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 15.3327
+  },
+  {
+   "id": "or_inv-zhongzheng-credit",
+   "from": "co-gtht",
+   "to": "inv-zhongzheng-credit",
+   "type": "investment",
+   "label": "持5.45%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "percent": 5.45
+  },
+  {
+   "id": "pr_p-zhujian",
+   "from": "p-zhujian",
+   "to": "co-gtht",
+   "type": "employment",
+   "label": "朱健·董事长、代总裁、执行董事",
+   "date": "2023-12-29",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-PER"
+   ]
+  },
+  {
+   "id": "pr_p-zhoujie",
+   "from": "p-zhoujie",
+   "to": "co-gtht",
+   "type": "employment",
+   "label": "周杰·副董事长、非执行董事",
+   "date": "2025-04-03",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-PER"
+   ]
+  },
+  {
+   "id": "pr_p-niexiaogang",
+   "from": "p-niexiaogang",
+   "to": "co-gtht",
+   "type": "employment",
+   "label": "聂小刚·执行董事、副总裁、董秘",
+   "date": "2021-06-28",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-PER"
+   ]
+  },
+  {
+   "id": "pr_p-guanwei",
+   "from": "p-guanwei",
+   "to": "co-gtht",
+   "type": "employment",
+   "label": "管蔚·非执行董事",
+   "date": "2019-08-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601211-PER"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-601211-REG",
+   "title": "快查企业数据引擎：国泰海通证券股份有限公司穿透股东/对外投资/十大股东/董监高（工商登记口径）",
+   "url": "#source-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "快查穿透total=24, 对外投资total=97, 董监高total=25; 前身国泰君安证券"
+  },
+  {
+   "id": "S-601211-MKT",
+   "title": "本地行情库 market.duckdb：国泰海通 8年年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "excerpt": "daily_bars + valuation_daily 预生成快照"
+  },
+  {
+   "id": "S-601211-WEB",
+   "title": "中国证监会批复国泰君安吸收合并海通证券 + 国泰海通官网关于我们",
+   "url": "https://www.csrc.gov.cn/csrc/c106395/c7534421/content.shtml",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中国证券监督管理委员会/国泰海通",
+   "excerpt": "2025-01-17批复; 新增5,985,871,332股吸收合并海通; 上海国际集团成海富通/海通期货实控人; 4月11日更名上市"
+  },
+  {
+   "id": "S-601211-PER",
+   "title": "快查上市企业董监高（职务/任职起止/履历/薪酬/持股，公开披露口径）",
+   "url": "#source-PERSON-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "个人维度仅采公开披露/官方登记; 未采集隐私字段"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "向上穿透：上海市国资委—上海国际集团—国泰海通",
+   "text": "上海市国资委穿透合计24.9932%; 上海国际集团系合计18.8805%(直接3.88%+上海国资经营14.37%+投资0.4282%+资产经营0.2023%); 上海国盛3.04%、深圳国资3.47%、烟草系2.24%参股。",
+   "sources": [
+    "S-601211-REG",
+    "S-601211-WEB"
+   ],
+   "entity_ids": [
+    "co-gtht",
+    "gov-sh-sasac",
+    "inv-sh-intl"
+   ]
+  },
+  {
+   "id": "f-merger",
+   "title": "重大事件：2025年吸收合并海通证券更名国泰海通",
+   "text": "证监会2025-01-17批复国泰君安新增5,985,871,332股吸收合并海通证券并募资不超100亿; 海通证券解散; 上海国际集团成为海富通基金/海通期货实控人; 4月11日更名上市。",
+   "sources": [
+    "S-601211-REG",
+    "S-601211-WEB"
+   ],
+   "entity_ids": [
+    "co-gtht",
+    "co-fuguo"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "向下全量对外投资total=97：资管/基金/期货/创投牌照",
+   "text": "100%持国泰海通资管/证裕投资115亿/开元投资55亿/国泰君安期货75亿; 持海富通基金51%(证监会核准)、富国基金27.775%; 参股科创中心一期基金15.3327%、中证信用5.45%、国智技术33.33%。",
+   "sources": [
+    "S-601211-REG",
+    "S-601211-WEB"
+   ],
+   "entity_ids": [
+    "co-gtht-assetmgmt",
+    "co-fuguo",
+    "co-gt-futures"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型：上海国资为主+H股结算+深圳/烟草国资",
+   "text": "H股结算代理人19.94%,上海国资经营14.37%,上海国际集团直接3.88%,上海国盛3.04%,深圳投控3.47%,上海海烟2.24%,陆股通2.19%; 无自然人股东进入前十。",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "entity_ids": [
+    "co-gtht",
+    "inv-hk-agent-gtht"
+   ]
+  },
+  {
+   "id": "f-oversea",
+   "title": "境外层：02611.HK + 海通国际/海通银行子公司",
+   "text": "国泰海通为A+H(02611.HK); 董监高履历显示海通国际控股、海通银行(爱尔兰)等境外子公司纳入合并; H股经香港中央结算(代理人)持19.94%,下层CCASS不公开为边界。",
+   "sources": [
+    "S-601211-REG",
+    "S-601211-WEB"
+   ],
+   "entity_ids": [
+    "co-gtht",
+    "inv-hk-agent-gtht"
+   ]
+  },
+  {
+   "id": "f-xverify",
+   "title": "多源交叉：合并批复(官方)与快查工商一致,任职双源",
+   "text": "证监会批复与快查对外投资中富国基金/海富通/期货子公司变更一致; 朱健董事长、周杰副董事长经快查与官网/公告交叉印证。",
+   "sources": [
+    "S-601211-REG",
+    "S-601211-WEB"
+   ],
+   "entity_ids": [
+    "co-gtht"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy",
+   "title": "个人维度隐私边界声明",
+   "text": "本档案个人维度仅采公开披露/官方登记(上市公司董监高法定披露、公开履历、权威报道),逐条标注来源与访问日期; 未采集身份证号、住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容、非公开健康/财务信息; 敏感判断标candidate待核,符合《个人信息保护法》合理范围,仅用于尽职调查必要范围。",
+   "sources": [
+    "S-601211-PER"
+   ],
+   "entity_ids": [
+    "co-gtht"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px18.49/PE21.3/PB1.3831/股息率1.4873%; 2020:px17.53/PE14.1/PB1.2587/股息率2.1983%; 2021:px17.89/PE11.5/PB1.2013/股息率3.1261%; 2022:px13.59/PE10.3/PB0.8732/股息率5.0037%; 2023:px14.88/PE11.3/PB0.9076/股息率3.5618%; 2024:px18.65/PE16.2/PB1.1056/股息率2.9491%; 2025:px20.55/PE14.2/PB1.1629/股息率2.0754%; 2026:px16.6/PE9.5/PB0.8891/股息率3.8969%。由收盘价自算年度收益率: 2020:-5.19%; 2021:2.05%; 2022:-24.04%; 2023:9.49%; 2024:25.34%; 2025:10.19%; 2026:-19.22%。流动性: 日均成交额17.77亿元, 换手率0.752%, 自由流通市值2672.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-601211-MKT"
+   ],
+   "entity_ids": [
+    "co-gtht"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "id": "q-auto-5",
+   "question": "实际控制人是谁?",
+   "answer": "上海市国资委,经上海国际集团系合计18.88%,穿透合计约24.99%。",
+   "sources": [
+    "S-601211-REG",
+    "S-601211-WEB"
+   ]
+  },
+  {
+   "id": "q-auto-6",
+   "question": "2025年发生了什么重大资本运作?",
+   "answer": "国泰君安吸收合并海通证券,更名国泰海通证券,新增约59.86亿股。",
+   "sources": [
+    "S-601211-WEB"
+   ]
+  }
+ ],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "1999-08-18",
+   "title": "国泰君安证券设立",
+   "text": "国泰证券与君安证券合并组建。",
+   "sources": [
+    "S-601211-REG",
+    "S-601211-WEB"
+   ],
+   "entity_ids": [
+    "co-gtht"
+   ]
+  },
+  {
+   "date": "2011-01-01",
+   "title": "上海国际集团与中央汇金换股(一参一控)",
+   "text": "上海国际集团控股国泰君安。",
+   "sources": [
+    "S-601211-WEB"
+   ],
+   "entity_ids": [
+    "inv-sh-intl"
+   ]
+  },
+  {
+   "date": "2025-01-17",
+   "title": "证监会核准吸收合并海通证券",
+   "text": "新增5,985,871,332股,募资不超100亿。",
+   "sources": [
+    "S-601211-WEB"
+   ],
+   "entity_ids": [
+    "co-gtht"
+   ]
+  },
+  {
+   "date": "2025-04-11",
+   "title": "更名国泰海通证券上市",
+   "text": "原海通证券业务/客户迁移。",
+   "sources": [
+    "S-601211-WEB"
+   ],
+   "entity_ids": [
+    "co-gtht"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "十大股东报告期",
+   "text": "上海国际集团系18.88%,H股结算19.94%。",
+   "sources": [
+    "S-601211-REG"
+   ],
+   "entity_ids": [
+    "co-gtht"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "13.59–20.55元",
+   "sources": [
+    "S-601211-MKT"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8; 缺失年份如实留空"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 9.5 / PB 0.8891 / 股息率 3.8969%",
+   "sources": [
+    "S-601211-MKT"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额17.77亿元 · 换手率0.752% · 自由流通市值2672.0亿元",
+   "sources": [
+    "S-601211-MKT"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ]
+}

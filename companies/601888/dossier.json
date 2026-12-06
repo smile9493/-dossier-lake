@@ -1,0 +1,802 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国旅游集团中免股份有限公司 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（独立圆心 · 601888.SH）",
+  "root_id": "co-cdfg",
+  "company_code": "601888.SH",
+  "as_of": "2026-12-06",
+  "summary": "国务院国资委实控(穿透50.68%)的A+H免税龙头。旅游集团50.08%+国新宏盛0.6%;对外投资7家(中免集团100%/日上互联76.66%/财务公司20%/香港平台);集团成员616家。8年序列px88.95→50,beta1.086。",
+  "core_ids": [
+   "co-cdfg",
+   "gov-sasac",
+   "co-cits-group",
+   "person-fan-yunjun",
+   "co-dutyfree-group"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cdfg",
+   "name": "中国旅游集团中免股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H上市免税龙头(601888.SH/1880.HK,美股OTC CTGCY);实控国务院国资委经中国旅游集团持股50.08%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-CDFG-AR"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "911100007109353457",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "2008-03-28成立;2019-01上海主板上市(原中国国旅);2022-08-25港股上市(1880.HK)",
+     "sources": [
+      "S-KUAICHA8",
+      "S-CDFG-HK"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "207779.6644万人民币",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "常筑军",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "员工数",
+     "value": "14485人",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "A+H+美股OTC三地挂牌;集团成员616家;对外投资7家一级主体",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px88.95/PE37.9/PB8.9164/股息率0.6183%; 2020:px282.45/PE153.3/PB28.0598/股息率0.2549%; 2021:px219.41/PE37.4/PB14.8822/股息率0.4558%; 2022:px216.03/PE77.2/PB9.2772/股息率0.6943%; 2023:px83.69/PE30.9/PB3.2909/股息率0.9559%; 2024:px67.01/PE25.5/PB2.5563/股息率2.4623%; 2025:px94.56/PE57.5/PB3.5468/股息率1.3748%; 2026:px50.0/PE24.7/PB1.7998/股息率1.7%",
+     "sources": [
+      "S-MKT-601888"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:217.54%; 2021:-22.32%; 2022:-1.54%; 2023:-61.26%; 2024:-19.93%; 2025:41.11%; 2026:-47.12%",
+     "sources": [
+      "S-MKT-601888"
+     ]
+    }
+   ],
+   "short_name": "中国中免"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "终极实控人:100%持中国旅游集团,并经中国国新→国新宏盛持0.6%,合计穿透50.68%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "中国旅游集团50.08%+国新宏盛0.6%=50.68%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-cits-group",
+   "name": "中国旅游集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "控股股东,直接持股50.08%;国资委100%持有的国有独资公司",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "50.08%(1,040,642,690股,2026-06-30)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91110000100005554U",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-guoxin-hongsheng",
+   "name": "国新宏盛投资(北京)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 2,
+   "summary": "中国国新100%子公司,直接持股0.6%,国资委一致行动链",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.6%(12,467,390股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-fan-yunjun",
+   "name": "范云军",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 4,
+   "summary": "董事长/党委书记;快查工商口径人事财务控制人(最终受益人)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": [],
+   "role": "董事长/董事(1972年生,工学博士)",
+   "career": [
+    {
+     "date": "2024-10-17",
+     "title": "董事长",
+     "text": "2024-10-17起任董事长,任期至2029-06-26;曾任中国移动北京公司总经理、中国联通高级副总裁等",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-chang-zhujun",
+   "name": "常筑军",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 3,
+   "summary": "董事/总经理,2025薪酬287.92万元;兼中免集团法人",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "2025薪酬",
+     "value": "2879200元",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-hkscc-agent",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 3,
+   "summary": "H股纷-each代理人通道,持5.6%(116,375,185股)流通H股",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "5.6%(H股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "陆股通(北向)通道,持2.82%(58,490,659股)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-nssf118",
+   "name": "全国社保基金一一八组合",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "社保基金,第4大股东1.21%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-dutyfree-group",
+   "name": "中国免税品(集团)有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 4,
+   "summary": "全资核心免税运营主体(中免集团),注册资本114.25亿,1985年成立",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股/注册资本",
+     "value": "100%/1142548.2007万人民币",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-dutyfree-invest",
+   "name": "中免投资发展有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "全资投资平台,注册资本72.87亿元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-ristay",
+   "name": "中免日上互联科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "持股76.66%,日上免税线上互联平台(上海,2021年)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "76.6642%(实缴6150万)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "ins-cits-finance",
+   "name": "中旅集团财务有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 3,
+   "summary": "集团财务公司(金融牌照),持股20%,注册资本20亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股/注册资本",
+     "value": "20%/200000万人民币",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-hk-intl",
+   "name": "中免国际有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "overseas",
+   "importance": 3,
+   "summary": "香港全资平台(100%),境外免税业务主体",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-hk-lagardere",
+   "name": "中免–拉格代尔有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "overseas",
+   "importance": 2,
+   "summary": "香港合资,持股80%,与拉格代尔合作免税平台",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "80%",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r1",
+   "from": "gov-sasac",
+   "to": "co-cits-group",
+   "type": "ownership",
+   "label": "国资委100%持有中国旅游集团",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r2",
+   "from": "co-cits-group",
+   "to": "co-cdfg",
+   "type": "ownership",
+   "label": "旅游集团直接持股50.08%(控股股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 50.08
+  },
+  {
+   "id": "r3",
+   "from": "gov-sasac",
+   "to": "co-cdfg",
+   "type": "ownership",
+   "label": "国资委穿透合计50.68%(含国新宏盛0.6%)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 50.68
+  },
+  {
+   "id": "r4",
+   "from": "inv-guoxin-hongsheng",
+   "to": "co-cdfg",
+   "type": "investment",
+   "label": "国新宏盛持股0.6%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.6
+  },
+  {
+   "id": "r5",
+   "from": "person-fan-yunjun",
+   "to": "co-cdfg",
+   "type": "control",
+   "label": "工商口径人事财务控制人(最终受益人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ]
+  },
+  {
+   "id": "r6",
+   "from": "inv-hkscc-agent",
+   "to": "co-cdfg",
+   "type": "investment",
+   "label": "H股代理人通道持5.6%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 5.6
+  },
+  {
+   "id": "r7",
+   "from": "inv-hkscc",
+   "to": "co-cdfg",
+   "type": "investment",
+   "label": "陆股通持2.82%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 2.82
+  },
+  {
+   "id": "r8",
+   "from": "ins-nssf118",
+   "to": "co-cdfg",
+   "type": "investment",
+   "label": "社保118组合持1.21%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.21
+  },
+  {
+   "id": "r9",
+   "from": "co-cdfg",
+   "to": "co-dutyfree-group",
+   "type": "ownership",
+   "label": "全资免税运营主体中免集团100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r10",
+   "from": "co-cdfg",
+   "to": "co-dutyfree-invest",
+   "type": "ownership",
+   "label": "全资投资平台100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r11",
+   "from": "co-cdfg",
+   "to": "co-ristay",
+   "type": "ownership",
+   "label": "日上互联76.66%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 76.6642
+  },
+  {
+   "id": "r12",
+   "from": "co-cdfg",
+   "to": "ins-cits-finance",
+   "type": "investment",
+   "label": "中旅集团财务公司20%(金融牌照)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 20.0
+  },
+  {
+   "id": "r13",
+   "from": "co-cdfg",
+   "to": "co-hk-intl",
+   "type": "ownership",
+   "label": "香港中免国际100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r14",
+   "from": "co-cdfg",
+   "to": "co-hk-lagardere",
+   "type": "ownership",
+   "label": "香港中免-拉格代尔80%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 80.0
+  },
+  {
+   "id": "r15",
+   "from": "person-chang-zhujun",
+   "to": "co-cdfg",
+   "type": "employment",
+   "label": "董事/总经理(2025薪酬287.92万)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA8",
+   "title": "同花顺快查 工商/穿透/对外投资/董监高/十大股东(2026-12-06)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-MKT-601888",
+   "title": "本地行情库 8年序列+流动性+beta实测(2026-12-06, market.duckdb)",
+   "url": "#source-mkt-601888",
+   "kind": "analysis",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-CDFG-AR",
+   "title": "中国旅游集团中免股份有限公司2025年年度报告/2026半年报(公司披露)",
+   "url": "https://www.ctgdutyfree.com.cn/",
+   "kind": "first_party",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-CDFG-HK",
+   "title": "中银国际:中国中免2022-08-25港交所主板上市(1880.HK)",
+   "url": "https://www.bocigroup.com/wap/inner/NewsDetail/3552",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-CDFG-HAINAN",
+   "title": "海南自贸港全岛封关运作(2025-12-18)与离岛免税政策(公开报道)",
+   "url": "https://www.gov.cn/",
+   "kind": "official",
+   "observed_at": "2026-12-06"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "国资穿透:国资委50.68%→中国旅游集团50.08%(另国新宏盛0.6%)",
+   "text": "国务院国资委100%持有中国旅游集团,后者直接持股50.08%;国资委经中国国新→国新宏盛另持0.6%,合计穿透50.68%。董事长范云军为工商口径人事财务控制人。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-CDFG-AR"
+   ],
+   "entity_ids": [
+    "co-cdfg",
+    "gov-sasac",
+    "co-cits-group",
+    "person-fan-yunjun"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "对外投资全量7家:免税主业+香港平台+财务牌照",
+   "text": "快查对外投资全量7家一级主体:中免集团100%(注册资本114亿)、中免投资100%(72.87亿)、中免日上互联76.66%、中旅集团财务20%(金融牌照)、中国港中旅资产100%、香港中免国际100%、中免-拉格代尔80%。集团成员口径616家。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-cdfg",
+    "co-dutyfree-group",
+    "co-hk-intl",
+    "ins-cits-finance"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型拆分(2026-06-30):国资+陆股通+社保+公募ETF",
+   "text": "前十:旅游集团50.08%(国资)、港交所代理人5.6%(H股)、香港中央结算2.82%(陆股通)、社保118组合1.21%、国新宏盛0.6%(国资)、富国旅游ETF0.38%、景顺长城0.29%、UBS AG0.17%(QFII)、华泰柏瑞300ETF0.15%、万家品质0.12%。个人股东未进前十;董监高12人范云军/常筑军/王月浩等。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-cdfg",
+    "co-cits-group",
+    "inv-hkscc-agent",
+    "ins-nssf118"
+   ]
+  },
+  {
+   "id": "f-overseas",
+   "title": "境外层:A+H+美股OTC三地上市",
+   "text": "A股601888(2019上市)、H股1880.HK(2022-08-25上市,募资超160亿港元,当年港股最大IPO)、美股OTC CTGCY。香港中免国际/中免-拉格代尔为境外经营主体而非上市平台;再下层BVI/开曼SPV未公开即为边界。2025-12-18海南自贸港全岛封关。",
+   "sources": [
+    "S-CDFG-HK",
+    "S-CDFG-HAINAN",
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-cdfg",
+    "co-hk-intl",
+    "co-hk-lagardere"
+   ]
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px88.95/PE37.9/PB8.9164/股息率0.6183%; 2020:px282.45/PE153.3/PB28.0598/股息率0.2549%; 2021:px219.41/PE37.4/PB14.8822/股息率0.4558%; 2022:px216.03/PE77.2/PB9.2772/股息率0.6943%; 2023:px83.69/PE30.9/PB3.2909/股息率0.9559%; 2024:px67.01/PE25.5/PB2.5563/股息率2.4623%; 2025:px94.56/PE57.5/PB3.5468/股息率1.3748%; 2026:px50.0/PE24.7/PB1.7998/股息率1.7%。由收盘价自算年度收益率: 2020:217.54%; 2021:-22.32%; 2022:-1.54%; 2023:-61.26%; 2024:-19.93%; 2025:41.11%; 2026:-47.12%。流动性: 日均成交额16.05亿元, 换手率1.505%, 自由流通市值1163.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-MKT-601888"
+   ],
+   "entity_ids": [
+    "co-cdfg"
+   ]
+  },
+  {
+   "id": "f-beta",
+   "title": "相对沪深300的beta与相关系数（客观计算,含窗口）",
+   "text": "本地DuckDB日频收盘价,对沪深300(SH000300)日收益回归,窗口2024-01-01至2026-11-20,n=697: beta=1.086, 相关系数=0.534。仅记录计算结果与样本窗口,不含配置/风险结论。",
+   "sources": [
+    "S-MKT-601888"
+   ],
+   "entity_ids": [
+    "co-cdfg"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2008-03-28",
+   "title": "公司成立",
+   "text": "中国旅游集团中免股份有限公司成立(原中国国旅股份有限公司)。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-cdfg"
+   ]
+  },
+  {
+   "date": "2019-01-01",
+   "title": "A股上市",
+   "text": "原中国国旅在上海主板上市(601888.SH)。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-cdfg"
+   ]
+  },
+  {
+   "date": "2022-08-25",
+   "title": "H股上市",
+   "text": "1880.HK港交所主板挂牌,募资超160亿港元,为2022年港股最大IPO。",
+   "sources": [
+    "S-CDFG-HK"
+   ],
+   "entity_ids": [
+    "co-cdfg"
+   ]
+  },
+  {
+   "date": "2025-12-18",
+   "title": "海南全岛封关",
+   "text": "海南自由贸易港启动全岛封关运作,离岛免税政策环境变化。",
+   "sources": [
+    "S-CDFG-HAINAN"
+   ],
+   "entity_ids": [
+    "co-cdfg"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "50.0–282.45元",
+   "sources": [
+    "S-MKT-601888"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 24.7 / PB 1.7998 / 股息率 1.7%",
+   "sources": [
+    "S-MKT-601888"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额16.05亿元 · 换手率1.505% · 自由流通市值1163.0亿元",
+   "sources": [
+    "S-MKT-601888"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ],
+ "assets": []
+}

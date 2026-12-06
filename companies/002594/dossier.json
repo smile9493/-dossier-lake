@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "比亚迪 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（ETF成分扩散）",
+  "root_id": "co-byd",
+  "as_of": "2026-12-04",
+  "summary": "王传福16.9%+吕向阳12.4434%（含融捷系5.11%）双核心结构；港交所穿透合计42.37%；对外投资111家，覆盖弗迪电池/宜春矿业/融资租赁/智元机器人等电池-材料-金融-机器人链条。",
+  "core_ids": [
+   "co-byd",
+   "person-wangcf",
+   "person-lvxiangy",
+   "co-rongjie",
+   "hk-hkex"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-byd",
+   "name": "比亚迪股份有限公司",
+   "short_name": "比亚迪",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H上市整车/电池龙头(002594.SZ/1211.HK)，法定代表人王传福，1995-02-10成立，注册资本911719.7565万人民币",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "hk-hkex",
+   "name": "香港交易及结算所有限公司",
+   "short_name": "港交所",
+   "type": "institution",
+   "status": "current",
+   "cluster": "byd-sh",
+   "importance": 5,
+   "summary": "穿透合计42.37%（经香港中央结算(代理人)40.38%+香港中央结算1.99%）",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "hk-ccsa",
+   "name": "香港中央结算(代理人)有限公司",
+   "short_name": "港股结算代理人",
+   "type": "institution",
+   "status": "current",
+   "cluster": "byd-sh",
+   "importance": 3,
+   "summary": "直接持比亚迪40.38%，港交所100%持有",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "hk-ccs",
+   "name": "香港中央结算有限公司",
+   "short_name": "香港中央结算",
+   "type": "institution",
+   "status": "current",
+   "cluster": "byd-sh",
+   "importance": 3,
+   "summary": "北向资金通道，直接持比亚迪1.99%，港交所100%持有",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-wangcf",
+   "name": "王传福",
+   "short_name": "王传福",
+   "type": "person",
+   "status": "current",
+   "cluster": "byd-sh",
+   "importance": 5,
+   "summary": "创始人/董事长，直接持16.9%，公司法定代表人",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-lvxiangy",
+   "name": "吕向阳",
+   "short_name": "吕向阳",
+   "type": "person",
+   "status": "current",
+   "cluster": "byd-sh",
+   "importance": 4,
+   "summary": "融捷系实控人，直接持7.87%+经融捷投资控股5.1100%×89.5%间接持4.5734%，穿透合计12.4434%",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-rongjie",
+   "name": "融捷投资控股集团有限公司",
+   "short_name": "融捷投资控股",
+   "type": "investor",
+   "status": "current",
+   "cluster": "byd-sh",
+   "importance": 4,
+   "summary": "吕向阳89.5%控制的投资平台，直接持比亚迪5.11%，法定代表人吕向阳，1995-04-18成立",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-xiazq",
+   "name": "夏佐全",
+   "short_name": "夏佐全",
+   "type": "person",
+   "status": "current",
+   "cluster": "byd-sh",
+   "importance": 2,
+   "summary": "联合创始人，直接持2.72%",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "gov-hk-gov",
+   "name": "香港特别行政区政府",
+   "short_name": "香港政府",
+   "type": "institution",
+   "status": "current",
+   "cluster": "byd-sh",
+   "importance": 2,
+   "summary": "经港交所6.17%×穿透链条间接持2.6142%（2.4914%+0.1228%）",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inst-jpm",
+   "name": "摩根大通集团",
+   "short_name": "摩根大通",
+   "type": "institution",
+   "status": "current",
+   "cluster": "byd-sh",
+   "importance": 2,
+   "summary": "经港交所4.21%×穿透链条间接持1.7838%（1.7000%+0.0838%）",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-zhangch",
+   "name": "张长虹",
+   "short_name": "张长虹",
+   "type": "person",
+   "status": "current",
+   "cluster": "byd-sh",
+   "importance": 1,
+   "summary": "经融捷投资控股10.5%×5.11%间接持0.5365%",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-like",
+   "name": "李柯",
+   "short_name": "李柯",
+   "type": "person",
+   "status": "current",
+   "cluster": "byd-sh",
+   "importance": 2,
+   "summary": "高管，直接持0.36%",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-fudi-battery",
+   "name": "弗迪电池有限公司",
+   "short_name": "弗迪电池",
+   "type": "company",
+   "status": "current",
+   "cluster": "byd-sub",
+   "importance": 5,
+   "summary": "100%控股(认缴5亿)，2020-12-11成立，电池制造核心平台，法定代表人何龙",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-byd-financing",
+   "name": "深圳比亚迪融资租赁有限公司",
+   "short_name": "比亚迪融资租赁",
+   "type": "company",
+   "status": "current",
+   "cluster": "byd-sub",
+   "importance": 4,
+   "summary": "75%控股(实缴37.5亿)，2022-03-22成立，融资租赁平台，法定代表人王平",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yichun-mining",
+   "name": "宜春比亚迪矿业有限责任公司",
+   "short_name": "宜春比亚迪矿业",
+   "type": "company",
+   "status": "current",
+   "cluster": "byd-sub",
+   "importance": 4,
+   "summary": "65%控股(实缴13亿)，2022-09-21成立，宜春锂矿布局，法定代表人宫清",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zhiyuan",
+   "name": "智元创新(上海)科技股份有限公司",
+   "short_name": "智元机器人",
+   "type": "company",
+   "status": "current",
+   "cluster": "byd-sub",
+   "importance": 4,
+   "summary": "2.3173%参股(实缴191.497万)，2023-02-27成立，人形机器人，法定代表人邓泰华",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-pasini",
+   "name": "帕西尼人工智能科技(北京)股份有限公司",
+   "short_name": "帕西尼",
+   "type": "company",
+   "status": "current",
+   "cluster": "byd-sub",
+   "importance": 3,
+   "summary": "7.9549%参股(实缴113.2227万)，2021-06-29成立，触觉传感器/机器人，法定代表人许晋诚",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-huacheng",
+   "name": "湖北华盛祥和新能源材料有限公司",
+   "short_name": "华盛祥和",
+   "type": "company",
+   "status": "current",
+   "cluster": "byd-sub",
+   "importance": 3,
+   "summary": "15%参股(实缴10588.24万)，2021-12-24成立，电解液材料，法定代表人沈鸣",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-tanyi",
+   "name": "碳一新能源集团有限责任公司",
+   "short_name": "碳一新能源",
+   "type": "company",
+   "status": "current",
+   "cluster": "byd-sub",
+   "importance": 3,
+   "summary": "8.7843%参股(实缴8404.6752万)，2021-12-22成立，电池材料，法定代表人李焱雄",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-geshimu",
+   "name": "格尔木比亚迪锂电材料有限公司",
+   "short_name": "格尔木锂电材料",
+   "type": "company",
+   "status": "current",
+   "cluster": "byd-sub",
+   "importance": 3,
+   "summary": "100%控股(5000万)，2021-01-27成立，青海盐湖提锂材料基地",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-xin'ain",
+   "name": "芯爱科技(南京)股份有限公司",
+   "short_name": "芯爱科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "byd-sub",
+   "importance": 2,
+   "summary": "3.3729%参股(实缴3109.375万)，2021-05-08成立，IC载板，法定代表人张垂弘",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zongwei",
+   "name": "苏州纵苇科技有限公司",
+   "short_name": "纵苇科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "byd-sub",
+   "importance": 2,
+   "summary": "6.964%参股(实缴73.4513万)，2021-04-29成立，运动控制/机器人，法定代表人卢红星",
+   "aliases": [],
+   "sources": [
+    "S-BYD-KUAICHA"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S-BYD-KUAICHA",
+   "title": "快查企业数据引擎 持股穿透+对外投资(2026-12-04)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "assets": [],
+ "findings": [],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": []
+}

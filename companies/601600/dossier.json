@@ -1,0 +1,1251 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国铝业 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（一司一档·独立圆心）",
+  "root_id": "co-chalco",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "国资委—中铝集团(100%)—股份(直接34.46%+关联合计36.46%,穿透37.09%)央企控股; 香港中央结算代理人22.95%H股; 对外投资total=67覆盖铝加工/新能源/碳素/金融; 中铝系六大上市平台。",
+  "core_ids": [
+   "co-chalco",
+   "gov-sasac",
+   "inv-chalco-grp"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-chalco",
+   "name": "中国铝业股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H上市铝业龙头(601600.SH/02600.HK); 实控国务院国资委(经中铝集团)",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG",
+    "S-601600-WEB",
+    "S-601600-MKT"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px3.54/PE330.6/PB1.2261; 2020:px3.63/PE125.0/PB1.2383; 2021:px6.09/PE18.5/PB1.8842; 2022:px4.47/PE17.7/PB1.316/股息率0.71%; 2023:px5.64/PE19.4/PB1.6952/股息率0.6383%; 2024:px7.35/PE12.1/PB1.9375/股息率2.2042%; 2025:px12.22/PE14.7/PB2.9404/股息率2.1113%; 2026:px7.75/PE6.7/PB1.5496/股息率5.4581%",
+     "sources": [
+      "S-601600-MKT"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:2.54%; 2021:67.77%; 2022:-26.6%; 2023:26.17%; 2024:30.32%; 2025:66.26%; 2026:-36.58%",
+     "sources": [
+      "S-601600-MKT"
+     ]
+    }
+   ],
+   "short_name": "中国铝业"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "终极实控人; 持中铝集团100%, 穿透合计37.09%",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG",
+    "S-601600-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国资委→中铝集团100%→股份34.46%,穿透37.09%",
+     "sources": [
+      "S-601600-REG",
+      "S-601600-WEB"
+     ]
+    }
+   ],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "inv-chalco-grp",
+   "name": "中国铝业集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "控股股东; 国有独资; 直接持34.46%+经中铝资产0.61%+包头铝业1.39%=36.46%",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG",
+    "S-601600-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "中铝集团及一致行动人合计36.46%; 2025年报口径30.52%(A股口径差异)",
+     "sources": [
+      "S-601600-REG",
+      "S-601600-WEB"
+     ]
+    }
+   ],
+   "short_name": "中铝集团"
+  },
+  {
+   "id": "inv-chalco-asset",
+   "name": "中铝资产经营管理有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "中铝集团全资; 直接持0.61%+经包头铝业间接1.39%",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持0.61%+包头铝业1.39%",
+     "sources": [
+      "S-601600-REG"
+     ]
+    }
+   ],
+   "short_name": "中铝资产"
+  },
+  {
+   "id": "inv-baotou-al",
+   "name": "包头铝业(集团)有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 2,
+   "summary": "持股份1.39%",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "中铝集团80%/中铝资产20%持有; 持股份1.39%",
+     "sources": [
+      "S-601600-REG"
+     ]
+    }
+   ],
+   "short_name": "包头铝业集团"
+  },
+  {
+   "id": "inv-guoxin-hs",
+   "name": "国新宏盛投资(北京)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 2,
+   "summary": "中国国新全资, 持股份0.63%",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份0.63%",
+     "sources": [
+      "S-601600-REG"
+     ]
+    }
+   ],
+   "short_name": "国新宏盛"
+  },
+  {
+   "id": "inv-chalco-oversea",
+   "name": "中铝海外控股有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 2,
+   "summary": "持股份1.04%",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份1.04%",
+     "sources": [
+      "S-601600-REG"
+     ]
+    }
+   ],
+   "short_name": "中铝海外控股"
+  },
+  {
+   "id": "inv-hk-agent-ch",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 4,
+   "summary": "H股结算代理人持22.95%",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "H股结算代理人"
+  },
+  {
+   "id": "inv-hkscc-ch",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 3,
+   "summary": "陆股通持4.30%",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "陆股通"
+  },
+  {
+   "id": "co-ch-dl",
+   "name": "中铝(大连)铝业有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "100%持股铝加工, 注册资本31.7亿元(2025设立)",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中铝大连"
+  },
+  {
+   "id": "co-ch-qh-new",
+   "name": "中铝(青海)新能源有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股新能源, 注册资本7.34亿元",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "青海新能源"
+  },
+  {
+   "id": "co-ch-carbon",
+   "name": "中铝(上海)碳素有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股碳素, 注册资本10亿元",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中铝碳素"
+  },
+  {
+   "id": "co-ch-materials",
+   "name": "中铝物资有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股贸易 platform, 注册资本20亿元",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中铝物资"
+  },
+  {
+   "id": "co-guangxi-huasheng",
+   "name": "广西华昇新材料有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "控股51%氧化铝, 注册资本34.6亿元",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "广西华昇"
+  },
+  {
+   "id": "co-ch-high-end",
+   "name": "中国铝业集团高端制造股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "参股2.1422%高端铝材",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中铝高端"
+  },
+  {
+   "id": "co-ch-capital",
+   "name": "中铝资本控股有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "参股14.7079%金融平台",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中铝资本"
+  },
+  {
+   "id": "inv-ch-greenfund",
+   "name": "中铝穗禾有色金属绿色低碳创新发展基金(北京)合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "参股绿色低碳基金, 注册资本60亿元",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中铝穗禾基金"
+  },
+  {
+   "id": "inv-ch-jiaoyin",
+   "name": "北京中铝交银四则产业投资基金管理合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "参股32.9967%产业基金",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "交银四则基金"
+  },
+  {
+   "id": "co-guizhou-huaren",
+   "name": "贵州华仁新材料有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "参股40%电解铝",
+   "aliases": [],
+   "sources": [
+    "S-601600-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "贵州华仁"
+  },
+  {
+   "id": "co-chalco-intl",
+   "name": "中铝国际工程股份有限公司(601068.SH/2068.HK)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "集团工程技术上市平台",
+   "aliases": [],
+   "sources": [
+    "S-601600-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中铝国际"
+  },
+  {
+   "id": "co-yunnan-al",
+   "name": "云南铝业股份有限公司(000807.SZ)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "集团电解铝上市平台",
+   "aliases": [],
+   "sources": [
+    "S-601600-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "云铝股份"
+  },
+  {
+   "id": "co-yunnan-cu",
+   "name": "云南铜业股份有限公司(000878.SZ)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "集团铜业上市平台",
+   "aliases": [],
+   "sources": [
+    "S-601600-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "云南铜业"
+  },
+  {
+   "id": "co-chihong",
+   "name": "驰宏锌锗(600497.SH)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "集团铅锌锗上市平台",
+   "aliases": [],
+   "sources": [
+    "S-601600-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "驰宏锌锗"
+  },
+  {
+   "id": "co-yinxing",
+   "name": "银星能源(000862.SZ)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "集团新能源上市平台",
+   "aliases": [],
+   "sources": [
+    "S-601600-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "银星能源"
+  },
+  {
+   "id": "p-hewenjian",
+   "name": "何文建",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 4,
+   "summary": "董事长; 工学学士, 高级工程师",
+   "aliases": [],
+   "sources": [
+    "S-601600-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、执行董事、党委书记",
+     "sources": [
+      "S-601600-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-02-26 至 2028-06-25",
+     "sources": [
+      "S-601600-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "2129900元",
+     "sources": [
+      "S-601600-REG"
+     ]
+    },
+    {
+     "label": "兼任",
+     "value": "曾任中铝国际监事、中国稀土集团董事、中铝资产董事",
+     "sources": [
+      "S-601600-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、执行董事、党委书记",
+   "career": [
+    {
+     "date": "2025-02-26",
+     "title": "董事长（现任）",
+     "text": "历任青海分公司计划经营部经理、连城分公司总经理、中铝集团运营优化部总经理。",
+     "sources": [
+      "S-601600-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zhangruizhong",
+   "name": "张瑞忠",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "总经理; 工程硕士, 正高级工程师",
+   "aliases": [],
+   "sources": [
+    "S-601600-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、总经理、党委副书记",
+     "sources": [
+      "S-601600-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-11-06 至 2028-06-25",
+     "sources": [
+      "S-601600-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "177500元",
+     "sources": [
+      "S-601600-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行董事、总经理、党委副书记",
+   "career": [
+    {
+     "date": "2025-11-06",
+     "title": "总经理（现任）",
+     "text": "历任包铝集团电解三车间主任、山东华宇铝电副厂长、包头铝业董事长。",
+     "sources": [
+      "S-601600-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liangminghong",
+   "name": "梁鸣鸿",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "董秘; 法学硕士, 高级经济师",
+   "aliases": [],
+   "sources": [
+    "S-601600-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书、总法律顾问、首席合规官",
+     "sources": [
+      "S-601600-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-10-29 至 2028-06-25",
+     "sources": [
+      "S-601600-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "769500元",
+     "sources": [
+      "S-601600-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事会秘书、总法律顾问、首席合规官",
+   "career": [
+    {
+     "date": "2026-10-29",
+     "title": "董事会秘书（现任）",
+     "text": "法律事务逾30年,历任中铝集团法律部副总经理、股份法律合规部总经理。",
+     "sources": [
+      "S-601600-PER"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "cr1",
+   "from": "gov-sasac",
+   "to": "inv-chalco-grp",
+   "type": "ownership",
+   "label": "国资委持中铝集团100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "cr2",
+   "from": "inv-chalco-grp",
+   "to": "co-chalco",
+   "type": "ownership",
+   "label": "中铝集团直接持34.46%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG",
+    "S-601600-WEB"
+   ],
+   "percent": 34.46
+  },
+  {
+   "id": "cr3",
+   "from": "inv-chalco-grp",
+   "to": "inv-chalco-asset",
+   "type": "ownership",
+   "label": "中铝集团持中铝资产100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "cr4",
+   "from": "inv-chalco-asset",
+   "to": "inv-baotou-al",
+   "type": "ownership",
+   "label": "中铝资产持包头铝业20%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 20.0
+  },
+  {
+   "id": "cr5",
+   "from": "inv-chalco-asset",
+   "to": "co-chalco",
+   "type": "investment",
+   "label": "中铝资产持0.61%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 0.61
+  },
+  {
+   "id": "cr6",
+   "from": "inv-baotou-al",
+   "to": "co-chalco",
+   "type": "investment",
+   "label": "包头铝业持1.39%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 1.39
+  },
+  {
+   "id": "cr7",
+   "from": "gov-sasac",
+   "to": "co-chalco",
+   "type": "ownership",
+   "label": "国资委穿透合计37.09%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 37.09
+  },
+  {
+   "id": "cr8",
+   "from": "inv-guoxin-hs",
+   "to": "co-chalco",
+   "type": "investment",
+   "label": "国新宏盛持0.63%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 0.63
+  },
+  {
+   "id": "cr9",
+   "from": "inv-chalco-oversea",
+   "to": "co-chalco",
+   "type": "investment",
+   "label": "中铝海外控股持1.04%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 1.04
+  },
+  {
+   "id": "hr_inv-hk-agent-ch",
+   "from": "inv-hk-agent-ch",
+   "to": "co-chalco",
+   "type": "investment",
+   "label": "H股结算代理人持22.95%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 22.95
+  },
+  {
+   "id": "hr_inv-hkscc-ch",
+   "from": "inv-hkscc-ch",
+   "to": "co-chalco",
+   "type": "investment",
+   "label": "陆股通持4.3%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 4.3
+  },
+  {
+   "id": "or_co-ch-dl",
+   "from": "co-chalco",
+   "to": "co-ch-dl",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-ch-qh-new",
+   "from": "co-chalco",
+   "to": "co-ch-qh-new",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-ch-carbon",
+   "from": "co-chalco",
+   "to": "co-ch-carbon",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-ch-materials",
+   "from": "co-chalco",
+   "to": "co-ch-materials",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-guangxi-huasheng",
+   "from": "co-chalco",
+   "to": "co-guangxi-huasheng",
+   "type": "ownership",
+   "label": "持51.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 51.0
+  },
+  {
+   "id": "or_co-ch-high-end",
+   "from": "co-chalco",
+   "to": "co-ch-high-end",
+   "type": "investment",
+   "label": "持2.1422%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 2.1422
+  },
+  {
+   "id": "or_co-ch-capital",
+   "from": "co-chalco",
+   "to": "co-ch-capital",
+   "type": "investment",
+   "label": "持14.7079%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 14.7079
+  },
+  {
+   "id": "or_inv-ch-greenfund",
+   "from": "co-chalco",
+   "to": "inv-ch-greenfund",
+   "type": "investment",
+   "label": "持None%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ]
+  },
+  {
+   "id": "or_inv-ch-jiaoyin",
+   "from": "co-chalco",
+   "to": "inv-ch-jiaoyin",
+   "type": "investment",
+   "label": "持32.9967%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 32.9967
+  },
+  {
+   "id": "or_co-guizhou-huaren",
+   "from": "co-chalco",
+   "to": "co-guizhou-huaren",
+   "type": "investment",
+   "label": "持40.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "percent": 40.0
+  },
+  {
+   "id": "sr_co-chalco-intl",
+   "from": "gov-sasac",
+   "to": "co-chalco-intl",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 中铝国际",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-WEB"
+   ]
+  },
+  {
+   "id": "sr_co-yunnan-al",
+   "from": "gov-sasac",
+   "to": "co-yunnan-al",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 云铝股份",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-WEB"
+   ]
+  },
+  {
+   "id": "sr_co-yunnan-cu",
+   "from": "gov-sasac",
+   "to": "co-yunnan-cu",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 云南铜业",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-WEB"
+   ]
+  },
+  {
+   "id": "sr_co-chihong",
+   "from": "gov-sasac",
+   "to": "co-chihong",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 驰宏锌锗",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-WEB"
+   ]
+  },
+  {
+   "id": "sr_co-yinxing",
+   "from": "gov-sasac",
+   "to": "co-yinxing",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 银星能源",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-WEB"
+   ]
+  },
+  {
+   "id": "pr_p-hewenjian",
+   "from": "p-hewenjian",
+   "to": "co-chalco",
+   "type": "employment",
+   "label": "何文建·董事长、执行董事、党委书记",
+   "date": "2025-02-26",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-PER"
+   ]
+  },
+  {
+   "id": "pr_p-zhangruizhong",
+   "from": "p-zhangruizhong",
+   "to": "co-chalco",
+   "type": "employment",
+   "label": "张瑞忠·执行董事、总经理、党委副书记",
+   "date": "2025-11-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-PER"
+   ]
+  },
+  {
+   "id": "pr_p-liangminghong",
+   "from": "p-liangminghong",
+   "to": "co-chalco",
+   "type": "employment",
+   "label": "梁鸣鸿·董事会秘书、总法律顾问、首席合规官",
+   "date": "2026-10-29",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601600-PER"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-601600-REG",
+   "title": "快查企业数据引擎：中国铝业股份有限公司穿透股东/对外投资/十大股东/董监高（工商登记口径）",
+   "url": "#source-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "快查穿透total=14, 对外投资total=67, 董监高total=12"
+  },
+  {
+   "id": "S-601600-MKT",
+   "title": "本地行情库 market.duckdb：中国铝业 8年年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "excerpt": "daily_bars + valuation_daily 预生成快照"
+  },
+  {
+   "id": "S-601600-WEB",
+   "title": "中国铝业集团有限公司简介（中铝集团官网/雪球）",
+   "url": "https://zb.chinalco.com.cn/gywm/005002/abouts_us_1.html",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中国铝业集团有限公司",
+   "excerpt": "中铝集团控股上市公司6家:中国铝业/中铝国际/云铝股份/云南铜业/驰宏锌锗/银星能源; 2025年报中铝集团持股30.52%"
+  },
+  {
+   "id": "S-601600-PER",
+   "title": "快查上市企业董监高（职务/任职起止/履历/薪酬/持股，公开披露口径）",
+   "url": "#source-PERSON-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "个人维度仅采公开披露/官方登记; 未采集隐私字段"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "向上穿透：国资委—中铝集团—股份三层央企控股",
+   "text": "国资委持中铝集团100%,集团直接持34.46%+中铝资产0.61%+包头铝业1.39%=36.46%,国资委穿透37.09%; 2025年报媒体口径中铝集团持30.52%(A股/报告期口径差异),以公告登记为准。",
+   "sources": [
+    "S-601600-REG",
+    "S-601600-WEB"
+   ],
+   "entity_ids": [
+    "co-chalco",
+    "gov-sasac",
+    "inv-chalco-grp"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "向下全量对外投资total=67：铝加工/新能源/碳素/金融平台",
+   "text": "中铝大连100%(31.7亿)、青海新能源100%、中铝碳素100%、中铝物资100%、广西华昇51%; 参股中铝高端2.1422%、中铝资本14.7079%、交银四则基金32.9967%、贵州华仁40%。",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "entity_ids": [
+    "co-chalco",
+    "co-ch-dl",
+    "co-ch-capital"
+   ]
+  },
+  {
+   "id": "f-group",
+   "title": "横向集团矩阵：中铝系六大上市平台",
+   "text": "中铝集团控股上市公司6家:中国铝业、中铝国际、云铝股份、云南铜业、驰宏锌锗、银星能源,覆盖铝/铜/铅锌锗/新能源/工程板块。",
+   "sources": [
+    "S-601600-REG",
+    "S-601600-WEB"
+   ],
+   "entity_ids": [
+    "co-chalco",
+    "co-chalco-intl",
+    "co-yunnan-al"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型：国资主导+H股结算+陆股通",
+   "text": "中铝集团系36.46%,香港中央结算代理人22.95%(H股),陆股通4.30%,国新宏盛0.63%,中铝海外控股1.04%; 无自然人进入前十。",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "entity_ids": [
+    "co-chalco",
+    "inv-hk-agent-ch"
+   ]
+  },
+  {
+   "id": "f-oversea",
+   "title": "境外层：02600.HK + 中铝海外控股",
+   "text": "中国铝业A+H(02600.HK); 股东含中铝海外控股1.04%; 董监高履历显示中铝海外发展有限公司董事任职; H股经香港中央结算(代理人)22.95%,下层CCASS不公开为边界。",
+   "sources": [
+    "S-601600-REG",
+    "S-601600-WEB"
+   ],
+   "entity_ids": [
+    "co-chalco",
+    "inv-chalco-oversea"
+   ]
+  },
+  {
+   "id": "f-xverify",
+   "title": "多源交叉：中铝集团持股口径差异记录",
+   "text": "快查穿透集团系36.46%/国资委37.09% vs 2025年报媒体30.52%(A股口径),以公告登记优先并记录口径差; 董监高何文建任职经快查与履历交叉。",
+   "sources": [
+    "S-601600-REG",
+    "S-601600-WEB"
+   ],
+   "entity_ids": [
+    "co-chalco"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy",
+   "title": "个人维度隐私边界声明",
+   "text": "本档案个人维度仅采公开披露/官方登记(上市公司董监高法定披露、公开履历、权威报道),逐条标注来源与访问日期; 未采集身份证号、住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容、非公开健康/财务信息; 敏感判断标candidate待核,符合《个人信息保护法》合理范围,仅用于尽职调查必要范围。",
+   "sources": [
+    "S-601600-PER"
+   ],
+   "entity_ids": [
+    "co-chalco"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px3.54/PE330.6/PB1.2261; 2020:px3.63/PE125.0/PB1.2383; 2021:px6.09/PE18.5/PB1.8842; 2022:px4.47/PE17.7/PB1.316/股息率0.71%; 2023:px5.64/PE19.4/PB1.6952/股息率0.6383%; 2024:px7.35/PE12.1/PB1.9375/股息率2.2042%; 2025:px12.22/PE14.7/PB2.9404/股息率2.1113%; 2026:px7.75/PE6.7/PB1.5496/股息率5.4581%。由收盘价自算年度收益率: 2020:2.54%; 2021:67.77%; 2022:-26.6%; 2023:26.17%; 2024:30.32%; 2025:66.26%; 2026:-36.58%。流动性: 日均成交额20.92亿元, 换手率1.692%, 自由流通市值1582.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-601600-MKT"
+   ],
+   "entity_ids": [
+    "co-chalco"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "id": "q-auto-7",
+   "question": "实际控制人是谁?",
+   "answer": "国务院国资委,经中铝集团(100%)持有股份36.46%,穿透37.09%。",
+   "sources": [
+    "S-601600-REG",
+    "S-601600-WEB"
+   ]
+  },
+  {
+   "id": "q-auto-8",
+   "question": "中铝集团旗下有哪些上市公司?",
+   "answer": "中国铝业、中铝国际、云铝股份、云南铜业、驰宏锌锗、银星能源六家。",
+   "sources": [
+    "S-601600-WEB"
+   ]
+  }
+ ],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2001-09-10",
+   "title": "中国铝业股份有限公司设立",
+   "text": "注册地北京。",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "entity_ids": [
+    "co-chalco"
+   ]
+  },
+  {
+   "date": "2007-01-01",
+   "title": "A+H上市(601600.SH/02600.HK)",
+   "text": "上交所+港交所两地上市。",
+   "sources": [
+    "S-601600-WEB"
+   ],
+   "entity_ids": [
+    "co-chalco"
+   ]
+  },
+  {
+   "date": "2025-02-26",
+   "title": "何文建任董事长",
+   "text": "任期至2028-06-25。",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "entity_ids": [
+    "p-hewenjian"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "十大股东报告期",
+   "text": "中铝集团系36.46%,H股结算22.95%。",
+   "sources": [
+    "S-601600-REG"
+   ],
+   "entity_ids": [
+    "co-chalco"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "3.54–12.22元",
+   "sources": [
+    "S-601600-MKT"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8; 缺失年份如实留空"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 6.7 / PB 1.5496 / 股息率 5.4581%",
+   "sources": [
+    "S-601600-MKT"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额20.92亿元 · 换手率1.692% · 自由流通市值1582.0亿元",
+   "sources": [
+    "S-601600-MKT"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ]
+}

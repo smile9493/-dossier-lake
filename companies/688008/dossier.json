@@ -1,0 +1,1114 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "澜起科技｜资本网络调查",
+  "subtitle": "无实控人杨崇和系股东结构与内存接口芯片龙头画像",
+  "root_id": "co-root",
+  "as_of": "2026-12-04",
+  "summary": "澜起科技为内存接口芯片龙头，A+H双上市，无单一实控人(杨崇和系约7.9%)；2025年营收54.56亿(+49.94%)、归母22.36亿(+58.35%)；对外投资12家，设计子公司群+员工平台+海外控股。",
+  "core_ids": [
+   "co-root"
+  ],
+  "language": "zh-CN"
+ },
+ "entities": [
+  {
+   "id": "co-root",
+   "name": "澜起科技股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "内存接口芯片龙头，DDR5 RCD/DB 全球市占率第一，A+H双上市(688008.SH/6809.HK)；无单一实控人，杨崇和系约7.9%。2025年营收54.56亿元(+49.94%)、归母22.36亿元(+58.35%)，AI驱动存储互联芯片放量。",
+   "short_name": "澜起科技",
+   "aliases": [
+    "Montage"
+   ],
+   "status": "current",
+   "fields": [
+    {
+     "label": "A股代码",
+     "value": "688008.SH",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "H股代码",
+     "value": "6809.HK",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "913100007626333657",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "杨崇和",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "122220.00万人民币",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2004-05-27",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册地",
+     "value": "上海市徐汇区漕宝路181号1幢15层",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "所属行业",
+     "value": "电子器件制造(集成电路设计)",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "员工人数",
+     "value": "784",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025年营业收入54.56亿元，同比增长49.94%；归母净利润22.36亿元，同比增长58.35%；扣非归母净利润20.22亿元，同比增长61.95%。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-03-30"
+    },
+    {
+     "text": "AI驱动存储互联类芯片快速放量，DDR5世代内存接口芯片为主业。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-03-30"
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "id": "inv-wlt",
+   "name": "WLT Partners,L.P",
+   "type": "investor",
+   "importance": 1,
+   "summary": "杨崇和系持股平台(创始人杨崇和为董事长)，直接持股3.69%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "3.69%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-rongying",
+   "name": "上海融迎企业管理合伙企业(有限合伙)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "员工持股平台，直接持股2.1%；GP嘉兴和光持股98.2994%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "2.1%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2016-02-04",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-herguang",
+   "name": "嘉兴和光投资合伙企业(有限合伙)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "穿透持股2.0643%，GP为和光控股(香港)；杨崇和系员工平台。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "2.0643%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2022-06-30",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-cdi",
+   "name": "中国电子投资控股有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "CEC系投资平台，直接持股1.61%；国务院国资委穿透0.9105%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "1.61%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2012-08-27",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "institution",
+   "importance": 1,
+   "summary": "穿透持股0.9105%(经CEC系/三峡/招商局等路径)。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "0.9105%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hkex",
+   "name": "香港交易及结算所有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "H股相关持股19.6413%(香港中央结算13.4108%+HKSCC Nominees 6.2305%)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "19.6413%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hk-gov",
+   "name": "香港特别行政区政府",
+   "type": "institution",
+   "importance": 1,
+   "summary": "通过港交所穿透持股1.2119%。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "1.2119%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-lq-sh",
+   "name": "澜起电子科技(上海)有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股49%，注册资本8.5亿元，上海临港集成电路设计。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "49%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2018-04-18",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-lq-kunshan",
+   "name": "澜起电子科技(昆山)有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本5亿元，江苏昆山集成电路设计。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2017-05-26",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-lq-sz",
+   "name": "苏州澜起微电子科技有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本1000万元，江苏苏州集成电路设计。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2011-03-03",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-lq-hk",
+   "name": "Montage Hong Kong Holdings Company Limited",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资海外控股平台(100%)，香港。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-lq-hq",
+   "name": "澜起电子科技(珠海横琴)有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股45.5643%，注册资本1.657亿元，珠海横琴集成电路设计。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "45.5643%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2024-06-06",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-lq-invest",
+   "name": "澜起投资有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "全资投资平台(100%)，注册资本5亿元，实业/股权/创业投资。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2020-01-21",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-lq-hn",
+   "name": "澜起电子科技(海南)有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本1000万元，海南三亚集成电路设计。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2021-04-19",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-lq-cy",
+   "name": "澜起创业投资(海南)有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "全资创投平台(100%)，注册资本2亿元，海南三亚。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2021-04-15",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-lq-hr",
+   "name": "上海澜起红利企业管理合伙企业(有限合伙)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "员工持股平台，澜起投资持股25%，注册资本6亿元。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "25%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2023-05-06",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-lq-ms",
+   "name": "上海木澜金思企业管理合伙企业(有限合伙)",
+   "type": "investor",
+   "importance": 1,
+   "summary": "员工持股平台，澜起投资持股22%，注册资本8375万元。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "22%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2022-06-08",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r01",
+   "from": "inv-wlt",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "WLT Partners直接持股3.69%",
+   "percent": 3.69,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r02",
+   "from": "inv-rongying",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "上海融迎直接持股2.1%",
+   "percent": 2.1,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r03",
+   "from": "inv-herguang",
+   "to": "inv-rongying",
+   "type": "ownership",
+   "label": "嘉兴和光持上海融迎98.2994%",
+   "percent": 98.2994,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r04",
+   "from": "inv-herguang",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "嘉兴和光穿透持股2.0643%",
+   "percent": 2.0643,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r05",
+   "from": "inv-cdi",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "中国电子投资控股直接持股1.61%",
+   "percent": 1.61,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r06",
+   "from": "inv-sasac",
+   "to": "inv-cdi",
+   "type": "ownership",
+   "label": "国务院国资委穿透持股0.9105%",
+   "percent": null,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r07",
+   "from": "inv-hkex",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "H股相关持股19.6413%",
+   "percent": 19.6413,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r08",
+   "from": "inv-hk-gov",
+   "to": "inv-hkex",
+   "type": "ownership",
+   "label": "香港特区政府穿透持股1.2119%",
+   "percent": null,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r09",
+   "from": "co-root",
+   "to": "co-lq-sh",
+   "type": "investment",
+   "label": "持股澜起电子上海49%",
+   "percent": 49.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r10",
+   "from": "co-root",
+   "to": "co-lq-kunshan",
+   "type": "investment",
+   "label": "全资子公司澜起电子昆山",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r11",
+   "from": "co-root",
+   "to": "co-lq-sz",
+   "type": "investment",
+   "label": "全资子公司苏州澜起微电子",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r12",
+   "from": "co-root",
+   "to": "co-lq-hk",
+   "type": "investment",
+   "label": "全资海外控股平台Montage HK",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r13",
+   "from": "co-root",
+   "to": "co-lq-hq",
+   "type": "investment",
+   "label": "持股澜起电子横琴45.5643%",
+   "percent": 45.5643,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": "co-root",
+   "to": "co-lq-invest",
+   "type": "investment",
+   "label": "全资投资平台澜起投资",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r15",
+   "from": "co-root",
+   "to": "co-lq-hn",
+   "type": "investment",
+   "label": "全资子公司澜起电子海南",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r16",
+   "from": "co-root",
+   "to": "co-lq-cy",
+   "type": "investment",
+   "label": "全资创投平台澜起创业投资",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r17",
+   "from": "co-lq-invest",
+   "to": "co-lq-hr",
+   "type": "investment",
+   "label": "澜起投资持澜起红利25%",
+   "percent": 25.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r18",
+   "from": "co-lq-invest",
+   "to": "co-lq-ms",
+   "type": "investment",
+   "label": "澜起投资持木澜金思22%",
+   "percent": 22.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "同花顺·快查-工商穿透(股东/对外投资)",
+   "url": "https://open.kuaicha365.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S2",
+   "title": "企查查-实际控制人(未查到记录)",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S3",
+   "title": "澜起科技2025年年报(东方财富/财联社)",
+   "url": "https://www.cls.cn/detail/2329684",
+   "kind": "media",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S4",
+   "title": "本地行情库 market.duckdb 实测(年度序列/流动性)",
+   "url": "#source-S4",
+   "kind": "analysis",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f1",
+   "title": "无单一实控人，杨崇和系约7.9%",
+   "text": "WLT Partners 3.69%+上海融迎2.1%+嘉兴和光2.0643%为杨崇和系合计约7.9%；企查查确认无单一实控人。",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f2",
+   "title": "2025年营收54.56亿(+49.94%)、归母22.36亿(+58.35%)",
+   "text": "AI驱动存储互联类芯片快速放量，扣非归母20.22亿元(+61.95%)；DDR5世代内存接口芯片为主业。",
+   "sources": [
+    "S3"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f3",
+   "title": "A+H双平台：2025-07 H股上市",
+   "text": "2025年7月H股上市(6809.HK)；H股相关持股19.6413%(香港中央结算13.4108%+HKSCC Nominees 6.2305%)。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f4",
+   "title": "股东结构：杨崇和系+CEC+北向+H股",
+   "text": "杨崇和系约7.9%；H股相关19.64%；中国电子投资控股1.61%(国务院国资委穿透0.9105%)；香港特区政府1.2119%。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f5",
+   "title": "对外投资12家：设计子公司群+员工平台+海外控股",
+   "text": "澜起电子上海49%、昆山/苏州100%、Montage HK 100%、横琴45.56%、海南两家100%、澜起投资100%+员工平台澜起红利25%/木澜金思22%。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "sec-overview",
+   "title": "公司概览",
+   "blocks": [
+    {
+     "title": "主营业务",
+     "text": "内存接口芯片(DDR5 RCD/DB)全球市占率第一，覆盖DDR4/DDR5世代与PCIe Retimer等AI服务器配套芯片；A+H双上市。",
+     "sources": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "title": "年度序列(2019-2026,年末口径)",
+     "text": "2019股价71.61元/PE 88.2；2020年82.88元；2021年83.87元；2022年62.60元；2023年58.76元；2024年67.90元；2025年117.80元(高点)；2026年128.41元。PB从2020年11.79回落至2026年7.08。",
+     "sources": [
+      "S4"
+     ],
+     "table": {
+      "headers": [
+       "年度",
+       "收盘价(元)",
+       "PE",
+       "PB",
+       "股息率"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "71.61",
+         "88.2",
+         "11.30",
+         "—"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "82.88",
+         "87.7",
+         "11.79",
+         "0.3620"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "83.87",
+         "128.5",
+         "11.31",
+         "0.3576"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "62.60",
+         "54.0",
+         "7.36",
+         "0.4774"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "58.76",
+         "125.3",
+         "6.60",
+         "0.5102"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "67.90",
+         "65.0",
+         "7.36",
+         "0.4351"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "117.80",
+         "65.4",
+         "11.19",
+         "0.4961"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "128.41",
+         "40.8",
+         "7.08",
+         "0.4549"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "流动性实测",
+     "text": "日均成交额109.17亿元，日均换手率4.302%，自由流通市值3621亿元(本地行情库实测口径)。",
+     "sources": [
+      "S4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sec-network",
+   "title": "资本网络",
+   "blocks": [
+    {
+     "title": "控制链：无单一实控人，杨崇和系约7.9%",
+     "text": "WLT Partners 3.69%+上海融迎2.1%(嘉兴和光持融迎98.2994%)+嘉兴和光2.0643%为杨崇和系合计约7.9%；企查查确认无单一实控人。",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "title": "股东结构拆分",
+     "text": "杨崇和系约7.9%；H股相关19.64%；中国电子投资控股1.61%(国务院国资委穿透0.9105%)；香港特区政府1.2119%。",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "title": "向下投资：设计子公司群+员工平台+海外控股",
+     "text": "澜起电子上海(49%)、昆山/苏州(100%)、Montage HK(100%)、横琴(45.56%)、海南两家(100%)为设计/运营平台；澜起投资(100%)下员工平台澜起红利(25%)/木澜金思(22%)。",
+     "sources": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "question": "澜起科技有实控人吗？",
+   "answer": "无单一实控人(企查查全量扫描无记录)；杨崇和系(WLT+融迎+和光)合计约7.9%为第一大股东群体。",
+   "why_it_matters": "无实控人意味着创始人系通过平台分散持股治理。",
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "2025年营收为何高增？",
+   "answer": "AI驱动存储互联类芯片快速放量，营收54.56亿(+49.94%)，归母22.36亿(+58.35%)超营收增速。",
+   "why_it_matters": "AI算力带动DDR5/PCIe配套芯片需求。",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "H股占比结构如何？",
+   "answer": "H股相关持股19.6413%(香港中央结算13.4108%+HKSCC Nominees 6.2305%)，为A+H双平台结构。",
+   "why_it_matters": "双平台资本结构影响估值与流动性。",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2004-05-27",
+   "title": "公司前身设立",
+   "text": "澜起科技(上海)有限公司在上海设立。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2019-07-22",
+   "title": "A股上市",
+   "text": "澜起科技在上交所科创板上市(688008.SH)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2025-07-04",
+   "title": "H股上市",
+   "text": "澜起科技在香港联交所上市(6809.HK)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2026-03-30",
+   "title": "2025年报披露",
+   "text": "2025年营收54.56亿元(+49.94%)，归母净利润22.36亿元(+58.35%)，AI驱动存储互联芯片放量。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S3"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "54.56亿元",
+   "detail": "同比+49.94%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "22.36亿元",
+   "detail": "同比+58.35%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "杨崇和系合计",
+   "value": "约7.9%",
+   "detail": "WLT+融迎+和光",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "label": "自由流通市值",
+   "value": "3621亿元",
+   "detail": "本地行情库实测",
+   "sources": [
+    "S4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,848 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "曙光信息产业股份有限公司 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（独立圆心 · 603019.SH）",
+  "root_id": "co-sugon",
+  "company_code": "603019.SH",
+  "as_of": "2026-12-06",
+  "summary": "中科院计算所系控股的国产算力龙头。中科算源14.68%(中科院计算所100%)+历军2.76%(最终受益人);参股海光信息27.96%,2025年1159.67亿换股合并于2025-12-09终止。对外投资46家;集团成员94家。8年序列px34.58→73.09,beta1.488。",
+  "core_ids": [
+   "co-sugon",
+   "inv-cas-source",
+   "gov-cas-ict",
+   "person-li-jun",
+   "co-haiguang"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-sugon",
+   "name": "曙光信息产业股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "国产算力/服务器龙头(603019.SH);中科院计算所系中科算源持14.68%为第一大股东,无自然人>25%实控",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-SUGON-AR"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "91120000783342508F",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "2006-03-07成立;2014-11上交所主板上市(603019)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "146311.5784万人民币",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "历军",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "员工数",
+     "value": "6025人",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "中科院计算所→中科算源14.68%;历军2.76%为工商口径最终受益人;对外投资46家;集团成员94家",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px34.58/PE61.5/PB8.1348/股息率0.2892%; 2020:px34.23/PE74.3/PB4.5255/股息率0.2622%; 2021:px27.57/PE41.8/PB3.3685/股息率0.5035%; 2022:px22.14/PE24.1/PB2.0327/股息率0.7223%; 2023:px39.49/PE35.2/PB3.3044/股息率0.7599%; 2024:px72.32/PE57.0/PB5.5164/股息率0.235%; 2025:px85.64/PE59.4/PB5.9486/股息率0.3151%; 2026:px73.09/PE36.4/PB4.4895/股息率0.6157%",
+     "sources": [
+      "S-MKT-603019"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:-1.01%; 2021:-19.46%; 2022:-19.7%; 2023:78.36%; 2024:83.13%; 2025:18.42%; 2026:-14.65%",
+     "sources": [
+      "S-MKT-603019"
+     ]
+    }
+   ],
+   "short_name": "中科曙光"
+  },
+  {
+   "id": "inv-cas-source",
+   "name": "北京中科算源资产管理有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "第一大股东,持股14.68%;中科院计算所100%持有",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "14.68%(214,793,948股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91110108669117526D",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "gov-cas-ict",
+   "name": "中国科学院计算技术研究所",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 4,
+   "summary": "中科算源100%持有方,事业法人,穿透持曙光14.68%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-li-jun",
+   "name": "历军",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 5,
+   "summary": "董事长/总经理;持股2.76%(第2大股东);快查工商口径人事财务控制人(最终受益人)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "2.76%(40,316,867股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长/总经理"
+  },
+  {
+   "id": "inv-haitei",
+   "name": "天津海泰控股集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 2,
+   "summary": "持股2.03%;天津滨海高新区管委会91.15%持有",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-sikezhi",
+   "name": "北京思科智控股有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 2,
+   "summary": "持股1.8%;经临沂中科智能/海淀中科计算转移中心穿透",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-zhang-zhonghua",
+   "name": "张仲华",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 2,
+   "summary": "自然人股东,持股1.10%(第5大股东)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "1.10%(16,132,882股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-wang-bin",
+   "name": "王斌",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 2,
+   "summary": "自然人股东,持股0.89%(第6大股东)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.89%(13,036,000股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-du-mei",
+   "name": "杜梅",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 1,
+   "summary": "自然人股东,持股0.60%(第8大股东)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "陆股通(北向),穿透持1.67%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-ai-etf",
+   "name": "易方达中证人工智能主题ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 1,
+   "summary": "被动指数基金,第7大股东0.63%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-haiguang",
+   "name": "海光信息技术股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "associate",
+   "importance": 5,
+   "summary": "参股27.96%(合并前第一大股东);2025-06拟换股吸收合并曙光,2025-12-09终止",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-HG-MERGER",
+    "S-HG-TERMINATE"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "中科曙光持海光信息27.96%;2025-06-06签署换股吸收合并协议(交易金额1159.67亿),2025-12-09公告终止,曙光维持独立上市",
+     "sources": [
+      "S-KUAICHA8",
+      "S-HG-MERGER",
+      "S-HG-TERMINATE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sugon-shenzhen",
+   "name": "曙光信息产业(深圳)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "new",
+   "importance": 1,
+   "summary": "2026-08新设全资,注册资本5亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sugon-shanghai",
+   "name": "曙光信息产业(上海)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "new",
+   "importance": 2,
+   "summary": "2025-08新设全资,注册资本10亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sugon-henan",
+   "name": "曙光信息产业(河南)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "2024-01新设全资,注册资本11亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sugon-zhisuan",
+   "name": "曙光智算信息技术有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "全资,计算服务(天津,2021),注册资本2亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-sugon-shanxi",
+   "name": "曙光信息产业(山西)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 1,
+   "summary": "持股92.126%,注册资本6.35亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r1",
+   "from": "gov-cas-ict",
+   "to": "inv-cas-source",
+   "type": "ownership",
+   "label": "中科院计算所100%持中科算源",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r2",
+   "from": "inv-cas-source",
+   "to": "co-sugon",
+   "type": "ownership",
+   "label": "中科算源持14.68%(第一大股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 14.68
+  },
+  {
+   "id": "r3",
+   "from": "person-li-jun",
+   "to": "co-sugon",
+   "type": "ownership",
+   "label": "历军持股2.76%(董事长,最终受益人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 2.76
+  },
+  {
+   "id": "r4",
+   "from": "person-li-jun",
+   "to": "co-sugon",
+   "type": "control",
+   "label": "工商口径人事财务控制人",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ]
+  },
+  {
+   "id": "r5",
+   "from": "inv-haitei",
+   "to": "co-sugon",
+   "type": "investment",
+   "label": "天津海泰持2.03%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 2.03
+  },
+  {
+   "id": "r6",
+   "from": "inv-sikezhi",
+   "to": "co-sugon",
+   "type": "investment",
+   "label": "北京思科智持1.8%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.8
+  },
+  {
+   "id": "r7",
+   "from": "person-zhang-zhonghua",
+   "to": "co-sugon",
+   "type": "investment",
+   "label": "张仲华持1.10%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.1
+  },
+  {
+   "id": "r8",
+   "from": "person-wang-bin",
+   "to": "co-sugon",
+   "type": "investment",
+   "label": "王斌持0.89%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.89
+  },
+  {
+   "id": "r9",
+   "from": "person-du-mei",
+   "to": "co-sugon",
+   "type": "investment",
+   "label": "杜梅持0.60%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.6
+  },
+  {
+   "id": "r10",
+   "from": "inv-hkscc",
+   "to": "co-sugon",
+   "type": "investment",
+   "label": "陆股通持1.67%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.67
+  },
+  {
+   "id": "r11",
+   "from": "ins-ai-etf",
+   "to": "co-sugon",
+   "type": "investment",
+   "label": "AI主题ETF持0.63%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.63
+  },
+  {
+   "id": "r12",
+   "from": "co-sugon",
+   "to": "co-haiguang",
+   "type": "investment",
+   "label": "参股海光信息27.96%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 27.96
+  },
+  {
+   "id": "r13",
+   "from": "co-haiguang",
+   "to": "co-sugon",
+   "type": "acquisition",
+   "label": "2025-06拟换股吸收合并(1159.67亿),2025-12-09终止",
+   "date": "2026-12-06",
+   "status": "historical",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8",
+    "S-HG-MERGER",
+    "S-HG-TERMINATE"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": "co-sugon",
+   "to": "co-sugon-shenzhen",
+   "type": "ownership",
+   "label": "深圳全资2026-08",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r15",
+   "from": "co-sugon",
+   "to": "co-sugon-shanghai",
+   "type": "ownership",
+   "label": "上海全资2025-08",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r16",
+   "from": "co-sugon",
+   "to": "co-sugon-henan",
+   "type": "ownership",
+   "label": "河南全资2024-01",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r17",
+   "from": "co-sugon",
+   "to": "co-sugon-zhisuan",
+   "type": "ownership",
+   "label": "曙光智算100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r18",
+   "from": "co-sugon",
+   "to": "co-sugon-shanxi",
+   "type": "ownership",
+   "label": "山西92.126%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 92.126
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA8",
+   "title": "同花顺快查 工商/穿透/对外投资/董监高/十大股东(2026-12-06)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-MKT-603019",
+   "title": "本地行情库 8年序列+流动性+beta实测(2026-12-06, market.duckdb)",
+   "url": "#source-mkt-603019",
+   "kind": "analysis",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-SUGON-AR",
+   "title": "曙光信息产业股份有限公司2025年年度报告(公司披露)",
+   "url": "https://www.sugon.com/",
+   "kind": "first_party",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-HG-MERGER",
+   "title": "海光信息拟1160亿换股吸收合并中科曙光(财联社)",
+   "url": "https://www.cls.cn/detail/2052698",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-HG-TERMINATE",
+   "title": "财新:海光信息终止合并中科曙光(2025-12-09)",
+   "url": "https://m.caixin.com/m/2025-12-09/102391669.html",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "中科院计算所系:中科算源14.68%为第一大股东;历军2.76%为最终受益人",
+   "text": "中科院计算所100%持中科算源,后者持曙光14.68%为第一大股东;历军(董事长/总经理)直接持股2.76%,为工商口径人事财务控制人。无单一主体持股>25%,为科研院所控股的股权分散结构。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-SUGON-AR"
+   ],
+   "entity_ids": [
+    "co-sugon",
+    "inv-cas-source",
+    "gov-cas-ict",
+    "person-li-jun"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "对外投资全量46家:全国算力节点全资子公司+参股基金",
+   "text": "快查对外投资全量46家一级主体:深圳100%(2026-08)、上海100%(2025-08)、河南100%、广西100%、河北100%、山东100%、山西92.13%、曙光智算100%、海南100%、湖南100%、重庆100%、合肥中科星云4.67%、先进操作系统创新中心4.25%等。集团成员94家。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-sugon",
+    "co-sugon-shenzhen",
+    "co-sugon-shanghai",
+    "co-sugon-zhisuan"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型拆分(2026-06-30):中科院国资+自然人牛散+ETF",
+   "text": "前十:中科算源14.68%(国资)、历军2.76%(个人/高管)、天津海泰2.03%(地方国资)、北京思科智1.8%、张仲华1.10%(个人)、王斌0.89%(个人)、易方达AI ETF0.63%、杜梅0.60%(个人)、葛贵兰0.46%(个人)、兴业收益增强债基0.46%。个人股东占5席。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-sugon",
+    "inv-cas-source",
+    "person-li-jun",
+    "person-zhang-zhonghua"
+   ]
+  },
+  {
+   "id": "f-event",
+   "title": "重大事件:海光信息1159.67亿换股吸收合并,2025-12-09终止",
+   "text": "2025-06-06海光信息与中科曙光签署换股吸收合并协议,拟发行A股换股吸收合并(交易金额1159.67亿),完成后曙光终止上市;2025-12-09双方公告终止合并,中科曙光维持独立上市。中科曙光合并前持海光信息27.96%为第一大股东。",
+   "sources": [
+    "S-HG-MERGER",
+    "S-HG-TERMINATE",
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-sugon",
+    "co-haiguang"
+   ]
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px34.58/PE61.5/PB8.1348/股息率0.2892%; 2020:px34.23/PE74.3/PB4.5255/股息率0.2622%; 2021:px27.57/PE41.8/PB3.3685/股息率0.5035%; 2022:px22.14/PE24.1/PB2.0327/股息率0.7223%; 2023:px39.49/PE35.2/PB3.3044/股息率0.7599%; 2024:px72.32/PE57.0/PB5.5164/股息率0.235%; 2025:px85.64/PE59.4/PB5.9486/股息率0.3151%; 2026:px73.09/PE36.4/PB4.4895/股息率0.6157%。由收盘价自算年度收益率: 2020:-1.01%; 2021:-19.46%; 2022:-19.7%; 2023:78.36%; 2024:83.13%; 2025:18.42%; 2026:-14.65%。流动性: 日均成交额42.97亿元, 换手率3.261%, 自由流通市值1573.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-MKT-603019"
+   ],
+   "entity_ids": [
+    "co-sugon"
+   ]
+  },
+  {
+   "id": "f-beta",
+   "title": "相对沪深300的beta与相关系数（客观计算,含窗口）",
+   "text": "本地DuckDB日频收盘价,对沪深300(SH000300)日收益回归,窗口2024-01-01至2026-11-20,n=687: beta=1.488, 相关系数=0.54。仅记录计算结果与样本窗口,不含配置/风险结论。",
+   "sources": [
+    "S-MKT-603019"
+   ],
+   "entity_ids": [
+    "co-sugon"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2006-03-07",
+   "title": "公司成立",
+   "text": "曙光信息产业股份有限公司成立(原天津曙光计算机产业有限公司)。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-sugon"
+   ]
+  },
+  {
+   "date": "2014-11-06",
+   "title": "A股上市",
+   "text": "603019.SH上交所主板上市。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-sugon"
+   ]
+  },
+  {
+   "date": "2025-06-06",
+   "title": "签署合并协议",
+   "text": "海光信息拟1159.67亿换股吸收合并中科曙光,股票复牌。",
+   "sources": [
+    "S-HG-MERGER"
+   ],
+   "entity_ids": [
+    "co-sugon",
+    "co-haiguang"
+   ]
+  },
+  {
+   "date": "2025-12-09",
+   "title": "合并终止",
+   "text": "海光信息公告终止换股吸收合并,中科曙光维持独立上市。",
+   "sources": [
+    "S-HG-TERMINATE"
+   ],
+   "entity_ids": [
+    "co-sugon",
+    "co-haiguang"
+   ]
+  },
+  {
+   "date": "2026-08-26",
+   "title": "深圳子公司设立",
+   "text": "全资曙光信息产业(深圳)有限公司成立,注册资本5亿。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-sugon-shenzhen"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "22.14–85.64元",
+   "sources": [
+    "S-MKT-603019"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 36.4 / PB 4.4895 / 股息率 0.6157%",
+   "sources": [
+    "S-MKT-603019"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额42.97亿元 · 换手率3.261% · 自由流通市值1573.0亿元",
+   "sources": [
+    "S-MKT-603019"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ],
+ "assets": []
+}

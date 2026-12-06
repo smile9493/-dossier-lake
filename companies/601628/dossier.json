@@ -1,0 +1,1181 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国人寿 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（一司一档·独立圆心）",
+  "root_id": "co-chinalife",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "财政部—中国人寿保险(集团)公司(91.03%)—股份(68.37%,穿透62.24%)中央金融控股; H股结算代理人26%; 对外投资total=89以私募股权基金为主(鸿鹄志远50%/天津晟和芯程99.98%/重庆养老基金99.9%等); 国寿系含广发银行/国寿资产/财险。",
+  "core_ids": [
+   "co-chinalife",
+   "mof-prc",
+   "inv-clgroup"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-chinalife",
+   "name": "中国人寿保险股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H+美股OTC上市寿险龙头(601628.SH/02628.HK/CILJF); 实控财政部(经国寿集团)",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG",
+    "S-601628-WEB",
+    "S-601628-MKT"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px34.87/PE20.0/PB2.5871/股息率0.4588%; 2020:px38.39/PE22.8/PB2.599/股息率1.9015%; 2021:px30.09/PE16.5/PB1.8063/股息率2.127%; 2022:px37.12/PE31.3/PB2.3138/股息率1.7511%; 2023:px28.35/PE46.7/PB1.8134/股息率1.7284%; 2024:px41.92/PE10.8/PB2.1119/股息率1.5029%; 2025:px45.5/PE7.6/PB2.0773/股息率1.5121%; 2026:px35.44/PE13.2/PB1.5368/股息率2.754%",
+     "sources": [
+      "S-601628-MKT"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:10.09%; 2021:-21.62%; 2022:23.36%; 2023:-23.63%; 2024:47.87%; 2025:8.54%; 2026:-22.11%",
+     "sources": [
+      "S-601628-MKT"
+     ]
+    }
+   ],
+   "short_name": "中国人寿"
+  },
+  {
+   "id": "mof-prc",
+   "name": "中华人民共和国财政部",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "终极实控人; 持国寿集团91.0294%, 穿透持股份62.2368%",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "财政部→国寿集团91.03%→股份68.37%,穿透62.24%",
+     "sources": [
+      "S-601628-REG"
+     ]
+    }
+   ],
+   "short_name": "财政部"
+  },
+  {
+   "id": "inv-clgroup",
+   "name": "中国人寿保险(集团)公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "控股股东; 国有独资; 直接持股份68.37%",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份68.37%; 财政部持集团91.03%",
+     "sources": [
+      "S-601628-REG"
+     ]
+    }
+   ],
+   "short_name": "国寿集团"
+  },
+  {
+   "id": "inv-huijin-asset",
+   "name": "中央汇金资产管理有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 2,
+   "summary": "中央汇金全资; 持股份0.41%",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国务院→中投→汇金→汇金资产0.41%",
+     "sources": [
+      "S-601628-REG"
+     ]
+    }
+   ],
+   "short_name": "汇金资产"
+  },
+  {
+   "id": "inv-hk-agent-cl",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 4,
+   "summary": "H股结算代理人持26.00%",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "H股结算代理人"
+  },
+  {
+   "id": "inv-csf-cl",
+   "name": "中国证券金融股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "证金持1.79%",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "证金"
+  },
+  {
+   "id": "inv-hkscc-cl",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "陆股通持0.34%",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "陆股通"
+  },
+  {
+   "id": "inv-honghu",
+   "name": "鸿鹄志远(上海)私募投资基金有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 4,
+   "summary": "参股50%大型私募(注册资本500亿)",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "鸿鹄志远"
+  },
+  {
+   "id": "inv-tianjin-shenghe",
+   "name": "天津晟和芯程股权投资基金合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 3,
+   "summary": "持99.98%股权投资基金",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "天津晟和芯程"
+  },
+  {
+   "id": "inv-chongqing-pension",
+   "name": "重庆国寿养老产业私募股权投资基金合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 3,
+   "summary": "持99.9%养老产业基金",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "重庆养老基金"
+  },
+  {
+   "id": "inv-zhuhai-linghang",
+   "name": "珠海领航鲲鹏股权投资基金合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "持99.9126%基金",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "珠海领航鲲鹏"
+  },
+  {
+   "id": "inv-shenzhen-tech",
+   "name": "国寿(深圳)科技创新私募股权投资基金合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "持79.944%科创基金",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "深圳科创基金"
+  },
+  {
+   "id": "inv-nuclear-fund",
+   "name": "中核田湾(北京)核电股权投资基金合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "持79.9467%核电基金",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中核田湾基金"
+  },
+  {
+   "id": "inv-wuxi-guoshou",
+   "name": "无锡国寿成达股权投资中心(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "持75%健康医疗基金",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "无锡国寿成达"
+  },
+  {
+   "id": "inv-tieguo",
+   "name": "铁工恒寿(天津)股权投资基金合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "持49.9833%基金",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "铁工恒寿"
+  },
+  {
+   "id": "inv-zhongbao",
+   "name": "中保融信私募基金有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "持19.5946%",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中保融信"
+  },
+  {
+   "id": "inv-hubei-zhizao",
+   "name": "湖北省长江智造产业投资基金合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "持49.2%智造基金",
+   "aliases": [],
+   "sources": [
+    "S-601628-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "长江智造基金"
+  },
+  {
+   "id": "co-cgb",
+   "name": "广发银行股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 3,
+   "summary": "国寿集团成员/单一最大股东; 全国性股份制银行",
+   "aliases": [],
+   "sources": [
+    "S-601628-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "广发银行"
+  },
+  {
+   "id": "co-cl-asset",
+   "name": "中国人寿资产管理有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 3,
+   "summary": "集团控股保险资管; AUM国内第一",
+   "aliases": [],
+   "sources": [
+    "S-601628-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国寿资产"
+  },
+  {
+   "id": "co-cl-property",
+   "name": "中国人寿财产保险股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "集团核心财险子公司,注册资本188亿",
+   "aliases": [],
+   "sources": [
+    "S-601628-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国寿财险"
+  },
+  {
+   "id": "co-cl-oversea",
+   "name": "中国人寿保险(海外)股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "集团港澳/东南亚国际化平台",
+   "aliases": [],
+   "sources": [
+    "S-601628-WEB"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国寿海外"
+  },
+  {
+   "id": "p-caixiliang",
+   "name": "蔡希良",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 4,
+   "summary": "董事长; 兼国寿集团董事长; 经济学硕士",
+   "aliases": [],
+   "sources": [
+    "S-601628-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、董事长; 国寿集团董事长、党组书记",
+     "sources": [
+      "S-601628-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-12-04 至 2027-06-26",
+     "sources": [
+      "S-601628-REG"
+     ]
+    },
+    {
+     "label": "直接持股/薪酬",
+     "value": "未取得(快查字段为空), candidate",
+     "sources": [
+      "S-601628-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行董事、董事长",
+   "career": [
+    {
+     "date": "2024-12-04",
+     "title": "董事长（现任）",
+     "text": "历任中国信保总经理、中信集团副总经理; 2024-11任国寿集团董事长。",
+     "sources": [
+      "S-601628-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-limingguang",
+   "name": "利明光",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 4,
+   "summary": "总裁; 中国/英国精算师; 国务院特殊津贴",
+   "aliases": [],
+   "sources": [
+    "S-601628-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、总裁、党委书记",
+     "sources": [
+      "S-601628-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2019-08-16 至 2027-06-26",
+     "sources": [
+      "S-601628-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "552200元",
+     "sources": [
+      "S-601628-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行董事、总裁",
+   "career": [
+    {
+     "date": "2019-08-16",
+     "title": "执行董事（现任）",
+     "text": "1996年加入中国人寿,历任总精算师、董秘、副总裁; 2023-11任总裁。",
+     "sources": [
+      "S-601628-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liuhui",
+   "name": "刘晖",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "副总裁/董秘/CIO; 高级经济师",
+   "aliases": [],
+   "sources": [
+    "S-601628-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、副总裁、首席投资官、董秘",
+     "sources": [
+      "S-601628-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-01-18 至 2027-06-26",
+     "sources": [
+      "S-601628-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "1623400元",
+     "sources": [
+      "S-601628-REG"
+     ]
+    },
+    {
+     "label": "兼任",
+     "value": "广发银行董事、国寿资产董事",
+     "sources": [
+      "S-601628-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行董事、副总裁、董秘、首席投资官",
+   "career": [
+    {
+     "date": "2023-01-18",
+     "title": "执行董事（现任）",
+     "text": "历任国寿投资控股副总裁、国寿投资保险资管执行董事/副总裁; 2023-07任副总裁。",
+     "sources": [
+      "S-601628-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-ruanqi",
+   "name": "阮琦",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "副总裁/首席风险官; 兼万达信息董事长",
+   "aliases": [],
+   "sources": [
+    "S-601628-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、副总裁、首席风险官",
+     "sources": [
+      "S-601628-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2018-03-02 至 2027-06-26",
+     "sources": [
+      "S-601628-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "1602100元",
+     "sources": [
+      "S-601628-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行董事、副总裁、首席风险官",
+   "career": [
+    {
+     "date": "2018-03-02",
+     "title": "副总裁（现任）",
+     "text": "历任中国人寿信息技术部总经理、首席信息技术执行官; 现任万达信息董事长。",
+     "sources": [
+      "S-601628-PER"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "cr1",
+   "from": "mof-prc",
+   "to": "inv-clgroup",
+   "type": "ownership",
+   "label": "财政部持国寿集团91.0294%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 91.0294
+  },
+  {
+   "id": "cr2",
+   "from": "inv-clgroup",
+   "to": "co-chinalife",
+   "type": "ownership",
+   "label": "国寿集团持股份68.37%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 68.37
+  },
+  {
+   "id": "cr3",
+   "from": "mof-prc",
+   "to": "co-chinalife",
+   "type": "ownership",
+   "label": "财政部穿透持股份62.2368%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 62.2368
+  },
+  {
+   "id": "cr4",
+   "from": "inv-huijin-asset",
+   "to": "co-chinalife",
+   "type": "investment",
+   "label": "汇金资产持0.41%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 0.41
+  },
+  {
+   "id": "hr_inv-hk-agent-cl",
+   "from": "inv-hk-agent-cl",
+   "to": "co-chinalife",
+   "type": "investment",
+   "label": "H股结算代理人持26.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 26.0
+  },
+  {
+   "id": "hr_inv-csf-cl",
+   "from": "inv-csf-cl",
+   "to": "co-chinalife",
+   "type": "investment",
+   "label": "证金持1.79%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 1.79
+  },
+  {
+   "id": "hr_inv-hkscc-cl",
+   "from": "inv-hkscc-cl",
+   "to": "co-chinalife",
+   "type": "investment",
+   "label": "陆股通持0.34%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 0.34
+  },
+  {
+   "id": "or_inv-honghu",
+   "from": "co-chinalife",
+   "to": "inv-honghu",
+   "type": "investment",
+   "label": "持50.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 50.0
+  },
+  {
+   "id": "or_inv-tianjin-shenghe",
+   "from": "co-chinalife",
+   "to": "inv-tianjin-shenghe",
+   "type": "investment",
+   "label": "持99.98%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 99.98
+  },
+  {
+   "id": "or_inv-chongqing-pension",
+   "from": "co-chinalife",
+   "to": "inv-chongqing-pension",
+   "type": "investment",
+   "label": "持99.9%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 99.9
+  },
+  {
+   "id": "or_inv-zhuhai-linghang",
+   "from": "co-chinalife",
+   "to": "inv-zhuhai-linghang",
+   "type": "investment",
+   "label": "持99.9126%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 99.9126
+  },
+  {
+   "id": "or_inv-shenzhen-tech",
+   "from": "co-chinalife",
+   "to": "inv-shenzhen-tech",
+   "type": "investment",
+   "label": "持79.944%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 79.944
+  },
+  {
+   "id": "or_inv-nuclear-fund",
+   "from": "co-chinalife",
+   "to": "inv-nuclear-fund",
+   "type": "investment",
+   "label": "持79.9467%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 79.9467
+  },
+  {
+   "id": "or_inv-wuxi-guoshou",
+   "from": "co-chinalife",
+   "to": "inv-wuxi-guoshou",
+   "type": "investment",
+   "label": "持75.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 75.0
+  },
+  {
+   "id": "or_inv-tieguo",
+   "from": "co-chinalife",
+   "to": "inv-tieguo",
+   "type": "investment",
+   "label": "持49.9833%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 49.9833
+  },
+  {
+   "id": "or_inv-zhongbao",
+   "from": "co-chinalife",
+   "to": "inv-zhongbao",
+   "type": "investment",
+   "label": "持19.5946%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 19.5946
+  },
+  {
+   "id": "or_inv-hubei-zhizao",
+   "from": "co-chinalife",
+   "to": "inv-hubei-zhizao",
+   "type": "investment",
+   "label": "持49.2%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "percent": 49.2
+  },
+  {
+   "id": "sr_co-cgb",
+   "from": "mof-prc",
+   "to": "co-cgb",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 广发银行",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-WEB"
+   ]
+  },
+  {
+   "id": "sr_co-cl-asset",
+   "from": "mof-prc",
+   "to": "co-cl-asset",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 国寿资产",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-WEB"
+   ]
+  },
+  {
+   "id": "sr_co-cl-property",
+   "from": "mof-prc",
+   "to": "co-cl-property",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 国寿财险",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-WEB"
+   ]
+  },
+  {
+   "id": "sr_co-cl-oversea",
+   "from": "mof-prc",
+   "to": "co-cl-oversea",
+   "type": "ownership",
+   "label": "集团兄弟上市平台: 国寿海外",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-WEB"
+   ]
+  },
+  {
+   "id": "pr_p-caixiliang",
+   "from": "p-caixiliang",
+   "to": "co-chinalife",
+   "type": "employment",
+   "label": "蔡希良·执行董事、董事长",
+   "date": "2024-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-PER"
+   ]
+  },
+  {
+   "id": "pr_p-limingguang",
+   "from": "p-limingguang",
+   "to": "co-chinalife",
+   "type": "employment",
+   "label": "利明光·执行董事、总裁",
+   "date": "2019-08-16",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-PER"
+   ]
+  },
+  {
+   "id": "pr_p-liuhui",
+   "from": "p-liuhui",
+   "to": "co-chinalife",
+   "type": "employment",
+   "label": "刘晖·执行董事、副总裁、董秘、首席投资官",
+   "date": "2023-01-18",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-PER"
+   ]
+  },
+  {
+   "id": "pr_p-ruanqi",
+   "from": "p-ruanqi",
+   "to": "co-chinalife",
+   "type": "employment",
+   "label": "阮琦·执行董事、副总裁、首席风险官",
+   "date": "2018-03-02",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601628-PER"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-601628-REG",
+   "title": "快查企业数据引擎：中国人寿保险股份有限公司穿透股东/对外投资/十大股东/董监高（工商登记口径）",
+   "url": "#source-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "快查穿透total=17, 对外投资total=89, 董监高total=25"
+  },
+  {
+   "id": "S-601628-MKT",
+   "title": "本地行情库 market.duckdb：中国人寿 8年年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "excerpt": "daily_bars + valuation_daily 预生成快照"
+  },
+  {
+   "id": "S-601628-WEB",
+   "title": "中国人寿官网成员机构（广发银行/国寿资产/国寿财险/国寿投资等）",
+   "url": "https://www.chinalife.com.cn/chinalife/gywm/jtjs/cyjg/",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中国人寿保险(集团)公司",
+   "excerpt": "国寿集团成员:广发银行(单一最大股东)、国寿资产、国寿财险、国寿投资、养老险、海外公司、国寿健投"
+  },
+  {
+   "id": "S-601628-PER",
+   "title": "快查上市企业董监高（职务/任职起止/履历/薪酬/持股，公开披露口径）",
+   "url": "#source-PERSON-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "个人维度仅采公开披露/官方登记; 未采集隐私字段"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "向上穿透：财政部—国寿集团—股份中央金融控股",
+   "text": "财政部持国寿集团91.0294%,集团直接持股份68.37%,财政部穿透62.2368%; 另汇金资产持0.41%(国务院→中投→汇金链)。",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "entity_ids": [
+    "co-chinalife",
+    "mof-prc",
+    "inv-clgroup"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "向下全量对外投资total=89：保险资金私募股权基金网络",
+   "text": "以私募股权基金为主:鸿鹄志远50%(注册资本500亿)、天津晟和芯程99.98%、重庆养老基金99.9%、珠海领航鲲鹏99.9126%、中核田湾核电79.9467%、深圳科创79.944%、无锡国寿成达75%、铁工恒寿49.9833%、中保融信19.5946%。",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "entity_ids": [
+    "co-chinalife",
+    "inv-honghu",
+    "inv-tianjin-shenghe"
+   ]
+  },
+  {
+   "id": "f-group",
+   "title": "横向集团矩阵：国寿系综合金融(广发银行/国寿资产/财险)",
+   "text": "国寿集团成员含广发银行(单一最大股东)、国寿资产、国寿财险、国寿投资、养老险、海外公司、国寿健投; 2016年入主广发银行形成保险/投资/银行三大板块。",
+   "sources": [
+    "S-601628-REG",
+    "S-601628-WEB"
+   ],
+   "entity_ids": [
+    "co-chinalife",
+    "co-cgb",
+    "co-cl-asset"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型：中央汇金/险资集团主导+H股+证金",
+   "text": "国寿集团68.37%(国有法人),H股结算代理人26%,证金1.79%,汇金资产0.41%,陆股通0.34%; 无自然人进入前十。",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "entity_ids": [
+    "co-chinalife",
+    "inv-hk-agent-cl"
+   ]
+  },
+  {
+   "id": "f-oversea",
+   "title": "境外层：02628.HK + 美股OTC + 国寿海外",
+   "text": "中国人寿A+H(02628.HK)+美股OTC(CILJF); 集团设国寿海外(港澳/东南亚); H股经香港中央结算(代理人)持26%,下层CCASS不公开为边界。",
+   "sources": [
+    "S-601628-REG",
+    "S-601628-WEB"
+   ],
+   "entity_ids": [
+    "co-chinalife",
+    "co-cl-oversea",
+    "inv-hk-agent-cl"
+   ]
+  },
+  {
+   "id": "f-xverify",
+   "title": "多源交叉：国寿集团控股与成员机构官网确认",
+   "text": "快查穿透国寿集团68.37%/财政部62.24%与官网'国有大型金融机构/中央管理'一致; 成员机构(广发银行/国寿资产/财险)官网双源确认。",
+   "sources": [
+    "S-601628-REG",
+    "S-601628-WEB"
+   ],
+   "entity_ids": [
+    "co-chinalife",
+    "inv-clgroup"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy",
+   "title": "个人维度隐私边界声明",
+   "text": "本档案个人维度仅采公开披露/官方登记(上市公司董监高法定披露、公开履历、权威报道),逐条标注来源与访问日期; 未采集身份证号、住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容、非公开健康/财务信息; 敏感判断标candidate待核,符合《个人信息保护法》合理范围,仅用于尽职调查必要范围。",
+   "sources": [
+    "S-601628-PER"
+   ],
+   "entity_ids": [
+    "co-chinalife"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px34.87/PE20.0/PB2.5871/股息率0.4588%; 2020:px38.39/PE22.8/PB2.599/股息率1.9015%; 2021:px30.09/PE16.5/PB1.8063/股息率2.127%; 2022:px37.12/PE31.3/PB2.3138/股息率1.7511%; 2023:px28.35/PE46.7/PB1.8134/股息率1.7284%; 2024:px41.92/PE10.8/PB2.1119/股息率1.5029%; 2025:px45.5/PE7.6/PB2.0773/股息率1.5121%; 2026:px35.44/PE13.2/PB1.5368/股息率2.754%。由收盘价自算年度收益率: 2020:10.09%; 2021:-21.62%; 2022:23.36%; 2023:-23.63%; 2024:47.87%; 2025:8.54%; 2026:-22.11%。流动性: 日均成交额12.12亿元, 换手率0.157%, 自由流通市值8690.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-601628-MKT"
+   ],
+   "entity_ids": [
+    "co-chinalife"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "id": "q-auto-11",
+   "question": "实际控制人是谁?",
+   "answer": "中华人民共和国财政部,经国寿集团(持股91.03%)持有股份68.37%,穿透62.24%。",
+   "sources": [
+    "S-601628-REG"
+   ]
+  },
+  {
+   "id": "q-auto-12",
+   "question": "保险资金投向了哪些基金?",
+   "answer": "鸿鹄志远50%、天津晟和芯程99.98%、重庆养老基金99.9%、中核田湾核电79.9467%等私募股权基金。",
+   "sources": [
+    "S-601628-REG"
+   ]
+  }
+ ],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2003-06-30",
+   "title": "中国人寿保险股份有限公司设立",
+   "text": "由中国人寿保险公司重组设立。",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "entity_ids": [
+    "co-chinalife"
+   ]
+  },
+  {
+   "date": "2003-12-01",
+   "title": "H股上市(02628.HK)",
+   "text": "港交所上市。",
+   "sources": [
+    "S-601628-WEB"
+   ],
+   "entity_ids": [
+    "co-chinalife"
+   ]
+  },
+  {
+   "date": "2007-01-09",
+   "title": "A股上市(601628.SH)",
+   "text": "上交所上市,回归A股。",
+   "sources": [
+    "S-601628-WEB"
+   ],
+   "entity_ids": [
+    "co-chinalife"
+   ]
+  },
+  {
+   "date": "2016-01-01",
+   "title": "入主广发银行",
+   "text": "国寿集团成广发银行单一最大股东,形成保险/投资/银行三板块。",
+   "sources": [
+    "S-601628-WEB"
+   ],
+   "entity_ids": [
+    "co-cgb"
+   ]
+  },
+  {
+   "date": "2024-12-04",
+   "title": "蔡希良任董事长",
+   "text": "兼国寿集团董事长。",
+   "sources": [
+    "S-601628-REG"
+   ],
+   "entity_ids": [
+    "p-caixiliang"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "28.35–45.5元",
+   "sources": [
+    "S-601628-MKT"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8; 缺失年份如实留空"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 13.2 / PB 1.5368 / 股息率 2.754%",
+   "sources": [
+    "S-601628-MKT"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额12.12亿元 · 换手率0.157% · 自由流通市值8690.0亿元",
+   "sources": [
+    "S-601628-MKT"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ]
+}

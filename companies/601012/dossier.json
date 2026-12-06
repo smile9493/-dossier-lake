@@ -1,0 +1,3547 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "隆基绿能 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（A股蓝筹·独立圆心）",
+  "root_id": "co-longi",
+  "company_code": "601012.SH",
+  "as_of": "2026-12-05",
+  "snapshot_at": "2026-12-05",
+  "summary": "自然人共同实控的光伏龙头；一级对外投资35家、参控股790家，唯一对外上市持股为森特股份24.24%(参股非控股)；2024年起连续亏损，2026Q1中央汇金退出前十；无境外上市平台。",
+  "core_ids": [
+   "co-longi",
+   "per-lzg",
+   "per-lxy",
+   "co-sente"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-longi",
+   "name": "隆基绿能科技股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A股光伏龙头，本档唯一root，601012.SH；实控人为自然人李振国、李喜燕",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "统一社会信用代码916101167101813521；成立2000-02-14；注册资本757806.6064万人民币；法定代表人钟宝申；员工32775人；曾用名西安隆基硅材料股份有限公司",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    },
+    {
+     "text": "上交所主板上市，代码601012.SH；注册地西安市长安区航天中路388号",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "隆基绿能"
+  },
+  {
+   "id": "per-lzg",
+   "name": "李振国",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "第一大股东/实控人/最终受益人，持股14.08%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "穿透股东持股14.08%(1,067,218,173股)；快查认定实际控制人及最终受益人；未识别持股超25%自然人，按实控人视同最终受益人",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "李振国"
+  },
+  {
+   "id": "per-lxy",
+   "name": "李喜燕",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "共同实控人/最终受益人，持股5.02%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股5.02%(380,568,860股)，快查认定为实际控制人及最终受益人之一",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "李喜燕"
+  },
+  {
+   "id": "per-lca",
+   "name": "李春安",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "个人大股东，持股2.11%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股2.11%(160,143,858股)，2026-09-30十大股东第4位",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "李春安"
+  },
+  {
+   "id": "per-zbs",
+   "name": "钟宝申",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "董事长/总经理/法定代表人，持股1.46%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股1.46%(110,880,006股)；2025-05起任法定代表人、总经理；2014-06起任董事长；2026-01起兼任苏州隆基精控董事长",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "钟宝申"
+  },
+  {
+   "id": "per-zhangbp",
+   "name": "张宝平",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "个人股东，持股0.27%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股0.27%(20,634,980股)，2026-09-30十大股东第10位",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "张宝平"
+  },
+  {
+   "id": "per-lxw",
+   "name": "刘学文",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "董事/财务负责人",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "董事、财务负责人，2025年报薪酬451.04万元",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "刘学文"
+  },
+  {
+   "id": "per-lyx",
+   "name": "李姝璇",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "董事",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "1993年生，2025-06-30起任董事；兼任西安巨子生物品牌宣传部经理",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "李姝璇"
+  },
+  {
+   "id": "per-yja",
+   "name": "印建安",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "董事",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "博士、教授级高工，2025-06-30起任董事；兼任联想控股独立董事",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "印建安"
+  },
+  {
+   "id": "per-ty",
+   "name": "田野",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "董事/供应链管理中心负责人",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "薪酬409.50万元，2022-05起任董事",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "田野"
+  },
+  {
+   "id": "per-bzx",
+   "name": "白忠学",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "职工董事/董事长助理",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "薪酬212.42万元；兼任森特股份董事",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "白忠学"
+  },
+  {
+   "id": "per-lmc",
+   "name": "李美成",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "独立董事",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "华北电力大学新能源学院院长，薪酬20万元",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "李美成"
+  },
+  {
+   "id": "per-zz",
+   "name": "周喆",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "独立董事",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "注册会计师，薪酬10万元；兼任元祖股份、健麾信息独立董事",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "周喆"
+  },
+  {
+   "id": "per-ly",
+   "name": "陆毅",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "独立董事",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "清华大学五道口金融学院讲席教授，薪酬20万元",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "陆毅"
+  },
+  {
+   "id": "per-lxd",
+   "name": "刘晓东",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "董事会秘书",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "薪酬147.48万元，2014-11起任董秘",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "刘晓东"
+  },
+  {
+   "id": "inst-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股3.44%(260,562,422股)；上层为香港交易及结算所有限公司",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股3.44%(260,562,422股)；上层为香港交易及结算所有限公司",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "港股通(陆股通)"
+  },
+  {
+   "id": "inst-hkex",
+   "name": "香港交易及结算所有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持香港中央结算100%，穿透中间层",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持香港中央结算100%，穿透中间层",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "港交所"
+  },
+  {
+   "id": "inst-hkgov",
+   "name": "香港特别行政区政府",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持港交所6.17%，穿透末层",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持港交所6.17%，穿透末层",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "香港特区政府"
+  },
+  {
+   "id": "inst-jpm",
+   "name": "摩根大通集团",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持港交所4.21%，穿透末层",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持港交所4.21%，穿透末层",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "摩根大通"
+  },
+  {
+   "id": "inst-ss118",
+   "name": "全国社保基金一一八组合",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股0.45%(34,064,197股)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股0.45%(34,064,197股)",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "社保118组合"
+  },
+  {
+   "id": "fund-tianhe",
+   "name": "中信建投-天弘中证光伏产业指数基金",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股0.45%(33,742,628股)，被动指数",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股0.45%(33,742,628股)，被动指数",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "天弘光伏指数"
+  },
+  {
+   "id": "fund-huataipv",
+   "name": "中国银行-华泰柏瑞中证光伏产业ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股0.41%(31,052,106股)，被动指数",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股0.41%(31,052,106股)，被动指数",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "华泰柏瑞光伏ETF"
+  },
+  {
+   "id": "fund-hs300",
+   "name": "工商银行-华泰柏瑞沪深300ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "持股0.33%(25,359,417股)，被动指数",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股0.33%(25,359,417股)，被动指数",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "华泰柏瑞300ETF"
+  },
+  {
+   "id": "inst-cnhui",
+   "name": "中央汇金资产管理有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "2026-03-31持1.19%(90,246,278股)列第6；其后退出前十，标为历史",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "2026-03-31持1.19%(90,246,278股)列第6；其后退出前十，标为历史",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "中央汇金"
+  },
+  {
+   "id": "inst-hhhr",
+   "name": "HHLR管理有限公司-中国价值基金(交易所)",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "2025-12-31持3.07%(233,023,677股，高瓴系QFII)；其后退出前十",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "2025-12-31持3.07%(233,023,677股，高瓴系QFII)；其后退出前十",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "HHLR中国价值"
+  },
+  {
+   "id": "co-esop",
+   "name": "隆基绿能科技股份有限公司-2025年员工持股计划",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "2026-06-30持0.26%(19,525,000股)列第10",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "2026-06-30持0.26%(19,525,000股)列第10",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "员工持股计划"
+  },
+  {
+   "id": "co-sente",
+   "name": "森特士兴集团股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "参股上市平台603098.SH，持股24.24%，第二大股东(非控股)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参股上市平台603098.SH，持股24.24%，第二大股东(非控股)；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "森特股份"
+  },
+  {
+   "id": "co-lginv",
+   "name": "西安隆基绿能投资有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%持股投资平台，注册资本84040万元",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%持股投资平台，注册资本84040万元；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "隆基绿能投资"
+  },
+  {
+   "id": "co-leye",
+   "name": "隆基乐叶光伏科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "持股87.6164%，电池组件核心运营主体",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股87.6164%，电池组件核心运营主体；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "隆基乐叶"
+  },
+  {
+   "id": "co-tongwei",
+   "name": "云南通威高纯晶硅有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "参股49%多晶硅联营(与通威股份合营)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参股49%多晶硅联营(与通威股份合营)；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "云南通威"
+  },
+  {
+   "id": "co-yongxiang",
+   "name": "四川永祥新能源有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 2,
+   "summary": "参股15%多晶硅(通威系)",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参股15%多晶硅(通威系)；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "四川永祥"
+  },
+  {
+   "id": "co-wuxi",
+   "name": "无锡隆基硅材料有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "持股98.67%硅片子公司，李振国为法人",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股98.67%硅片子公司，李振国为法人；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "无锡隆基"
+  },
+  {
+   "id": "co-jingkong",
+   "name": "苏州隆基精控科技股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "持股32.6189%，储能/精控，钟宝申任董事长",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股32.6189%，储能/精控，钟宝申任董事长；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "隆基精控"
+  },
+  {
+   "id": "co-hainan",
+   "name": "海南隆基绿能科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%持股，供应链/物流平台，注册资本441369万元",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%持股，供应链/物流平台，注册资本441369万元；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "海南隆基"
+  },
+  {
+   "id": "co-clean",
+   "name": "西安隆基清洁能源有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%持股，光伏电站开发平台",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%持股，光伏电站开发平台；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "隆基清洁能源"
+  },
+  {
+   "id": "co-neweng",
+   "name": "西安隆基新能源有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "100%持股，分布式光伏平台",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "100%持股，分布式光伏平台；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "隆基新能源"
+  },
+  {
+   "id": "co-ningxia",
+   "name": "宁夏黄河隆基配售电有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "参股40%配售电",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参股40%配售电；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "宁夏配售电"
+  },
+  {
+   "id": "co-suoying",
+   "name": "北京索英电气技术股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 2,
+   "summary": "参股4.24%，储能电气",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参股4.24%，储能电气；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "索英电气"
+  },
+  {
+   "id": "co-shcent",
+   "name": "南京中盛太阳能科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "outer",
+   "importance": 3,
+   "summary": "参股45%",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "参股45%；比例为快查对外投资登记口径",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "南京中盛"
+  },
+  {
+   "id": "co-hklongi",
+   "name": "隆基绿能科技股份有限公司(香港)",
+   "type": "company",
+   "status": "current",
+   "cluster": "overseas",
+   "importance": 2,
+   "summary": "香港登记同名主体MF002428，类型互惠基金，仍注册；未见公开股权关系披露",
+   "aliases": [],
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "香港公司登记号MF002428，成立2019-04-09，状态仍注册，类型互惠基金；与A股601012的股权关系未见公开披露，不构成境外上市平台",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ]
+    }
+   ],
+   "short_name": "隆基绿能(港)"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-hold-per-lzg",
+   "from": "per-lzg",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "持股 14.08%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 14.08
+  },
+  {
+   "id": "r-hold-per-lxy",
+   "from": "per-lxy",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "持股 5.02%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 5.02
+  },
+  {
+   "id": "r-hold-per-lca",
+   "from": "per-lca",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "持股 2.11%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 2.11
+  },
+  {
+   "id": "r-hold-per-zbs",
+   "from": "per-zbs",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "持股 1.46%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 1.46
+  },
+  {
+   "id": "r-hold-per-zhangbp",
+   "from": "per-zhangbp",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "持股 0.27%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 0.27
+  },
+  {
+   "id": "r-hold-inst-hkscc",
+   "from": "inst-hkscc",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "持股 3.44%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 3.44
+  },
+  {
+   "id": "r-hold-inst-ss118",
+   "from": "inst-ss118",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "持股 0.45%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 0.45
+  },
+  {
+   "id": "r-hold-fund-tianhe",
+   "from": "fund-tianhe",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "持股 0.45%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 0.45
+  },
+  {
+   "id": "r-hold-fund-huataipv",
+   "from": "fund-huataipv",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "持股 0.41%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 0.41
+  },
+  {
+   "id": "r-hold-fund-hs300",
+   "from": "fund-hs300",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "持股 0.33%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 0.33
+  },
+  {
+   "id": "r-hold-co-esop",
+   "from": "co-esop",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "持股 0.26%",
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 0.26
+  },
+  {
+   "id": "r-hkex",
+   "from": "inst-hkex",
+   "to": "inst-hkscc",
+   "type": "ownership",
+   "label": "100%持有香港中央结算",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-hkgov",
+   "from": "inst-hkgov",
+   "to": "inst-hkex",
+   "type": "ownership",
+   "label": "持港交所6.17%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 6.17
+  },
+  {
+   "id": "r-jpm",
+   "from": "inst-jpm",
+   "to": "inst-hkex",
+   "type": "ownership",
+   "label": "持港交所4.21%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 4.21
+  },
+  {
+   "id": "r-cnhui",
+   "from": "inst-cnhui",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "2026Q1持股1.19%，后退前十",
+   "date": "2026-03-31",
+   "status": "historical",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 1.19
+  },
+  {
+   "id": "r-hhhr",
+   "from": "inst-hhhr",
+   "to": "co-longi",
+   "type": "ownership",
+   "label": "2025Q4持股3.07%，后退前十",
+   "date": "2025-12-31",
+   "status": "historical",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 3.07
+  },
+  {
+   "id": "r-inv-sente",
+   "from": "co-longi",
+   "to": "co-sente",
+   "type": "investment",
+   "label": "对外投资/持股 24.24%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 24.24
+  },
+  {
+   "id": "r-inv-lginv",
+   "from": "co-longi",
+   "to": "co-lginv",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-leye",
+   "from": "co-longi",
+   "to": "co-leye",
+   "type": "investment",
+   "label": "对外投资/持股 87.6164%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 87.6164
+  },
+  {
+   "id": "r-inv-tw",
+   "from": "co-longi",
+   "to": "co-tongwei",
+   "type": "investment",
+   "label": "对外投资/持股 49%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 49.0
+  },
+  {
+   "id": "r-inv-yx",
+   "from": "co-longi",
+   "to": "co-yongxiang",
+   "type": "investment",
+   "label": "对外投资/持股 15%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 15.0
+  },
+  {
+   "id": "r-inv-wx",
+   "from": "co-longi",
+   "to": "co-wuxi",
+   "type": "investment",
+   "label": "对外投资/持股 98.67%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 98.67
+  },
+  {
+   "id": "r-inv-jk",
+   "from": "co-longi",
+   "to": "co-jingkong",
+   "type": "investment",
+   "label": "对外投资/持股 32.6189%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 32.6189
+  },
+  {
+   "id": "r-inv-hn",
+   "from": "co-longi",
+   "to": "co-hainan",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-cl",
+   "from": "co-longi",
+   "to": "co-clean",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-ne",
+   "from": "co-longi",
+   "to": "co-neweng",
+   "type": "investment",
+   "label": "对外投资/持股 100%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r-inv-nx",
+   "from": "co-longi",
+   "to": "co-ningxia",
+   "type": "investment",
+   "label": "对外投资/持股 40%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 40.0
+  },
+  {
+   "id": "r-inv-sy",
+   "from": "co-longi",
+   "to": "co-suoying",
+   "type": "investment",
+   "label": "对外投资/持股 4.24%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 4.24
+  },
+  {
+   "id": "r-inv-zc",
+   "from": "co-longi",
+   "to": "co-shcent",
+   "type": "investment",
+   "label": "对外投资/持股 45%",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "percent": 45.0
+  },
+  {
+   "id": "r-emp-per-zbs",
+   "from": "per-zbs",
+   "to": "co-longi",
+   "type": "employment",
+   "label": "董事,董事长,总经理",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "r-emp-per-lxw",
+   "from": "per-lxw",
+   "to": "co-longi",
+   "type": "employment",
+   "label": "董事,财务负责人",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "r-emp-per-lyx",
+   "from": "per-lyx",
+   "to": "co-longi",
+   "type": "employment",
+   "label": "董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "r-emp-per-yja",
+   "from": "per-yja",
+   "to": "co-longi",
+   "type": "employment",
+   "label": "董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "r-emp-per-ty",
+   "from": "per-ty",
+   "to": "co-longi",
+   "type": "employment",
+   "label": "董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "r-emp-per-bzx",
+   "from": "per-bzx",
+   "to": "co-longi",
+   "type": "employment",
+   "label": "职工董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "r-emp-per-lmc",
+   "from": "per-lmc",
+   "to": "co-longi",
+   "type": "employment",
+   "label": "独立董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "r-emp-per-zz",
+   "from": "per-zz",
+   "to": "co-longi",
+   "type": "employment",
+   "label": "独立董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "r-emp-per-ly",
+   "from": "per-ly",
+   "to": "co-longi",
+   "type": "employment",
+   "label": "独立董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "r-emp-per-lxd",
+   "from": "per-lxd",
+   "to": "co-longi",
+   "type": "employment",
+   "label": "董事会秘书",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "r-bzx-sente",
+   "from": "per-bzx",
+   "to": "co-sente",
+   "type": "employment",
+   "label": "兼任森特股份董事",
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "r-hk-cand",
+   "from": "co-longi",
+   "to": "co-hklongi",
+   "type": "candidate",
+   "label": "同名香港登记主体，股权关系未披露",
+   "date": "2026-12-05",
+   "status": "candidate",
+   "nature": "capital",
+   "detail": "快查香港登记显示互惠基金类型，无公开持股链；按调查边界列为待核，不认定为境外上市平台",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-REG",
+   "title": "同花顺快查：工商登记/穿透股东/实控人/对外投资/集团成员/董监高/十大股东",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-MKT",
+   "title": "本地行情库 market.duckdb：601012.SH 2019-2026 年度收盘价/PE/PB/股息率 + 近120日流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "publisher": "本地行情库(实测)",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-BETA",
+   "title": "本地行情库日收益：601012.SH 相对沪深300(SH000300) beta与相关系数实测",
+   "url": "#source-BETA",
+   "kind": "analysis",
+   "publisher": "本地计算",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-FIN",
+   "title": "同花顺快查/问财：601012 年报归母净利润 2019-2025 + 2026三季报",
+   "url": "#source-FIN",
+   "kind": "registry",
+   "publisher": "同花顺旗下快查",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-HK",
+   "title": "同花顺快查香港企业基本信息：隆基绿能科技股份有限公司 MF002428",
+   "url": "#source-HKREG",
+   "kind": "registry",
+   "publisher": "同花顺旗下快查",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-SENTE",
+   "title": "OFweek：隆基绿能持森特股份24.24%；2021年16.35亿收购27.25%",
+   "url": "https://solar.ofweek.com/2025-07/ART-260006-12000-30666454.html",
+   "kind": "media",
+   "publisher": "OFweek太阳能光伏网",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-GDR",
+   "title": "车家号：隆基绿能2025年12月终止瑞士GDR发行计划",
+   "url": "https://chejiahao.m.autohome.com.cn/info/26790688",
+   "kind": "media",
+   "publisher": "车家号",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-CENTER",
+   "title": "森特股份官网：2021年隆基绿能注资成为第二大股东",
+   "url": "https://www.centerint.com/category/about.html",
+   "kind": "first_party",
+   "publisher": "森特股份",
+   "observed_at": "2026-12-05"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "F1",
+   "title": "控制链：自然人共同实控，无绝对控股方",
+   "text": "快查穿透与实控人接口显示李振国14.08%、李喜燕5.02%共同为实际控制人与最终受益人；无持股超25%的自然人，故按实控人视同最终受益人。与茅台式国资控股不同，本网络顶层为自然人家庭，无国资委/境外UBO层。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi",
+    "per-lzg",
+    "per-lxy"
+   ]
+  },
+  {
+   "id": "F2",
+   "title": "对外投资：35家一级公司、790家参控股，主线为硅片-电池-组件-电站",
+   "text": "对外投资登记35家一级主体，含100%控股的银川隆基硅材料(34亿)、保山/丽江/腾冲硅材料、海南隆基(44.1亿)，控股87.6164%的隆基乐叶(电池组件)，参股49%云南通威、15%四川永祥(多晶硅联营)，以及32.6189%苏州隆基精控(储能)。参控股企业全量790家，多为光伏电站SPV，按快查层级标注子公司/孙公司/其他。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi",
+    "co-leye",
+    "co-tongwei",
+    "co-yongxiang",
+    "co-jingkong"
+   ]
+  },
+  {
+   "id": "F3",
+   "title": "集团矩阵：唯一上市平台为自身，森特股份为24.24%参股而非控股",
+   "text": "集团成员登记475家，is_listing均为0(除上市主体本身)。对外上市持股仅森特股份603098.SH：快查24.24%，官网称2021年注资后为第二大股东，媒体载2021年以16.35亿元收购27.25%后摊薄至24.24%。不得把森特写成隆基控股子公司。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-sente",
+    "co-longi"
+   ]
+  },
+  {
+   "id": "F4",
+   "title": "个人股东拓扑：四大自然人合计22.88%，董监高薪酬与持股分列",
+   "text": "李振国14.08%、李喜燕5.02%、李春安2.11%、钟宝申1.46%、张宝平0.27%均为十大股东中的自然人；钟宝申兼董事长/总经理/法定代表人。董监高10人含4名独董，薪酬从10万到451.04万元，钟宝申另持1.46%。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "per-lzg",
+    "per-lxy",
+    "per-lca",
+    "per-zbs",
+    "per-zhangbp"
+   ]
+  },
+  {
+   "id": "F5",
+   "title": "股东结构：自然人+陆股通+被动指数基金为主，汇金/高瓴已退出",
+   "text": "2026-09-30前十：自然人5席(合计22.88%)、陆股通1席3.44%、社保118组合0.45%、被动指数基金3席合计1.19%。中央汇金2026Q1持1.19%后退前十，HHLR中国价值基金2025Q4持3.07%后退前十，均标历史状态。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi",
+    "inst-hkscc",
+    "inst-cnhui",
+    "inst-hhhr"
+   ]
+  },
+  {
+   "id": "F6",
+   "title": "八年序列：营收/净利2024年转亏，估值与股息率随之重构",
+   "text": "2019-2023归母净利52.80/85.52/90.86/148.12/107.51亿元，2024/2025转为-86.18/-64.20亿元，2026前三季-47.13亿元。年末股价2020年92.20元、2021年86.20元见高，2026年10.89元；PB由10.72降至1.78；PE自2024年起因亏损未披露。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi"
+   ]
+  },
+  {
+   "id": "F7",
+   "title": "流动性与beta：日均成交13.16亿、换手1.405%、beta约1.24",
+   "text": "近120日日均成交额13.16亿元、平均换手率1.405%、流通市值1087亿元(本地行情库实测)。相对沪深300 beta：2024-01-01至2026-11-20为1.241(n=697，相关0.591)，2019年起全窗口1.218(n=1905，相关0.529)。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi"
+   ]
+  },
+  {
+   "id": "F8",
+   "title": "多源交叉：控制人、持股与财务经工商+定期报告+媒体三重核验",
+   "text": "持股14.08%/5.02%在穿透股东、实控人、十大股东三接口一致；归母净利经利润表与问财财务接口一致(2023年107.51亿元、2025年-64.20亿元)；森特24.24%经快查、官网、媒体交叉。口径差：快查十大股东14.08%与十大流通14.083%为四舍五入差异。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi",
+    "co-sente"
+   ]
+  },
+  {
+   "id": "F9",
+   "title": "境外层边界：无境外上市平台，香港登记主体为互惠基金",
+   "text": "香港登记同名公司MF002428状态仍注册但类型为互惠基金，未见与A股主体的公开股权关系，不认定为H股平台。瑞士GDR计划已于2025年12月终止(媒体)。再下层BVI/开曼SPV及非上市有限合伙LP未公开，为数据可达边界。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-hklongi",
+    "co-longi"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "capital-network",
+   "title": "资本网络十项工序明细",
+   "kicker": "调查记录",
+   "blocks": [
+    {
+     "title": "工序1 向上穿透到底",
+     "text": "李振国14.08%、李喜燕5.02%→隆基绿能601012.SH。工商登记股东仅显示历史发起人「李振国等」100%认缴377201.6757万元(2020-04-30)，为登记口径，非当前持股。最终受益人接口因无人超25%而按实控人视同。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ],
+     "entity_ids": [
+      "per-lzg",
+      "per-lxy",
+      "co-longi"
+     ]
+    },
+    {
+     "title": "工序2 全量对外投资（一级35家 / 参控股790家）",
+     "text": "按产业属性分类：硅片-银川隆基硅材料100%(34亿)、保山/丽江/腾冲/曲靖/华坪/禄丰硅材料100%；电池组件-隆基乐叶87.6164%、宁夏乐叶/泰州乐叶等87.62%；多晶硅联营-云南通威49%、四川永祥15%；投资平台-西安隆基绿能投资100%；物流供应链-海南隆基100%、珠海横琴100%；储能-苏州隆基精控32.6189%；参股-索英电气4.24%、宁夏配售电40%、南京中盛45%。快查参控股企业全量790家，多为电站SPV，已按层级记录于关系与实体事实中。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ],
+     "entity_ids": [
+      "co-lginv",
+      "co-leye",
+      "co-tongwei",
+      "co-yongxiang",
+      "co-clean"
+     ]
+    },
+    {
+     "title": "工序3 横向集团矩阵",
+     "text": "集团成员登记475家；is_listing=1仅上市主体本身。兄弟上市平台：无。关键未上市平台：银川隆基硅材料、海南隆基绿能、隆基乐叶、西安隆基清洁能源、西安隆基新能源、无锡隆基氢能(53.29%)。对外参股上市平台森特股份603098.SH(24.24%，第二大股东)。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ],
+     "entity_ids": [
+      "co-sente",
+      "co-hainan",
+      "co-clean"
+     ]
+    },
+    {
+     "title": "工序4 个人股东拓扑",
+     "text": "十大股东自然人：李振国14.08%、李喜燕5.02%、李春安2.11%、钟宝申1.46%、张宝平0.27%。董监高10人(董事含独董、职工董事、高管)均以person实体建档，钟宝申/刘学文/田野/白忠学/刘晓东有薪酬记录，仅钟宝申有持股。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ],
+     "entity_ids": [
+      "per-zbs",
+      "per-lxw",
+      "per-ty",
+      "per-bzx",
+      "per-lxd"
+     ]
+    },
+    {
+     "title": "工序5 十大股东类型拆分（2026-09-30）",
+     "text": "自然人5席合计22.88%；陆股通(香港中央结算)3.44%；社保基金0.45%；被动指数基金3席(天弘光伏0.45%、华泰柏瑞光伏ETF0.41%、华泰柏瑞300ETF0.33%)合计1.19%；员工持股计划0.26%(2026Q2)。历史：中央汇金1.19%(2026Q1退出)、HHLR 3.07%(2025Q4退出)。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ],
+     "entity_ids": [
+      "co-longi",
+      "inst-hkscc",
+      "inst-ss118",
+      "co-esop"
+     ],
+     "table": {
+      "headers": [
+       "排名",
+       "股东",
+       "类型",
+       "持股(%)",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "1",
+         "李振国",
+         "自然人/实控人",
+         "14.08"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "2",
+         "李喜燕",
+         "自然人/实控人",
+         "5.02"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "3",
+         "香港中央结算有限公司",
+         "陆股通/一般法人",
+         "3.44"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "4",
+         "李春安",
+         "自然人",
+         "2.11"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "5",
+         "钟宝申",
+         "自然人/董监高",
+         "1.46"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "6",
+         "全国社保基金一一八组合",
+         "社保基金",
+         "0.45"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "7",
+         "天弘中证光伏产业指数基金",
+         "被动指数基金",
+         "0.45"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "8",
+         "华泰柏瑞中证光伏产业ETF",
+         "被动指数ETF",
+         "0.41"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "9",
+         "华泰柏瑞沪深300ETF",
+         "被动指数ETF",
+         "0.33"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "10",
+         "张宝平",
+         "自然人",
+         "0.27"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "工序6 八年序列（2019-2026）",
+     "text": "股价/PE/PB/股息率取本地行情库年末最后交易日，归母净利取年报口径；2026为前三季累计值(非全年)。PE自2024年起因亏损未披露；股息率2025/2026未披露。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ],
+     "entity_ids": [
+      "co-longi"
+     ],
+     "table": {
+      "headers": [
+       "年度",
+       "年末收盘价(元)",
+       "PE(TTM)",
+       "PB",
+       "股息率(%)",
+       "归母净利(亿元)",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "24.83",
+         "21.5",
+         "3.6315",
+         "0.3869",
+         "52.8"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "92.2",
+         "42.7",
+         "10.7185",
+         "0.4122",
+         "85.52"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "86.2",
+         "47.8",
+         "10.1399",
+         "0.2072",
+         "90.86"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "42.26",
+         "25.6",
+         "5.5502",
+         "0.4393",
+         "148.12"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "22.9",
+         "11.2",
+         "2.4477",
+         "1.7475",
+         "107.51"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "15.71",
+         "未披露",
+         "1.9119",
+         "1.0813",
+         "-86.18"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "18.2",
+         "未披露",
+         "2.4232",
+         "未披露",
+         "-64.2"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "10.89",
+         "未披露",
+         "1.7841",
+         "未披露",
+         "-47.13"
+        ],
+        "sources": [
+         "S-REG",
+         "S-MKT",
+         "S-BETA",
+         "S-FIN",
+         "S-HK",
+         "S-SENTE",
+         "S-GDR",
+         "S-CENTER"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "工序7 流动性实测",
+     "text": "近120个交易日：日均成交额13.16亿元、平均换手率1.405%、流通市值1087亿元。股东户数、质押率未在本次数据源中返回，列为缺口。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ],
+     "entity_ids": [
+      "co-longi"
+     ]
+    },
+    {
+     "title": "工序8 beta/相关（相对沪深300）",
+     "text": "本地行情库SH601012日收益对SH000300日收益最小二乘：2024-01-01至2026-11-20 beta=1.241、相关系数=0.591、n=697；2019-01-01至2026-11-20 beta=1.218、相关系数=0.529、n=1905。输入为后复权收盘价，样本窗口与输入源已标注。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ],
+     "entity_ids": [
+      "co-longi"
+     ]
+    },
+    {
+     "title": "工序9 多源交叉验证",
+     "text": "关键数字均≥2源：持股比例(快查穿透/实控人/十大股东三接口)、归母净利(利润表/问财财务)、森特持股(快查/官网/媒体)、股价(本地行情库/媒体2026-09-30收盘11.21元)。冲突以登记与定期报告优先，口径差如实记录。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ],
+     "entity_ids": [
+      "co-longi",
+      "co-sente"
+     ]
+    },
+    {
+     "title": "工序10 境外/港股层下探",
+     "text": "香港登记同名主体MF002428类型互惠基金、仍注册，无公开持股链，不认定为境外上市平台；瑞士GDR计划2025-12终止。无H股/美股平台，下层BVI/开曼SPV未公开即边界。",
+     "sources": [
+      "S-REG",
+      "S-MKT",
+      "S-BETA",
+      "S-FIN",
+      "S-HK",
+      "S-SENTE",
+      "S-GDR",
+      "S-CENTER"
+     ],
+     "entity_ids": [
+      "co-hklongi",
+      "co-longi"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "question": "谁是最终受益人？",
+   "answer": "李振国(14.08%)与李喜燕(5.02%)共同实控；无人持股超25%，快查按实控人视同最终受益人。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "Q2",
+   "question": "是否为国资控股？",
+   "answer": "否。工商登记股东为历史发起人「李振国等」，穿透与实控人接口均指向自然人，无国资委层。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "Q3",
+   "question": "持有哪些上市公司？",
+   "answer": "唯一对外参股上市平台为森特股份603098.SH，持股24.24%，第二大股东而非控股；集团内无其他兄弟上市平台。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "Q4",
+   "question": "股东结构如何？",
+   "answer": "自然人5席合计22.88%，陆股通3.44%，社保0.45%，被动指数基金合计1.19%，员工持股计划0.26%。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "Q5",
+   "question": "八年财务与估值特征？",
+   "answer": "归母净利2022年峰值148.12亿元，2024-2026转亏；PB由10.72降至1.78，PE自2024年起未披露。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "id": "Q6",
+   "question": "境外上市平台现状？",
+   "answer": "无H股/ADR。香港同名登记主体为互惠基金且无公开股权链；瑞士GDR计划2025年12月终止。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  }
+ ],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2000-02-14",
+   "title": "公司设立",
+   "text": "西安隆基硅材料股份有限公司成立，后更名隆基绿能科技股份有限公司。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi"
+   ]
+  },
+  {
+   "date": "2019-04-09",
+   "title": "香港同名主体登记",
+   "text": "隆基绿能科技股份有限公司在香港登记，编号MF002428，类型互惠基金。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-hklongi"
+   ]
+  },
+  {
+   "date": "2021-03-01",
+   "title": "战略入股森特股份",
+   "text": "以16.35亿元收购森特股份27.25%股权，成为第二大股东，推出隆基&森特BIPV双品牌。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-sente",
+    "co-longi"
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "title": "年度由盈转亏",
+   "text": "2024年报归母净利-86.18亿元，资产减值损失87.01亿元，为上市以来首次大额亏损。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi"
+   ]
+  },
+  {
+   "date": "2025-05-01",
+   "title": "钟宝申兼任总经理与法定代表人",
+   "text": "钟宝申2014年起任董事长，2025年5月起兼任法定代表人、总经理。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "per-zbs"
+   ]
+  },
+  {
+   "date": "2025-12-01",
+   "title": "终止瑞士GDR计划",
+   "text": "公告因外部多方面因素变化终止全球存托凭证发行计划。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "连续第二年亏损",
+   "text": "2025年报归母净利-64.20亿元，年末收盘18.20元。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi"
+   ]
+  },
+  {
+   "date": "2026-03-31",
+   "title": "中央汇金退出前十",
+   "text": "2026Q1中央汇金持1.19%列第6，2026Q2起退出十大股东。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "inst-cnhui"
+   ]
+  },
+  {
+   "date": "2026-06-30",
+   "title": "员工持股计划进入前十",
+   "text": "2025年员工持股计划持0.26%(1952.5万股)列第10大流通股东。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-esop"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "最新股东快照",
+   "text": "李振国14.08%、李喜燕5.02%、陆股通3.44%、李春安2.11%、钟宝申1.46%。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi"
+   ]
+  },
+  {
+   "date": "2026-10-31",
+   "title": "三季报仍亏损",
+   "text": "2026年前三季归母净利-47.13亿元，营收438.64亿元。",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ],
+   "entity_ids": [
+    "co-longi"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "实控人合计持股",
+   "value": "19.10%",
+   "detail": "李振国14.08%+李喜燕5.02%，2026-09-30",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "label": "十年归母净利峰值",
+   "value": "148.12亿元",
+   "detail": "2022年年报，快查利润表口径",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "label": "2025归母净利",
+   "value": "-64.20亿元",
+   "detail": "2025年年报，审计口径",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "label": "近120日日均成交额",
+   "value": "13.16亿元",
+   "detail": "本地行情库实测，2026-11-20止",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  },
+  {
+   "label": "相对沪深300 beta",
+   "value": "1.241",
+   "detail": "2024-01-01至2026-11-20，n=697，相关0.591",
+   "sources": [
+    "S-REG",
+    "S-MKT",
+    "S-BETA",
+    "S-FIN",
+    "S-HK",
+    "S-SENTE",
+    "S-GDR",
+    "S-CENTER"
+   ]
+  }
+ ]
+}

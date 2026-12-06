@@ -1,0 +1,4958 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国北方稀土(集团)高科技股份有限公司 完整资本网络调查",
+  "subtitle": "完整资本网络调查（独立圆心）",
+  "root_id": "co-bfrx",
+  "company_code": "SH600111",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "自治区国资经包钢集团38.03%控股的轻稀土龙头，穿透到内蒙古自治区人民政府25.7615%；2025营收425.63亿元（+29.11%）、归母净利22.51亿元（+124.17%）；对外投资53家含蒙商银行/包钢财务/铁融租赁三张金融牌照与包钢股份0.58%交叉持股。",
+  "core_ids": [
+   "co-bfrx",
+   "inv-bgjt",
+   "gov-nmg-people",
+   "inv-cinda"
+  ],
+  "language": "zh-CN",
+  "navigation": [
+   {
+    "label": "资本与股东结构",
+    "target": "section-capital-600111"
+   },
+   {
+    "label": "业务与利润结构",
+    "target": "section-business-600111"
+   },
+   {
+    "label": "控制链与关键人",
+    "target": "section-control-600111"
+   },
+   {
+    "label": "资本运作与事件",
+    "target": "section-events-600111"
+   },
+   {
+    "label": "问题",
+    "target": "questions"
+   },
+   {
+    "label": "档案",
+    "target": "archives"
+   },
+   {
+    "label": "时间线",
+    "target": "timeline"
+   },
+   {
+    "label": "来源",
+    "target": "sources"
+   }
+  ]
+ },
+ "entities": [
+  {
+   "id": "co-bfrx",
+   "name": "中国北方稀土(集团)高科技股份有限公司",
+   "type": "company",
+   "summary": "上证主板稀土龙头；包钢集团控股38.03%，内蒙古自治区人民政府为终极控制方；最终受益人刘培勋（人事财务控制人口径）。",
+   "sources": [
+    "S-KC111-REGISTRY",
+    "S-CNINFO-111-AR2025"
+   ],
+   "cluster": "root",
+   "importance": 5,
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "91150000701463622D",
+     "sources": [
+      "S-KC111-REGISTRY"
+     ]
+    },
+    {
+     "label": "证券代码",
+     "value": "SH600111",
+     "sources": [
+      "S-KC111-REGISTRY"
+     ]
+    },
+    {
+     "label": "登记机关/状态",
+     "value": "内蒙古自治区；存续",
+     "sources": [
+      "S-KC111-REGISTRY"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "361506.5842万人民币",
+     "sources": [
+      "S-KC111-REGISTRY"
+     ]
+    },
+    {
+     "label": "2025营业收入",
+     "value": "425.63亿元（42,563,083,233.34元），同比+29.11%",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-600111-SINA",
+      "S-WEB-111-WSCN"
+     ]
+    },
+    {
+     "label": "2025归母净利润",
+     "value": "22.51亿元，同比+124.17%；加权ROE 9.56%",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-WEB-111-WSCN"
+     ]
+    },
+    {
+     "label": "分红",
+     "value": "每股派0.13元，合计约4.70亿元，分红率20.88%",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-WEB-111-WSCN"
+     ]
+    },
+    {
+     "label": "分板块收入",
+     "value": "工业330.87亿/商业77.94亿/环保14.70亿",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-WEB-111-WSCN"
+     ]
+    },
+    {
+     "label": "控股股东",
+     "value": "包头钢铁（集团）有限责任公司持股38.03%",
+     "sources": [
+      "S-KC111-PEN",
+      "S-KC111-TOP10"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025营收(亿元)：425.63（同比+29.11%）",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-WEB-111-WSCN"
+     ]
+    },
+    {
+     "text": "2025归母净利(亿元)：22.51（同比+124.17%）",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-WEB-111-WSCN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-bgjt",
+   "name": "包头钢铁(集团)有限责任公司",
+   "type": "investor",
+   "summary": "穿透持股38.03%；控股股东，国有控股；法人孟繁英持包钢集团上层股权由自治区人民政府持67.74%",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "cluster": "control",
+   "importance": 3,
+   "fields": [
+    {
+     "label": "穿透终值",
+     "value": "内蒙古自治区人民政府持包钢集团67.74%，穿透上市公司25.7615%",
+     "sources": [
+      "S-KC111-PEN"
+     ]
+    },
+    {
+     "label": "集团上市平台",
+     "value": "包钢股份55.46%与北方稀土38.03%",
+     "sources": [
+      "S-KC111-GROUP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-cinda",
+   "name": "中国中信金融资产管理股份有限公司",
+   "type": "investor",
+   "summary": "穿透持股5.5866%；持包钢集团14.69%，穿透至上市主体5.5866%",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "cluster": "control",
+   "importance": 3,
+   "fields": [
+    {
+     "label": "穿透权益",
+     "value": "中信金融资产持包钢集团14.69%，穿透5.5866%",
+     "sources": [
+      "S-KC111-PEN"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "金融资产管理公司，链上间接持股",
+     "sources": [
+      "S-KC111-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gov-mof",
+   "name": "中华人民共和国财政部",
+   "type": "investor",
+   "summary": "穿透持股3.9832%；经工商银行/工银投资、保险保障基金、中国人寿、中信集团等多条金融链穿透合计3.9832%",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "cluster": "control",
+   "importance": 3,
+   "fields": []
+  },
+  {
+   "id": "hk-hkex",
+   "name": "香港交易及结算所有限公司",
+   "type": "institution",
+   "summary": "穿透持股3.5262%；经香港中央结算(代理人)与香港中央结算两条主链及金融机构链穿透3.5262%",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "cluster": "control",
+   "importance": 3,
+   "fields": []
+  },
+  {
+   "id": "gov-nmg-sasac",
+   "name": "内蒙古自治区人民政府国有资产监督管理委员会",
+   "type": "investor",
+   "summary": "穿透持股2.8637%；100%持内蒙古国有资本运营，后者持包钢集团7.53%",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "cluster": "control",
+   "importance": 3,
+   "fields": []
+  },
+  {
+   "id": "inv-nmg-cap",
+   "name": "内蒙古国有资本运营有限公司",
+   "type": "investor",
+   "summary": "穿透持股2.8637%；国有独资，持包钢集团7.53%，穿透2.8637%",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "cluster": "control",
+   "importance": 3,
+   "fields": []
+  },
+  {
+   "id": "hk-clear",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "summary": "穿透持股2.7492%；北向(沪股通)主要持有人；十大股东2026Q3为2.7362%",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "cluster": "control",
+   "importance": 3,
+   "fields": [
+    {
+     "label": "持股",
+     "value": "2.7362%（2026-09-30十大流通股东）",
+     "sources": [
+      "S-KC111-TOP10"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "香港中央结算，北向名义持有人",
+     "sources": [
+      "S-KC111-TOP10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-jiayin",
+   "name": "嘉鑫有限公司(香港)",
+   "type": "investor",
+   "summary": "穿透持股2.55%；境外法人直接持股；十大股东2026Q3为2.5523%",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "cluster": "control",
+   "importance": 3,
+   "fields": [
+    {
+     "label": "持股",
+     "value": "2.5523%（嘉鑫有限公司（香港））",
+     "sources": [
+      "S-KC111-TOP10"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "境外法人股东",
+     "sources": [
+      "S-KC111-TOP10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-ccb",
+   "name": "中国建设银行股份有限公司",
+   "type": "institution",
+   "summary": "穿透持股1.8102%；持包钢集团4.76%，穿透1.8102%",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "cluster": "control",
+   "importance": 3,
+   "fields": []
+  },
+  {
+   "id": "gov-nmg-people",
+   "name": "内蒙古自治区人民政府",
+   "type": "investor",
+   "summary": "终极控制方：持包钢集团67.74%，穿透北方稀土25.7615%",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "cluster": "control",
+   "importance": 4,
+   "fields": [
+    {
+     "label": "终极控制",
+     "value": "内蒙古自治区人民政府，穿透25.7615%",
+     "sources": [
+      "S-KC111-PEN"
+     ]
+    },
+    {
+     "label": "国资运营链",
+     "value": "国资委经内蒙古国有资本运营100%→包钢7.53%，穿透2.8637%",
+     "sources": [
+      "S-KC111-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-bfrx-sub01",
+   "name": "北方金龙(包头)稀土有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股51.0%；2025-07-09成立，注册资本3亿元，2025年并表",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub02",
+   "name": "北方招宝磁业(内蒙古)有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股40.0%；2024-12-18成立，注册资本1亿元",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub03",
+   "name": "内蒙古包钢鑫能源有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股5.0%；2024-11-25成立，注册资本32.54亿元",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub04",
+   "name": "北方稀土再生资源(达茂旗)有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股100.0%；2024-04-17成立，注册资本3亿元",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub05",
+   "name": "内蒙古北方稀土新材料技术创新有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；研发平台；持股40.0%；2023-01-19成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub06",
+   "name": "内蒙古北方嘉轩科技有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股60.0%；2022-12-12成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub07",
+   "name": "包头北方中加特电气有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股49.0%；2022-03-28成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub08",
+   "name": "安泰北方科技有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股41.5%；2021-12-06成立，注册资本4亿元",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub09",
+   "name": "北方稀土瑞泓(包头)新材料科技有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股75.0%；2021-09-22成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub10",
+   "name": "蒙商银行股份有限公司",
+   "type": "institution",
+   "summary": "快查对外投资全量53条；金融牌照；持股2.08%；2020-04-30成立，注册资本200亿元，持4.1667亿股",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub11",
+   "name": "国创新材(北京)稀土新材料技术创新中心有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；研发平台；持股32.0%；2019-12-19成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub12",
+   "name": "国瑞科创稀土功能材料有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；研发平台；持股19.14%；2019-12-10成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub13",
+   "name": "内蒙古稀宝通用医疗系统有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股51.0%；2018-05-25成立；2025年报载已进入破产清算，状态待核",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub14",
+   "name": "江苏新稀捷科技有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股100.0%；2018-05-17成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub15",
+   "name": "铁融国际融资租赁(天津)有限责任公司",
+   "type": "institution",
+   "summary": "快查对外投资全量53条；金融牌照；持股36.7449%；2017-03-16成立，注册资本10.45亿元",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub16",
+   "name": "北方中鑫安泰新材料(内蒙古)有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股51.0%；2017-01-16成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub17",
+   "name": "内蒙古希捷环保科技有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股45.0%；2016-10-12成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub18",
+   "name": "包头市新达茂稀土有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股20.0%；2015-01-15成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub19",
+   "name": "包头稀土产品交易所有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；交易平台；持股44.56%；2012-08-03成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub20",
+   "name": "包钢集团财务有限责任公司",
+   "type": "institution",
+   "summary": "快查对外投资全量53条；金融牌照；持股8.0%；2011-04-25成立，注册资本20亿元",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub21",
+   "name": "北方稀土(全南)科技有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股100.0%；2010-09-01成立，注册资本2.82亿元",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub22",
+   "name": "包头市稀宝博为医疗系统有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股40.0%；2010-04-29成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub23",
+   "name": "包头高新稀土产业开发有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股未披露%；2009-10-12成立，比例未披露",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub24",
+   "name": "内蒙古林峰科技有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股10.2564%；2009-06-04成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub25",
+   "name": "内蒙古包钢稀土国际贸易有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股55.0%；2008-12-10成立，注册资本14.7亿元",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub26",
+   "name": "包头市华星稀土科技有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股53.0201%；2008-05-07成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub27",
+   "name": "内蒙古航天金峡化工有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股5.0663%；2007-09-26成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub28",
+   "name": "包钢集团节能环保科技产业有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股41.0001%；2007-05-30成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub29",
+   "name": "北方稀土生一伦高科技有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股10.0%；2005-01-20成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub30",
+   "name": "包头科日稀土材料有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股50.5%；2004-01-05成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub31",
+   "name": "甘肃稀土新材料股份有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股48.2634%；2003-05-15成立，参股48.26%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub32",
+   "name": "包头昭和稀土高科新材料有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；合资公司；持股30.0%；2002-10-24成立，日元出资",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub33",
+   "name": "包钢神马建筑安装有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股100.0%；2002-10-17成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub34",
+   "name": "包头瑞鑫稀土金属材料股份有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股52.8689%；2002-08-21成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub35",
+   "name": "包头市京瑞新材料有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股30.0%；2002-03-15成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub36",
+   "name": "四会市达博文实业有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股49.0%；2001-09-18成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub37",
+   "name": "包头华美稀土高科有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股100.0%；2001-06-28成立，注册资本21.33亿元",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub38",
+   "name": "五原县润泽稀土有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股34.0%；2001-05-30成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub39",
+   "name": "信丰县包钢新利稀土有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股47.9979%；2001-02-23成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub40",
+   "name": "包头市金蒙稀土有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股34.0%；2000-10-17成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub41",
+   "name": "内蒙古稀奥科镍氢动力电池有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股100.0%；2000-04-19成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub42",
+   "name": "内蒙古稀奥科镍氢电池极板有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股100.0%；2000-04-19成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub43",
+   "name": "内蒙古稀奥科贮氢合金有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股100.0%；2000-03-14成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub44",
+   "name": "福建省金龙稀土股份有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；上市参股；持股3.0%；2000-03-03成立，持7.50504亿股",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub45",
+   "name": "淄博包钢灵芝稀土高科技股份有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股36.0526%；1999-09-28成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub46",
+   "name": "内蒙古包钢钢联股份有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；上市持股；持股0.58%；包钢股份(600010.SH)，公司作为包钢集团一致行动人持0.58%；交叉持股",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub47",
+   "name": "内蒙古北方稀土磁性材料有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股66.9049%；1998-05-29成立，注册资本18亿元",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub48",
+   "name": "包头市飞达稀土有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股34.0%；1997-05-12成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub49",
+   "name": "包头天骄清美稀土抛光粉有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；合资公司；持股65.0004%；1995-12-29成立，美元出资",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub50",
+   "name": "包头市红天宇稀土金属冶炼有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股34.0%；1995-09-04成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub51",
+   "name": "内蒙古包钢和发稀土有限公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股51.0%；1995-04-14成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub52",
+   "name": "包头稀土研究院",
+   "type": "company",
+   "summary": "快查对外投资全量53条；研发平台；持股53.3605%；1994-12-05成立，注册资本6.06亿元",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "inv-bfrx-sub53",
+   "name": "珠海胜远公司",
+   "type": "company",
+   "summary": "快查对外投资全量53条；产业子公司；持股100.0%；1993-03-12成立",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "cluster": "bfrx-invest",
+   "fields": []
+  },
+  {
+   "id": "p111-wangbin",
+   "name": "王斌",
+   "type": "person",
+   "summary": "十大流通股东自然人（牛散/个人大股东）；2026-09-30持股0.8858%",
+   "sources": [
+    "S-KC111-TOP10"
+   ],
+   "cluster": "natural-holder",
+   "importance": 2,
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.8858%（2026-09-30，快查十大流通股东）",
+     "sources": [
+      "S-KC111-TOP10"
+     ]
+    },
+    {
+     "label": "个人风险维度",
+     "value": "爱企查aqc额度不足未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-REGISTRY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-fuxiaotong",
+   "name": "付小铜",
+   "type": "person",
+   "summary": "十大流通股东自然人（牛散/个人大股东）；2026-09-30持股0.4182%",
+   "sources": [
+    "S-KC111-TOP10"
+   ],
+   "cluster": "natural-holder",
+   "importance": 2,
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.4182%（2026-09-30，快查十大流通股东）",
+     "sources": [
+      "S-KC111-TOP10"
+     ]
+    },
+    {
+     "label": "个人风险维度",
+     "value": "爱企查aqc额度不足未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-REGISTRY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-zhangjianping",
+   "name": "章建平",
+   "type": "person",
+   "summary": "十大流通股东自然人（牛散/个人大股东）；2026-03-31（其后退出前十）持股1.9987%",
+   "sources": [
+    "S-KC111-TOP10"
+   ],
+   "cluster": "natural-holder",
+   "importance": 2,
+   "fields": [
+    {
+     "label": "持股",
+     "value": "1.9987%（2026-03-31（其后退出前十），快查十大流通股东）",
+     "sources": [
+      "S-KC111-TOP10"
+     ]
+    },
+    {
+     "label": "个人风险维度",
+     "value": "爱企查aqc额度不足未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-REGISTRY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-liupeixun",
+   "name": "刘培勋",
+   "type": "person",
+   "summary": "董事长、董事；刘培勋。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "董事长、董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-20 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1968年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-20",
+     "title": "董事长、董事（现任/本届）",
+     "text": "包钢集团党委常委、副总经理，兼北方稀土党委书记、董事长；中国稀土行业协会副会长。曾任甘肃稀土新材料董事长、党委书记。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-wanghuiwen",
+   "name": "汪辉文",
+   "type": "person",
+   "summary": "董事、副董事长；汪辉文。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "董事、副董事长",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事、副董事长（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2006-08-12 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1961年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "70000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2006-08-12",
+     "title": "董事、副董事长（现任/本届）",
+     "text": "嘉鑫有限公司副总经理；兼任银泰华盈投资、北京银泰嘉禾创投董事长，银泰证券等董事。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-quyedong",
+   "name": "瞿业栋",
+   "type": "person",
+   "summary": "总经理、董事；瞿业栋。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "总经理、董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总经理、董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2021-01-28 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1975年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "736100.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2021-01-28",
+     "title": "总经理、董事（现任/本届）",
+     "text": "曾任甘肃稀土新材料财务总监、总经理、党委副书记；现任北方稀土董事、总经理、党委副书记，兼北方稀土磁材董事长。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-wuyonggang",
+   "name": "吴永钢",
+   "type": "person",
+   "summary": "首席合规官、董事会秘书、董事；吴永钢。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "首席合规官、董事会秘书、董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "首席合规官、董事会秘书、董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-11-10 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1971年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "644700.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2023-11-10",
+     "title": "首席合规官、董事会秘书、董事（现任/本届）",
+     "text": "曾任包钢集团招标中心主任；现任北方稀土董事、董秘、首席合规官，兼北方嘉轩科技等董事长。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-songling",
+   "name": "宋泠",
+   "type": "person",
+   "summary": "董事、财务总监；宋泠。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "董事、财务总监",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事、财务总监（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-04-07 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1977年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "594900.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-04-07",
+     "title": "董事、财务总监（现任/本届）",
+     "text": "正高级会计师；曾任包钢集团计划财务部副部长；现任北方稀土董事、财务总监，兼多家被投企业董事。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-zhangqingfeng",
+   "name": "张庆峰",
+   "type": "person",
+   "summary": "职工董事；张庆峰。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "职工董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "职工董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-01-16 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1972年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "624800.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-01-16",
+     "title": "职工董事（现任/本届）",
+     "text": "北方稀土党委副书记、工会主席；2026-01由董事转任职工董事，兼北方稀土瑞泓董事长。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-yangzhiqiang",
+   "name": "杨志强",
+   "type": "person",
+   "summary": "董事；杨志强。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-12-10 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1972年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-12-10",
+     "title": "董事（现任/本届）",
+     "text": "包钢集团创新研究院首席技术专家；2025-12起兼北方稀土董事。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-lixiaoyan",
+   "name": "李晓燕",
+   "type": "person",
+   "summary": "董事；李晓燕。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-12-10 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "大专；1964年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "2900.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-12-10",
+     "title": "董事（现任/本届）",
+     "text": "嘉鑫有限公司财务顾问；兼北京嘉鑫世纪投资董事长、银泰证券董事等。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-wangzhaoming",
+   "name": "王昭明",
+   "type": "person",
+   "summary": "董事；王昭明。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-05-14 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1967年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-05-14",
+     "title": "董事（现任/本届）",
+     "text": "包钢集团创新研究院首席业务总监；兼包头稀土研究院、包钢矿业等董事。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-xujiabin",
+   "name": "徐佳宾",
+   "type": "person",
+   "summary": "独立董事；徐佳宾。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "独立董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-12-10 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "博士；1966年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "2900.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-12-10",
+     "title": "独立董事（现任/本届）",
+     "text": "中国人民大学商学院产业经济教授、博导；国家制造强国建设战略咨询委委员。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-wushaopeng",
+   "name": "吴绍朋",
+   "type": "person",
+   "summary": "独立董事；吴绍朋。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "独立董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-03-13 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "博士；1983年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "55400.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-03-13",
+     "title": "独立董事（现任/本届）",
+     "text": "哈尔滨工业大学电气工程及自动化学院长聘教授，教育部青年长江学者；特种电机与飞轮储能研究。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-lixingguo",
+   "name": "李星国",
+   "type": "person",
+   "summary": "独立董事；李星国。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "独立董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2022-07-15 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "博士；1957年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "70000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2022-07-15",
+     "title": "独立董事（现任/本届）",
+     "text": "北京大学化学与分子工程学院教授、博雅特聘教授；氢能、稀土金属与功能材料研究。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-dailu",
+   "name": "戴璐",
+   "type": "person",
+   "summary": "独立董事；戴璐。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "独立董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-03-30 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "博士；1978年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "70000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2023-03-30",
+     "title": "独立董事（现任/本届）",
+     "text": "中国人民大学商学院会计系副教授，中央财经大学-罗格斯商学院联合培养博士；兼沈鼓集团独董。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-yangwenhao",
+   "name": "杨文浩",
+   "type": "person",
+   "summary": "独立董事；杨文浩。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "独立董事",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立董事（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-03-13 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1965年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "55400.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-03-13",
+     "title": "独立董事（现任/本届）",
+     "text": "中国稀土行业协会监事长；曾任甘肃稀土集团董事长、总经理；兼金龙稀土等独董。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-cuilingxiao",
+   "name": "崔凌霄",
+   "type": "person",
+   "summary": "副总经理；崔凌霄。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "副总经理",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总经理（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-09-18 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "博士；1970年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-09-18",
+     "title": "副总经理（现任/本届）",
+     "text": "正高级工程师；现任内蒙古包钢稀土国际贸易有限公司党总支书记、经理、董事。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-xuchenyang",
+   "name": "许晨阳",
+   "type": "person",
+   "summary": "副总经理；许晨阳。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "副总经理",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总经理（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-08-29 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1975年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "596400.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-08-29",
+     "title": "副总经理（现任/本届）",
+     "text": "包钢集团节能环保科技产业有限责任公司党委书记、董事长，兼北方稀土副总经理。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-hanrui",
+   "name": "韩瑞",
+   "type": "person",
+   "summary": "副总经理；韩瑞。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "副总经理",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总经理（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-03-08 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "博士；1985年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查annual_salary字段为空",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-03-08",
+     "title": "副总经理（现任/本届）",
+     "text": "中国钢研钢铁研究总院功能材料研究院院长助理，兼北方稀土副总经理。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-lianhua",
+   "name": "廉华",
+   "type": "person",
+   "summary": "副总经理；廉华。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "副总经理",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总经理（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-04-07 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1975年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "822300.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-04-07",
+     "title": "副总经理（现任/本届）",
+     "text": "北方稀土副总经理，兼北方稀土磁材董事、总经理；北方中鑫安泰、北方招宝磁业等董事长。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p111-zhaozhihua",
+   "name": "赵治华",
+   "type": "person",
+   "summary": "总工程师；赵治华。个人维度仅采公开披露/官方登记。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "role": "总工程师",
+   "cluster": "executive",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总工程师（公开披露/官方登记）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2022-04-14 至 2028-03-12",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1968年生",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "547700.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查held_ratio字段为空，不据此认定无持股",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查aqc个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2022-04-14",
+     "title": "总工程师（现任/本届）",
+     "text": "北方稀土总工程师、技术中心主任；兼淄博灵芝、信丰新利、五原润泽等被投企业董事长。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-CNINFO-111-AR2025"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r111-pen-inv-bgjt",
+   "from": "inv-bgjt",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "穿透持股38.03%",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 38.03,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-pen-inv-cinda",
+   "from": "inv-cinda",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "穿透持股5.5866%",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 5.5866,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-pen-gov-mof",
+   "from": "gov-mof",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "穿透持股3.9832%",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 3.9832,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-pen-hk-hkex",
+   "from": "hk-hkex",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "穿透持股3.5262%",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 3.5262,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-pen-gov-nmg-sasac",
+   "from": "gov-nmg-sasac",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "穿透持股2.8637%",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 2.8637,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-pen-inv-nmg-cap",
+   "from": "inv-nmg-cap",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "穿透持股2.8637%",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 2.8637,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-pen-hk-clear",
+   "from": "hk-clear",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "穿透持股2.7492%",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 2.7492,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-pen-inv-jiayin",
+   "from": "inv-jiayin",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "穿透持股2.55%",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 2.55,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-pen-inv-ccb",
+   "from": "inv-ccb",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "穿透持股1.8102%",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 1.8102,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-people-bgjt",
+   "from": "gov-nmg-people",
+   "to": "inv-bgjt",
+   "type": "ownership",
+   "label": "内蒙古自治区人民政府持包钢集团67.74%",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 67.74,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-people-root",
+   "from": "gov-nmg-people",
+   "to": "co-bfrx",
+   "type": "ownership",
+   "label": "经包钢集团穿透25.7615%（实控）",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 25.7615,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-sasac-cap",
+   "from": "gov-nmg-sasac",
+   "to": "inv-nmg-cap",
+   "type": "ownership",
+   "label": "自治区国资委100%持有内蒙古国有资本运营",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-group-sibling",
+   "from": "inv-bgjt",
+   "to": "inv-bfrx-sub46",
+   "type": "ownership",
+   "label": "包钢集团持包钢股份55.46%（兄弟上市平台）",
+   "sources": [
+    "S-KC111-GROUP"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 55.46,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-cross",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub46",
+   "type": "investment",
+   "label": "北方稀土作为一致行动人持包钢股份0.58%（交叉持股）",
+   "sources": [
+    "S-KC111-REGISTRY",
+    "S-CNINFO-111-AR2025"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 0.58,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv01",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub01",
+   "type": "investment",
+   "label": "北方金龙(包头)稀土有限公司持股51.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 51.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv02",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub02",
+   "type": "investment",
+   "label": "北方招宝磁业(内蒙古)有限公司持股40.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 40.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv03",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub03",
+   "type": "investment",
+   "label": "内蒙古包钢鑫能源有限责任公司持股5.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 5.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv04",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub04",
+   "type": "investment",
+   "label": "北方稀土再生资源(达茂旗)有限责任公司持股100.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv05",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub05",
+   "type": "investment",
+   "label": "内蒙古北方稀土新材料技术创新有限公司持股40.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 40.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv06",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub06",
+   "type": "investment",
+   "label": "内蒙古北方嘉轩科技有限公司持股60.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 60.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv07",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub07",
+   "type": "investment",
+   "label": "包头北方中加特电气有限公司持股49.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 49.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv08",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub08",
+   "type": "investment",
+   "label": "安泰北方科技有限公司持股41.5%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 41.5,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv09",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub09",
+   "type": "investment",
+   "label": "北方稀土瑞泓(包头)新材料科技有限责任公司持股75.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 75.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv10",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub10",
+   "type": "investment",
+   "label": "蒙商银行股份有限公司持股2.08%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 2.08,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv11",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub11",
+   "type": "investment",
+   "label": "国创新材(北京)稀土新材料技术创新中心有限公司持股32.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 32.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv12",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub12",
+   "type": "investment",
+   "label": "国瑞科创稀土功能材料有限公司持股19.14%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 19.14,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv13",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub13",
+   "type": "investment",
+   "label": "内蒙古稀宝通用医疗系统有限公司持股51.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 51.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv14",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub14",
+   "type": "investment",
+   "label": "江苏新稀捷科技有限公司持股100.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv15",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub15",
+   "type": "investment",
+   "label": "铁融国际融资租赁(天津)有限责任公司持股36.7449%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 36.7449,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv16",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub16",
+   "type": "investment",
+   "label": "北方中鑫安泰新材料(内蒙古)有限公司持股51.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 51.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv17",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub17",
+   "type": "investment",
+   "label": "内蒙古希捷环保科技有限责任公司持股45.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 45.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv18",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub18",
+   "type": "investment",
+   "label": "包头市新达茂稀土有限公司持股20.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 20.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv19",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub19",
+   "type": "investment",
+   "label": "包头稀土产品交易所有限公司持股44.56%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 44.56,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv20",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub20",
+   "type": "investment",
+   "label": "包钢集团财务有限责任公司持股8.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 8.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv21",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub21",
+   "type": "investment",
+   "label": "北方稀土(全南)科技有限公司持股100.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv22",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub22",
+   "type": "investment",
+   "label": "包头市稀宝博为医疗系统有限公司持股40.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 40.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv23",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub23",
+   "type": "investment",
+   "label": "包头高新稀土产业开发有限公司持股未披露%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": null,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv24",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub24",
+   "type": "investment",
+   "label": "内蒙古林峰科技有限公司持股10.2564%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 10.2564,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv25",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub25",
+   "type": "investment",
+   "label": "内蒙古包钢稀土国际贸易有限公司持股55.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 55.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv26",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub26",
+   "type": "investment",
+   "label": "包头市华星稀土科技有限责任公司持股53.0201%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 53.0201,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv27",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub27",
+   "type": "investment",
+   "label": "内蒙古航天金峡化工有限责任公司持股5.0663%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 5.0663,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv28",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub28",
+   "type": "investment",
+   "label": "包钢集团节能环保科技产业有限责任公司持股41.0001%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 41.0001,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv29",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub29",
+   "type": "investment",
+   "label": "北方稀土生一伦高科技有限公司持股10.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 10.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv30",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub30",
+   "type": "investment",
+   "label": "包头科日稀土材料有限公司持股50.5%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 50.5,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv31",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub31",
+   "type": "investment",
+   "label": "甘肃稀土新材料股份有限公司持股48.2634%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 48.2634,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv32",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub32",
+   "type": "investment",
+   "label": "包头昭和稀土高科新材料有限公司持股30.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 30.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv33",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub33",
+   "type": "investment",
+   "label": "包钢神马建筑安装有限责任公司持股100.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv34",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub34",
+   "type": "investment",
+   "label": "包头瑞鑫稀土金属材料股份有限公司持股52.8689%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 52.8689,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv35",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub35",
+   "type": "investment",
+   "label": "包头市京瑞新材料有限公司持股30.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 30.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv36",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub36",
+   "type": "investment",
+   "label": "四会市达博文实业有限公司持股49.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 49.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv37",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub37",
+   "type": "investment",
+   "label": "包头华美稀土高科有限公司持股100.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv38",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub38",
+   "type": "investment",
+   "label": "五原县润泽稀土有限责任公司持股34.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 34.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv39",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub39",
+   "type": "investment",
+   "label": "信丰县包钢新利稀土有限责任公司持股47.9979%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 47.9979,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv40",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub40",
+   "type": "investment",
+   "label": "包头市金蒙稀土有限责任公司持股34.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 34.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv41",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub41",
+   "type": "investment",
+   "label": "内蒙古稀奥科镍氢动力电池有限公司持股100.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv42",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub42",
+   "type": "investment",
+   "label": "内蒙古稀奥科镍氢电池极板有限公司持股100.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv43",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub43",
+   "type": "investment",
+   "label": "内蒙古稀奥科贮氢合金有限公司持股100.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv44",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub44",
+   "type": "investment",
+   "label": "福建省金龙稀土股份有限公司持股3.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 3.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv45",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub45",
+   "type": "investment",
+   "label": "淄博包钢灵芝稀土高科技股份有限公司持股36.0526%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 36.0526,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv46",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub46",
+   "type": "investment",
+   "label": "内蒙古包钢钢联股份有限公司持股0.58%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 0.58,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv47",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub47",
+   "type": "investment",
+   "label": "内蒙古北方稀土磁性材料有限责任公司持股66.9049%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 66.9049,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv48",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub48",
+   "type": "investment",
+   "label": "包头市飞达稀土有限责任公司持股34.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 34.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv49",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub49",
+   "type": "investment",
+   "label": "包头天骄清美稀土抛光粉有限公司持股65.0004%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 65.0004,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv50",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub50",
+   "type": "investment",
+   "label": "包头市红天宇稀土金属冶炼有限责任公司持股34.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 34.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv51",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub51",
+   "type": "investment",
+   "label": "内蒙古包钢和发稀土有限公司持股51.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 51.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv52",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub52",
+   "type": "investment",
+   "label": "包头稀土研究院持股53.3605%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 53.3605,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r-bfrx-inv53",
+   "from": "co-bfrx",
+   "to": "inv-bfrx-sub53",
+   "type": "investment",
+   "label": "珠海胜远公司持股100.0%",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 100.0,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "r111-nat-p111-wangbin",
+   "from": "p111-wangbin",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "自然人持股0.8858%（2026-09-30）",
+   "sources": [
+    "S-KC111-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 0.8858,
+   "date": "2026-09-30"
+  },
+  {
+   "id": "r111-nat-p111-fuxiaotong",
+   "from": "p111-fuxiaotong",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "自然人持股0.4182%（2026-09-30）",
+   "sources": [
+    "S-KC111-TOP10"
+   ],
+   "nature": "capital",
+   "status": "current",
+   "percent": 0.4182,
+   "date": "2026-09-30"
+  },
+  {
+   "id": "r111-nat-p111-zhangjianping",
+   "from": "p111-zhangjianping",
+   "to": "co-bfrx",
+   "type": "investment",
+   "label": "自然人持股1.9987%（2026-03-31（其后退出前十））",
+   "sources": [
+    "S-KC111-TOP10"
+   ],
+   "nature": "capital",
+   "status": "historical",
+   "percent": 1.9987,
+   "date": "2026-03-31"
+  },
+  {
+   "id": "r111-emp-p111-liupeixun",
+   "from": "p111-liupeixun",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "刘培勋·董事长、董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-06-20"
+  },
+  {
+   "id": "r111-emp-p111-wanghuiwen",
+   "from": "p111-wanghuiwen",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "汪辉文·董事、副董事长",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2006-08-12"
+  },
+  {
+   "id": "r111-emp-p111-quyedong",
+   "from": "p111-quyedong",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "瞿业栋·总经理、董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2021-01-28"
+  },
+  {
+   "id": "r111-emp-p111-wuyonggang",
+   "from": "p111-wuyonggang",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "吴永钢·首席合规官、董事会秘书、董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2023-11-10"
+  },
+  {
+   "id": "r111-emp-p111-songling",
+   "from": "p111-songling",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "宋泠·董事、财务总监",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-04-07"
+  },
+  {
+   "id": "r111-emp-p111-zhangqingfeng",
+   "from": "p111-zhangqingfeng",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "张庆峰·职工董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2026-01-16"
+  },
+  {
+   "id": "r111-emp-p111-yangzhiqiang",
+   "from": "p111-yangzhiqiang",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "杨志强·董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2025-12-10"
+  },
+  {
+   "id": "r111-emp-p111-lixiaoyan",
+   "from": "p111-lixiaoyan",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "李晓燕·董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2025-12-10"
+  },
+  {
+   "id": "r111-emp-p111-wangzhaoming",
+   "from": "p111-wangzhaoming",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "王昭明·董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-05-14"
+  },
+  {
+   "id": "r111-emp-p111-xujiabin",
+   "from": "p111-xujiabin",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "徐佳宾·独立董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2025-12-10"
+  },
+  {
+   "id": "r111-emp-p111-wushaopeng",
+   "from": "p111-wushaopeng",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "吴绍朋·独立董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2025-03-13"
+  },
+  {
+   "id": "r111-emp-p111-lixingguo",
+   "from": "p111-lixingguo",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "李星国·独立董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2022-07-15"
+  },
+  {
+   "id": "r111-emp-p111-dailu",
+   "from": "p111-dailu",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "戴璐·独立董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2023-03-30"
+  },
+  {
+   "id": "r111-emp-p111-yangwenhao",
+   "from": "p111-yangwenhao",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "杨文浩·独立董事",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2025-03-13"
+  },
+  {
+   "id": "r111-emp-p111-cuilingxiao",
+   "from": "p111-cuilingxiao",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "崔凌霄·副总经理",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2026-09-18"
+  },
+  {
+   "id": "r111-emp-p111-xuchenyang",
+   "from": "p111-xuchenyang",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "许晨阳·副总经理",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-08-29"
+  },
+  {
+   "id": "r111-emp-p111-hanrui",
+   "from": "p111-hanrui",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "韩瑞·副总经理",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-03-08"
+  },
+  {
+   "id": "r111-emp-p111-lianhua",
+   "from": "p111-lianhua",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "廉华·副总经理",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2024-04-07"
+  },
+  {
+   "id": "r111-emp-p111-zhaozhihua",
+   "from": "p111-zhaozhihua",
+   "to": "co-bfrx",
+   "type": "employment",
+   "label": "赵治华·总工程师",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "nature": "business",
+   "status": "current",
+   "date": "2022-04-14"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KC111-REGISTRY",
+   "title": "同花顺快查：企业归一/工商登记/穿透股东/对外投资/集团成员/董监高/十大股东（2026-12-05取数）",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-CNINFO-111-AR2025",
+   "title": "中国北方稀土(集团)高科技股份有限公司2025年度报告（巨潮资讯）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225118607.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-WEB-111-WSCN",
+   "title": "华尔街见闻：稀土量价齐升，北方稀土2025年营收创历史新高",
+   "url": "https://wallstreetcn.com/articles/3770254",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-DB-111-MKT",
+   "title": "本地行情库 market.duckdb 实测：2019-2026年度序列/流动性/beta/相关系数（计算窗口2024-01-03至2026-11-20,n=697）",
+   "url": "#source-DB-111-MKT",
+   "kind": "analysis",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC111-GROUP",
+   "title": "快查集团成员（239家，含上市平台标识）",
+   "url": "#source-KC111-GROUP",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC111-PEN",
+   "title": "快查穿透股东（62条，逐层投资链）",
+   "url": "#source-KC111-PEN",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC111-TOP10",
+   "title": "快查十大股东/十大流通股东（2025-12-31至2026-09-30四期）",
+   "url": "#source-KC111-TOP10",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC111-DJG",
+   "title": "快查上市企业董监高（19人，姓名/职务/任职起止/学历/履历/薪酬/持股）",
+   "url": "#source-KC111-DJG",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC111-UBO",
+   "title": "快查最终受益人（刘培勋，人事财务控制人口径）",
+   "url": "#source-KC111-UBO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-KC111-PLEDGE",
+   "title": "快查股权质押（出质标的U口径，返回0条：未发现公开质押登记）",
+   "url": "#source-KC111-PLEDGE",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-600111-SINA",
+   "title": "北方稀土2025年度报告全文（公告镜像）",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600111&id=12108527",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "src_type": "official",
+   "publisher": "新浪财经公告镜像",
+   "published_at": "2026-04-18",
+   "locator": "主要会计数据",
+   "excerpt": "营业收入42,563,083,233.34元（425.63亿元），2024年32,966,314,898.03元。"
+  },
+  {
+   "id": "S-600111-CLS",
+   "title": "北方稀土预计前三季度净利润同比增长135%-139%",
+   "url": "https://m.cls.cn/detail/2502311",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "src_type": "media",
+   "publisher": "财联社",
+   "published_at": "2026-10-12",
+   "locator": "业绩预告正文",
+   "excerpt": "预计2026年前三季度归母净利润36.20亿元至36.80亿元，同比+134.95%至+138.84%。"
+  },
+  {
+   "id": "S-600111-INEN",
+   "title": "北方稀土2026前三季度业绩预增公告",
+   "url": "https://wind.in-en.com/html/wind-2471035.shtml",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "src_type": "media",
+   "publisher": "国际能源网",
+   "published_at": "2026-10-12",
+   "locator": "预增公告转载",
+   "excerpt": "归母净利36.2亿至36.8亿元，同比大幅增加134.95%到138.84%。"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f111-control",
+   "title": "自治区国资穿透控股：包钢集团38.03%→自治区人民政府25.7615%",
+   "text": "包头钢铁(集团)直接持股38.03%；内蒙古自治区人民政府持包钢集团67.74%，穿透25.7615%为终极控制方；自治区国资委经内蒙古国有资本运营(100%→包钢7.53%)另穿透2.8637%。",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-TOP10",
+    "S-CNINFO-111-AR2025"
+   ],
+   "entity_ids": [
+    "co-bfrx",
+    "inv-bgjt",
+    "gov-nmg-people",
+    "gov-nmg-sasac"
+   ]
+  },
+  {
+   "id": "f111-finchain",
+   "title": "金融资本间接持股：中信金融资产5.5866%、财政部3.9832%、港交所3.5262%",
+   "text": "中信金融资产管理持包钢集团14.69%穿透5.5866%；财政部经工银投资/保险保障基金/中国人寿/中信集团等多条链穿透3.9832%；香港交易及结算所经中央结算两链条穿透3.5262%。均为链上穿透值，非直接股东。",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "entity_ids": [
+    "co-bfrx",
+    "inv-cinda",
+    "gov-mof",
+    "hk-hkex"
+   ]
+  },
+  {
+   "id": "f111-ubo",
+   "title": "最终受益人为董事长刘培勋（人事财务控制人口径，非>25%自然人）",
+   "text": "快查最终受益人仅1条：刘培勋， benefit_type=人事财务控制人/法定代表人/关键管理人员，judgement_reason明确未识别拥有或超25%股权或表决权的自然人。",
+   "sources": [
+    "S-KC111-UBO",
+    "S-KC111-DJG"
+   ],
+   "entity_ids": [
+    "co-bfrx",
+    "p111-liupeixun"
+   ]
+  },
+  {
+   "id": "f111-invest",
+   "title": "对外投资全量53条（分页50+3）含金融牌照与交叉持股",
+   "text": "快查对外投资total=53：产业子公司与研发平台为主；金融牌照含蒙商银行2.08%、包钢集团财务8%、铁融国际融资租赁36.7449%；持包钢股份0.58%构成兄弟公司交叉持股；包钢稀土研究院53.3605%、北方磁材66.9049%、华美稀土100%。",
+   "sources": [
+    "S-KC111-REGISTRY",
+    "S-CNINFO-111-AR2025"
+   ],
+   "entity_ids": [
+    "co-bfrx",
+    "inv-bfrx-sub10",
+    "inv-bfrx-sub20",
+    "inv-bfrx-sub46"
+   ]
+  },
+  {
+   "id": "f111-group",
+   "title": "包钢集团239家成员中两家上市平台：包钢股份55.46%与北方稀土38.03%",
+   "text": "快查集团成员total=239；is_listing=1者含内蒙古包钢钢联(包钢股份)55.46%与本公司38.03%；其余为矿业/财务/国贸等未上市平台。",
+   "sources": [
+    "S-KC111-GROUP"
+   ],
+   "entity_ids": [
+    "co-bfrx",
+    "inv-bgjt",
+    "inv-bfrx-sub46"
+   ]
+  },
+  {
+   "id": "f111-holders",
+   "title": "十大股东类型拆分（2026Q3）：国资38.03%+北向2.74%+境外法人2.55%+自然人+ETF",
+   "text": "十大流通股东：一般法人包钢集团38.03%、香港中央结算2.7362%、嘉鑫(香港)2.5523%；自然人王斌0.8858%、付小铜0.4182%；证券投资基金约2.9%(南方有色0.8161/嘉实稀土0.6256/万家工业0.4238/天弘0.3456/华夏0.3044)。章建平2026Q1曾持1.9987%后退出前十。",
+   "sources": [
+    "S-KC111-TOP10"
+   ],
+   "entity_ids": [
+    "co-bfrx",
+    "inv-bgjt",
+    "hk-clear",
+    "inv-jiayin",
+    "p111-wangbin"
+   ]
+  },
+  {
+   "id": "f111-market",
+   "title": "八年序列与量化指标（只记录数据与窗口）",
+   "text": "2019-2026年末股价10.84/13.09/45.80/25.05/19.34/21.22/46.12/31.91元；PE 59.2/71.7/47.9/13.7/25.6/55.0/77.9/26.5；PB 4.13/4.72/12.40/4.96/3.38/3.51/6.98/4.15；股息率0.46/null/0.15/1.78/0.88/0.33/0.08/0.41%。流动性(近120日)：日均成交27.79亿元、换手1.771%、流通市值1958亿元。相对沪深300：beta=1.2565、相关系数=0.5228，窗口2024-01-03至2026-11-20，n=697。",
+   "sources": [
+    "S-DB-111-MKT"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "id": "f111-fin",
+   "title": "2025经营与关联交易两源交叉",
+   "text": "2025营收425.63亿元(+29.11%)、归母净利22.51亿元(+124.17%)、利润总额38.44亿元(+84.2%)、ROE 9.56%、拟每股派0.13元(合计约4.70亿元、分红率20.88%)；工业330.87亿/商业77.94亿/环保14.70亿。向关联方包钢股份采购稀土精矿合同120亿元(含税)、本年履行94.17亿元。年报与权威媒体一致。",
+   "sources": [
+    "S-CNINFO-111-AR2025",
+    "S-WEB-111-WSCN",
+    "S-KC111-REGISTRY"
+   ],
+   "entity_ids": [
+    "co-bfrx",
+    "inv-bfrx-sub46"
+   ]
+  },
+  {
+   "id": "f111-privacy",
+   "title": "隐私边界声明",
+   "text": "个人维度仅采公开披露与官方登记（董监高法定披露、工商任职、公开履历与权威报道），逐条挂来源与访问日；未采集证件号、住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容与非公开健康/财务信息；敏感判断标candidate待核。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f111-gap",
+   "title": "数据边界与缺口",
+   "text": "工商登记股东仅2类历史发起人（无限售61.0835%/限售38.9165%），非当期结构；股东户数未取得；董监高held_ratio/部分annual_salary为空；快查股权质押返回0条（未发现公开登记，非确定无质押）；境外层仅嘉鑫(香港)2.55%与香港结算2.74%，对外投资无香港/开曼主体，BVI/开曼SPV不公开即边界。",
+   "sources": [
+    "S-KC111-REGISTRY",
+    "S-KC111-TOP10",
+    "S-KC111-PLEDGE"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-deep-600111-1",
+   "title": "稀土量价齐升推动2025业绩翻倍",
+   "text": "营收425.63亿元同比+29.11%，归母净利22.51亿元同比+124.17%，ROE 9.56%，创历史新高。",
+   "sources": [
+    "S-CNINFO-111-AR2025",
+    "S-WEB-111-WSCN"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600111-2",
+   "title": "2026前三季度预增134.95%–138.84%",
+   "text": "预计归母净利36.20–36.80亿元，稀土产品价格高位震荡。",
+   "sources": [
+    "S-600111-CLS",
+    "S-600111-INEN"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600111-3",
+   "title": "金融资本经包钢集团多层间接持股",
+   "text": "中信5.5866%、财政部3.9832%、港交所3.5262%均为链上穿透值。",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600111-4",
+   "title": "对外投资53家含三张金融牌照",
+   "text": "蒙商银行2.08%、包钢财务8%、铁融租赁36.7449%，另包钢股份0.58%交叉持股。",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-GROUP"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600111-5",
+   "title": "关联交易构成资源闭环",
+   "text": "包钢股份精矿合同120亿元、履行94.17亿元；包钢系两上市平台分工明确。",
+   "sources": [
+    "S-CNINFO-111-AR2025",
+    "S-KC111-GROUP"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600111-6",
+   "title": "隐私与质押边界",
+   "text": "董监高风险维度未取得（非无记录）；质押U口径返回0条，为未发现公开登记。",
+   "sources": [
+    "S-KC111-DJG",
+    "S-KC111-PLEDGE"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "sections": [
+  {
+   "id": "section-capital-600111",
+   "title": "资本与股东结构",
+   "kicker": "CAPITAL",
+   "intro": "自治区国资经包钢集团绝对控股，金融资本经集团多层间接持股，口径逐值并列。",
+   "blocks": [
+    {
+     "title": "向上穿透：包钢集团与自治区政府",
+     "text": "包头钢铁（集团）直接持股38.03%；内蒙古自治区人民政府持包钢集团67.74%，穿透25.7615%为终极控制方；自治区国资委经内蒙古国有资本运营（100%→包钢7.53%）另穿透2.8637%。金融资本经包钢集团间接持股：中信金融资产14.69%穿透5.5866%、财政部经多条链穿透3.9832%、港交所经中央结算两链条穿透3.5262%，均为链上穿透值而非直接股东。",
+     "sources": [
+      "S-KC111-PEN",
+      "S-KC111-TOP10",
+      "S-KC111-REGISTRY"
+     ],
+     "entity_ids": [
+      "co-bfrx",
+      "inv-bgjt",
+      "gov-nmg-people",
+      "inv-cinda"
+     ]
+    },
+    {
+     "title": "十大股东类型拆分（2026Q3）",
+     "text": "国资包钢集团38.03%；北向香港中央结算2.7362%；境外法人嘉鑫（香港）2.5523%；自然人王斌0.8858%、付小铜0.4182%；证券投资基金约2.9%（南方有色0.8161/嘉实稀土0.6256/万家工业0.4238/天弘0.3456/华夏0.3044）。章建平2026Q1曾持1.9987%后退出前十。",
+     "sources": [
+      "S-KC111-TOP10"
+     ],
+     "entity_ids": [
+      "co-bfrx",
+      "hk-clear",
+      "inv-jiayin",
+      "p111-wangbin"
+     ]
+    },
+    {
+     "title": "最终受益人与质押边界",
+     "text": "快查最终受益人仅1条：刘培勋，benefit_type=人事财务控制人/法定代表人/关键管理人员，明确未识别拥有或超25%股权/表决权的自然人。快查股权质押（U口径）返回0条，为未发现公开质押登记，非确定无质押。",
+     "sources": [
+      "S-KC111-UBO",
+      "S-KC111-PLEDGE"
+     ],
+     "entity_ids": [
+      "co-bfrx",
+      "p111-liupeixun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-business-600111",
+   "title": "业务与利润结构",
+   "kicker": "BUSINESS",
+   "intro": "轻稀土龙头：资源+冶炼分离一体化，量价齐升驱动2025业绩翻倍。",
+   "blocks": [
+    {
+     "title": "2025经营与分红",
+     "text": "2025年营业收入425.63亿元（42,563,083,233.34元），同比+29.11%，创历史新高；归母净利润22.51亿元，同比+124.17%；加权ROE升至9.56%；拟每股派0.13元，合计约4.70亿元，分红率20.88%。分板块：工业330.87亿、商业77.94亿、环保14.70亿。年报与华尔街见闻一致。",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-600111-SINA",
+      "S-WEB-111-WSCN"
+     ],
+     "entity_ids": [
+      "co-bfrx"
+     ]
+    },
+    {
+     "title": "关联交易与资源闭环",
+     "text": "向关联方包钢股份采购稀土精矿合同120亿元（含税），本年履行94.17亿元；构成包钢系资源—冶炼—材料闭环。集团成员239家中两家上市平台：包钢股份55.46%与北方稀土38.03%。对外投资53家含蒙商银行2.08%、包钢集团财务8%、铁融国际融资租赁36.7449%、包钢股份0.58%交叉持股。",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-KC111-GROUP",
+      "S-KC111-PEN"
+     ],
+     "entity_ids": [
+      "co-bfrx",
+      "inv-bgjt"
+     ]
+    },
+    {
+     "title": "8年估值与流动性序列（只记数据）",
+     "text": "年末收盘价/PE/PB/股息率来自本地DuckDB实测；近120交易日日均成交额27.79亿元、换手1.771%、流通市值1958亿元。beta=1.2565、相关系数0.5228（n=697，对沪深300），仅为客观计算。",
+     "sources": [
+      "S-DB-111-MKT"
+     ],
+     "entity_ids": [
+      "co-bfrx"
+     ],
+     "table": {
+      "headers": [
+       "年份",
+       "年末价",
+       "PE",
+       "PB",
+       "股息率%",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "10.84",
+         "59.2",
+         "4.1287",
+         "0.4613"
+        ],
+        "sources": [
+         "S-DB-111-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "13.09",
+         "71.7",
+         "4.7218",
+         "None"
+        ],
+        "sources": [
+         "S-DB-111-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "45.8",
+         "47.9",
+         "12.4006",
+         "0.1521"
+        ],
+        "sources": [
+         "S-DB-111-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "25.05",
+         "13.7",
+         "4.9584",
+         "1.7764"
+        ],
+        "sources": [
+         "S-DB-111-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "19.34",
+         "25.6",
+         "3.3792",
+         "0.879"
+        ],
+        "sources": [
+         "S-DB-111-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "21.22",
+         "55.0",
+         "3.5089",
+         "0.3299"
+        ],
+        "sources": [
+         "S-DB-111-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "46.12",
+         "77.9",
+         "6.9803",
+         "0.0759"
+        ],
+        "sources": [
+         "S-DB-111-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "31.91",
+         "26.5",
+         "4.1471",
+         "0.4074"
+        ],
+        "sources": [
+         "S-DB-111-MKT"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "section-control-600111",
+   "title": "控制链与关键人",
+   "kicker": "PEOPLE",
+   "intro": "央企/自治区治理：董监高19人法定披露，隐私字段不采。",
+   "blocks": [
+    {
+     "title": "董事长与经理层",
+     "text": "刘培勋任董事长、董事（2024-06-20至2028-03-12），硕士、1968年生，薪酬与直接持股快查字段为空（非无记录），标candidate；瞿业栋任总经理、董事（2021-01-28起），薪酬73.61万元；汪辉文副董事长薪酬7万元；廉华副总经理薪酬82.23万元。现任期为2028-03-12止。",
+     "sources": [
+      "S-KC111-DJG"
+     ],
+     "entity_ids": [
+      "p111-liupeixun",
+      "p111-quyedong",
+      "p111-lianhua"
+     ]
+    },
+    {
+     "title": "董监高持股与风险维度",
+     "text": "19人中多数held_ratio为空，不据此认定无持股；部分annual_salary为空。爱企查个人风险接口额度不足，风险维度均未取得（非无记录），标candidate。十大流通股东自然人王斌0.8858%、付小铜0.4182%为二级市场持股，与董监高身份无关。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-KC111-TOP10"
+     ],
+     "entity_ids": [
+      "p111-wangbin",
+      "p111-fuxiaotong"
+     ]
+    },
+    {
+     "title": "隐私边界",
+     "text": "个人维度仅采公开披露与官方登记（董监高法定披露、工商任职、公开履历与权威报道），逐条挂来源与访问日；未采集证件号、住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容与非公开健康/财务信息。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-KC111-UBO"
+     ],
+     "entity_ids": [
+      "p111-liupeixun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-events-600111",
+   "title": "资本运作与事件",
+   "kicker": "EVENTS",
+   "intro": "稀土精矿关联采购、金融牌照与业绩预增构成资本与事件主线。",
+   "blocks": [
+    {
+     "title": "对外投资53家与金融牌照",
+     "text": "快查对外投资total=53（分页50+3）：产业子公司与研发平台为主；金融牌照含蒙商银行2.08%、包钢集团财务8%、铁融国际融资租赁36.7449%；持包钢股份0.58%构成兄弟公司交叉持股；包钢稀土研究院53.3605%、北方磁材66.9049%、华美稀土100%。",
+     "sources": [
+      "S-KC111-PEN",
+      "S-KC111-REGISTRY"
+     ],
+     "entity_ids": [
+      "co-bfrx",
+      "inv-bgjt"
+     ]
+    },
+    {
+     "title": "2026业绩预增",
+     "text": "2026年前三季度业绩预增公告：预计归母净利润36.20亿元至36.80亿元，同比+134.95%至+138.84%；主要稀土产品价格整体呈高位震荡态势。只记录公告数据，不作价格预测。",
+     "sources": [
+      "S-600111-CLS",
+      "S-600111-INEN"
+     ],
+     "entity_ids": [
+      "co-bfrx"
+     ]
+    },
+    {
+     "title": "披露与人口径事件",
+     "text": "2026-01-16张庆峰转任职工董事、2026-03-31章建平进入前十、2026-09-18崔凌霄任副总经理、2026-09-30股东快照、2026-10-12业绩预增公告；董监高多数于2028-03-12任满。",
+     "sources": [
+      "S-KC111-DJG",
+      "S-KC111-TOP10",
+      "S-600111-CLS"
+     ],
+     "entity_ids": [
+      "co-bfrx",
+      "p111-zhangqingfeng",
+      "p111-cuilingxiao"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-600111-1",
+   "question": "谁最终控制北方稀土？为何说包钢集团38.03%而自治区政府25.7615%？",
+   "answer": "包头钢铁（集团）直接持股38.03%；内蒙古自治区人民政府持包钢集团67.74%，穿透25.7615%为终极控制方；国资委经内蒙古国有资本运营另穿透2.8637%。各层比例逐字引用，不相乘还原。",
+   "why_it_matters": "稀土为战略资源，控制权归属决定产能、配额与关联交易定价的政策约束。",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-REGISTRY",
+    "S-KC111-TOP10"
+   ],
+   "evidence": [
+    {
+     "text": "包钢38.03%；自治区政府穿透25.7615%；国资委另2.8637%。",
+     "sources": [
+      "S-KC111-PEN",
+      "S-KC111-REGISTRY",
+      "S-KC111-TOP10"
+     ],
+     "entity_ids": [
+      "inv-bgjt",
+      "gov-nmg-people",
+      "co-bfrx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600111-2",
+   "question": "中信金融资产/财政部/港交所是否直接持股？",
+   "answer": "否。中信金融资产持包钢集团14.69%穿透5.5866%；财政部经工银投资/保险保障基金/中国人寿/中信集团等多条链穿透3.9832%；港交所经中央结算两链条穿透3.5262%，均为链上穿透值而非直接股东。",
+   "why_it_matters": "把链上穿透误作直接持股会虚增金融机构对上市公司的表决权。",
+   "sources": [
+    "S-KC111-PEN"
+   ],
+   "evidence": [
+    {
+     "text": "5.5866%/3.9832%/3.5262%均为穿透终值。",
+     "sources": [
+      "S-KC111-PEN"
+     ],
+     "entity_ids": [
+      "inv-cinda",
+      "gov-mof",
+      "hk-hkex"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600111-3",
+   "question": "最终受益人为何是董事长刘培勋而非持股自然人？",
+   "answer": "快查最终受益人仅1条：刘培勋，benefit_type=人事财务控制人/法定代表人/关键管理人员，judgement_reason明确未识别拥有或超25%股权或表决权的自然人。",
+   "why_it_matters": "国企最终受益人按控制人认定而非股权，误用>25%规则会得出错误结论。",
+   "sources": [
+    "S-KC111-UBO"
+   ],
+   "evidence": [
+    {
+     "text": "人事财务控制人口径，未识别>25%自然人。",
+     "sources": [
+      "S-KC111-UBO"
+     ],
+     "entity_ids": [
+      "p111-liupeixun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600111-4",
+   "question": "2025业绩翻倍的核心驱动是什么？",
+   "answer": "2025营收425.63亿元同比+29.11%、归母净利22.51亿元同比+124.17%，利润总额与ROE显著提升；年报与华尔街见闻指向稀土量价齐升；分板块工业330.87亿/商业77.94亿/环保14.70亿。",
+   "why_it_matters": "量价齐升 drivers 决定盈利可持续性判断，不能只报净利增幅。",
+   "sources": [
+    "S-CNINFO-111-AR2025",
+    "S-600111-SINA",
+    "S-WEB-111-WSCN"
+   ],
+   "evidence": [
+    {
+     "text": "营收+29.11%，归母净利+124.17%，ROE 9.56%。",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-600111-SINA",
+      "S-WEB-111-WSCN"
+     ],
+     "entity_ids": [
+      "co-bfrx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600111-5",
+   "question": "与包钢股份的稀土精矿关联交易如何定价与规模？",
+   "answer": "向关联方包钢股份采购稀土精矿合同120亿元（含税），本年履行94.17亿元；为包钢系资源—冶炼闭环的制度化安排。",
+   "why_it_matters": "关联采购定价直接影响成本与少数股东利益，是稀土一体化模式的核心观察点。",
+   "sources": [
+    "S-CNINFO-111-AR2025",
+    "S-WEB-111-WSCN"
+   ],
+   "evidence": [
+    {
+     "text": "合同120亿元、履行94.17亿元。",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-WEB-111-WSCN"
+     ],
+     "entity_ids": [
+      "co-bfrx",
+      "inv-bgjt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600111-6",
+   "question": "股权质押与境外层是否可达？",
+   "answer": "快查股权质押（U口径）返回0条，为未发现公开质押登记，非确定无质押；境外层仅嘉鑫（香港）2.55%与香港结算2.74%，对外投资无香港/开曼主体，BVI/开曼SPV不公开即边界。",
+   "why_it_matters": "明确『未发现』与『确定无』的区别，避免把数据边界写成事实结论。",
+   "sources": [
+    "S-KC111-PLEDGE",
+    "S-KC111-TOP10",
+    "S-KC111-PEN"
+   ],
+   "evidence": [
+    {
+     "text": "质押返回0条；境外仅两主体。",
+     "sources": [
+      "S-KC111-PLEDGE",
+      "S-KC111-TOP10",
+      "S-KC111-PEN"
+     ],
+     "entity_ids": [
+      "co-bfrx",
+      "inv-jiayin"
+     ]
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-600111-1",
+   "title": "包钢系控制链档案",
+   "intro": "自治区政府—包钢集团—北方稀土与金融资本间接链。",
+   "entity_ids": [
+    "gov-nmg-people",
+    "inv-bgjt",
+    "co-bfrx",
+    "inv-cinda"
+   ],
+   "source_ids": [
+    "S-KC111-PEN",
+    "S-KC111-REGISTRY",
+    "S-KC111-TOP10",
+    "S-KC111-UBO"
+   ],
+   "blocks": [
+    {
+     "title": "控制链",
+     "text": "自治区政府持包钢集团67.74%→穿透上市公司25.7615%；包钢集团直接38.03%；国资委另穿透2.8637%。",
+     "sources": [
+      "S-KC111-PEN",
+      "S-KC111-REGISTRY"
+     ]
+    },
+    {
+     "title": "金融资本",
+     "text": "中信金融资产5.5866%、财政部3.9832%、港交所3.5262%均为链上穿透值。",
+     "sources": [
+      "S-KC111-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-600111-2",
+   "title": "稀土业务与关联交易档案",
+   "intro": "量价齐升、精矿关联采购与金融牌照。",
+   "entity_ids": [
+    "co-bfrx",
+    "inv-bgjt"
+   ],
+   "source_ids": [
+    "S-CNINFO-111-AR2025",
+    "S-600111-SINA",
+    "S-WEB-111-WSCN",
+    "S-KC111-GROUP"
+   ],
+   "blocks": [
+    {
+     "title": "2025业绩",
+     "text": "营收425.63亿元/+29.11%，归母净利22.51亿元/+124.17%，ROE 9.56%。",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-WEB-111-WSCN"
+     ]
+    },
+    {
+     "title": "关联交易",
+     "text": "包钢股份精矿合同120亿元、履行94.17亿元；集团两上市平台包钢股份55.46%与北方稀土38.03%。",
+     "sources": [
+      "S-CNINFO-111-AR2025",
+      "S-KC111-GROUP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-600111-3",
+   "title": "关键人与事件档案",
+   "intro": "董监高19人、业绩预增与隐私边界。",
+   "entity_ids": [
+    "co-bfrx",
+    "p111-liupeixun",
+    "p111-quyedong"
+   ],
+   "source_ids": [
+    "S-KC111-DJG",
+    "S-600111-CLS",
+    "S-600111-INEN"
+   ],
+   "blocks": [
+    {
+     "title": "董监高",
+     "text": "刘培勋董事长（2024-06-20起）、瞿业栋总经理（2021-01-28起）；多数held_ratio为空，candidate。",
+     "sources": [
+      "S-KC111-DJG"
+     ]
+    },
+    {
+     "title": "事件",
+     "text": "2026-10-12预增公告：前三季度归母36.20–36.80亿元，同比+134.95%~+138.84%。",
+     "sources": [
+      "S-600111-CLS",
+      "S-600111-INEN"
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1997-09-12",
+   "title": "北方稀土成立",
+   "text": "中国北方稀土（集团）高科技股份有限公司成立。",
+   "sources": [
+    "S-KC111-REGISTRY"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2006-08-12",
+   "title": "汪辉文任副董事长",
+   "text": "本届任期至2028-03-12。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2021-01-28",
+   "title": "瞿业栋任总经理",
+   "text": "任期至2028-03-12。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2024-06-20",
+   "title": "刘培勋任董事长",
+   "text": "本届任期至2028-03-12。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2025-03-13",
+   "title": "独立董事换届",
+   "text": "吴绍朋、杨文浩等任期起始。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2025-12-10",
+   "title": "董事会增补",
+   "text": "杨志强、李晓燕、徐佳宾等任期起始。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "2025年度业绩",
+   "text": "营收425.63亿元，归母净利22.51亿元。",
+   "sources": [
+    "S-CNINFO-111-AR2025",
+    "S-600111-SINA"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2026-01-16",
+   "title": "张庆峰转任职工董事",
+   "text": "任期至2028-03-12。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2026-03-31",
+   "title": "章建平进入前十",
+   "text": "持股1.9987%，其后退出。",
+   "sources": [
+    "S-KC111-TOP10"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2026-04-18",
+   "title": "披露2025年度报告",
+   "text": "拟每股派0.13元。",
+   "sources": [
+    "S-CNINFO-111-AR2025",
+    "S-600111-SINA"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2026-09-18",
+   "title": "崔凌霄任副总经理",
+   "text": "任期至2028-03-12。",
+   "sources": [
+    "S-KC111-DJG"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "最新股东快照",
+   "text": "包钢38.03%、港结算2.7362%、嘉鑫2.5523%。",
+   "sources": [
+    "S-KC111-TOP10"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "title": "披露2026前三季度业绩预增",
+   "text": "归母36.20–36.80亿元。",
+   "sources": [
+    "S-600111-CLS",
+    "S-600111-INEN"
+   ],
+   "entity_ids": [
+    "co-bfrx"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim-600111-1",
+   "text": "北方稀土2025年营业收入425.63亿元（同比+29.11%）、归母净利润22.51亿元（同比+124.17%），加权ROE 9.56%。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-bfrx"
+   ],
+   "source_ids": [
+    "S-CNINFO-111-AR2025",
+    "S-600111-SINA",
+    "S-WEB-111-WSCN"
+   ],
+   "locator": "年报主要会计数据/业绩解读",
+   "published_at": "2026-04-18",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-CNINFO-111-AR2025",
+     "locator": "2025年度报告",
+     "published_at": "2026-04-18",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600111-00"
+    },
+    {
+     "source_id": "S-WEB-111-WSCN",
+     "locator": "业绩解读",
+     "published_at": "2026-04-17",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600111-02"
+    }
+   ]
+  },
+  {
+   "id": "claim-600111-2",
+   "text": "包钢集团持股38.03%，内蒙古自治区人民政府穿透25.7615%为终极控制方；国资委另经内蒙古国有资本运营穿透2.8637%。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-bfrx",
+    "inv-bgjt",
+    "gov-nmg-people"
+   ],
+   "source_ids": [
+    "S-KC111-PEN",
+    "S-KC111-REGISTRY",
+    "S-KC111-TOP10"
+   ],
+   "locator": "穿透股东/十大股东",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-KC111-PEN",
+     "locator": "穿透链",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600111-06"
+    },
+    {
+     "source_id": "S-KC111-TOP10",
+     "locator": "十大股东报告期",
+     "published_at": "2026-09-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600111-07"
+    }
+   ]
+  },
+  {
+   "id": "claim-600111-3",
+   "text": "最终受益人为董事长刘培勋（人事财务控制人口径，非>25%自然人）；快查股权质押返回0条，为未发现公开登记。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-bfrx",
+    "p111-liupeixun"
+   ],
+   "source_ids": [
+    "S-KC111-UBO",
+    "S-KC111-PLEDGE"
+   ],
+   "locator": "最终受益人/股权质押",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-KC111-UBO",
+     "locator": "benefit_type",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600111-09"
+    },
+    {
+     "source_id": "S-KC111-PLEDGE",
+     "locator": "U口径返回",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600111-11"
+    }
+   ]
+  },
+  {
+   "id": "claim-600111-4",
+   "text": "对外投资53家含蒙商银行2.08%、包钢财务8%、铁融租赁36.7449%及包钢股份0.58%交叉持股；向包钢股份采购稀土精矿合同120亿元、本年履行94.17亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-bfrx",
+    "inv-bgjt"
+   ],
+   "source_ids": [
+    "S-KC111-PEN",
+    "S-CNINFO-111-AR2025"
+   ],
+   "locator": "对外投资/年报关联交易",
+   "published_at": "2026-04-18",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-KC111-PEN",
+     "locator": "对外投资明细",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600111-06"
+    },
+    {
+     "source_id": "S-CNINFO-111-AR2025",
+     "locator": "关联交易",
+     "published_at": "2026-04-18",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600111-00"
+    }
+   ]
+  },
+  {
+   "id": "claim-600111-5",
+   "text": "2026年前三季度预计归母净利润36.20–36.80亿元，同比+134.95%至+138.84%；beta=1.2565、相关系数0.5228（n=697）为本地行情库实测。",
+   "kind": "analysis",
+   "entity_ids": [
+    "co-bfrx"
+   ],
+   "source_ids": [
+    "S-600111-CLS",
+    "S-600111-INEN",
+    "S-DB-111-MKT"
+   ],
+   "locator": "业绩预增公告/回归窗口",
+   "published_at": "2026-10-12",
+   "effective_at": null,
+   "as_of": "2026-11-20",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600111-CLS",
+     "locator": "预增公告",
+     "published_at": "2026-10-12",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600111-03"
+    },
+    {
+     "source_id": "S-DB-111-MKT",
+     "locator": "回归窗口",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600111-12"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-600111-00",
+   "source_id": "S-CNINFO-111-AR2025",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-01",
+   "source_id": "S-600111-SINA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-02",
+   "source_id": "S-WEB-111-WSCN",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-03",
+   "source_id": "S-600111-CLS",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-04",
+   "source_id": "S-600111-INEN",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-05",
+   "source_id": "S-KC111-REGISTRY",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-06",
+   "source_id": "S-KC111-PEN",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-07",
+   "source_id": "S-KC111-TOP10",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-08",
+   "source_id": "S-KC111-DJG",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-09",
+   "source_id": "S-KC111-UBO",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-10",
+   "source_id": "S-KC111-GROUP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-11",
+   "source_id": "S-KC111-PLEDGE",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600111-12",
+   "source_id": "S-DB-111-MKT",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025营业收入",
+   "value": "425.63亿元",
+   "detail": "2025年年报，同比+29.11%，创历史新高",
+   "sources": [
+    "S-CNINFO-111-AR2025",
+    "S-WEB-111-WSCN"
+   ]
+  },
+  {
+   "label": "2025归母净利润",
+   "value": "22.51亿元",
+   "detail": "2025年年报，同比+124.17%，净利润翻倍",
+   "sources": [
+    "S-CNINFO-111-AR2025",
+    "S-WEB-111-WSCN"
+   ]
+  },
+  {
+   "label": "控制人/大股东口径",
+   "value": "包钢集团38.03%",
+   "detail": "穿透到内蒙古自治区人民政府25.7615%；国资委另穿透2.8637%，逐字引用",
+   "sources": [
+    "S-KC111-PEN",
+    "S-KC111-TOP10"
+   ]
+  },
+  {
+   "label": "8年股价区间",
+   "value": "10.84–46.12元",
+   "detail": "年末收盘价，2019-2026，n=8；只记数据不预测",
+   "sources": [
+    "S-DB-111-MKT"
+   ]
+  },
+  {
+   "label": "最新年末PE(TTM)",
+   "value": "26.5",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-DB-111-MKT"
+   ]
+  },
+  {
+   "label": "最新年末PB",
+   "value": "4.1471",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-DB-111-MKT"
+   ]
+  },
+  {
+   "label": "最新年末股息率",
+   "value": "0.4074%",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-DB-111-MKT"
+   ]
+  },
+  {
+   "label": "日均成交额",
+   "value": "27.79亿元",
+   "detail": "近120个交易日，截至2026-11-20",
+   "sources": [
+    "S-DB-111-MKT"
+   ]
+  },
+  {
+   "label": "日均换手率",
+   "value": "1.771%",
+   "detail": "近120个交易日，截至2026-11-20",
+   "sources": [
+    "S-DB-111-MKT"
+   ]
+  },
+  {
+   "label": "流通市值",
+   "value": "1958.0亿元",
+   "detail": "近120交易日峰值口径，截至2026-11-20",
+   "sources": [
+    "S-DB-111-MKT"
+   ]
+  },
+  {
+   "label": "beta(对沪深300)",
+   "value": "1.2565",
+   "detail": "日收益回归，2024-01-03至2026-11-20 vs SH000300，n=697；相关系数0.5228",
+   "sources": [
+    "S-DB-111-MKT"
+   ]
+  },
+  {
+   "label": "相关系数",
+   "value": "0.5228",
+   "detail": "与沪深300日收益相关系数，同上窗口",
+   "sources": [
+    "S-DB-111-MKT"
+   ]
+  },
+  {
+   "label": "加权ROE",
+   "value": "9.56%",
+   "detail": "2025年，较上年显著提升",
+   "sources": [
+    "S-CNINFO-111-AR2025",
+    "S-WEB-111-WSCN"
+   ]
+  },
+  {
+   "label": "稀土精矿关联采购",
+   "value": "合同120亿元/本年履行94.17亿元",
+   "detail": "向关联方包钢股份采购，含税口径",
+   "sources": [
+    "S-CNINFO-111-AR2025",
+    "S-WEB-111-WSCN"
+   ]
+  },
+  {
+   "label": "2026前三季度预告",
+   "value": "归母36.20–36.80亿元",
+   "detail": "同比+134.95%至+138.84%，业绩预增公告",
+   "sources": [
+    "S-600111-CLS",
+    "S-600111-INEN"
+   ]
+  }
+ ]
+}

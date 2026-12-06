@@ -1,0 +1,1263 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "内蒙古伊利实业集团股份有限公司 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（独立圆心 · 600887.SH）",
+  "root_id": "co-yili",
+  "company_code": "600887.SH",
+  "as_of": "2026-12-06",
+  "summary": "A股乳制品龙头,无实际控制人。穿透:北向9.87%+呼市国资6.20%(经金融投资集团→呼市投资8.51%)+潘刚3.55%(工商口径最终受益人)。对外投资130家(金融牌照4+一级基金3+全国乳业产能+新巨丰4.01%)。8年序列PE 26.9→21.2,beta0.511。",
+  "core_ids": [
+   "co-yili",
+   "person-pan-gang",
+   "inv-hohhot-invest",
+   "inv-hk-clear",
+   "ins-yili-finance"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-yili",
+   "name": "内蒙古伊利实业集团股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A股乳制品龙头(600887.SH),无实际控制人;董事长潘刚3.55%为工商口径最终受益人",
+   "aliases": [
+    "伊利股份",
+    "伊利"
+   ],
+   "sources": [
+    "S-KUAICHA-REG",
+    "S-YILI-AR2025"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "91150000114124263Y",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "1993-06-04成立;1996-03-12上证主板上市(600887.SH)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "632536.0667万人民币",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "潘刚",
+     "sources": [
+      "S-KUAICHA-REG",
+      "S-YILI-AR2025"
+     ]
+    },
+    {
+     "label": "员工数",
+     "value": "62666人(工商年报)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025年报明确披露'公司无实际控制人';第一大股东香港中央结算(陆股通)9.87%,第二大股东呼和浩特投资8.51%",
+     "sources": [
+      "S-KUAICHA-REG",
+      "S-YILI-AR2025"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-pan-gang",
+   "name": "潘刚",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 5,
+   "summary": "董事长兼总裁,持股3.55%;工商口径最终受益人(人事财务控制人),2025薪酬1965.86万元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "3.55%(224,756,319股,2026-09-30十大股东)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "2025年薪酬",
+     "value": "1965.86万元",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "最终受益人",
+     "value": "快查判定:未能穿透出>25%自然人,以人事财务控制人视同最终受益人",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长/董事/总裁(1970年生,经济学博士)",
+   "career": [
+    {
+     "date": "2002-07-29",
+     "title": "董事长/总裁",
+     "text": "2002-07-29起任现职,任期至2031-04-28;1970年7月生,经济学博士",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-zhao-chengxia",
+   "name": "赵成霞",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 3,
+   "summary": "自然人股东,持股1.46%;主管会计工作负责人(财务总监)之一",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "1.46%(92,420,140股,2026-09-30)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-chen-fashu",
+   "name": "陈发树",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 2,
+   "summary": "牛散/个人大股东,持股约0.96%(2026-09-30),前十流通股东",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "0.96%(60,438,092股,2026-09-30)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-hohhot-invest",
+   "name": "呼和浩特投资有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 4,
+   "summary": "第二大股东8.51%,呼和浩特市国资体系(经内蒙古金融投资集团81%持股)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "8.51%(538,535,826股)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91150100701373838N",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-inner-fin",
+   "name": "内蒙古金融投资集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 3,
+   "summary": "持呼和浩特投资81%,穿透伊利6.8931%;实控人为呼和浩特市财政局(89.9533%)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "持呼市投资",
+     "value": "81.0%",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    },
+    {
+     "label": "穿透伊利",
+     "value": "6.8931%",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "gov-hohhot-finance",
+   "name": "呼和浩特市财政局",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 3,
+   "summary": "经内蒙古金融投资集团(89.9533%)→呼市投资(81%)穿透伊利6.2006%,为国资穿透终点",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "穿透伊利",
+     "value": "6.2006%",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-hk-clear",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 4,
+   "summary": "陆股通(北向)持股主体,第一大股东9.87%(2026-09-30)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "9.87%(624,439,782股,2026-09-30)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "ins-chinalife",
+   "name": "中国人寿保险股份有限公司-传统-普通保险产品",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 3,
+   "summary": "险资,第三大股东3.67%(2026-09-30)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "3.67%(232,373,473股)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "ins-taiping",
+   "name": "太平人寿保险有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "险资,两只账户合计约1.90%(传统保险1.01%+公司0.89%)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-honghu",
+   "name": "国丰兴华(北京)私募-鸿鹄志远(上海)私募投资基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "私募基金,第五大股东2.47%(2026-09-30)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-consumer-etf",
+   "name": "工银中证主要消费ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "被动指数基金,第九大流通股东0.92%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-yili-finance",
+   "name": "伊利财务有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 3,
+   "summary": "集团财务公司(金融牌照),伊利100%持股,注册资本10亿元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "持股/注册资本",
+     "value": "100%/100000万人民币",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "ins-huishang-loan",
+   "name": "内蒙古惠商互联网小额贷款有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 2,
+   "summary": "小额贷款牌照,伊利100%持股,注册资本15亿元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-huishang-factoring",
+   "name": "惠商商业保理有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 2,
+   "summary": "商业保理牌照,伊利100%持股,注册资本20亿元(深圳)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-huishang-guarantee",
+   "name": "内蒙古惠商融资担保有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 2,
+   "summary": "融资担保牌照,伊利100%持股,注册资本5亿元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-jianling-mother",
+   "name": "健瓴(珠海)母基金合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 3,
+   "summary": "一级基金/母基金,伊利持99.5%,注册资本20亿元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "99.5%(实缴199000万)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-jianling-seed",
+   "name": "深圳市健瓴创新种子私募股权投资基金合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 2,
+   "summary": "一级基金(种子/PE),伊利持99%,注册资本3.5亿元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-jianling-risk",
+   "name": "珠海健瓴风险投资基金合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 2,
+   "summary": "一级基金(VC),伊利持74.6269%,注册资本6.7亿元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yili-heilongjiang",
+   "name": "黑龙江金瀚伊利乳业有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "new",
+   "importance": 2,
+   "summary": "2026-05-11新设,伊利100%持股,注册资本5亿元,乳制品制造",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yili-inner-jinhan",
+   "name": "内蒙古金瀚伊利乳业有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "new",
+   "importance": 2,
+   "summary": "2026-01-29新设,伊利100%持股,注册资本8亿元,乳制品制造",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-tongrentang-yili",
+   "name": "北京同仁堂伊利食品有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "associate",
+   "importance": 2,
+   "summary": "2024-09-13设立,伊利持股49%(合营),注册资本2000万元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yili-adult",
+   "name": "内蒙古伊利成人营养食品有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "associate",
+   "importance": 2,
+   "summary": "2024-09-23设立,伊利持股51%,注册资本3000万元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yili-jiahao",
+   "name": "内蒙古伊家好奶酪有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "2021设立,伊利持股62.9567%,注册资本18851.5699万元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-xinjufeng",
+   "name": "山东新巨丰科技包装股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "listed-stake",
+   "importance": 3,
+   "summary": "A股上市包装企业,伊利持股4.01%(1713.6万股),属上市公司少数股权",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "4.01%(1713.6万股,paid_type=股)",
+     "sources": [
+      "S-KUAICHA-REG"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "co-yili-invest-zhuhai",
+   "name": "伊利创新投资(珠海)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "platform",
+   "importance": 2,
+   "summary": "投资平台,伊利100%持股,注册资本2000万元(2019)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yili-vc-suzhou",
+   "name": "伊利创业投资(苏州)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "platform",
+   "importance": 2,
+   "summary": "创投平台,伊利100%持股,注册资本1.5亿元(2019)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-shengTai-venture",
+   "name": "内蒙古盛泰创业投资有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "platform",
+   "importance": 2,
+   "summary": "创投平台,伊利100%持股,注册资本38820.19万元",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-yili-tourism",
+   "name": "内蒙古伊利文化旅游发展有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 1,
+   "summary": "文旅平台,伊利100%持股,注册资本1000万元(2023)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "yr1",
+   "from": "gov-hohhot-finance",
+   "to": "inv-inner-fin",
+   "type": "ownership",
+   "label": "呼市财政局持内蒙古金融投资集团89.9533%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 89.9533
+  },
+  {
+   "id": "yr2",
+   "from": "inv-inner-fin",
+   "to": "inv-hohhot-invest",
+   "type": "ownership",
+   "label": "金融投资集团持呼市投资81%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 81.0
+  },
+  {
+   "id": "yr3",
+   "from": "inv-hohhot-invest",
+   "to": "co-yili",
+   "type": "investment",
+   "label": "呼市投资直接持股8.51%(第二大)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 8.51
+  },
+  {
+   "id": "yr4",
+   "from": "gov-hohhot-finance",
+   "to": "co-yili",
+   "type": "ownership",
+   "label": "国资穿透合计6.2006%(经金融投资→呼市投资)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 6.2006
+  },
+  {
+   "id": "yr5",
+   "from": "person-pan-gang",
+   "to": "co-yili",
+   "type": "ownership",
+   "label": "潘刚直接持股3.55%(董事长,最终受益人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 3.55
+  },
+  {
+   "id": "yr6",
+   "from": "person-zhao-chengxia",
+   "to": "co-yili",
+   "type": "investment",
+   "label": "赵成霞个人持股1.46%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 1.46
+  },
+  {
+   "id": "yr7",
+   "from": "person-chen-fashu",
+   "to": "co-yili",
+   "type": "investment",
+   "label": "陈发树(牛散)持股0.96%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 0.96
+  },
+  {
+   "id": "yr8",
+   "from": "inv-hk-clear",
+   "to": "co-yili",
+   "type": "investment",
+   "label": "陆股通(北向)持股9.87%,第一大股东",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 9.87
+  },
+  {
+   "id": "yr9",
+   "from": "ins-chinalife",
+   "to": "co-yili",
+   "type": "investment",
+   "label": "中国人寿传统险持股3.67%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 3.67
+  },
+  {
+   "id": "yr10",
+   "from": "ins-taiping",
+   "to": "co-yili",
+   "type": "investment",
+   "label": "太平人寿两账户合计约1.90%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 1.9
+  },
+  {
+   "id": "yr11",
+   "from": "inv-honghu",
+   "to": "co-yili",
+   "type": "investment",
+   "label": "鸿鹄志远私募基金持股2.47%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 2.47
+  },
+  {
+   "id": "yr12",
+   "from": "ins-consumer-etf",
+   "to": "co-yili",
+   "type": "investment",
+   "label": "中证主要消费ETF持股0.92%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 0.92
+  },
+  {
+   "id": "yr13",
+   "from": "co-yili",
+   "to": "ins-yili-finance",
+   "type": "ownership",
+   "label": "伊利财务公司(金融牌照)100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "yr14",
+   "from": "co-yili",
+   "to": "ins-huishang-loan",
+   "type": "ownership",
+   "label": "惠商小贷(金融牌照)100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "yr15",
+   "from": "co-yili",
+   "to": "ins-huishang-factoring",
+   "type": "ownership",
+   "label": "惠商保理(金融牌照)100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "yr16",
+   "from": "co-yili",
+   "to": "ins-huishang-guarantee",
+   "type": "ownership",
+   "label": "惠商担保(金融牌照)100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "yr17",
+   "from": "co-yili",
+   "to": "inv-jianling-mother",
+   "type": "investment",
+   "label": "健瓴母基金LP 99.5%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 99.5
+  },
+  {
+   "id": "yr18",
+   "from": "co-yili",
+   "to": "inv-jianling-seed",
+   "type": "investment",
+   "label": "健瓴种子基金LP 99%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 99.0
+  },
+  {
+   "id": "yr19",
+   "from": "co-yili",
+   "to": "inv-jianling-risk",
+   "type": "investment",
+   "label": "健瓴风险基金LP 74.6269%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 74.6269
+  },
+  {
+   "id": "yr20",
+   "from": "co-yili",
+   "to": "co-yili-heilongjiang",
+   "type": "ownership",
+   "label": "2026-05新设黑龙江金瀚100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "yr21",
+   "from": "co-yili",
+   "to": "co-yili-inner-jinhan",
+   "type": "ownership",
+   "label": "2026-01新设内蒙古金瀚100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "yr22",
+   "from": "co-yili",
+   "to": "co-tongrentang-yili",
+   "type": "investment",
+   "label": "同仁堂伊利49%合营",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 49.0
+  },
+  {
+   "id": "yr23",
+   "from": "co-yili",
+   "to": "co-yili-adult",
+   "type": "ownership",
+   "label": "伊利成人营养51%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 51.0
+  },
+  {
+   "id": "yr24",
+   "from": "co-yili",
+   "to": "co-yili-jiahao",
+   "type": "ownership",
+   "label": "伊家好奶酪62.9567%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 62.9567
+  },
+  {
+   "id": "yr25",
+   "from": "co-yili",
+   "to": "co-xinjufeng",
+   "type": "investment",
+   "label": "持A股新巨丰4.01%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 4.01
+  },
+  {
+   "id": "yr26",
+   "from": "co-yili",
+   "to": "co-yili-invest-zhuhai",
+   "type": "ownership",
+   "label": "伊利创新投资(珠海)100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "yr27",
+   "from": "co-yili",
+   "to": "co-yili-vc-suzhou",
+   "type": "ownership",
+   "label": "伊利创业投资(苏州)100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "yr28",
+   "from": "co-yili",
+   "to": "co-shengTai-venture",
+   "type": "ownership",
+   "label": "盛泰创投100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "yr29",
+   "from": "co-yili",
+   "to": "co-yili-tourism",
+   "type": "ownership",
+   "label": "伊利文旅100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "yr30",
+   "from": "person-pan-gang",
+   "to": "co-yili",
+   "type": "ownership",
+   "label": "一致行动/管理层控制(无实控人口径下的事实控制)",
+   "date": "2026-12-06",
+   "status": "disputed",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA-REG",
+    "S-YILI-AR2025"
+   ],
+   "percent": 3.55,
+   "disputed": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA-REG",
+   "title": "同花顺快查 工商/穿透/对外投资/董监高/十大股东(2026-12-06)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-MKT-600887",
+   "title": "本地行情库 8年序列+流动性+beta(2026-12-06实测, market.duckdb)",
+   "url": "#source-mkt-600887",
+   "kind": "analysis",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-YILI-AR2025",
+   "title": "伊利股份2025年年度报告(公司官网,披露无实控人)",
+   "url": "https://www.yili.com/uploads/2026-04-30/85ed8e5f-8d6f-49b4-9f10-c5d217f83ff31777526591734.pdf",
+   "kind": "first_party",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-CNINFO-YILI",
+   "title": "伊利股份2025年年度报告摘要(巨潮资讯)",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225259602.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-CLS-YILI",
+   "title": "财联社:伊利股份2025年归母净利115.65亿增36.82%",
+   "url": "https://www.cls.cn/detail/2359924",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-DFCF-YILI",
+   "title": "东方财富研报:伊利2017-2024营收/归母净利CAGR",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202507161710034181_1.pdf",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-EAST-YILI",
+   "title": "东方财富:伊利股份业绩表现数据",
+   "url": "https://data.eastmoney.com/bbsj/600887.html",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  }
+ ],
+ "findings": [
+  {
+   "id": "yf1",
+   "title": "无实际控制人的股权分散龙头:北向9.87%+呼市国资8.51%+潘刚3.55%",
+   "text": "伊利2025年报明确'公司无实际控制人'。第一大股东为陆股通(香港中央结算)9.87%,第二大股东呼和浩特投资8.51%(经内蒙古金融投资集团81%→呼市财政局89.9533%穿透6.2006%)。董事长潘刚个人持股3.55%,快查穿透以'人事财务控制人'视同为最终受益人,但公司法定披露为无实控人,两个口径并存。",
+   "sources": [
+    "S-KUAICHA-REG",
+    "S-YILI-AR2025",
+    "S-CNINFO-YILI"
+   ],
+   "entity_ids": [
+    "co-yili",
+    "person-pan-gang",
+    "inv-hk-clear",
+    "inv-hohhot-invest"
+   ]
+  },
+  {
+   "id": "yf2",
+   "title": "对外投资130家:金融牌照+产业基金+全国乳业产能网络",
+   "text": "快查对外投资全量130家,涵盖:①金融牌照(伊利财务100%/10亿、惠商小贷100%/15亿、惠商保理100%/20亿、惠商担保100%/5亿);②一级基金(健瓴母基金99.5%/20亿、健瓴种子99%、健瓴风投74.63%);③乳业产能(金灘伊利100%/28.71亿、2026新设黑龙江/内蒙古金瀚等);④持A股新巨丰4.01%。集团成员口径201家。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "ins-yili-finance",
+    "ins-huishang-factoring",
+    "inv-jianling-mother",
+    "co-xinjufeng"
+   ]
+  },
+  {
+   "id": "yf3",
+   "title": "十大股东类型拆分:北向+国资+险资+私募+牛散+管理层",
+   "text": "2026-09-30前十:北向9.87%(一般法人)、呼市投资8.51%(国资)、中国人寿3.67%(险资)、潘刚3.55%(个人/管理层)、鸿鹄志远2.47%(私募)、赵成霞1.46%(个人/高管)、太平人寿1.01%+0.89%(险资)、陈发树0.96%(牛散)、中证主要消费ETF0.92%(被动基金)。无证金/汇金直接列表。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "co-yili",
+    "inv-hk-clear",
+    "ins-chinalife",
+    "person-chen-fashu"
+   ]
+  },
+  {
+   "id": "yf4",
+   "title": "8年市场序列与实测流动性(只记录数据,不含预测)",
+   "text": "本地行情库2019-2026年末收盘价30.94/44.37/41.46/31.00/26.75/30.18/28.60/33.35元,PE-TTM 26.9→36.8→29.5→22.5→15.8→16.1→22.6→21.2,PB 7.75→3.71,股息率2.26%→4.14%(2025年5.94%)。近120日日均成交16.72亿、换手0.978%、流通市值2099亿。2024-2026相对沪深300 beta=0.511、相关系数0.429(n=697)。",
+   "sources": [
+    "S-MKT-600887"
+   ],
+   "entity_ids": [
+    "co-yili"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "1993-06-04",
+   "title": "公司成立",
+   "text": "内蒙古伊利实业股份有限公司成立,后更名集团股份有限公司。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "co-yili"
+   ]
+  },
+  {
+   "date": "1996-03-12",
+   "title": "上交所上市",
+   "text": "伊利股份600887.SH在上证主板上市。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "co-yili"
+   ]
+  },
+  {
+   "date": "2014-01-15",
+   "title": "伊利财务公司成立",
+   "text": "集团财务公司(金融牌照)成立,注册资本10亿元。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "ins-yili-finance"
+   ]
+  },
+  {
+   "date": "2020-08-10",
+   "title": "健瓴母基金设立",
+   "text": "与珠海健瓴共建20亿 mother fund,伊利持99.5%。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "inv-jianling-mother"
+   ]
+  },
+  {
+   "date": "2024-09-13",
+   "title": "同仁堂伊利合营",
+   "text": "与北京同仁堂设立食品公司,伊利49%。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "co-tongrentang-yili"
+   ]
+  },
+  {
+   "date": "2026-01-29",
+   "title": "内蒙古金瀚伊利设立",
+   "text": "100%持股,注册资本8亿元,扩充乳制品产能。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "co-yili-inner-jinhan"
+   ]
+  },
+  {
+   "date": "2026-04-30",
+   "title": "2025年报披露无实控人",
+   "text": "营业总收入1159.31亿元,归母净利115.65亿元(+36.82%),年报明确无实际控制人。",
+   "sources": [
+    "S-YILI-AR2025",
+    "S-CLS-YILI"
+   ],
+   "entity_ids": [
+    "co-yili"
+   ]
+  },
+  {
+   "date": "2026-05-11",
+   "title": "黑龙江金瀚伊利设立",
+   "text": "100%持股,注册资本5亿元。",
+   "sources": [
+    "S-KUAICHA-REG"
+   ],
+   "entity_ids": [
+    "co-yili-heilongjiang"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [],
+ "assets": []
+}

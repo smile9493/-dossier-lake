@@ -1,0 +1,1303 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "赛力斯 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（一司一档·独立圆心）",
+  "root_id": "co-seres",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "实控人张兴海(自然人,经小康控股→渝安汽车→股份); 东风汽车集团为第一大股东18.79%(国资委系); 重庆两江国资/自然人颜敏参股; 对外投资一级total=19含赛力斯汽车93.633%与小康集团(香港); 问界与华为深度合作。",
+  "core_ids": [
+   "co-seres",
+   "p-zhangxinghai",
+   "inv-dongfeng"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-seres",
+   "name": "赛力斯集团股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H上市新能源车企(601127.SH/09927.HK); 曾用名重庆小康工业集团; 实控人张兴海(自然人)",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB",
+    "S-601127-MKT"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px11.4/PB2.1725/股息率0.7028%; 2020:px17.08/PB3.6484/股息率0.2342%; 2021:px59.55/PB11.264; 2022:px39.99/PB4.8309; 2023:px76.2/PB12.3848; 2024:px133.39/PE51.9/PB15.5028/股息率0.2481%; 2025:px120.96/PE29.2/PB5.2575/股息率1.0582%; 2026:px39.83/PE199.6/PB1.827/股息率2.0065%",
+     "sources": [
+      "S-601127-MKT"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:49.82%; 2021:248.65%; 2022:-32.85%; 2023:90.55%; 2024:75.05%; 2025:-9.32%; 2026:-67.07%",
+     "sources": [
+      "S-601127-MKT"
+     ]
+    }
+   ],
+   "short_name": "赛力斯"
+  },
+  {
+   "id": "p-zhangxinghai-ctrl",
+   "name": "张兴海(实际控制人家族)",
+   "type": "person",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "终极实际控制人(自然人); 直接+间接穿透合计约0.78%(快查口径), 经小康控股/渝安汽车控制",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "张兴海经重庆渝安汽车工业(持股份3.79%)及小康控股穿透控制股份",
+     "sources": [
+      "S-601127-REG",
+      "S-601127-WEB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-xiaokang-hold",
+   "name": "重庆小康控股有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 4,
+   "summary": "张兴海持股平台; 持渝安汽车17.33%, 另经EB担保专户持股份约2%",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "张兴海持小康控股50%",
+     "sources": [
+      "S-601127-REG",
+      "S-601127-WEB"
+     ]
+    }
+   ],
+   "short_name": "小康控股"
+  },
+  {
+   "id": "inv-yuan-auto",
+   "name": "重庆渝安汽车工业有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 4,
+   "summary": "直接持股份3.79%; 张兴海持11.97%, 小康控股持17.33%",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "持股份3.79%; 上层为张兴海家族控股平台",
+     "sources": [
+      "S-601127-REG",
+      "S-601127-WEB"
+     ]
+    }
+   ],
+   "short_name": "渝安汽车"
+  },
+  {
+   "id": "inv-dongfeng",
+   "name": "东风汽车集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "第一大股东(快查穿透18.79%); 国务院国资委100%持有; 央企战略股东",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国资委持东风汽车集团100%; 集团持股份18.79%",
+     "sources": [
+      "S-601127-REG",
+      "S-601127-WEB"
+     ]
+    }
+   ],
+   "short_name": "东风汽车集团"
+  },
+  {
+   "id": "gov-sasac-ser",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "经东风汽车集团间接持股(快查穿透18.79%口径), 非实际控制人",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "国资委→东风汽车集团100%→股份18.79%",
+     "sources": [
+      "S-601127-REG"
+     ]
+    }
+   ],
+   "short_name": "国务院国资委(间接)"
+  },
+  {
+   "id": "gov-liangjiang-ser",
+   "name": "重庆市两江新区国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 3,
+   "summary": "经两江产业发展集团2.18%+两江开发投资集团1.87%合计持4.05%",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [
+    {
+     "text": "两江国资合计持4.05%",
+     "sources": [
+      "S-601127-REG"
+     ]
+    }
+   ],
+   "short_name": "两江新区国资委"
+  },
+  {
+   "id": "inv-hk-agent-ser",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 3,
+   "summary": "H股结算代理人持6.05%",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "H股结算代理人"
+  },
+  {
+   "id": "inv-hkscc-ser",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "陆股通持1.71%",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "陆股通"
+  },
+  {
+   "id": "p-yanmin",
+   "name": "颜敏(自然人股东)",
+   "type": "person",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 3,
+   "summary": "自然人股东持1.38%; 十大股东中主要自然人",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "颜敏"
+  },
+  {
+   "id": "inv-eb1",
+   "name": "小康控股-红塔证券-25康01EB担保及信托财产专户",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "可交换债担保专户持1.0046%",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "25康01EB专户"
+  },
+  {
+   "id": "inv-eb2",
+   "name": "小康控股-红塔证券-25康02EB担保及信托财产专户",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "可交换债担保专户持1.0%",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "25康02EB专户"
+  },
+  {
+   "id": "co-seres-auto",
+   "name": "赛力斯汽车有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 4,
+   "summary": "核心整车子公司; 持股93.633%, 注册资本106.37亿元",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "赛力斯汽车"
+  },
+  {
+   "id": "co-xk-group",
+   "name": "小康汽车产业(集团)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "100%持股汽车产业集团",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "小康汽车产业集团"
+  },
+  {
+   "id": "co-seres-hb",
+   "name": "赛力斯汽车(湖北)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "100%持股(原东风小康), 注册资本8亿元",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "赛力斯湖北"
+  },
+  {
+   "id": "co-xk-power",
+   "name": "重庆小康动力有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股动力总成",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "小康动力"
+  },
+  {
+   "id": "co-hk-ser",
+   "name": "小康集团(香港)有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "oversea",
+   "importance": 3,
+   "summary": "100%持股香港主体(境外层); 投资额7711万元",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "小康集团(香港)"
+  },
+  {
+   "id": "co-chuangxin-inv",
+   "name": "创鑫(重庆)投资有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "100%持股创投平台, 注册资本5亿元(2026设立)",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "创鑫投资"
+  },
+  {
+   "id": "co-phoenix-tech",
+   "name": "重庆凤凰技术有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股AI/机器人技术, 注册资本5.5亿元",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "凤凰技术"
+  },
+  {
+   "id": "co-ser-oversea",
+   "name": "赛力斯海外(重庆)国际贸易有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股出口平台, 注册资本3亿元",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "海外国贸"
+  },
+  {
+   "id": "inv-yuxin-fund",
+   "name": "重庆渝新创能私募股权投资基金合伙企业(有限合伙)",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "参股3.6196%产业基金",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "渝新创能基金"
+  },
+  {
+   "id": "inv-rongchuang-fund",
+   "name": "广东融创岭岳智能制造与信息技术产业股权投资基金",
+   "type": "company",
+   "status": "current",
+   "cluster": "fund",
+   "importance": 2,
+   "summary": "参股3.6946%产业基金",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "融创岭岳基金"
+  },
+  {
+   "id": "p-zhangxinghai",
+   "name": "张兴海",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 5,
+   "summary": "创始人、实际控制人; 全国政协常委, 全国工商联副主席",
+   "aliases": [],
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、执行董事; 公司创始人",
+     "sources": [
+      "S-601127-REG",
+      "S-601127-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-04-22 至 2029-04-22",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "0.7822%(快查董监高held_ratio)",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "1344500元(年报口径转录)",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "学历/出生",
+     "value": "工商管理硕士; 1963年8月生",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "兼任",
+     "value": "第十四届全国政协常委、全国工商联副主席、重庆市工商联主席",
+     "sources": [
+      "S-601127-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、执行董事",
+   "career": [
+    {
+     "date": "2026-04-22",
+     "title": "董事长（现任）",
+     "text": "公司创始人; 曾任全国人大代表、重庆市工商联主席; 全国非公有制经济人士优秀中国特色社会主义事业建设者。",
+     "sources": [
+      "S-601127-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-yinzhixian",
+   "name": "尹先知",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "总裁; 曾任重庆市沙坪坝区财政局局长",
+   "aliases": [],
+   "sources": [
+    "S-601127-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、总裁",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-11-05 至 2029-04-22",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "2336900元(年报口径转录)",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得(held_ratio为空), candidate",
+     "sources": [
+      "S-601127-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行董事、总裁",
+   "career": [
+    {
+     "date": "2025-11-05",
+     "title": "执行董事、总裁（现任）",
+     "text": "曾任沙坪坝区财政局局长、重庆西部现代物流园管委会干部、重庆国际物流枢纽园区管委会工作。",
+     "sources": [
+      "S-601127-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-kangbo",
+   "name": "康波",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "副总裁; 工商管理博士; 直接持股0.0593%",
+   "aliases": [],
+   "sources": [
+    "S-601127-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、副总裁",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-05-22 至 2029-04-22",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "0.0593%",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "3607400元",
+     "sources": [
+      "S-601127-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行董事、副总裁",
+   "career": [
+    {
+     "date": "2023-05-22",
+     "title": "执行董事、副总裁（现任）",
+     "text": "曾就职德尔福汽车、BMW AG及其集团旗下公司。",
+     "sources": [
+      "S-601127-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liulian",
+   "name": "刘联",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "财务总监; 直接持股0.0295%",
+   "aliases": [],
+   "sources": [
+    "S-601127-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总裁、财务总监",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2020-06-19 至 2029-04-22",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "0.0295%",
+     "sources": [
+      "S-601127-REG"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "2336900元",
+     "sources": [
+      "S-601127-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "副总裁、财务总监",
+   "career": [
+    {
+     "date": "2020-06-19",
+     "title": "财务总监（现任）",
+     "text": "曾就职重庆红岩内燃机、重庆渝安创新科技。",
+     "sources": [
+      "S-601127-PER"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "cr1",
+   "from": "p-zhangxinghai-ctrl",
+   "to": "inv-xiaokang-hold",
+   "type": "ownership",
+   "label": "张兴海持小康控股50%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "percent": 50.0
+  },
+  {
+   "id": "cr2",
+   "from": "p-zhangxinghai-ctrl",
+   "to": "inv-yuan-auto",
+   "type": "ownership",
+   "label": "张兴海持渝安汽车11.97%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "percent": 11.97
+  },
+  {
+   "id": "cr3",
+   "from": "inv-xiaokang-hold",
+   "to": "inv-yuan-auto",
+   "type": "ownership",
+   "label": "小康控股持渝安汽车17.33%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "percent": 17.33
+  },
+  {
+   "id": "cr4",
+   "from": "inv-xiaokang-hold",
+   "to": "co-seres",
+   "type": "investment",
+   "label": "小康控股经EB专户/渝安穿透持股份",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ]
+  },
+  {
+   "id": "cr5",
+   "from": "inv-yuan-auto",
+   "to": "co-seres",
+   "type": "ownership",
+   "label": "渝安汽车直接持股份3.79%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "percent": 3.79
+  },
+  {
+   "id": "cr6",
+   "from": "gov-sasac-ser",
+   "to": "inv-dongfeng",
+   "type": "ownership",
+   "label": "国资委持东风汽车集团100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "cr7",
+   "from": "inv-dongfeng",
+   "to": "co-seres",
+   "type": "investment",
+   "label": "东风汽车集团持股份18.79%(第一大股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "percent": 18.79
+  },
+  {
+   "id": "cr8",
+   "from": "gov-liangjiang-ser",
+   "to": "co-seres",
+   "type": "investment",
+   "label": "两江国资合计持4.05%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 4.05
+  },
+  {
+   "id": "hr_inv-hk-agent-ser",
+   "from": "inv-hk-agent-ser",
+   "to": "co-seres",
+   "type": "investment",
+   "label": "H股结算代理人持6.05%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 6.05
+  },
+  {
+   "id": "hr_inv-hkscc-ser",
+   "from": "inv-hkscc-ser",
+   "to": "co-seres",
+   "type": "investment",
+   "label": "陆股通持1.71%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 1.71
+  },
+  {
+   "id": "hr_p-yanmin",
+   "from": "p-yanmin",
+   "to": "co-seres",
+   "type": "investment",
+   "label": "颜敏持1.38%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 1.38
+  },
+  {
+   "id": "hr_inv-eb1",
+   "from": "inv-eb1",
+   "to": "co-seres",
+   "type": "investment",
+   "label": "25康01EB专户持1.0046%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 1.0046
+  },
+  {
+   "id": "hr_inv-eb2",
+   "from": "inv-eb2",
+   "to": "co-seres",
+   "type": "investment",
+   "label": "25康02EB专户持1.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 1.0
+  },
+  {
+   "id": "or_co-seres-auto",
+   "from": "co-seres",
+   "to": "co-seres-auto",
+   "type": "ownership",
+   "label": "持93.633%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 93.633
+  },
+  {
+   "id": "or_co-xk-group",
+   "from": "co-seres",
+   "to": "co-xk-group",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-seres-hb",
+   "from": "co-seres",
+   "to": "co-seres-hb",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-xk-power",
+   "from": "co-seres",
+   "to": "co-xk-power",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-hk-ser",
+   "from": "co-seres",
+   "to": "co-hk-ser",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-chuangxin-inv",
+   "from": "co-seres",
+   "to": "co-chuangxin-inv",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-phoenix-tech",
+   "from": "co-seres",
+   "to": "co-phoenix-tech",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_co-ser-oversea",
+   "from": "co-seres",
+   "to": "co-ser-oversea",
+   "type": "ownership",
+   "label": "持100.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "or_inv-yuxin-fund",
+   "from": "co-seres",
+   "to": "inv-yuxin-fund",
+   "type": "investment",
+   "label": "持3.6196%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 3.6196
+  },
+  {
+   "id": "or_inv-rongchuang-fund",
+   "from": "co-seres",
+   "to": "inv-rongchuang-fund",
+   "type": "investment",
+   "label": "持3.6946%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "percent": 3.6946
+  },
+  {
+   "id": "pr_p-zhangxinghai",
+   "from": "p-zhangxinghai",
+   "to": "co-seres",
+   "type": "employment",
+   "label": "张兴海·董事长、执行董事",
+   "date": "2026-04-22",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-PER"
+   ]
+  },
+  {
+   "id": "pr_p-yinzhixian",
+   "from": "p-yinzhixian",
+   "to": "co-seres",
+   "type": "employment",
+   "label": "尹先知·执行董事、总裁",
+   "date": "2025-11-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-PER"
+   ]
+  },
+  {
+   "id": "pr_p-kangbo",
+   "from": "p-kangbo",
+   "to": "co-seres",
+   "type": "employment",
+   "label": "康波·执行董事、副总裁",
+   "date": "2023-05-22",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-PER"
+   ]
+  },
+  {
+   "id": "pr_p-liulian",
+   "from": "p-liulian",
+   "to": "co-seres",
+   "type": "employment",
+   "label": "刘联·副总裁、财务总监",
+   "date": "2020-06-19",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601127-PER"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-601127-REG",
+   "title": "快查企业数据引擎：赛力斯集团股份有限公司穿透股东/对外投资/十大股东/董监高（工商登记口径）",
+   "url": "#source-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "快查穿透total=45, 对外投资total=19, 董监高total=17; 十大股东2026-09-30"
+  },
+  {
+   "id": "S-601127-MKT",
+   "title": "本地行情库 market.duckdb：赛力斯 8年年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "excerpt": "daily_bars + valuation_daily 预生成快照"
+  },
+  {
+   "id": "S-601127-WEB",
+   "title": "赛力斯(601127)主要股东/股东研究（新浪财经、东方财富、财联社）",
+   "url": "https://emweb.eastmoney.com/ShareholderResearch/Index?type=soft&code=SH601127",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "东方财富/财联社",
+   "excerpt": "实际控制人:张兴海; 小康控股持24.52%,东风汽车20.04%(历史/口径差异)"
+  },
+  {
+   "id": "S-601127-PER",
+   "title": "快查上市企业董监高（职务/任职起止/履历/薪酬/持股，公开披露口径）",
+   "url": "#source-PERSON-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "个人维度仅采公开披露/官方登记; 未采集隐私字段"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "向上穿透：自然人张兴海为实控人,东风汽车(国资委)为第一大股东",
+   "text": "快查穿透显示东风汽车集团(国资委100%)持18.79%为第一大股东; 但实控人为张兴海(自然人),经小康控股/渝安汽车(直接持3.79%)及一致行动人控制,另经25康01/02EB专户持约2%; 财联社/东财核验实控人张兴海,小康控股24.52%/东风20.04%(历史口径与快查18.79%有差异,以公告/登记为准并记录口径差)。",
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "entity_ids": [
+    "co-seres",
+    "p-zhangxinghai-ctrl",
+    "inv-dongfeng",
+    "inv-yuan-auto"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "向下全量对外投资total=19：整车/动力/技术/海外/基金",
+   "text": "快查basic_get_invest_abroad全量total=19:赛力斯汽车93.633%(注册资本106.37亿)、小康汽车产业集团100%、赛力斯汽车(湖北)100%、小康动力100%、小康集团(香港)100%(境外层)、创鑫投资100%、凤凰技术100%、海外国贸100%,另参股渝新创能3.6196%/融创岭岳3.6946%产业基金。",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "entity_ids": [
+    "co-seres",
+    "co-seres-auto",
+    "co-hk-ser"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型：央企战投+自然人+地方国资+EB专户+H股",
+   "text": "第一大股东东风汽车集团18.79%(央企),重庆两江国资4.05%,渝安汽车3.79%,自然人颜敏1.38%,张兴海家族穿透约0.78%,小康控股EB担保专户约2%,H股结算代理人6.05%+陆股通1.71%。个人股东拓扑包含自然人颜敏及董监高张兴海/康波/刘联等持股。",
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "entity_ids": [
+    "co-seres",
+    "inv-dongfeng",
+    "p-yanmin"
+   ]
+  },
+  {
+   "id": "f-person",
+   "title": "个人股东拓扑：董监高持股与薪酬公开披露",
+   "text": "张兴海持0.7822%/薪酬134.45万,康波持0.0593%/360.74万,刘联持0.0295%/233.69万,申薇持0.0056%/232.54万等来自快查董监高(年报口径转录,单源标candidate); 东风系董事高政浩/杨彦鼎/周昌玲/张克邦反映战投治理参与。",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "entity_ids": [
+    "p-zhangxinghai",
+    "p-kangbo",
+    "p-liulian"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-oversea",
+   "title": "境外层：A+H双上市与小康集团(香港)",
+   "text": "赛力斯2025年11月完成H股上市(09927.HK),实现A+H; 对外投资含小康集团(香港)有限公司100%(投资额7711万元); H股经香港中央结算(代理人)持6.05%,下层CCASS不公开为边界。",
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "entity_ids": [
+    "co-seres",
+    "co-hk-ser",
+    "inv-hk-agent-ser"
+   ]
+  },
+  {
+   "id": "f-xverify",
+   "title": "多源交叉：实控人张兴海双源确认,持股比例有口径差",
+   "text": "快查与财联社/东财均确认实控人为张兴海; 东风持股快查18.79% vs 财联社历史20.04%,小康控股快查口径经渝安/EB专户 vs 财联社24.52%,属报告期/口径差异,以登记与公告为准。",
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "entity_ids": [
+    "co-seres"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy",
+   "title": "个人维度隐私边界声明",
+   "text": "本档案个人维度仅采公开披露/官方登记(上市公司董监高法定披露、公开履历、权威报道),逐条标注来源与访问日期; 未采集身份证号、住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容、非公开健康/财务信息; 敏感判断标candidate待核,符合《个人信息保护法》合理范围,仅用于尽职调查必要范围。",
+   "sources": [
+    "S-601127-PER"
+   ],
+   "entity_ids": [
+    "co-seres"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px11.4/PB2.1725/股息率0.7028%; 2020:px17.08/PB3.6484/股息率0.2342%; 2021:px59.55/PB11.264; 2022:px39.99/PB4.8309; 2023:px76.2/PB12.3848; 2024:px133.39/PE51.9/PB15.5028/股息率0.2481%; 2025:px120.96/PE29.2/PB5.2575/股息率1.0582%; 2026:px39.83/PE199.6/PB1.827/股息率2.0065%。由收盘价自算年度收益率: 2020:49.82%; 2021:248.65%; 2022:-32.85%; 2023:90.55%; 2024:75.05%; 2025:-9.32%; 2026:-67.07%。流动性: 日均成交额13.91亿元, 换手率1.624%, 自由流通市值1292.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-601127-MKT"
+   ],
+   "entity_ids": [
+    "co-seres"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "id": "q-auto-3",
+   "question": "谁是实际控制人?",
+   "answer": "张兴海(自然人),经小康控股/渝安汽车控制; 东风汽车集团为第一大股东(18.79%)但非实控人。",
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ]
+  },
+  {
+   "id": "q-auto-4",
+   "question": "十大股东里有哪些自然人?",
+   "answer": "颜敏1.38%为自然人股东; 张兴海家族经平台间接持股约0.78%。",
+   "sources": [
+    "S-601127-REG"
+   ]
+  }
+ ],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2007-05-11",
+   "title": "赛力斯集团设立(原重庆小康工业集团)",
+   "text": "注册地重庆, 创始人张兴海。",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "entity_ids": [
+    "co-seres"
+   ]
+  },
+  {
+   "date": "2021-01-01",
+   "title": "与华为合作推出问界品牌",
+   "text": "新能源整车业务转型,赛力斯汽车为核心平台。",
+   "sources": [
+    "S-601127-WEB"
+   ],
+   "entity_ids": [
+    "co-seres-auto"
+   ]
+  },
+  {
+   "date": "2025-11-05",
+   "title": "增发H股在港交所上市(09927)",
+   "text": "实现A+H双资本市场布局。",
+   "sources": [
+    "S-601127-REG",
+    "S-601127-WEB"
+   ],
+   "entity_ids": [
+    "co-seres"
+   ]
+  },
+  {
+   "date": "2026-04-22",
+   "title": "董事会换届：张兴海续任董事长",
+   "text": "任期至2029-04-22,尹先知任总裁。",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "entity_ids": [
+    "p-zhangxinghai"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "十大股东报告期",
+   "text": "东风汽车18.79%为第一大股东,渝安汽车3.79%。",
+   "sources": [
+    "S-601127-REG"
+   ],
+   "entity_ids": [
+    "co-seres"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "11.4–133.39元",
+   "sources": [
+    "S-601127-MKT"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8; 缺失年份如实留空"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 199.6 / PB 1.827 / 股息率 2.0065%",
+   "sources": [
+    "S-601127-MKT"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额13.91亿元 · 换手率1.624% · 自由流通市值1292.0亿元",
+   "sources": [
+    "S-601127-MKT"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ]
+}

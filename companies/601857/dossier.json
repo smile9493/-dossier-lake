@@ -1,0 +1,2839 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国石油 完整资本网络调查",
+  "subtitle": "雅戈尔级证据标准 · 一司一档 · 公开披露与官方登记",
+  "root_id": "co-petrochina",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "国资委→中国石油集团(年报直接82.19%/含H股82.36%，快查穿透终值84.34%逐字引用)→股份公司；2025营收28,644.69亿元、归母净利1,573.18亿元；四大分部上游1,360.65亿+天然气608.02亿为利润核心；资本开支2,690.89亿元；末期股息0.25元/股约457.55亿元；一级对外投资total=320；A+H两地上市。",
+  "core_ids": [
+   "co-petrochina",
+   "gov-sasac",
+   "inv-cnpcg"
+  ],
+  "language": "zh-CN",
+  "navigation": [
+   {
+    "label": "资本与股东结构",
+    "target": "section-capital"
+   },
+   {
+    "label": "业务与利润结构",
+    "target": "section-business"
+   },
+   {
+    "label": "控制链与关键人",
+    "target": "section-control"
+   },
+   {
+    "label": "资本运作与事件",
+    "target": "section-events"
+   },
+   {
+    "label": "问题",
+    "target": "questions"
+   },
+   {
+    "label": "档案",
+    "target": "archives"
+   },
+   {
+    "label": "时间线",
+    "target": "timeline"
+   },
+   {
+    "label": "来源",
+    "target": "sources"
+   }
+  ]
+ },
+ "entities": [
+  {
+   "id": "co-petrochina",
+   "name": "中国石油天然气股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "A+H上市石油龙头; 上证601857/港0857; 实控国务院国资委(经中国石油集团82.28%)",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG",
+    "S-601857-WEB",
+    "S-601857-MKT"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "601857.SH（上交所主板）；H股00857.HK（先H后A，2007-11-05回A）",
+     "sources": [
+      "S-601857-RES2025",
+      "S-601857-WEB"
+     ]
+    },
+    {
+     "label": "设立/注册地",
+     "value": "1999-11-05设立；注册地北京市，中国石油集团重组发起",
+     "sources": [
+      "S-601857-RES2025"
+     ]
+    },
+    {
+     "label": "总股本",
+     "value": "183,020,977,818股（2025-12-31）；每股面值1元",
+     "sources": [
+      "S-601857-RES2025"
+     ]
+    },
+    {
+     "label": "2025营业收入",
+     "value": "28,644.69亿元，同比-2.5%（2024：29,379.81亿元）",
+     "sources": [
+      "S-601857-AR2025",
+      "S-601857-RES2025"
+     ]
+    },
+    {
+     "label": "2025归母净利润",
+     "value": "1,573.18亿元，同比-4.5%（2024：1,646.84亿元）",
+     "sources": [
+      "S-601857-AR2025",
+      "S-601857-RES2025"
+     ]
+    },
+    {
+     "label": "2025 EPS / ROE",
+     "value": "基本EPS 0.86元（2024 0.90元）；加权ROE 9.9%（2024 10.9%）",
+     "sources": [
+      "S-601857-RES2025"
+     ]
+    },
+    {
+     "label": "2025经营现金流",
+     "value": "4,125.10亿元，同比+1.5%；期末现金及现金等价物2,061.62亿元",
+     "sources": [
+      "S-601857-RES2025"
+     ]
+    },
+    {
+     "label": "控制链（口径并列）",
+     "value": "快查穿透终值84.34%逐字引用；年报集团直接82.19%、含H股82.36%、国资委持集团100%",
+     "sources": [
+      "S-601857-REG",
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "分部格局",
+     "value": "油气和新能源/炼化新材料/销售/天然气销售四大分部；2025分部经营利润1,360.65/242.47/175.47/608.02亿元",
+     "sources": [
+      "S-601857-AR-SEG"
+     ]
+    },
+    {
+     "label": "资本开支",
+     "value": "2025年2,690.89亿元（同比-2.5%），2026预算2,794.00亿元",
+     "sources": [
+      "S-601857-AR-CAPEX"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px5.83/PE25.6/PB0.8706/股息率2.8756%; 2020:px4.15/PE41.1/PB0.6274/股息率3.6971%; 2021:px4.91/PE10.7/PB0.7213/股息率4.4363%; 2022:px4.97/PE6.6/PB0.6772/股息率6.0121%; 2023:px7.06/PE8.0/PB0.9107/股息率6.0907%; 2024:px8.94/PE10.1/PB1.0981/股息率5.0336%; 2025:px10.41/PE12.0/PB1.2225/股息率4.5149%; 2026:px13.22/PE13.1/PB1.4823/股息率3.8578%",
+     "sources": [
+      "S-601857-MKT"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:-28.82%; 2021:18.31%; 2022:1.22%; 2023:42.05%; 2024:26.63%; 2025:16.44%; 2026:26.99%",
+     "sources": [
+      "S-601857-MKT"
+     ]
+    },
+    {
+     "text": "2025年销售天然气3,147.13亿立方米，同比+7.0%；国内2,475.28亿立方米，同比+5.6%。",
+     "sources": [
+      "S-601857-RES2025"
+     ]
+    },
+    {
+     "text": "2025年原油加工量1,375.9百万桶，同比-0.2%；新材料产量332.7万吨，同比+62.7%。",
+     "sources": [
+      "S-601857-RES2025"
+     ]
+    },
+    {
+     "text": "2025年末资产负债率36.37%（2024末37.89%），总负债10,284.53亿元。",
+     "sources": [
+      "S-601857-RES2025"
+     ]
+    }
+   ],
+   "short_name": "中国石油"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "终极实控人; 持中国石油集团100%, 穿透合计84.34%",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "身份",
+     "value": "国务院直属特设机构，代表国家履行出资人职责",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "对集团持股",
+     "value": "100%（年报2.5节实控关系逐字引用）",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "穿透口径",
+     "value": "快查穿透股东终值84.34%逐字引用；市场“约86%”系口径差异，本档不外推",
+     "sources": [
+      "S-601857-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "inv-cnpcg",
+   "name": "中国石油天然气集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctrl",
+   "importance": 5,
+   "summary": "控股股东; 国有独资; 直接持股份82.28%(1505.83亿股)",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG",
+    "S-601857-WEB"
+   ],
+   "fields": [
+    {
+     "label": "性质",
+     "value": "国有独资；中国石油集团，国资委100%持有",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "直接持股（年报）",
+     "value": "82.19%，150,418,754,093股A股（2025-12-31），无质押/冻结",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "含H股口径（年报）",
+     "value": "集团及一致行动人经Fairy King持H股合计82.36%",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "快查口径",
+     "value": "穿透/十大股东终值82.28%（1505.83亿股）逐字引用，与年报82.19%为不同报告期",
+     "sources": [
+      "S-601857-REG"
+     ]
+    },
+    {
+     "label": "集团上市平台",
+     "value": "中国石油、中油工程、中油资本、昆仑能源(0135.HK)、大庆华科",
+     "sources": [
+      "S-601857-WEB"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "持股份82.28%; 国资委持有集团100%",
+     "sources": [
+      "S-601857-REG",
+      "S-601857-WEB"
+     ]
+    }
+   ],
+   "short_name": "中国石油集团"
+  },
+  {
+   "id": "inv-hkscc-agent",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 3,
+   "summary": "H股结算平台; 持股份11.44%(H股口径)",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "角色",
+     "value": "H股结算代理人，非实益持有人",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "11.44%，20,939,506,190股（2025-12-31）",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "H股结算代理人"
+  },
+  {
+   "id": "inv-sinopec",
+   "name": "中国石油化工集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "央企, 持股份1.0%",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "性质",
+     "value": "央企中国石油化工集团有限公司",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "1.00%，1,830,210,000股（年报口径；快查口径1.0%）",
+     "sources": [
+      "S-601857-RES-HOLD",
+      "S-601857-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "中石化集团"
+  },
+  {
+   "id": "inv-guoxin-hs",
+   "name": "国新宏盛投资(北京)有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "中国国新全资, 持股份0.76%",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "背景",
+     "value": "中国国新全资平台",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "年报0.20%（363,319,081股）；快查口径0.76%，逐值并列不混用",
+     "sources": [
+      "S-601857-RES-HOLD",
+      "S-601857-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "国新宏盛"
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "陆股通持股份0.35%",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "角色",
+     "value": "陆股通（香港中央结算有限公司）",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "年报0.32%（589,098,084股）；快查口径0.35%",
+     "sources": [
+      "S-601857-RES-HOLD",
+      "S-601857-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "陆股通"
+  },
+  {
+   "id": "inv-cmcc",
+   "name": "中国移动通信集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "央企, 持股份0.30%",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "性质",
+     "value": "央企中国移动通信集团有限公司",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "0.30%，541,202,377股",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "中国移动"
+  },
+  {
+   "id": "inv-csf",
+   "name": "中国证券金融股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "证金公司, 持股份0.13%",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "性质",
+     "value": "中国证券金融股份有限公司（证金）",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "年报0.56%（1,020,165,128股）；快查口径0.13%，逐值并列",
+     "sources": [
+      "S-601857-RES-HOLD",
+      "S-601857-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "证金"
+  },
+  {
+   "id": "inv-guofeng2",
+   "name": "国丰兴华鸿鹄志远二期私募证券投资基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "阳光私募, 持股份0.12%",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "性质",
+     "value": "国丰兴华鸿鹄志远二期私募证券投资基金",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "0.12%，217,213,578股",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "鸿鹄二期"
+  },
+  {
+   "id": "inv-chinalife-ins",
+   "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+   "type": "institution",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "险资账号, 持股份0.10%",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "性质",
+     "value": "中国人寿保险-传统-普通保险产品-005L-CT001沪",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "0.11%，201,695,000股（年报）；快查0.10%",
+     "sources": [
+      "S-601857-RES-HOLD",
+      "S-601857-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "国寿保险账号"
+  },
+  {
+   "id": "inv-guofeng3",
+   "name": "国丰兴华鸿鹄志远三期私募证券投资基金2号",
+   "type": "investor",
+   "status": "current",
+   "cluster": "holder",
+   "importance": 2,
+   "summary": "阳光私募, 持股份0.09%",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "性质",
+     "value": "鸿鹄志远三期私募2号",
+     "sources": [
+      "S-601857-REG"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "0.09%（快查2026-09-30口径）",
+     "sources": [
+      "S-601857-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "鸿鹄三期"
+  },
+  {
+   "id": "co-gdpetro",
+   "name": "广东石化有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "全资/控股炼化基地; 中石油持股90%, 注册资本200亿元(2023设立)",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "注册资本/持股",
+     "value": "200亿元，中国石油持股90%（2023设立）",
+     "sources": [
+      "S-601857-REG",
+      "S-601857-AR-HOLD"
+     ]
+    },
+    {
+     "label": "2025财务",
+     "value": "资产65,289百万元、负债35,593百万元、净利润491百万元",
+     "sources": [
+      "S-601857-AR-HOLD"
+     ]
+    },
+    {
+     "label": "定位",
+     "value": "广东石化炼化一体化基地，属炼油化工和新材料分部",
+     "sources": [
+      "S-601857-AR-HOLD"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "广东石化"
+  },
+  {
+   "id": "co-bj-reserve",
+   "name": "中石油(北京)商业储备油有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股商业储备油平台, 注册资本42.1亿元(2025设立)",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "持股/资本",
+     "value": "100%持股，注册资本42.1亿元（2025设立）",
+     "sources": [
+      "S-601857-REG"
+     ]
+    },
+    {
+     "label": "定位",
+     "value": "商业储备油平台",
+     "sources": [
+      "S-601857-REG"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "商业储备油"
+  },
+  {
+   "id": "co-taihu-inv",
+   "name": "中石油太湖(北京)投资有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "invest",
+   "importance": 2,
+   "summary": "100%持股投资平台, 注册资本58亿元(2024设立)",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "持股/资本",
+     "value": "100%持股，注册资本58亿元（2024设立）",
+     "sources": [
+      "S-601857-REG",
+      "S-601857-AR-HOLD"
+     ]
+    },
+    {
+     "label": "2025财务",
+     "value": "资产57,454百万元、负债4,375百万元、净利润291百万元",
+     "sources": [
+      "S-601857-AR-HOLD"
+     ]
+    },
+    {
+     "label": "资本运作",
+     "value": "2025-12代表股份公司受让集团相关资产100%股权，2026-01交割",
+     "sources": [
+      "S-601857-RES2025"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "太湖投资"
+  },
+  {
+   "id": "co-lanhai-newmat",
+   "name": "蓝海新材料(通州湾)有限责任公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股化工新材料, 注册资本80亿元(2024设立)",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "持股/资本",
+     "value": "100%持股，注册资本80亿元（2024设立）",
+     "sources": [
+      "S-601857-REG"
+     ]
+    },
+    {
+     "label": "定位",
+     "value": "化工新材料，承接新材料产量+62.7%增长",
+     "sources": [
+      "S-601857-REG",
+      "S-601857-RES2025"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "蓝海新材料"
+  },
+  {
+   "id": "co-jieneng-ev",
+   "name": "上海捷能智电新能源科技有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "assoc",
+   "importance": 2,
+   "summary": "参股14.2857%(注册资本35亿), 换电平台",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "参股",
+     "value": "14.2857%（注册资本35亿元），换电平台捷能智电",
+     "sources": [
+      "S-601857-REG"
+     ]
+    },
+    {
+     "label": "业务",
+     "value": "充换电网络，2025H1充换电量同比+213%",
+     "sources": [
+      "S-601857-SASAC"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "捷能智电"
+  },
+  {
+   "id": "co-zh-h2",
+   "name": "中石油吉林油田新能源有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 2,
+   "summary": "100%持股新能源, 注册资本8.6亿元",
+   "aliases": [],
+   "sources": [
+    "S-601857-REG"
+   ],
+   "fields": [
+    {
+     "label": "持股/资本",
+     "value": "100%持股，注册资本8.6亿元",
+     "sources": [
+      "S-601857-REG"
+     ]
+    },
+    {
+     "label": "定位",
+     "value": "油田新能源，风光发电2025年79.3亿千瓦时同比+68.0%",
+     "sources": [
+      "S-601857-REG",
+      "S-601857-RES2025"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "吉林油田新能源"
+  },
+  {
+   "id": "co-zy-capital",
+   "name": "中国石油集团资本股份有限公司(中油资本 000617.SZ)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 3,
+   "summary": "集团金融上市平台; 持中油财务/昆仑银行等金融牌照",
+   "aliases": [],
+   "sources": [
+    "S-601857-WEB"
+   ],
+   "fields": [
+    {
+     "label": "身份",
+     "value": "集团金融上市平台(000617.SZ)，兄弟公司",
+     "sources": [
+      "S-601857-WEB"
+     ]
+    },
+    {
+     "label": "持股关系",
+     "value": "集团持股；股份公司另持中油财务100%（净利润11,801百万元）",
+     "sources": [
+      "S-601857-AR-HOLD",
+      "S-601857-WEB"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "中油资本"
+  },
+  {
+   "id": "co-zy-eng",
+   "name": "中油工程(600339.SH)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "集团工程建设上市平台",
+   "aliases": [],
+   "sources": [
+    "S-601857-WEB"
+   ],
+   "fields": [
+    {
+     "label": "身份",
+     "value": "集团工程建设上市平台(600339.SH)，兄弟公司",
+     "sources": [
+      "S-601857-WEB"
+     ]
+    },
+    {
+     "label": "边界",
+     "value": "非股份公司子公司，集团口径兄弟实体",
+     "sources": [
+      "S-601857-WEB"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "中油工程"
+  },
+  {
+   "id": "co-kunlun-energy",
+   "name": "昆仑能源(0135.HK)",
+   "type": "company",
+   "status": "current",
+   "cluster": "sibling",
+   "importance": 2,
+   "summary": "集团天然气销售港股平台",
+   "aliases": [],
+   "sources": [
+    "S-601857-WEB"
+   ],
+   "fields": [
+    {
+     "label": "身份",
+     "value": "集团天然气销售港股平台(0135.HK)，兄弟公司",
+     "sources": [
+      "S-601857-WEB"
+     ]
+    },
+    {
+     "label": "业务",
+     "value": "天然气输送及销售，与股份公司天然气销售分部形成集团协同",
+     "sources": [
+      "S-601857-WEB",
+      "S-601857-AR-SEG"
+     ]
+    }
+   ],
+   "facts": [],
+   "short_name": "昆仑能源"
+  },
+  {
+   "id": "p-daihouliang",
+   "name": "戴厚良",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 4,
+   "summary": "董事长、董事; 中国工程院院士, 博士, 正高级工程师",
+   "aliases": [],
+   "sources": [
+    "S-601857-PER",
+    "S-601857-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、董事; 中国石油集团董事长、党组书记",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2020-03-25 至 2029-06-09",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "学历/出生",
+     "value": "博士; 1963年",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得: 快查 held_ratio 为空, 不据此认定无持股",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "未取得: 快查 annual_salary 为空",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本轮未取得个人风险维度(非无记录), candidate",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "2025年报背景",
+     "value": "中国工程院院士，第十四届全国政协委员；历任中国石化董事长",
+     "sources": [
+      "S-601857-RES2025",
+      "S-601857-PER"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、董事",
+   "career": [
+    {
+     "date": "2020-03-25",
+     "title": "董事长（现任）",
+     "text": "历任扬子石化副经理、中国石化财务副总监/副总裁/总裁/董事长、中国石化集团董事长; 2020-01任中国石油集团董事长, 2020-03任股份董事长。第十四届全国政协委员。",
+     "sources": [
+      "S-601857-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zhouxinhuai",
+   "name": "周心怀",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "副董事长、董事、首席执行官; 博士",
+   "aliases": [],
+   "sources": [
+    "S-601857-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长、董事、CEO",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-12-18 至 2029-06-09",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "学历/出生",
+     "value": "博士; 1970年",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "直接持股/薪酬",
+     "value": "未取得(快查字段为空), candidate",
+     "sources": [
+      "S-601857-PER"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "副董事长、董事、CEO",
+   "career": [
+    {
+     "date": "2025-12-18",
+     "title": "副董事长、CEO（现任）",
+     "text": "历任中海油东海石油管理局总地质师、中海油勘探部总经理、中海油海南分公司总经理、中海油集团副总经理、中国海油CEO/总裁; 2025-08任中国石油集团总经理。",
+     "sources": [
+      "S-601857-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-renlixin",
+   "name": "任立新",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "总裁、执行董事; 本科, 正高级工程师",
+   "aliases": [],
+   "sources": [
+    "S-601857-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总裁、执行董事",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2021-10-21 至 2029-06-09",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "1037000元(年报口径转录, 单源)",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得, candidate",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "2025年报口径",
+     "value": "税前薪酬1,037,000元（年报转录，单源）",
+     "sources": [
+      "S-601857-PER"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "总裁、执行董事",
+   "career": [
+    {
+     "date": "2021-10-21",
+     "title": "总裁、执行董事（现任）",
+     "text": "历任独山子石化副总经理/总经理、炼油与化工分公司总经理; 2021-06任集团副总经理, 2025-09兼任股份总裁。",
+     "sources": [
+      "S-601857-PER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-wanghua",
+   "name": "王华",
+   "type": "person",
+   "status": "current",
+   "cluster": "person",
+   "importance": 3,
+   "summary": "董事会秘书、财务总监; 硕士, 正高级会计师",
+   "aliases": [],
+   "sources": [
+    "S-601857-PER"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书、财务总监(公司秘书)",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2022-06-17 至 2029-06-09",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "1752000元(年报口径转录, 单源)",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "兼任",
+     "value": "2024-12至2026-05兼任中石油专属财产保险董事长",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "label": "2025年报口径",
+     "value": "税前薪酬1,752,000元（年报转录，单源）",
+     "sources": [
+      "S-601857-PER"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董秘、财务总监",
+   "career": [
+    {
+     "date": "2022-06-17",
+     "title": "董秘、财务总监（现任）",
+     "text": "历任中油资本财务总监、集团财务部副总经理、股份财务部总经理。",
+     "sources": [
+      "S-601857-PER"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r1",
+   "from": "gov-sasac",
+   "to": "inv-cnpcg",
+   "type": "ownership",
+   "label": "国资委持有中国石油集团100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r2",
+   "from": "inv-cnpcg",
+   "to": "co-petrochina",
+   "type": "ownership",
+   "label": "集团直接持股份82.28%(1505.83亿股)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG",
+    "S-601857-WEB"
+   ],
+   "percent": 82.28
+  },
+  {
+   "id": "r3",
+   "from": "gov-sasac",
+   "to": "co-petrochina",
+   "type": "ownership",
+   "label": "国资委穿透合计84.34%(含集团82.28%+中石化1%+国新0.76%+中国移动0.3%)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 84.34
+  },
+  {
+   "id": "r4",
+   "from": "inv-hkscc-agent",
+   "to": "co-petrochina",
+   "type": "investment",
+   "label": "H股结算代理人持11.44%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 11.44
+  },
+  {
+   "id": "r5",
+   "from": "inv-sinopec",
+   "to": "co-petrochina",
+   "type": "investment",
+   "label": "中石化集团持1.0%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 1.0
+  },
+  {
+   "id": "r6",
+   "from": "inv-guoxin-hs",
+   "to": "co-petrochina",
+   "type": "investment",
+   "label": "国新宏盛持0.76%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 0.76
+  },
+  {
+   "id": "r7",
+   "from": "inv-hkscc",
+   "to": "co-petrochina",
+   "type": "investment",
+   "label": "陆股通持0.35%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 0.35
+  },
+  {
+   "id": "r8",
+   "from": "inv-cmcc",
+   "to": "co-petrochina",
+   "type": "investment",
+   "label": "中国移动持0.30%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 0.3
+  },
+  {
+   "id": "r9",
+   "from": "inv-csf",
+   "to": "co-petrochina",
+   "type": "investment",
+   "label": "证金持0.13%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 0.13
+  },
+  {
+   "id": "r10",
+   "from": "inv-guofeng2",
+   "to": "co-petrochina",
+   "type": "investment",
+   "label": "鸿鹄二期私募持0.12%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 0.12
+  },
+  {
+   "id": "r11",
+   "from": "inv-chinalife-ins",
+   "to": "co-petrochina",
+   "type": "investment",
+   "label": "国寿保险账号持0.10%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 0.1
+  },
+  {
+   "id": "r12",
+   "from": "inv-guofeng3",
+   "to": "co-petrochina",
+   "type": "investment",
+   "label": "鸿鹄三期2号私募持0.09%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 0.09
+  },
+  {
+   "id": "r13",
+   "from": "co-petrochina",
+   "to": "co-gdpetro",
+   "type": "ownership",
+   "label": "控股广东石化90%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 90.0
+  },
+  {
+   "id": "r14",
+   "from": "co-petrochina",
+   "to": "co-bj-reserve",
+   "type": "ownership",
+   "label": "全持商业储备油",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r15",
+   "from": "co-petrochina",
+   "to": "co-taihu-inv",
+   "type": "ownership",
+   "label": "全持太湖投资",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r16",
+   "from": "co-petrochina",
+   "to": "co-lanhai-newmat",
+   "type": "ownership",
+   "label": "全持蓝海新材料",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r17",
+   "from": "co-petrochina",
+   "to": "co-jieneng-ev",
+   "type": "investment",
+   "label": "参股捷能智电14.2857%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 14.2857
+  },
+  {
+   "id": "r18",
+   "from": "co-petrochina",
+   "to": "co-zh-h2",
+   "type": "ownership",
+   "label": "全持吉林油田新能源",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r19",
+   "from": "inv-cnpcg",
+   "to": "co-zy-capital",
+   "type": "ownership",
+   "label": "集团金融上市平台(兄弟公司)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-WEB"
+   ]
+  },
+  {
+   "id": "r20",
+   "from": "inv-cnpcg",
+   "to": "co-zy-eng",
+   "type": "ownership",
+   "label": "集团工程上市平台(兄弟公司)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-WEB"
+   ]
+  },
+  {
+   "id": "r21",
+   "from": "inv-cnpcg",
+   "to": "co-kunlun-energy",
+   "type": "ownership",
+   "label": "集团天然气港股平台(兄弟公司)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-WEB"
+   ]
+  },
+  {
+   "id": "rp1",
+   "from": "p-daihouliang",
+   "to": "co-petrochina",
+   "type": "employment",
+   "label": "戴厚良·董事长、董事",
+   "date": "2020-03-25",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-PER"
+   ]
+  },
+  {
+   "id": "rp2",
+   "from": "p-zhouxinhuai",
+   "to": "co-petrochina",
+   "type": "employment",
+   "label": "周心怀·副董事长、CEO",
+   "date": "2025-12-18",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-PER"
+   ]
+  },
+  {
+   "id": "rp3",
+   "from": "p-renlixin",
+   "to": "co-petrochina",
+   "type": "employment",
+   "label": "任立新·总裁、执行董事",
+   "date": "2021-10-21",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-PER"
+   ]
+  },
+  {
+   "id": "rp4",
+   "from": "p-wanghua",
+   "to": "co-petrochina",
+   "type": "employment",
+   "label": "王华·董秘、财务总监",
+   "date": "2022-06-17",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601857-PER"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-601857-REG",
+   "title": "快查企业数据引擎：中国石油穿透股东/对外投资/十大股东/董监高（工商登记口径）",
+   "url": "#source-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "同花顺旗下快查实测; 穿透total=14, 对外投资total=320(1页50), 十大股东2026-09-30, 董监高total=21"
+  },
+  {
+   "id": "S-601857-MKT",
+   "title": "本地行情库 market.duckdb：中国石油 8年年度收盘价/PE/PB/股息率 + 流动性",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "excerpt": "daily_bars + valuation_daily 预生成快照 .tmp/mkt-601857SH.json"
+  },
+  {
+   "id": "S-601857-WEB",
+   "title": "中国石油2026年第三季度报告/2025年度报告（新浪财经、天眼查公告转载）",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601857&id=12673394",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中国石油天然气股份有限公司",
+   "excerpt": "中国石油集团国有法人82.28%, 持股150,583,363,267股"
+  },
+  {
+   "id": "S-601857-PER",
+   "title": "快查上市企业董监高（职务/任职起止/履历/薪酬/持股，公告日期2026-06-10等）",
+   "url": "#source-PERSON-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "excerpt": "个人维度仅采公开披露/官方登记; 未采集隐私字段"
+  },
+  {
+   "id": "S-601857-AR2025",
+   "title": "中国石油天然气股份有限公司2025年年度报告",
+   "url": "https://www.petrochina.com.cn/petrochina/rdxx/202603/77efc25cfdc14bad83525f05cf092454/files/40b5ebc3882d441397f5203d64652a51.pdf",
+   "kind": "official",
+   "publisher": "中国石油天然气股份有限公司",
+   "published_at": "2026-03-30",
+   "observed_at": "2026-12-06",
+   "locator": "2025年度报告 经营情况讨论与分析",
+   "excerpt": "营业收入28,644.69亿元、归母净利润1,573.18亿元、油气当量产量1,841.9百万桶；经毕马威审计。",
+   "src_type": "交易所公告/年报"
+  },
+  {
+   "id": "S-601857-AR-SEG",
+   "title": "2025年度报告 分部报告（§39/§60）",
+   "url": "https://www.petrochina.com.cn/petrochina/rdxx/202603/77efc25cfdc14bad83525f05cf092454/files/40b5ebc3882d441397f5203d64652a51.pdf",
+   "kind": "official",
+   "publisher": "中国石油天然气股份有限公司",
+   "published_at": "2026-03-30",
+   "observed_at": "2026-12-06",
+   "locator": "分部报告：油气和新能源/炼油化工和新材料/销售/天然气销售/总部及其他",
+   "excerpt": "四大分部经营利润1,360.65亿/242.47亿/175.47亿/608.02亿元，总部及其他-194.20亿元。",
+   "src_type": "年报分部附注"
+  },
+  {
+   "id": "S-601857-AR-CAPEX",
+   "title": "2025年度报告 资本性支出与2026年预算",
+   "url": "https://www.petrochina.com.cn/petrochina/rdxx/202603/77efc25cfdc14bad83525f05cf092454/files/40b5ebc3882d441397f5203d64652a51.pdf",
+   "kind": "official",
+   "publisher": "中国石油天然气股份有限公司",
+   "published_at": "2026-03-30",
+   "observed_at": "2026-12-06",
+   "locator": "3.1.3 资本性支出表",
+   "excerpt": "2025资本支出2,690.89亿元，油气和新能源2,050.94亿元(76.22%)；2026预算2,794.00亿元。",
+   "src_type": "年报经营讨论"
+  },
+  {
+   "id": "S-601857-AR-HOLD",
+   "title": "2025年度报告 主要控股参股公司",
+   "url": "https://www.petrochina.com.cn/petrochina/rdxx/202603/77efc25cfdc14bad83525f05cf092454/files/40b5ebc3882d441397f5203d64652a51.pdf",
+   "kind": "official",
+   "publisher": "中国石油天然气股份有限公司",
+   "published_at": "2026-03-30",
+   "observed_at": "2026-12-06",
+   "locator": "3.主要控股参股公司分析",
+   "excerpt": "广东石化注册资本200亿元持股90%、太湖投资100%、中油财务100%等一级平台清单。",
+   "src_type": "年报子公司表"
+  },
+  {
+   "id": "S-601857-RES2025",
+   "title": "中国石油2025年度业绩公告（年度报告摘要）",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601857&id=12034546",
+   "kind": "official",
+   "publisher": "中国石油天然气股份有限公司（新浪财经转载）",
+   "published_at": "2026-03-30",
+   "observed_at": "2026-12-06",
+   "locator": "2.1 主要会计数据",
+   "excerpt": "营收2,864,469百万元同比-2.5%；归母净利157,318百万元同比-4.5%；EPS 0.86元；ROE 9.9%。",
+   "src_type": "交易所公告摘要"
+  },
+  {
+   "id": "S-601857-RES-HOLD",
+   "title": "2025年度业绩公告 十大股东与实控关系",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601857&id=12034546",
+   "kind": "official",
+   "publisher": "中国石油天然气股份有限公司（新浪财经转载）",
+   "published_at": "2026-03-30",
+   "observed_at": "2026-12-06",
+   "locator": "2.3.1 前十名股东 / 2.5 实控关系",
+   "excerpt": "中石油集团持82.19%(150,418,754,093股)，国资委持集团100%，含H股口径82.36%。",
+   "src_type": "交易所公告摘要"
+  },
+  {
+   "id": "S-601857-RES-DIV",
+   "title": "2025年度业绩公告 末期股息分配",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601857&id=12034546",
+   "kind": "official",
+   "publisher": "中国石油天然气股份有限公司（新浪财经转载）",
+   "published_at": "2026-03-30",
+   "observed_at": "2026-12-06",
+   "locator": "3.3.2 2025年末期股息分配",
+   "excerpt": "2025年末期股息每股0.25元(含税)，现金红利约457.55亿元，A股/2026-07 payout。",
+   "src_type": "交易所公告摘要"
+  },
+  {
+   "id": "S-601857-GROUP",
+   "title": "中国石油天然气集团有限公司2025年度概览",
+   "url": "https://www.cnpc.com.cn/cnpc/ndbg/202607/c953d7c9f60e48dab2c17a86a1288502/files/670a4d60009f41ada1e9c926c7c35374.pdf",
+   "kind": "official",
+   "publisher": "中国石油天然气集团有限公司",
+   "published_at": "2026-07-01",
+   "observed_at": "2026-12-06",
+   "locator": "环境与社会/新能源/销售",
+   "excerpt": "国内销售成品油11,903.9万吨；截至2025年底高纯氢产能9,600吨/年。",
+   "src_type": "集团年度报告"
+  },
+  {
+   "id": "S-601857-SASAC",
+   "title": "中国石油创新驱动高质量发展 2025年上半年经营业绩保持高位",
+   "url": "https://www.sasac.gov.cn/n16582853/n16582883/c34318230/content.html",
+   "kind": "official",
+   "publisher": "国务院国有资产监督管理委员会",
+   "published_at": "2025-08-26",
+   "observed_at": "2026-12-06",
+   "locator": "全文",
+   "excerpt": "上半年营收1.5万亿元、归母净利840.1亿元；车用LNG销量+58.9%、充换电量+213%。",
+   "src_type": "监管机关网站"
+  },
+  {
+   "id": "S-601857-GX",
+   "title": "国信证券：中国石油2025Q1上游板块逆势增长",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202504301665097572_1.pdf",
+   "kind": "analysis",
+   "publisher": "国信证券股份有限公司",
+   "published_at": "2025-04-30",
+   "observed_at": "2026-12-06",
+   "locator": "2025年一季报点评",
+   "excerpt": "2025Q1营收7,531.1亿元同比-7.3%、归母净利468.1亿元同比+2.3%，油气当量467.0百万桶。",
+   "src_type": "券商研报"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "向上穿透：国资委—中国石油集团—股份三层央企绝对控股",
+   "text": "国资委持中国石油集团100%，集团直接持股份82.28%(1505.83亿股)，国资委穿透合计84.34%(另含中石化1%、国新宏盛0.76%、中国移动0.30%);十大股东(2026-09-30)与快查穿透逐值一致,年报/三季报公告交叉核实。",
+   "sources": [
+    "S-601857-REG",
+    "S-601857-WEB"
+   ],
+   "entity_ids": [
+    "co-petrochina",
+    "gov-sasac",
+    "inv-cnpcg"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-invest",
+   "title": "向下全量对外投资：一级对外投资total=320,重点覆盖炼化/储备油/新能源/金融平台",
+   "text": "快查basic_get_invest_abroad全量分页total=320(本档收录一级重点标的14家):广东石化90%(注册资本200亿)、商业储备油100%(42.1亿)、太湖投资100%(58亿)、蓝海新材料100%(80亿)、吉林油田新能源100%(8.6亿)、捷能智电14.2857%。区分控股平台/产业子公司/参股。",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "entity_ids": [
+    "co-gdpetro",
+    "co-bj-reserve",
+    "co-lanhai-newmat"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "f-group",
+   "title": "横向集团矩阵：中石油系五大上市平台",
+   "text": "联网核验中国石油集团旗下上市公司含中国石油(601857/0857)、中油工程(600339)、中油资本(000617,金融牌照平台)、昆仑能源(0135.HK)、大庆华科; 本档以中国石油为根,其余作兄弟实体。",
+   "sources": [
+    "S-601857-WEB"
+   ],
+   "entity_ids": [
+    "co-petrochina",
+    "co-zy-capital",
+    "co-zy-eng",
+    "co-kunlun-energy"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型拆分：国资绝对主导+险资/私募/陆股通",
+   "text": "2026-09-30前十大:国资法人(中石油集团82.28%、中石化1.0%、国新0.76%、中国移动0.30%)+H股结算11.44%+陆股通0.35%+证金0.13%+阳光私募0.21%(鸿鹄二期/三期)+险资0.10%(国寿保险账号)。国资合计约84.34%,机构/北向约12%。",
+   "sources": [
+    "S-601857-REG",
+    "S-601857-WEB"
+   ],
+   "entity_ids": [
+    "co-petrochina",
+    "inv-hkscc-agent",
+    "inv-chinalife-ins"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person",
+   "title": "个人维度：董监高公开披露画像与隐私边界",
+   "text": "收录董事长戴厚良、副董事长周心怀、总裁任立新、董秘王华4人; 职务/任期/学历/薪酬来自快查(公告2026-06-10等)与年报公告交叉; held_ratio多为空则如实标未取得; 未采集身份证/住址/电话/家庭等隐私字段,符合《个人信息保护法》合理范围。",
+   "sources": [
+    "S-601857-PER",
+    "S-601857-WEB"
+   ],
+   "entity_ids": [
+    "p-daihouliang",
+    "p-zhouxinhuai",
+    "p-renlixin",
+    "p-wanghua"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-oversea",
+   "title": "境外/港股层：A+H两地上市与H股结算",
+   "text": "中国石油为A+H股(601857.SH/00857.HK); 境外主要股东经香港中央结算(代理人)有限公司持11.44%H股; H股再下层CCASS个人持仓不公开,为数据边界。",
+   "sources": [
+    "S-601857-REG",
+    "S-601857-WEB"
+   ],
+   "entity_ids": [
+    "co-petrochina",
+    "inv-hkscc-agent"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-xverify",
+   "title": "多源交叉验证：快查穿透/十大股东 vs 年报公告一致",
+   "text": "快查十大股东(2026-09-30)中石油集团82.28%、150,583,363,267股,与新浪财经转载的2026三季报/2025年报图表一致; 中石化/国新/中国移动等逐值一致; 来源类型含交易所公告(官方)+工商登记(registry)+数据库实测(analysis)。",
+   "sources": [
+    "S-601857-REG",
+    "S-601857-WEB",
+    "S-601857-MKT"
+   ],
+   "entity_ids": [
+    "co-petrochina"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px5.83/PE25.6/PB0.8706/股息率2.8756%; 2020:px4.15/PE41.1/PB0.6274/股息率3.6971%; 2021:px4.91/PE10.7/PB0.7213/股息率4.4363%; 2022:px4.97/PE6.6/PB0.6772/股息率6.0121%; 2023:px7.06/PE8.0/PB0.9107/股息率6.0907%; 2024:px8.94/PE10.1/PB1.0981/股息率5.0336%; 2025:px10.41/PE12.0/PB1.2225/股息率4.5149%; 2026:px13.22/PE13.1/PB1.4823/股息率3.8578%。由收盘价自算年度收益率: 2020:-28.82%; 2021:18.31%; 2022:1.22%; 2023:42.05%; 2024:26.63%; 2025:16.44%; 2026:26.99%。流动性: 日均成交额18.29亿元, 换手率0.102%, 自由流通市值22701.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-601857-MKT"
+   ],
+   "entity_ids": [
+    "co-petrochina"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-fin",
+   "title": "财务实测：2025营收28,644.69亿元、归母净利1,573.18亿元",
+   "text": "年报与业绩公告双源一致：营收同比-2.5%、归母净利同比-4.5%、EPS 0.86元、加权ROE 9.9%、总资产28,277.77亿元。",
+   "sources": [
+    "S-601857-AR2025",
+    "S-601857-RES2025"
+   ],
+   "entity_ids": [
+    "co-petrochina"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-seg",
+   "title": "分板块：上游与天然气贡献主要利润",
+   "text": "2025分部经营利润油气和新能源1,360.65亿、天然气销售608.02亿、炼化242.47亿、销售175.47亿、总部及其他-194.20亿；上游毛利率26.3%远高于销售2.9%。",
+   "sources": [
+    "S-601857-AR-SEG",
+    "S-601857-RES2025"
+   ],
+   "entity_ids": [
+    "co-petrochina",
+    "co-kunlun-energy"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-div",
+   "title": "分红与资本开支：现金流覆盖检验",
+   "text": "末期股息0.25元/股约457.55亿元；经营现金流4,125.10亿元覆盖资本开支2,690.89亿元；2026资本预算2,794.00亿元。",
+   "sources": [
+    "S-601857-RES-DIV",
+    "S-601857-RES2025",
+    "S-601857-AR-CAPEX"
+   ],
+   "entity_ids": [
+    "co-petrochina"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-asset",
+   "title": "集团资产注入：2025-12签约、2026-01交割",
+   "text": "太湖投资等全资子公司受让集团相关标的100%股权，对价99.95亿元/170.66亿元/129.55亿元逐字引用；属集团内资产整合，不构成控制权变更。",
+   "sources": [
+    "S-601857-RES2025",
+    "S-601857-AR-HOLD"
+   ],
+   "entity_ids": [
+    "co-taihu-inv",
+    "inv-cnpcg",
+    "co-petrochina"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "f-energy",
+   "title": "新能源与第二增长曲线",
+   "text": "2025风光发电79.3亿千瓦时同比+68.0%、新增风光指标2,000万千瓦；2025H1车用LNG+58.9%、充换电量+213%；集团高纯氢产能9,600吨/年。",
+   "sources": [
+    "S-601857-RES2025",
+    "S-601857-SASAC",
+    "S-601857-GROUP"
+   ],
+   "entity_ids": [
+    "co-petrochina",
+    "co-zh-h2",
+    "co-jieneng-ev"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "f-q1",
+   "title": "季度节奏：2025Q1上游逆势增长",
+   "text": "国信证券研报：2025Q1营收7,531.1亿元同比-7.3%、归母净利468.1亿元同比+2.3%，油气当量467.0百万桶；全年四季度归母净利分别468.07/371.86/422.86/310.23亿元。",
+   "sources": [
+    "S-601857-GX",
+    "S-601857-RES2025"
+   ],
+   "entity_ids": [
+    "co-petrochina"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "sections": [
+  {
+   "id": "section-capital",
+   "title": "资本与股东结构",
+   "kicker": "资本",
+   "intro": "国资委绝对控股 + H股结算/险资/私募/陆股通分层；口径差异逐值并列。",
+   "blocks": [
+    {
+     "title": "三层控制链与逐字终值",
+     "text": "国资委持中国石油集团100%，集团直接持股份82.19%（150,418,754,093股A股，无质押冻结）；含Fairy King持有的H股后集团及一致行动人合计82.36%。快查穿透股东终值84.34%逐字引用；市场常以“国资约86%”概述，本档不将各层比例相乘还原、不外推。",
+     "sources": [
+      "S-601857-RES-HOLD",
+      "S-601857-REG"
+     ],
+     "entity_ids": [
+      "co-petrochina",
+      "gov-sasac",
+      "inv-cnpcg"
+     ]
+    },
+    {
+     "title": "十大股东（2025-12-31）",
+     "text": "中石油集团82.19%、香港中央结算(代理人)11.44%(20,939,506,190股)、集团资本公司1.00%、证金0.56%、香港中央结算(陆股通)0.32%、中国移动0.30%、国新宏盛0.20%、鸿鹄二期0.12%、上证50ETF 0.11%、国寿保险账号0.11%。快查2026-09-30口径的82.28%/0.76%/0.13%按报告期并列，不混用。",
+     "sources": [
+      "S-601857-RES-HOLD",
+      "S-601857-REG"
+     ],
+     "entity_ids": [
+      "co-petrochina",
+      "inv-hkscc-agent",
+      "inv-csf",
+      "inv-hkscc",
+      "inv-cmcc",
+      "inv-guoxin-hs",
+      "inv-guofeng2",
+      "inv-chinalife-ins"
+     ]
+    },
+    {
+     "title": "A+H两地上市与H股边界",
+     "text": "公司1999-11-05设立，H股2000年上市、A股2007-11-05上市；总股本183,020,977,818股。境外股东经香港中央结算(代理人)持有11.44%H股，CCASS再下层个人持仓不公开，为数据边界。",
+     "sources": [
+      "S-601857-RES2025",
+      "S-601857-RES-HOLD"
+     ],
+     "entity_ids": [
+      "co-petrochina",
+      "inv-hkscc-agent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-business",
+   "title": "业务与利润结构",
+   "kicker": "主业",
+   "intro": "四大分部一体化：上游赚利润、销售走规模、天然气稳增长。",
+   "blocks": [
+    {
+     "title": "分部收入与经营利润（2025）",
+     "text": "油气和新能源分部收入8,248.08亿元、经营利润1,360.65亿元(同比-14.8%)；炼油化工和新材料收入10,780.47亿元、利润242.47亿元(+13.4%)，其中炼油217.04亿元、化工25.43亿元；销售分部收入23,527.46亿元、利润175.47亿元(+6.4%)；天然气销售收入6,195.03亿元、利润608.02亿元(+12.6%)；总部及其他-194.20亿元。",
+     "sources": [
+      "S-601857-AR-SEG",
+      "S-601857-RES2025"
+     ],
+     "entity_ids": [
+      "co-petrochina",
+      "co-gdpetro",
+      "co-kunlun-energy"
+     ]
+    },
+    {
+     "title": "利润引擎与毛利率",
+     "text": "油气和新能源以26.3%毛利率贡献最大经营利润；天然气销售毛利率9.2%且量效双升；销售毛利率仅2.9%但外部收入1,822,223百万元占集团外部收入63.6%口径内最大。主营业务毛利率整体13.6%。",
+     "sources": [
+      "S-601857-RES2025"
+     ],
+     "entity_ids": [
+      "co-petrochina"
+     ]
+    },
+    {
+     "title": "产量与资本开支",
+     "text": "2025原油948.0百万桶(+0.7%)、可销售天然气5,363.2十亿立方英尺(+4.5%)、油气当量1,841.9百万桶(+2.5%)。资本支出2,690.89亿元，油气和新能源2,050.94亿元占76.22%，2026预算2,794.00亿元(油气2,208.00亿元)。",
+     "sources": [
+      "S-601857-RES2025",
+      "S-601857-AR-CAPEX"
+     ],
+     "entity_ids": [
+      "co-petrochina",
+      "co-zh-h2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-control",
+   "title": "控制链与关键人",
+   "kicker": "治理",
+   "intro": "央企治理层与四大上市平台矩阵；个人维度仅采公开披露。",
+   "blocks": [
+    {
+     "title": "实控与集团矩阵",
+     "text": "国资委→中国石油集团(100%)→股份公司；集团另控中油资本(000617.SZ)、中油工程(600339.SH)、昆仑能源(0135.HK)、大庆华科，形成能源+金融+工程+港股燃气平台矩阵。",
+     "sources": [
+      "S-601857-RES-HOLD",
+      "S-601857-WEB"
+     ],
+     "entity_ids": [
+      "gov-sasac",
+      "inv-cnpcg",
+      "co-zy-capital",
+      "co-zy-eng",
+      "co-kunlun-energy"
+     ]
+    },
+    {
+     "title": "关键人画像",
+     "text": "董事长戴厚良(2020-03-25起，中国工程院院士)；副董事长兼CEO周心怀(2025-12-18起，原中海油CEO)；总裁任立新(2021-10-21起，税前薪酬1,037,000元)；董秘兼财务总监王华(2022-06-17起，1,752,000元)。任期均至2029-06-09。",
+     "sources": [
+      "S-601857-PER",
+      "S-601857-RES2025"
+     ],
+     "entity_ids": [
+      "p-daihouliang",
+      "p-zhouxinhuai",
+      "p-renlixin",
+      "p-wanghua"
+     ]
+    },
+    {
+     "title": "对外投资与隐私边界",
+     "text": "一级对外投资total=320（快查全量分页），本档收录14家重点标的：广东石化90%、商业储备油100%、太湖投资100%、蓝海新材料100%、吉林油田新能源100%、捷能智电14.2857%。董监高持股字段多为空则如实标未取得，不采身份证/住址/电话等隐私字段。",
+     "sources": [
+      "S-601857-REG",
+      "S-601857-PER",
+      "S-601857-AR-HOLD"
+     ],
+     "entity_ids": [
+      "co-gdpetro",
+      "co-bj-reserve",
+      "co-taihu-inv",
+      "co-lanhai-newmat",
+      "co-jieneng-ev"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-events",
+   "title": "资本运作与事件",
+   "kicker": "事件",
+   "intro": "高分红、资产注入、新能源与港股平台。",
+   "blocks": [
+    {
+     "title": "分红与现金流",
+     "text": "2025年末期股息每股0.25元(含税)，现金分红约457.55亿元；A股及H股末期股息预计2026-07支付。2025经营现金流4,125.10亿元(+1.5%)，投资现金流净流出2,657.05亿元，筹资净流出1,113.35亿元。",
+     "sources": [
+      "S-601857-RES-DIV",
+      "S-601857-RES2025"
+     ],
+     "entity_ids": [
+      "co-petrochina"
+     ]
+    },
+    {
+     "title": "集团资产注入（2025-12签约/2026-01交割）",
+     "text": "太湖投资等全资子公司2025-12与中国石油集团全资子公司签署股权收购协议，受让相关标的100%股权，交易对价分别为99.95亿元、170.66亿元、129.55亿元（逐字引用，不求和）；2026-01完成交割，不影响持续经营。",
+     "sources": [
+      "S-601857-RES2025",
+      "S-601857-AR-HOLD"
+     ],
+     "entity_ids": [
+      "co-petrochina",
+      "co-taihu-inv",
+      "inv-cnpcg"
+     ]
+    },
+    {
+     "title": "新能源与港股",
+     "text": "2025风光发电79.3亿千瓦时(+68.0%)，新增风光指标2,000万千瓦；集团层面高纯氢产能9,600吨/年。2025Q1点评提及股东增持彰显信心；A+H架构下H股经香港中央结算(代理人)持有11.44%。",
+     "sources": [
+      "S-601857-RES2025",
+      "S-601857-GROUP",
+      "S-601857-GX",
+      "S-601857-RES-HOLD"
+     ],
+     "entity_ids": [
+      "co-petrochina",
+      "co-zh-h2",
+      "co-kunlun-energy"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-auto-1",
+   "question": "谁最终控制中国石油？为何说国资持股约84%–86%？",
+   "answer": "国务院国资委经中国石油集团（国有独资，100%）控制股份公司。年报口径集团直接持股82.19%（150,418,754,093股），含H股一致行动人82.36%；快查穿透终值84.34%逐字引用。市场常以“约86%”概述国资合计，本档不将各层比例相乘还原，只逐字引用已核验终值。",
+   "why_it_matters": "决定公司战略、分红政策与估值锚：央企绝对控股意味着经营目标兼有能源安全与股东回报双重约束，流通盘结构也与民企截然不同。",
+   "sources": [
+    "S-601857-RES-HOLD",
+    "S-601857-REG"
+   ],
+   "evidence": [
+    {
+     "text": "国资委→集团100%→股份82.19%；含H股82.36%；快查穿透终值84.34%逐字引用。",
+     "sources": [
+      "S-601857-RES-HOLD",
+      "S-601857-REG"
+     ],
+     "entity_ids": [
+      "gov-sasac",
+      "inv-cnpcg",
+      "co-petrochina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-auto-2",
+   "question": "十大股东里有哪些非国资机构？",
+   "answer": "2025-12-31口径：香港中央结算(代理人)11.44%（H股结算，非实益）、证金0.56%、陆股通0.32%、鸿鹄二期私募0.12%、上证50ETF 0.11%、国寿保险账号0.11%；快查2026-09-30另有鸿鹄三期0.09%、陆股通0.35%、证金0.13%等口径差异。",
+   "why_it_matters": "区分“结算平台持仓”与“真实机构观点”：11.44%是H股托管口径，不能当作单一机构看多；险资/私募/ETF的进出才反映A股配置意愿。",
+   "sources": [
+    "S-601857-RES-HOLD",
+    "S-601857-REG"
+   ],
+   "evidence": [
+    {
+     "text": "H股结算11.44%；险资/私募/陆股通/证金合计约1%–2%分层。",
+     "sources": [
+      "S-601857-RES-HOLD",
+      "S-601857-REG"
+     ],
+     "entity_ids": [
+      "inv-hkscc-agent",
+      "inv-chinalife-ins",
+      "inv-guofeng2",
+      "inv-csf",
+      "inv-hkscc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-profit",
+   "question": "中石油的钱到底从哪赚？",
+   "answer": "从上游和天然气，而非销售规模。2025四大分部经营利润：油气和新能源1,360.65亿元、天然气销售608.02亿元、炼化242.47亿元、销售175.47亿元、总部及其他-194.20亿元。销售分部外部收入最大（1,822,223百万元）但毛利率仅2.9%；上游毛利率26.3%。",
+   "why_it_matters": "判断公司本质是“石油生产商”还是“炼化销售商”：油价上行周期上游利润弹性最大，油价下行时天然气与销售的对冲作用决定盈利稳定性。",
+   "sources": [
+    "S-601857-AR-SEG",
+    "S-601857-RES2025"
+   ],
+   "evidence": [
+    {
+     "text": "上游1,360.65亿+天然气608.02亿是主要利润来源；销售毛利率2.9%、上游26.3%。",
+     "sources": [
+      "S-601857-AR-SEG",
+      "S-601857-RES2025"
+     ],
+     "entity_ids": [
+      "co-petrochina",
+      "co-kunlun-energy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-dividend",
+   "question": "为什么是高股息央企、钱够不够分？",
+   "answer": "2025年末期股息0.25元/股、现金红利约457.55亿元；全年经营现金流4,125.10亿元（同比+1.5%），足以覆盖分红与2,690.89亿元资本开支（经营现金流-资本开支仍有正缺口）。本地行情8年序列显示2022/2023股息率曾达6.0121%/6.0907%。",
+   "why_it_matters": "高股息能否持续取决于自由现金流而非当期净利：需要同时看经营现金流、资本开支与分红三者关系，避免把一次性高派息当成永续。",
+   "sources": [
+    "S-601857-RES-DIV",
+    "S-601857-RES2025",
+    "S-601857-AR-CAPEX",
+    "S-601857-MKT"
+   ],
+   "evidence": [
+    {
+     "text": "末期0.25元/股约457.55亿元；经营现金流4,125.10亿元；2025资本开支2,690.89亿元。",
+     "sources": [
+      "S-601857-RES-DIV",
+      "S-601857-RES2025",
+      "S-601857-AR-CAPEX"
+     ],
+     "entity_ids": [
+      "co-petrochina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-valuation",
+   "question": "央企估值逻辑该怎么看？",
+   "answer": "看三件事：一是资源禀赋与产量（2025油气当量1,841.9百万桶，同比+2.5%）；二是分红的可持续性（现金流覆盖）；三是国资绝对控股下的政策约束。本地行情8年估值序列：2019 PE25.6/PB0.8706/股息率2.8756% → 2022 PE6.6/PB0.6772/股息率6.0121% → 2026 PE13.1/PB1.4823/股息率3.8578%；估值从深度破净修复至PB1.48。",
+   "why_it_matters": "央企估值不是单纯周期股折价：当股息率从6%压缩到3.86%时，市场在为“确定性+资源属性”重新定价，理解这一点才能避免用旧PB区间机械估值。",
+   "sources": [
+    "S-601857-RES2025",
+    "S-601857-MKT",
+    "S-601857-RES-HOLD"
+   ],
+   "evidence": [
+    {
+     "text": "8年PE/PB/股息率序列 + 2025油气当量1,841.9百万桶；国资控股终值84.34%。",
+     "sources": [
+      "S-601857-MKT",
+      "S-601857-RES2025",
+      "S-601857-REG"
+     ],
+     "entity_ids": [
+      "co-petrochina",
+      "gov-sasac"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-boundary",
+   "question": "哪些数据边界必须说明？",
+   "answer": "快查2026-09-30十大股东与年报2025-12-31十大股东报告期不同，82.28%与82.19%逐值并列不混用；董监高持股/薪酬字段多为空则标“未取得”，不据此认定无持股；H股CCASS再下层个人持仓不公开；本轮快查/企查查额度耗尽未取得新增穿透回执，沿用骨架快照。",
+   "why_it_matters": "防止把“报告期差异”误读成“控制权变化”，也防止把“字段未返回”误读成“无记录”，是证据级档案的基本纪律。",
+   "sources": [
+    "S-601857-REG",
+    "S-601857-PER",
+    "S-601857-RES-HOLD"
+   ],
+   "evidence": [
+    {
+     "text": "报告期差异、字段缺失、CCASS边界三类均按原值/未取得表述。",
+     "sources": [
+      "S-601857-REG",
+      "S-601857-PER",
+      "S-601857-RES-HOLD"
+     ],
+     "entity_ids": [
+      "co-petrochina",
+      "p-daihouliang",
+      "inv-hkscc-agent"
+     ]
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-control",
+   "title": "控制链与股东档案",
+   "intro": "从国资委到股份公司的逐层终值与十大股东分层。",
+   "entity_ids": [
+    "gov-sasac",
+    "inv-cnpcg",
+    "co-petrochina",
+    "inv-hkscc-agent"
+   ],
+   "source_ids": [
+    "S-601857-RES-HOLD",
+    "S-601857-REG"
+   ],
+   "blocks": [
+    {
+     "title": "控制链逐值",
+     "text": "国资委100%持中国石油集团；集团直接持股份82.19%（150,418,754,093股），含H股82.36%，快查穿透终值84.34%逐字引用。",
+     "sources": [
+      "S-601857-RES-HOLD",
+      "S-601857-REG"
+     ]
+    },
+    {
+     "title": "十大股东（2025-12-31）",
+     "text": "集团82.19%、H股结算代理人11.44%、集团资本1.00%、证金0.56%、陆股通0.32%、中国移动0.30%、国新0.20%、鸿鹄二期0.12%、上证50ETF 0.11%、国寿0.11%。",
+     "sources": [
+      "S-601857-RES-HOLD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-financial",
+   "title": "财务与分板块档案",
+   "intro": "2025年报实测值，只记录不预测。",
+   "entity_ids": [
+    "co-petrochina",
+    "co-gdpetro",
+    "co-kunlun-energy"
+   ],
+   "source_ids": [
+    "S-601857-AR2025",
+    "S-601857-AR-SEG",
+    "S-601857-AR-CAPEX",
+    "S-601857-RES2025"
+   ],
+   "blocks": [
+    {
+     "title": "损益与现金流",
+     "text": "营收28,644.69亿元、归母净利1,573.18亿元、经营现金流4,125.10亿元、总资产28,277.77亿元、资产负债率36.37%。",
+     "sources": [
+      "S-601857-AR2025",
+      "S-601857-RES2025"
+     ]
+    },
+    {
+     "title": "分部经营利润",
+     "text": "油气和新能源1,360.65亿、炼化242.47亿、销售175.47亿、天然气销售608.02亿、总部及其他-194.20亿。",
+     "sources": [
+      "S-601857-AR-SEG"
+     ]
+    },
+    {
+     "title": "资本开支",
+     "text": "2025年2,690.89亿元，油气和新能源占76.22%；2026预算2,794.00亿元。",
+     "sources": [
+      "S-601857-AR-CAPEX"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-operations",
+   "title": "资本运作与人物档案",
+   "intro": "分红、资产注入、新能源与董监高公开画像。",
+   "entity_ids": [
+    "co-petrochina",
+    "co-taihu-inv",
+    "p-daihouliang",
+    "p-zhouxinhuai",
+    "p-renlixin",
+    "p-wanghua"
+   ],
+   "source_ids": [
+    "S-601857-RES-DIV",
+    "S-601857-RES2025",
+    "S-601857-PER",
+    "S-601857-SASAC"
+   ],
+   "blocks": [
+    {
+     "title": "分红与注入",
+     "text": "末期股息0.25元/股约457.55亿元；2025-12太湖投资等签股权收购协议、2026-01交割。",
+     "sources": [
+      "S-601857-RES-DIV",
+      "S-601857-RES2025"
+     ]
+    },
+    {
+     "title": "关键人",
+     "text": "戴厚良/周心怀/任立新/王华四人职务任期与薪酬来自快查董监高与年报公告，未采隐私字段。",
+     "sources": [
+      "S-601857-PER"
+     ]
+    },
+    {
+     "title": "新能源",
+     "text": "2025风光发电79.3亿千瓦时同比+68.0%；2025H1车用LNG销量+58.9%、充换电量+213%。",
+     "sources": [
+      "S-601857-RES2025",
+      "S-601857-SASAC"
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1999-11-05",
+   "title": "中国石油天然气股份有限公司设立",
+   "text": "中国石油集团重组设立股份公司,注册地北京。",
+   "sources": [
+    "S-601857-REG"
+   ],
+   "entity_ids": [
+    "co-petrochina"
+   ]
+  },
+  {
+   "date": "2007-11-05",
+   "title": "A股在上交所上市(601857)",
+   "text": "上证主板上市,后发行H股(00857.HK)实现A+H。",
+   "sources": [
+    "S-601857-WEB"
+   ],
+   "entity_ids": [
+    "co-petrochina"
+   ]
+  },
+  {
+   "date": "2025-12-18",
+   "title": "董事会换届：周心怀任副董事长、CEO",
+   "text": "周心怀任副董事长/CEO,段良伟等董事会调整。",
+   "sources": [
+    "S-601857-PER"
+   ],
+   "entity_ids": [
+    "p-zhouxinhuai"
+   ]
+  },
+  {
+   "date": "2026-06-09",
+   "title": "董事会换届完成",
+   "text": "戴厚良续任董事长,任期至2029-06-09。",
+   "sources": [
+    "S-601857-PER"
+   ],
+   "entity_ids": [
+    "p-daihouliang"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "十大股东报告期",
+   "text": "中石油集团持82.28%(1505.83亿股),结构稳定。",
+   "sources": [
+    "S-601857-REG",
+    "S-601857-WEB"
+   ],
+   "entity_ids": [
+    "co-petrochina"
+   ]
+  },
+  {
+   "date": "2025-04-30",
+   "title": "2025Q1业绩与上游逆势增长",
+   "text": "Q1营收7,531.1亿元同比-7.3%，归母净利468.1亿元同比+2.3%；油气当量467.0百万桶。",
+   "sources": [
+    "S-601857-GX"
+   ],
+   "entity_ids": [
+    "co-petrochina"
+   ]
+  },
+  {
+   "date": "2025-08-26",
+   "title": "国资委披露上半年业绩",
+   "text": "上半年营收1.5万亿元、归母净利840.1亿元；车用LNG销量+58.9%、充换电量+213%。",
+   "sources": [
+    "S-601857-SASAC"
+   ],
+   "entity_ids": [
+    "co-petrochina"
+   ]
+  },
+  {
+   "date": "2025-12-01",
+   "title": "集团资产注入协议签署",
+   "text": "太湖投资等与集团全资子公司签署股权收购协议，对价99.95亿元/170.66亿元/129.55亿元逐字引用。",
+   "sources": [
+    "S-601857-RES2025"
+   ],
+   "entity_ids": [
+    "co-taihu-inv",
+    "inv-cnpcg"
+   ]
+  },
+  {
+   "date": "2026-01-31",
+   "title": "资产注入交割完成",
+   "text": "相关股权划转于2026-01完成交割，不影响公司持续经营与独立性。",
+   "sources": [
+    "S-601857-RES2025"
+   ],
+   "entity_ids": [
+    "co-taihu-inv",
+    "co-petrochina"
+   ]
+  },
+  {
+   "date": "2026-03-30",
+   "title": "2025年度报告及业绩公告披露",
+   "text": "营收28,644.69亿元、归母净利1,573.18亿元；末期股息0.25元/股约457.55亿元。",
+   "sources": [
+    "S-601857-AR2025",
+    "S-601857-RES2025",
+    "S-601857-RES-DIV"
+   ],
+   "entity_ids": [
+    "co-petrochina"
+   ]
+  },
+  {
+   "date": "2026-07-01",
+   "title": "集团2025年度概览发布",
+   "text": "国内销售成品油11,903.9万吨；截至2025年底高纯氢产能9,600吨/年。",
+   "sources": [
+    "S-601857-GROUP"
+   ],
+   "entity_ids": [
+    "inv-cnpcg"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim-2025-fin",
+   "text": "2025年营业收入28,644.69亿元（同比-2.5%），归母净利润1,573.18亿元（同比-4.5%），基本EPS 0.86元，加权ROE 9.9%。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-petrochina"
+   ],
+   "source_ids": [
+    "S-601857-AR2025",
+    "S-601857-RES2025"
+   ],
+   "locator": "年报合并利润表 / 业绩公告2.1主要会计数据",
+   "published_at": "2026-03-30",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-601857-AR2025",
+     "locator": "2025年度合并及公司利润表",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-ar2025-rev"
+    },
+    {
+     "source_id": "S-601857-RES2025",
+     "locator": "2.1 主要会计数据和财务指标",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-res2025-fin"
+    }
+   ]
+  },
+  {
+   "id": "claim-control",
+   "text": "国资委持中国石油集团100%，集团直接持股份82.19%（150,418,754,093股A股）；含H股后集团及一致行动人合计82.36%；快查穿透股东终值84.34%逐字引用。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-petrochina",
+    "gov-sasac",
+    "inv-cnpcg"
+   ],
+   "source_ids": [
+    "S-601857-RES-HOLD",
+    "S-601857-REG"
+   ],
+   "locator": "业绩公告2.3.1/2.5 实控关系；快查穿透股东",
+   "published_at": "2026-03-30",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-601857-RES-HOLD",
+     "locator": "2.5 公司与实控人产权控制关系",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-res-hold"
+    },
+    {
+     "source_id": "S-601857-REG",
+     "locator": "穿透股东信息全量分页终值",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-kuaicha"
+    }
+   ]
+  },
+  {
+   "id": "claim-segments",
+   "text": "2025四大分部经营利润：油气和新能源1,360.65亿元、炼油化工和新材料242.47亿元、销售175.47亿元、天然气销售608.02亿元；总部及其他-194.20亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-petrochina",
+    "co-gdpetro",
+    "co-kunlun-energy"
+   ],
+   "source_ids": [
+    "S-601857-AR-SEG",
+    "S-601857-RES2025"
+   ],
+   "locator": "年报§39/§60分部报告；业绩公告分部业绩",
+   "published_at": "2026-03-30",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-601857-AR-SEG",
+     "locator": "2025年度经营分部信息",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-ar-seg"
+    },
+    {
+     "source_id": "S-601857-RES2025",
+     "locator": "5 分部业绩",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-res2025-fin"
+    }
+   ]
+  },
+  {
+   "id": "claim-dividend",
+   "text": "2025年末期股息每股0.25元（含税），现金红利约457.55亿元，A/H股末期股息预计2026-07支付；2025经营现金流4,125.10亿元。",
+   "kind": "company_statement",
+   "entity_ids": [
+    "co-petrochina"
+   ],
+   "source_ids": [
+    "S-601857-RES-DIV",
+    "S-601857-RES2025"
+   ],
+   "locator": "业绩公告3.3.2末期股息；2.1现金流",
+   "published_at": "2026-03-30",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-601857-RES-DIV",
+     "locator": "3.3.2 2025年末期股息分配",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-res-div"
+    },
+    {
+     "source_id": "S-601857-RES2025",
+     "locator": "经营活动产生现金流量净额4,125.10亿元",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-res2025-fin"
+    }
+   ]
+  },
+  {
+   "id": "claim-capex",
+   "text": "2025资本性支出2,690.89亿元（同比-2.5%），油气和新能源2,050.94亿元占76.22%；2026年预算2,794.00亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-petrochina",
+    "co-zh-h2"
+   ],
+   "source_ids": [
+    "S-601857-AR-CAPEX",
+    "S-601857-RES2025"
+   ],
+   "locator": "年报3.1.3资本性支出表",
+   "published_at": "2026-03-30",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-601857-AR-CAPEX",
+     "locator": "资本性支出分部和2026预算",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-ar-capex"
+    },
+    {
+     "source_id": "S-601857-RES2025",
+     "locator": "资本性支出2,690.89亿元",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-res2025-fin"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-ar2025-rev",
+   "source_id": "S-601857-AR2025",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-ar-seg",
+   "source_id": "S-601857-AR-SEG",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-ar-capex",
+   "source_id": "S-601857-AR-CAPEX",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-ar-hold",
+   "source_id": "S-601857-AR-HOLD",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-res2025-fin",
+   "source_id": "S-601857-RES2025",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-res-hold",
+   "source_id": "S-601857-RES-HOLD",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-res-div",
+   "source_id": "S-601857-RES-DIV",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-kuaicha",
+   "source_id": "S-601857-REG",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-mkt",
+   "source_id": "S-601857-MKT",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sasac",
+   "source_id": "S-601857-SASAC",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-group",
+   "source_id": "S-601857-GROUP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gx",
+   "source_id": "S-601857-GX",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  }
+ ],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "4.15–13.22元",
+   "sources": [
+    "S-601857-MKT"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8; 缺失年份如实留空"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 13.1 / PB 1.4823 / 股息率 3.8578%",
+   "sources": [
+    "S-601857-MKT"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额18.29亿元 · 换手率0.102% · 自由流通市值22701.0亿元",
+   "sources": [
+    "S-601857-MKT"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  },
+  {
+   "label": "2025营业收入",
+   "value": "28,644.69亿元",
+   "detail": "同比-2.5%（2024：29,379.81亿元）",
+   "sources": [
+    "S-601857-AR2025",
+    "S-601857-RES2025"
+   ]
+  },
+  {
+   "label": "2025归母净利润",
+   "value": "1,573.18亿元",
+   "detail": "同比-4.5%；基本EPS 0.86元",
+   "sources": [
+    "S-601857-AR2025",
+    "S-601857-RES2025"
+   ]
+  },
+  {
+   "label": "2025经营现金流",
+   "value": "4,125.10亿元",
+   "detail": "同比+1.5%；期末现金及等价物2,061.62亿元",
+   "sources": [
+    "S-601857-RES2025"
+   ]
+  },
+  {
+   "label": "2025资本开支",
+   "value": "2,690.89亿元",
+   "detail": "油气和新能源2,050.94亿元占76.22%；2026预算2,794.00亿元",
+   "sources": [
+    "S-601857-AR-CAPEX"
+   ]
+  },
+  {
+   "label": "2025油气当量产量",
+   "value": "1,841.9百万桶",
+   "detail": "同比+2.5%；原油948.0百万桶、可销售天然气5,363.2十亿立方英尺",
+   "sources": [
+    "S-601857-RES2025"
+   ]
+  },
+  {
+   "label": "2025末期股息",
+   "value": "0.25元/股（含税）",
+   "detail": "现金红利约457.55亿元，预计2026-07支付",
+   "sources": [
+    "S-601857-RES-DIV"
+   ]
+  },
+  {
+   "label": "上游经营利润",
+   "value": "1,360.65亿元",
+   "detail": "油气和新能源分部，同比-14.8%；毛利率26.3%",
+   "sources": [
+    "S-601857-AR-SEG",
+    "S-601857-RES2025"
+   ]
+  },
+  {
+   "label": "天然气销售利润",
+   "value": "608.02亿元",
+   "detail": "同比+12.6%；销量3,147.13亿立方米同比+7.0%",
+   "sources": [
+    "S-601857-AR-SEG",
+    "S-601857-RES2025"
+   ]
+  },
+  {
+   "label": "国资穿透终值",
+   "value": "84.34%",
+   "detail": "快查穿透股东聚合终值逐字引用；年报集团直接82.19%/含H股82.36%",
+   "sources": [
+    "S-601857-REG",
+    "S-601857-RES-HOLD"
+   ]
+  },
+  {
+   "label": "2025资产负债率",
+   "value": "36.37%",
+   "detail": "2024末37.89%；总负债10,284.53亿元",
+   "sources": [
+    "S-601857-RES2025"
+   ]
+  },
+  {
+   "label": "新能源发电量",
+   "value": "79.3亿千瓦时",
+   "detail": "2025风光发电同比+68.0%；集团高纯氢产能9,600吨/年",
+   "sources": [
+    "S-601857-RES2025",
+    "S-601857-GROUP"
+   ]
+  }
+ ]
+}

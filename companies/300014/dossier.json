@@ -1,0 +1,1293 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "亿纬锂能｜资本网络调查",
+  "subtitle": "刘骆夫妻档控制链与锂电池制造基地布局",
+  "root_id": "co-root",
+  "as_of": "2026-12-04",
+  "summary": "亿纬锂能为锂电池龙头，实控人刘金成+骆锦红夫妻档(穿透合计约35.6%，亿纬控股29.92%)；2025年营收614.70亿(+26.44%)、归母41.34亿(+1.44%)；对外投资51家，制造基地全国铺开。",
+  "core_ids": [
+   "co-root"
+  ],
+  "language": "zh-CN"
+ },
+ "entities": [
+  {
+   "id": "co-root",
+   "name": "惠州亿纬锂能股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "锂电池龙头(锂原+消费+动力+储能)，实控人刘金成+骆锦红夫妻档(穿透合计约35.6%)；2025年营收614.70亿元(+26.44%)、归母41.34亿元(+1.44%)。",
+   "short_name": "亿纬锂能",
+   "aliases": [
+    "EVE"
+   ],
+   "status": "current",
+   "fields": [
+    {
+     "label": "A股代码",
+     "value": "300014.SZ",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91441300734122111K",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "刘金成",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "217329.69万人民币",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2001-12-24",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册地",
+     "value": "惠州市仲恺高新区惠风七路38号",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "所属行业",
+     "value": "电池制造",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "员工人数",
+     "value": "31213",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "前身",
+     "value": "惠州亿纬电源科技有限公司",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025年营业收入614.70亿元，同比增长26.44%；归母净利润41.34亿元，同比增长1.44%；扣非归母30.96亿元；基本每股收益2.02元，拟10派2.45元。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-03-27"
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "id": "p-liujincheng",
+   "name": "刘金成",
+   "type": "person",
+   "importance": 1,
+   "summary": "亿纬锂能创始人、董事长；直接持股2.73%，穿透合计17.69%；与骆锦红为夫妻档共同实控。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "2.73%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "穿透合计",
+     "value": "17.69%",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "p-luojinhong",
+   "name": "骆锦红",
+   "type": "person",
+   "importance": 1,
+   "summary": "亿纬锂能实控人之一；直接持股2.97%，持广东亿纬控股50%，穿透合计17.93%；与刘金成夫妻档。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "2.97%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "穿透合计",
+     "value": "17.93%",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "inv-evehold",
+   "name": "广东亿纬控股集团有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "亿纬锂能控股股东，直接持股29.92%；骆锦红持50%，为夫妻档核心持股平台。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "29.92%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2003-02-20",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册地",
+     "value": "深圳前海",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "北向资金通道，持股1.98%。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "1.98%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hk-gov",
+   "name": "香港特别行政区政府",
+   "type": "institution",
+   "importance": 1,
+   "summary": "通过港交所穿透持股0.1222%。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "0.1222%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-jpm",
+   "name": "摩根大通集团",
+   "type": "investor",
+   "importance": 1,
+   "summary": "通过港交所穿透持股0.0834%。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "0.0834%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "p-liujianhua",
+   "name": "刘建华",
+   "type": "person",
+   "importance": 1,
+   "summary": "个人股东，直接持股0.93%；亿纬动力/江苏亿纬法定代表人。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "0.93%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "p-yuanzhongzhi",
+   "name": "袁中直",
+   "type": "person",
+   "importance": 1,
+   "summary": "个人股东，直接持股0.54%。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "0.54%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-dongli",
+   "name": "惠州亿纬动力电池有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本2.35亿美元(港澳台投资)，动力电池制造。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2021-02-05",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-chuangneng",
+   "name": "惠州亿纬创能电池有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本1.78亿元，原惠州TCL金能电池，消费电池。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1999-01-14",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-h2",
+   "name": "惠州亿纬氢能有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本5000万元，氢能/燃料电池。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2021-11-25",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-qujing",
+   "name": "曲靖亿纬锂能有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本17.25亿元(实缴5.5亿)，云南曲靖动力电池制造。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2022-08-02",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-js",
+   "name": "江苏亿纬锂能有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本9亿元，江苏启东储能/动力电池(原江苏亿纬储能)。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2024-12-27",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-fj",
+   "name": "福建亿纬锂能有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股80%，注册资本9亿元，福建龙岩电池制造。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "80%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2026-04-23",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-hf",
+   "name": "合肥亿纬锂能有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本5亿元，安徽合肥电池制造。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2026-02-13",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-futian",
+   "name": "北京福田亿纬新能源科技有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股50%，注册资本5亿元，北京，与福田汽车合资新能源。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "50%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2025-12-08",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-bj",
+   "name": "北京亿纬锂能有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本1000万元，北京。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2025-02-14",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-cd",
+   "name": "成都亿纬动力有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本3亿元，四川成都动力电池。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2023-02-14",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-yn",
+   "name": "云南亿捷锂业有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "持股55%，注册资本1亿元，云南，锂矿/基础化学原料。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "55%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2023-03-17",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-jinshan",
+   "name": "上海金滦贸易有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "全资子公司(100%)，注册资本5000万元，上海，金属材料贸易。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "100%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2026-01-08",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "co-eve-xny",
+   "name": "广东新型储能国家研究院有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "参股9.6691%，注册资本2.9亿元，广东，新型储能国家研究院。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "9.6691%",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2023-04-13",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r01",
+   "from": "inv-evehold",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "广东亿纬控股直接持股29.92%",
+   "percent": 29.92,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r02",
+   "from": "p-luojinhong",
+   "to": "inv-evehold",
+   "type": "ownership",
+   "label": "骆锦红持广东亿纬控股50%",
+   "percent": 50.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r03",
+   "from": "p-luojinhong",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "骆锦红直接持股2.97%",
+   "percent": 2.97,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r04",
+   "from": "p-luojinhong",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "骆锦红穿透持股14.96%",
+   "percent": 14.96,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r05",
+   "from": "p-liujincheng",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "刘金成直接持股2.73%",
+   "percent": 2.73,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r06",
+   "from": "p-liujincheng",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "刘金成穿透持股14.96%(亿纬控股路径)",
+   "percent": 14.96,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r07",
+   "from": "inv-hkscc",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "北向资金持股1.98%",
+   "percent": 1.98,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r08",
+   "from": "inv-hk-gov",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "香港特区政府穿透持股0.1222%",
+   "percent": 0.1222,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r09",
+   "from": "inv-jpm",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "摩根大通穿透持股0.0834%",
+   "percent": 0.0834,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r10",
+   "from": "p-liujianhua",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "刘建华直接持股0.93%",
+   "percent": 0.93,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r11",
+   "from": "p-yuanzhongzhi",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "袁中直直接持股0.54%",
+   "percent": 0.54,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r12",
+   "from": "co-root",
+   "to": "co-eve-dongli",
+   "type": "investment",
+   "label": "全资子公司亿纬动力电池",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r13",
+   "from": "co-root",
+   "to": "co-eve-chuangneng",
+   "type": "investment",
+   "label": "全资子公司亿纬创能",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": "co-root",
+   "to": "co-eve-h2",
+   "type": "investment",
+   "label": "全资子公司亿纬氢能",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r15",
+   "from": "co-root",
+   "to": "co-eve-qujing",
+   "type": "investment",
+   "label": "全资子公司曲靖亿纬",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r16",
+   "from": "co-root",
+   "to": "co-eve-js",
+   "type": "investment",
+   "label": "全资子公司江苏亿纬",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r17",
+   "from": "co-root",
+   "to": "co-eve-fj",
+   "type": "investment",
+   "label": "持股福建亿纬80%",
+   "percent": 80.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r18",
+   "from": "co-root",
+   "to": "co-eve-hf",
+   "type": "investment",
+   "label": "全资子公司合肥亿纬",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r19",
+   "from": "co-root",
+   "to": "co-eve-futian",
+   "type": "investment",
+   "label": "持股福田亿纬50%",
+   "percent": 50.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r20",
+   "from": "co-root",
+   "to": "co-eve-bj",
+   "type": "investment",
+   "label": "全资子公司北京亿纬",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r21",
+   "from": "co-root",
+   "to": "co-eve-cd",
+   "type": "investment",
+   "label": "全资子公司成都亿纬动力",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r22",
+   "from": "co-root",
+   "to": "co-eve-yn",
+   "type": "investment",
+   "label": "持股云南亿捷锂业55%",
+   "percent": 55.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r23",
+   "from": "co-root",
+   "to": "co-eve-jinshan",
+   "type": "investment",
+   "label": "全资子公司上海金滦贸易",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r24",
+   "from": "co-root",
+   "to": "co-eve-xny",
+   "type": "investment",
+   "label": "参股广东新型储能国家研究院9.6691%",
+   "percent": 9.6691,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "同花顺·快查-工商穿透(股东/对外投资)",
+   "url": "https://open.kuaicha365.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S2",
+   "title": "企查查-实际控制人",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S3",
+   "title": "亿纬锂能2025年年报(新京报/界面新闻)",
+   "url": "https://www.jiemian.com/article/14176810.html",
+   "kind": "media",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S4",
+   "title": "本地行情库 market.duckdb 实测(年度序列/流动性)",
+   "url": "#source-S4",
+   "kind": "analysis",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f1",
+   "title": "实控人刘金成+骆锦红夫妻档，穿透合计约35.6%",
+   "text": "刘金成穿透17.69%(直接2.73%)+骆锦红穿透17.93%(直接2.97%+持亿纬控股50%路径14.96%)；广东亿纬控股直接持股29.92%为控股股东。",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f2",
+   "title": "2025年营收614.70亿(+26.44%)、归母41.34亿(+1.44%)",
+   "text": "营收高增但归母仅微增，扣非归母30.96亿元；拟10派2.45元。",
+   "sources": [
+    "S3"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f3",
+   "title": "股东结构：亿纬控股29.92%+刘骆夫妻档+北向",
+   "text": "广东亿纬控股29.92%(骆锦红持50%)；刘金成直接2.73%；骆锦红直接2.97%；北向1.98%；刘建华0.93%；袁中直0.54%。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f4",
+   "title": "对外投资51家：动力/储能制造基地全国铺开",
+   "text": "亿纬动力(100%,2.35亿美元)、亿纬创能(100%)、亿纬氢能(100%)、曲靖/江苏/合肥/成都亿纬(100%)、福建亿纬(80%)、福田亿纬(50%,与福田汽车合资)、云南亿捷锂业(55%,锂矿)。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "sec-overview",
+   "title": "公司概览",
+   "blocks": [
+    {
+     "title": "主营业务",
+     "text": "锂原电池+消费电池+动力电池+储能电池四线并举；实控人刘金成/骆锦红夫妻档；惠州总部，制造基地全国铺开。",
+     "sources": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "title": "年度序列(2019-2026,年末口径)",
+     "text": "2019股价50.16元/PE 36.0；2020年81.50元；2021年118.18元(高点)；2022年87.90元；2023年42.20元(低点)；2024年46.74元；2025年65.76元；2026年44.40元。PB从2020年14.25回落至2026年1.91。",
+     "sources": [
+      "S4"
+     ],
+     "table": {
+      "headers": [
+       "年度",
+       "收盘价(元)",
+       "PE",
+       "PB",
+       "股息率"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "50.16",
+         "36.0",
+         "6.76",
+         "—"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "81.50",
+         "117.6",
+         "14.25",
+         "0.1070"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "118.18",
+         "76.8",
+         "13.13",
+         "0.0210"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "87.90",
+         "53.5",
+         "6.18",
+         "0.1691"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "42.20",
+         "20.2",
+         "2.57",
+         "0.3786"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "46.74",
+         "25.1",
+         "2.61",
+         "1.0672"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "65.76",
+         "36.8",
+         "3.39",
+         "1.1136"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "44.40",
+         "14.9",
+         "1.91",
+         "1.0283"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "流动性实测",
+     "text": "日均成交额26.44亿元，日均换手率2.233%，自由流通市值1484亿元(本地行情库实测口径)。",
+     "sources": [
+      "S4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sec-network",
+   "title": "资本网络",
+   "blocks": [
+    {
+     "title": "控制链：刘金成+骆锦红夫妻档→亿纬控股→亿纬锂能",
+     "text": "骆锦红持广东亿纬控股50%(亿纬控股直接持亿纬锂能29.92%)，刘金成直接2.73%；夫妻档穿透合计约35.6%(企查查确认双实控人)。",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "title": "股东结构拆分",
+     "text": "广东亿纬控股29.92%；刘金成直接2.73%；骆锦红直接2.97%；北向1.98%；刘建华0.93%；袁中直0.54%。",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "title": "向下投资：动力/储能制造基地全国铺开",
+     "text": "亿纬动力(100%,2.35亿美元)、亿纬创能(100%)、亿纬氢能(100%)为惠州平台；曲靖/江苏/合肥/成都亿纬(100%)、福建亿纬(80%)、福田亿纬(50%合资)、云南亿捷锂业(55%锂矿)为产能与资源布局。",
+     "sources": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "question": "刘金成骆锦红如何控制亿纬锂能？",
+   "answer": "夫妻档：刘金成直接2.73%+穿透14.96%；骆锦红直接2.97%+持广东亿纬控股50%(亿纬控股直接持29.92%)穿透14.96%；合计约35.6%(企查查确认双实控人)。",
+   "why_it_matters": "夫妻档+控股平台是亿纬锂能治理核心。",
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "2025年营收高增但归母微增的原因？",
+   "answer": "营收614.70亿(+26.44%)但归母仅+1.44%(扣非30.96亿)，主因动力/储能产能爬坡与价格竞争(据年报)。",
+   "why_it_matters": "区分收入扩张与利润率压力。",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "制造基地布局方向？",
+   "answer": "51家对外投资：惠州本部(动力/创能/氢能)+曲靖/江苏/合肥/成都/福建/北京基地+福田合资50%+云南锂矿55%。",
+   "why_it_matters": "产能全国铺开支撑动力+储能双线。",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2001-12-24",
+   "title": "公司前身设立",
+   "text": "惠州亿纬电源科技有限公司(后更名亿纬锂能)设立。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2009-10-30",
+   "title": "A股上市",
+   "text": "亿纬锂能在深交所创业板上市(300014.SZ)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2021-02-05",
+   "title": "设立亿纬动力",
+   "text": "全资设立惠州亿纬动力电池有限公司(注册资本2.35亿美元)，进军动力电池。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2026-03-27",
+   "title": "2025年报披露",
+   "text": "2025年营收614.70亿元(+26.44%)，归母净利润41.34亿元(+1.44%)，拟10派2.45元。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S3"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "614.70亿元",
+   "detail": "同比+26.44%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "41.34亿元",
+   "detail": "同比+1.44%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "夫妻档穿透合计",
+   "value": "约35.6%",
+   "detail": "刘金成17.69%+骆锦红17.93%",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "label": "自由流通市值",
+   "value": "1484亿元",
+   "detail": "本地行情库实测",
+   "sources": [
+    "S4"
+   ]
+  }
+ ]
+}

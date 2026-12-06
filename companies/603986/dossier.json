@@ -1,0 +1,854 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "兆易创新科技集团股份有限公司 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（独立圆心 · 603986.SH）",
+  "root_id": "co-gigadevice",
+  "company_code": "603986.SH",
+  "as_of": "2026-12-06",
+  "summary": "国产存储/MCU龙头A+H上市。朱一明4.94%第一大股东及实控人;陆股通5.44%/H股通道4.74%/葛卫东2.34%;对外投资31家(长鑫科技1.6%+多只半导体基金),集团成员32家;2026-01-13新增03986.HK。8年序列px204.89→205.88,beta1.966。",
+  "core_ids": [
+   "co-gigadevice",
+   "person-zhu-yiming",
+   "inv-hkscc",
+   "person-ge-weidong",
+   "co-cxmt"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-gigadevice",
+   "name": "兆易创新科技集团股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "国产存储/MCU龙头(A+H,603986.SH/03986.HK);朱一明持4.94%为第一大股东及实际控制人,无自然人>25%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-GD-AR"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "91110108773369432Y",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "2005-04-06成立;2016-08上交所上市;2026-01-13港股上市(03986)",
+     "sources": [
+      "S-KUAICHA8",
+      "S-GD-HK"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "70110.2451万人民币",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "何卫",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "员工数",
+     "value": "2458人",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "朱一明(董事长/实控人)持4.94%;对外投资31家(半导体产业+基金);集团成员32家;2026-01新增H股上市平台",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px204.89/PE135.0/PB13.2799/股息率0.1234%; 2020:px197.5/PE112.2/PB8.8866/股息率0.131%; 2021:px175.85/PE63.2/PB9.2527/股息率0.2263%; 2022:px102.47/PE24.6/PB4.4945/股息率1.0351%; 2023:px92.39/PE156.3/PB3.9656/股息率0.6712%; 2024:px106.8/PE126.8/PB4.4784/股息率None%; 2025:px214.25/PE105.7/PB7.8186/股息率0.1576%; 2026:px205.88/PE12.5/PB1.8865/股息率0.3624%",
+     "sources": [
+      "S-MKT-603986"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:-3.61%; 2021:-10.96%; 2022:-41.73%; 2023:-9.84%; 2024:15.6%; 2025:100.61%; 2026:-3.91%",
+     "sources": [
+      "S-MKT-603986"
+     ]
+    }
+   ],
+   "short_name": "兆易创新"
+  },
+  {
+   "id": "person-zhu-yiming",
+   "name": "朱一明",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 5,
+   "summary": "董事长/实际控制人;持股4.94%(第一大股东);快查工商口径最终受益人(实控人)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "4.94%(34,647,376股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "受益类型",
+     "value": "实际控制人,人事财务控制人,关键管理人员",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长"
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 3,
+   "summary": "陆股通(北向),第一大股东5.44%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "5.44%(38,161,725股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-hkscc-nominees",
+   "name": "HKSCC NOMINEES LIMITED",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 3,
+   "summary": "H股代理人通道,持4.74%流通H股",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "4.74%(33,253,060股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-ge-weidong",
+   "name": "葛卫东",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 3,
+   "summary": "牛散/个人大股东,持股2.34%(第4大股东)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "2.34%(16,446,669股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-infogrid",
+   "name": "香港赢富得有限公司(InfoGrid Limited)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "持股1.86%,第五大股东",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-wang-ping",
+   "name": "王萍",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 2,
+   "summary": "自然人股东,持股1.23%(第6大股东)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "1.23%(8,605,882股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-chen-wenliang",
+   "name": "陈雯鸶",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 1,
+   "summary": "自然人股东,持股0.64%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "person-feng-wenyuan",
+   "name": "冯文渊",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 1,
+   "summary": "自然人股东,持股0.53%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-chip-etf",
+   "name": "华夏国证半导体芯片ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 1,
+   "summary": "被动指数基金,持0.72%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-jueshuo",
+   "name": "上海珏朔-惊帆多策略一号私募",
+   "type": "investor",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 1,
+   "summary": "阳光私募,持0.61%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-cxmt",
+   "name": "长鑫科技集团股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "associate",
+   "importance": 3,
+   "summary": "参股1.6%(10.86亿股),国产DRAM龙头",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "1.6%(1.085672415E9股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-shixi-fund",
+   "name": "上海石溪兆易智芯创业投资合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 2,
+   "summary": "一级基金,持股25.06%,注册资本15.96亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-cicc-fund",
+   "name": "中金启兆睿泓(厦门)股权投资基金",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 2,
+   "summary": "一级基金,持股99%,注册资本5亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-xiaomi-fund",
+   "name": "北京小米智造股权投资基金合伙企业(有限合伙)",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 2,
+   "summary": "参投基金,注册资本100亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-zhuhai-cun",
+   "name": "珠海横琴芯存半导体有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 2,
+   "summary": "全资,半导体(2024-07),注册资本2亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-beijing-guizhang",
+   "name": "北京圭璋致远科技开发有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 1,
+   "summary": "全资(2021-07),注册资本2亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-shenzhen-geyi",
+   "name": "深圳市格易聚创集成电路有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "subsidiary",
+   "importance": 1,
+   "summary": "全资(2020-01),注册资本3000万",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r1",
+   "from": "person-zhu-yiming",
+   "to": "co-gigadevice",
+   "type": "ownership",
+   "label": "朱一明持股4.94%(第一大股东/实控人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 4.94
+  },
+  {
+   "id": "r2",
+   "from": "person-zhu-yiming",
+   "to": "co-gigadevice",
+   "type": "control",
+   "label": "工商口径最终受益人(实际控制人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ]
+  },
+  {
+   "id": "r3",
+   "from": "inv-hkscc",
+   "to": "co-gigadevice",
+   "type": "investment",
+   "label": "陆股通持5.44%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 5.44
+  },
+  {
+   "id": "r4",
+   "from": "inv-hkscc-nominees",
+   "to": "co-gigadevice",
+   "type": "investment",
+   "label": "H股代理人通道持4.74%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 4.74
+  },
+  {
+   "id": "r5",
+   "from": "person-ge-weidong",
+   "to": "co-gigadevice",
+   "type": "investment",
+   "label": "葛卫东持2.34%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 2.34
+  },
+  {
+   "id": "r6",
+   "from": "inv-infogrid",
+   "to": "co-gigadevice",
+   "type": "investment",
+   "label": "赢富得(InfoGrid)持1.86%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.86
+  },
+  {
+   "id": "r7",
+   "from": "person-wang-ping",
+   "to": "co-gigadevice",
+   "type": "investment",
+   "label": "王萍持1.23%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.23
+  },
+  {
+   "id": "r8",
+   "from": "ins-chip-etf",
+   "to": "co-gigadevice",
+   "type": "investment",
+   "label": "半导体芯片ETF持0.72%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.72
+  },
+  {
+   "id": "r9",
+   "from": "co-gigadevice",
+   "to": "co-cxmt",
+   "type": "investment",
+   "label": "参股长鑫科技1.6%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 1.6
+  },
+  {
+   "id": "r10",
+   "from": "co-gigadevice",
+   "to": "inv-shixi-fund",
+   "type": "investment",
+   "label": "石溪兆易智芯基金25.06%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 25.0627
+  },
+  {
+   "id": "r11",
+   "from": "co-gigadevice",
+   "to": "inv-cicc-fund",
+   "type": "investment",
+   "label": "中金启兆睿泓基金99%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 99.0
+  },
+  {
+   "id": "r12",
+   "from": "co-gigadevice",
+   "to": "inv-xiaomi-fund",
+   "type": "investment",
+   "label": "小米智造基金参投",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ]
+  },
+  {
+   "id": "r13",
+   "from": "co-gigadevice",
+   "to": "co-zhuhai-cun",
+   "type": "ownership",
+   "label": "珠海横琴芯存100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r14",
+   "from": "co-gigadevice",
+   "to": "co-beijing-guizhang",
+   "type": "ownership",
+   "label": "北京圭璋致远100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r15",
+   "from": "co-gigadevice",
+   "to": "co-shenzhen-geyi",
+   "type": "ownership",
+   "label": "深圳格易聚创100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r16",
+   "from": "person-chen-wenliang",
+   "to": "co-gigadevice",
+   "type": "investment",
+   "label": "陈雯鸶持0.64%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.64
+  },
+  {
+   "id": "r17",
+   "from": "person-feng-wenyuan",
+   "to": "co-gigadevice",
+   "type": "investment",
+   "label": "冯文渊持0.53%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.53
+  },
+  {
+   "id": "r18",
+   "from": "inv-jueshuo",
+   "to": "co-gigadevice",
+   "type": "investment",
+   "label": "珏朔私募持0.61%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.61
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA8",
+   "title": "同花顺快查 工商/穿透/对外投资/董监高/十大股东(2026-12-06)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-MKT-603986",
+   "title": "本地行情库 8年序列+流动性+beta实测(2026-12-06, market.duckdb)",
+   "url": "#source-mkt-603986",
+   "kind": "analysis",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-GD-AR",
+   "title": "兆易创新科技集团股份有限公司2025年年度报告(公司披露)",
+   "url": "https://www.gigadevice.com/",
+   "kind": "first_party",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-GD-HK",
+   "title": "北京市科委:存储芯片龙头兆易创新2026-01-13登陆港交所(03986.HK)",
+   "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202601/t20260115_4432655.html",
+   "kind": "official",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-GD-IPOSUB",
+   "title": "兆易创新H股招股说明书/发行价162港元(新浪财经)",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vISSUE_RaiseExplanationDetail.php?stockid=603986&id=11891260",
+   "kind": "media",
+   "observed_at": "2026-12-06"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "无绝对控股股东:朱一明4.94%为第一大股东及实际控制人",
+   "text": "朱一明持股4.94%(第一大股东)为快查认定的实际控制人/最终受益人;陆股通5.44%、H股代理人4.74%、牛散葛卫东2.34%等分散持股,无自然人>25%。2026-01-13新增H股上市平台。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-GD-AR",
+    "S-GD-HK"
+   ],
+   "entity_ids": [
+    "co-gigadevice",
+    "person-zhu-yiming",
+    "inv-hkscc"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "对外投资全量31家:半导体产业+一级基金+小米/中金基金",
+   "text": "快查对外投资全量31家:长鑫科技1.6%(10.86亿股,国产DRAM)、北京青耘68.67%、珠海横琴芯存100%、格易聚创100%、西安格易100%;基金:石溪兆易智芯25.06%、合肥石溪兆易27.27%、中金启兆睿泓99%、小米智造基金、盈富泰克、清控银杏等。集团成员32家。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-gigadevice",
+    "co-cxmt",
+    "inv-shixi-fund",
+    "inv-xiaomi-fund"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型拆分(2026-06-30):陆股通+实控人+H股通道+牛散+私募+ETF",
+   "text": "前十:香港中央结算5.44%(陆股通)、朱一明4.94%(个人/实控人)、HKSCC4.74%(H股)、葛卫东2.34%(牛散)、InfoGrid1.86%、王萍1.23%(个人)、华夏芯片ETF0.72%、陈雯鸶0.64%(个人)、珏朔私募0.61%、冯文渊0.53%(个人)。个人股东4席。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-gigadevice",
+    "person-zhu-yiming",
+    "person-ge-weidong",
+    "inv-hkscc"
+   ]
+  },
+  {
+   "id": "f-overseas",
+   "title": "境外层:2026-01-13新增H股平台03986.HK",
+   "text": "A股603986(2016-08)、H股03986.HK(2026-01-13上市,发行价162港元,首日涨37.53%)。快查对外投资中香港赢富得/InfoGrid为参股而非公司境外平台;再下层BVI/开曼SPV不公开即为边界。",
+   "sources": [
+    "S-GD-HK",
+    "S-GD-IPOSUB",
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-gigadevice",
+    "inv-hkscc-nominees"
+   ]
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px204.89/PE135.0/PB13.2799/股息率0.1234%; 2020:px197.5/PE112.2/PB8.8866/股息率0.131%; 2021:px175.85/PE63.2/PB9.2527/股息率0.2263%; 2022:px102.47/PE24.6/PB4.4945/股息率1.0351%; 2023:px92.39/PE156.3/PB3.9656/股息率0.6712%; 2024:px106.8/PE126.8/PB4.4784/股息率None%; 2025:px214.25/PE105.7/PB7.8186/股息率0.1576%; 2026:px205.88/PE12.5/PB1.8865/股息率0.3624%。由收盘价自算年度收益率: 2020:-3.61%; 2021:-10.96%; 2022:-41.73%; 2023:-9.84%; 2024:15.6%; 2025:100.61%; 2026:-3.91%。流动性: 日均成交额199.62亿元, 换手率6.718%, 自由流通市值5615.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-MKT-603986"
+   ],
+   "entity_ids": [
+    "co-gigadevice"
+   ]
+  },
+  {
+   "id": "f-beta",
+   "title": "相对沪深300的beta与相关系数（客观计算,含窗口）",
+   "text": "本地DuckDB日频收盘价,对沪深300(SH000300)日收益回归,窗口2024-01-01至2026-11-20,n=697: beta=1.966, 相关系数=0.584。仅记录计算结果与样本窗口,不含配置/风险结论。",
+   "sources": [
+    "S-MKT-603986"
+   ],
+   "entity_ids": [
+    "co-gigadevice"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2005-04-06",
+   "title": "公司成立",
+   "text": "兆易创新成立(原北京兆易创新科技有限公司)。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-gigadevice"
+   ]
+  },
+  {
+   "date": "2016-08-18",
+   "title": "A股上市",
+   "text": "603986.SH上交所主板上市。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-gigadevice"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "title": "H股招股",
+   "text": "刊发H股招股说明书,发行价162港元,全球发售2891.58万股。",
+   "sources": [
+    "S-GD-IPOSUB"
+   ],
+   "entity_ids": [
+    "co-gigadevice"
+   ]
+  },
+  {
+   "date": "2026-01-13",
+   "title": "H股上市",
+   "text": "03986.HK港交所主板挂牌,首日高开45%收涨37.53%报222.8港元。",
+   "sources": [
+    "S-GD-HK"
+   ],
+   "entity_ids": [
+    "co-gigadevice"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "92.39–214.25元",
+   "sources": [
+    "S-MKT-603986"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 12.5 / PB 1.8865 / 股息率 0.3624%",
+   "sources": [
+    "S-MKT-603986"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额199.62亿元 · 换手率6.718% · 自由流通市值5615.0亿元",
+   "sources": [
+    "S-MKT-603986"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ],
+ "assets": []
+}

@@ -1,0 +1,2864 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国联通(600050) 完整资本网络调查",
+  "subtitle": "十项工序 · 一司一档 · 仅可溯源事实",
+  "root_id": "co-unicom",
+  "as_of": "2026-12-06",
+  "summary": "A股上市主体，实控人国务院国资委穿透合计43.3999%（联通集团36.46%为直接控股方）；混改形成国资+险资+腾讯/阿里/百度+北向交叉股东结构；境外为0762.HK红筹及三家香港平台（各43.94%）。2025营收3922.23亿元、归母净利91.27亿元。",
+  "core_ids": [
+   "co-unicom",
+   "gov-sasac",
+   "co-unicom-group",
+   "co-unicom-hk"
+  ],
+  "language": "zh-CN",
+  "navigation": [
+   {
+    "label": "资本与股东结构",
+    "target": "section-capital-600050"
+   },
+   {
+    "label": "业务与利润结构",
+    "target": "section-business-600050"
+   },
+   {
+    "label": "控制链与关键人",
+    "target": "section-control-600050"
+   },
+   {
+    "label": "资本运作与事件",
+    "target": "section-events-600050"
+   },
+   {
+    "label": "问题",
+    "target": "questions"
+   },
+   {
+    "label": "档案",
+    "target": "archives"
+   },
+   {
+    "label": "时间线",
+    "target": "timeline"
+   },
+   {
+    "label": "来源",
+    "target": "sources"
+   }
+  ],
+  "snapshot_at": "2026-12-06"
+ },
+ "entities": [
+  {
+   "id": "co-unicom",
+   "name": "中国联合网络通信股份有限公司",
+   "type": "company",
+   "summary": "A股上市主体（600050.SH），统一社会信用代码91310000710929383P",
+   "sources": [
+    "S-KC-ORG",
+    "S-AR25"
+   ],
+   "importance": 5,
+   "cluster": "root",
+   "status": "current",
+   "fields": [
+    {
+     "label": "2025营业收入",
+     "value": "3922.23亿元，同比+0.68%",
+     "sources": [
+      "S-AR25",
+      "S-KC-CTRL",
+      "S-KC-HOLD"
+     ]
+    },
+    {
+     "label": "2025归母净利润",
+     "value": "91.27亿元，同比+1.07%",
+     "sources": [
+      "S-AR25",
+      "S-KC-CTRL",
+      "S-KC-HOLD"
+     ]
+    },
+    {
+     "label": "直接控股股东",
+     "value": "中国联合网络通信集团有限公司36.46%（2026-09-30）",
+     "sources": [
+      "S-AR25",
+      "S-KC-CTRL",
+      "S-KC-HOLD"
+     ]
+    },
+    {
+     "label": "最终控制人",
+     "value": "国务院国资委，穿透合计43.3999%",
+     "sources": [
+      "S-AR25",
+      "S-KC-CTRL",
+      "S-KC-HOLD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "summary": "实际控制人，穿透合计43.3999%",
+   "sources": [
+    "S-KC-CTRL",
+    "S-KC-PEN"
+   ],
+   "importance": 5,
+   "cluster": "control",
+   "status": "current",
+   "fields": [
+    {
+     "label": "控制口径",
+     "value": "直接持联通集团100%，穿透上市公司43.3999%",
+     "sources": [
+      "S-KC-CTRL",
+      "S-KC-BEN"
+     ]
+    },
+    {
+     "label": "最终受益人认定",
+     "value": "快查按人事财务控制人认定董事长董昕，非>25%自然人",
+     "sources": [
+      "S-KC-CTRL",
+      "S-KC-BEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-unicom-group",
+   "name": "中国联合网络通信集团有限公司",
+   "type": "investor",
+   "summary": "直接控股股东36.46%，国有独资",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-CTRL"
+   ],
+   "importance": 5,
+   "cluster": "control",
+   "status": "current",
+   "fields": [
+    {
+     "label": "对上市公司持股",
+     "value": "36.46%，直接控股方",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-GRP"
+     ]
+    },
+    {
+     "label": "集团口径成员",
+     "value": "372家（非上市主体直接投资）",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-GRP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-structure-fund",
+   "name": "中国国有企业结构调整基金股份有限公司",
+   "type": "investor",
+   "summary": "直接持股4.97%，国资委多央企出资",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "importance": 3,
+   "cluster": "control",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "4.97%，中国国有企业结构调整基金",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "股东类型",
+     "value": "国资基金，财务性持股",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-guoxin",
+   "name": "中国国新控股有限责任公司",
+   "type": "investor",
+   "summary": "国有独资，合计权益4.5%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "importance": 3,
+   "cluster": "control",
+   "status": "current",
+   "fields": [
+    {
+     "label": "控制链",
+     "value": "国资委100%→中国国新",
+     "sources": [
+      "S-KC-PEN",
+      "S-KC-CTRL"
+     ]
+    },
+    {
+     "label": "对上市公司",
+     "value": "经国新产业资本4.00%+国新宏盛0.50%间接持有",
+     "sources": [
+      "S-KC-PEN",
+      "S-KC-CTRL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-guoxin-cap",
+   "name": "国新产业资本管理有限公司",
+   "type": "investor",
+   "summary": "国新全资，直接持股4.0%",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "importance": 3,
+   "cluster": "control",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "4.00%",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "国新产业资本，国资运营平台",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-guoxin-hs",
+   "name": "国新宏盛投资(北京)有限公司",
+   "type": "investor",
+   "summary": "国新全资，直接持股0.5%",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "importance": 2,
+   "cluster": "control",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.50%",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "国新宏盛投资（北京）",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-tencent-xd",
+   "name": "深圳市腾讯信达有限合伙企业(有限合伙)",
+   "type": "investor",
+   "summary": "第三大股东5.15%，腾讯系持股平台",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "importance": 3,
+   "cluster": "strategic",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "5.15%（腾讯信达等主体）",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "穿透自然人",
+     "value": "马化腾经腾讯系间接权益2.2935%（快查聚合终值）",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-pma",
+   "name": "马化腾",
+   "type": "person",
+   "summary": "经腾讯信达等多层合伙平台间接持股，穿透口径2.2935%",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "importance": 3,
+   "cluster": "strategic",
+   "role": "间接自然人股东",
+   "status": "current",
+   "fields": [
+    {
+     "label": "角色",
+     "value": "腾讯系穿透自然人线索",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "间接权益，非直接持股",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-alibaba",
+   "name": "杭州阿里创业投资有限公司",
+   "type": "investor",
+   "summary": "第六大股东2.03%，阿里系",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "importance": 3,
+   "cluster": "strategic",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "2.03%（杭州阿里创业投资）",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "混改身份",
+     "value": "2017年战略投资者",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-hkcc",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "summary": "北向/港股通持股1.90%（2026-09-30）",
+   "sources": [
+    "S-KC-HOLD",
+    "S-KC-PEN"
+   ],
+   "importance": 3,
+   "cluster": "float",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "1.90%（北向，2026-09-30）",
+     "sources": [
+      "S-KC-HOLD",
+      "S-GDH"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "陆股通名义持有人",
+     "sources": [
+      "S-KC-HOLD",
+      "S-GDH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-life",
+   "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+   "type": "institution",
+   "summary": "第二大股东10.20%，保险账号",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "importance": 4,
+   "cluster": "float",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "10.20%（中国人寿普通保险产品）",
+     "sources": [
+      "S-KC-HOLD",
+      "S-GDH"
+     ]
+    },
+    {
+     "label": "类型",
+     "value": "险资财务投资",
+     "sources": [
+      "S-KC-HOLD",
+      "S-GDH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-baidu",
+   "name": "嘉兴小度投资管理有限公司-宁波梅山保税港区百度鹏寰投资合伙企业(有限合伙)",
+   "type": "investor",
+   "summary": "第八大股东1.40%，百度系",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "importance": 2,
+   "cluster": "strategic",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "1.40%（百度系）",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-DJG"
+     ]
+    },
+    {
+     "label": "治理交叉",
+     "value": "董事沈抖来自百度",
+     "sources": [
+      "S-KC-HOLD",
+      "S-KC-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-etf",
+   "name": "华夏国证自由现金流ETF",
+   "type": "institution",
+   "summary": "第十大股东0.40%，被动指数基金",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "importance": 2,
+   "cluster": "float",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "约0.40%（被动ETF）",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    },
+    {
+     "label": "类型",
+     "value": "指数基金",
+     "sources": [
+      "S-KC-HOLD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-dongxin",
+   "name": "董昕",
+   "type": "person",
+   "summary": "董事长（2026-02起）、法定代表人、快查口径最终受益人",
+   "sources": [
+    "S-KC-DJG",
+    "S-KC-BEN",
+    "S-CHAIR"
+   ],
+   "importance": 5,
+   "cluster": "people",
+   "role": "董事长/法定代表人",
+   "status": "current",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、法定代表人",
+     "sources": [
+      "S-KC-DJG",
+      "S-CHAIR"
+     ]
+    },
+    {
+     "label": "任职",
+     "value": "2026-02-11当选A股公司董事长；2026-01-14获委任红筹执行董事",
+     "sources": [
+      "S-KC-DJG",
+      "S-CHAIR"
+     ]
+    },
+    {
+     "label": "薪酬",
+     "value": "快查未返回，不据此认定无薪酬",
+     "sources": [
+      "S-KC-DJG",
+      "S-CHAIR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-tangyongbo",
+   "name": "唐永博",
+   "type": "person",
+   "summary": "董事，2025-07起任职；兼任联通集团董事、党组副书记",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "importance": 2,
+   "cluster": "people",
+   "role": "董事",
+   "status": "current",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    },
+    {
+     "label": "薪酬",
+     "value": "156.54万元（快查转录年报口径）",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-lushan",
+   "name": "卢山",
+   "type": "person",
+   "summary": "董事，腾讯集团高级执行副总裁兼技术工程事业群总裁",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "importance": 3,
+   "cluster": "people",
+   "role": "董事",
+   "status": "current",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（腾讯方）",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    },
+    {
+     "label": "任职",
+     "value": "2018-02-08起",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-wangjunhui",
+   "name": "王军辉",
+   "type": "person",
+   "summary": "董事，中国人寿保险(集团)公司首席投资官",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "importance": 3,
+   "cluster": "people",
+   "role": "董事",
+   "status": "current",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（国寿方）",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    },
+    {
+     "label": "治理",
+     "value": "战略股东与治理交叉",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-shendou",
+   "name": "沈抖",
+   "type": "person",
+   "summary": "董事，百度集团执行副总裁、百度智能云总裁",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "importance": 3,
+   "cluster": "people",
+   "role": "董事",
+   "status": "current",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（百度方）",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    },
+    {
+     "label": "治理",
+     "value": "战略股东与治理交叉",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person-liyuzhuo",
+   "name": "李玉焯",
+   "type": "person",
+   "summary": "财务负责人，联通集团总会计师，2025年薪酬152.56万元",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "importance": 2,
+   "cluster": "people",
+   "role": "财务负责人",
+   "status": "current",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "高管/董事",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    },
+    {
+     "label": "薪酬",
+     "value": "152.56万元（快查转录年报口径）",
+     "sources": [
+      "S-KC-DJG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-unicom-hk",
+   "name": "中国联合网络通信(香港)股份有限公司（0762.HK）",
+   "type": "company",
+   "summary": "红筹上市平台，联通A股按持股比例收取股利",
+   "sources": [
+    "S-AR25",
+    "S-HK",
+    "S-KC-ORG"
+   ],
+   "importance": 4,
+   "cluster": "overseas",
+   "status": "current",
+   "fields": [
+    {
+     "label": "角色",
+     "value": "红筹平台中国联合网络通信（香港）股份有限公司0762.HK",
+     "sources": [
+      "S-AR25",
+      "S-HK"
+     ]
+    },
+    {
+     "label": "股利",
+     "value": "A股公司2025年按其持股比例收股利约17.87亿元，比例未披露",
+     "sources": [
+      "S-AR25",
+      "S-HK"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-unicom-hk-innov",
+   "name": "中国联通(香港)创新研究院有限公司",
+   "type": "company",
+   "summary": "香港企业，A股公司持股43.94%",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-ORG"
+   ],
+   "importance": 2,
+   "cluster": "overseas",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "43.94%（中国联通（香港）创新研究院）",
+     "sources": [
+      "S-KC-INV"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "境外非上市平台",
+     "sources": [
+      "S-KC-INV"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-unicom-intl",
+   "name": "中国联通国际有限公司",
+   "type": "company",
+   "summary": "香港企业，A股公司持股43.94%",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-ORG"
+   ],
+   "importance": 3,
+   "cluster": "overseas",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "43.94%（中国联通国际有限公司）",
+     "sources": [
+      "S-KC-INV"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "境外非上市平台",
+     "sources": [
+      "S-KC-INV"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-unicom-hk-ops",
+   "name": "中国联通(香港)运营有限公司",
+   "type": "company",
+   "summary": "香港企业，A股公司持股43.94%",
+   "sources": [
+    "S-KC-INV",
+    "S-KC-ORG"
+   ],
+   "importance": 3,
+   "cluster": "overseas",
+   "status": "current",
+   "fields": [
+    {
+     "label": "持股",
+     "value": "43.94%（中国联通（香港）运营有限公司）",
+     "sources": [
+      "S-KC-INV"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "境外非上市平台",
+     "sources": [
+      "S-KC-INV"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-unicom-opco",
+   "name": "中国联合网络通信有限公司",
+   "type": "company",
+   "summary": "核心运营主体，集团口径17.82%",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "importance": 4,
+   "cluster": "group",
+   "status": "current",
+   "fields": [
+    {
+     "label": "角色",
+     "value": "核心运营主体中国联合网络通信有限公司",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    },
+    {
+     "label": "集团口径",
+     "value": "17.82%，非上市主体直接持股",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-unicom-digital",
+   "name": "联通数字科技有限公司",
+   "type": "company",
+   "summary": "集团口径17.82%，注册资本99.14亿元",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "importance": 3,
+   "cluster": "group",
+   "status": "current",
+   "fields": [
+    {
+     "label": "角色",
+     "value": "联通数字科技",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    },
+    {
+     "label": "集团口径",
+     "value": "17.82%",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-unicom-capital",
+   "name": "联通资本投资控股有限公司",
+   "type": "company",
+   "summary": "集团口径100%，资本运营平台",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "importance": 3,
+   "cluster": "group",
+   "status": "current",
+   "fields": [
+    {
+     "label": "角色",
+     "value": "联通资本投资控股",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    },
+    {
+     "label": "集团口径",
+     "value": "100%",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-unicom-finance",
+   "name": "联通集团财务有限公司",
+   "type": "institution",
+   "summary": "集团口径16.22%，集团财务公司",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "importance": 3,
+   "cluster": "group",
+   "status": "current",
+   "fields": [
+    {
+     "label": "角色",
+     "value": "联通集团财务",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    },
+    {
+     "label": "集团口径",
+     "value": "16.22%",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-unicom-pay",
+   "name": "联通支付有限公司",
+   "type": "company",
+   "summary": "集团口径17.82%，支付牌照平台",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "importance": 2,
+   "cluster": "group",
+   "status": "current",
+   "fields": [
+    {
+     "label": "角色",
+     "value": "联通支付",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    },
+    {
+     "label": "集团口径",
+     "value": "17.82%",
+     "sources": [
+      "S-KC-GRP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-tx-fund",
+   "name": "联通战新私募股权投资基金(武汉)合伙企业(有限合伙)",
+   "type": "investor",
+   "summary": "集团口径8.91%，产业基金",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "importance": 2,
+   "cluster": "group",
+   "status": "current",
+   "fields": [
+    {
+     "label": "角色",
+     "value": "腾讯产业基金链",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "集团/穿透层，非上市公司直接持股",
+     "sources": [
+      "S-KC-PEN"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r01",
+   "from": "gov-sasac",
+   "to": "co-unicom",
+   "type": "ownership",
+   "label": "实际控制人，合计43.3999%",
+   "sources": [
+    "S-KC-CTRL",
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 43.3999,
+   "status": "current"
+  },
+  {
+   "id": "r02",
+   "from": "gov-sasac",
+   "to": "co-unicom-group",
+   "type": "ownership",
+   "label": "国资委100%持有联通集团",
+   "sources": [
+    "S-KC-CTRL",
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 100,
+   "status": "current"
+  },
+  {
+   "id": "r03",
+   "from": "co-unicom-group",
+   "to": "co-unicom",
+   "type": "ownership",
+   "label": "直接控股股东36.46%",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 36.46,
+   "status": "current"
+  },
+  {
+   "id": "r04",
+   "from": "co-structure-fund",
+   "to": "co-unicom",
+   "type": "ownership",
+   "label": "直接持股4.97%",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 4.97,
+   "status": "current"
+  },
+  {
+   "id": "r05",
+   "from": "inv-guoxin-cap",
+   "to": "co-unicom",
+   "type": "ownership",
+   "label": "直接持股4.00%",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 4.0,
+   "status": "current"
+  },
+  {
+   "id": "r06",
+   "from": "inv-guoxin-hs",
+   "to": "co-unicom",
+   "type": "ownership",
+   "label": "直接持股0.50%",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 0.5,
+   "status": "current"
+  },
+  {
+   "id": "r07",
+   "from": "inv-guoxin",
+   "to": "inv-guoxin-cap",
+   "type": "ownership",
+   "label": "100%持有",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 100,
+   "status": "current"
+  },
+  {
+   "id": "r08",
+   "from": "inv-guoxin",
+   "to": "inv-guoxin-hs",
+   "type": "ownership",
+   "label": "100%持有",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 100,
+   "status": "current"
+  },
+  {
+   "id": "r09",
+   "from": "gov-sasac",
+   "to": "inv-guoxin",
+   "type": "ownership",
+   "label": "国有独资100%",
+   "sources": [
+    "S-KC-CTRL"
+   ],
+   "nature": "capital",
+   "percent": 100,
+   "status": "current"
+  },
+  {
+   "id": "r10",
+   "from": "inv-tencent-xd",
+   "to": "co-unicom",
+   "type": "ownership",
+   "label": "第三大股东5.15%",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 5.15,
+   "status": "current"
+  },
+  {
+   "id": "r11",
+   "from": "person-pma",
+   "to": "inv-tencent-xd",
+   "type": "ownership",
+   "label": "穿透间接2.2935%（经藤青/睿投/产业基金等合伙链）",
+   "sources": [
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 2.2935,
+   "detail": "快查穿透股东给出的聚合终值，非各层比例相乘",
+   "status": "current"
+  },
+  {
+   "id": "r12",
+   "from": "inv-alibaba",
+   "to": "co-unicom",
+   "type": "ownership",
+   "label": "第六大股东2.03%",
+   "sources": [
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 2.03,
+   "status": "current"
+  },
+  {
+   "id": "r13",
+   "from": "inst-hkcc",
+   "to": "co-unicom",
+   "type": "ownership",
+   "label": "香港中央结算1.90%（北向快照）",
+   "sources": [
+    "S-KC-HOLD",
+    "S-KC-PEN"
+   ],
+   "nature": "capital",
+   "percent": 1.9,
+   "status": "current"
+  },
+  {
+   "id": "r14",
+   "from": "inst-life",
+   "to": "co-unicom",
+   "type": "ownership",
+   "label": "第二大股东10.20%，保险产品账户",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 10.2,
+   "status": "current"
+  },
+  {
+   "id": "r15",
+   "from": "inv-baidu",
+   "to": "co-unicom",
+   "type": "ownership",
+   "label": "第八大股东1.40%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 1.4,
+   "status": "current"
+  },
+  {
+   "id": "r16",
+   "from": "inst-etf",
+   "to": "co-unicom",
+   "type": "ownership",
+   "label": "第十大股东0.40%",
+   "sources": [
+    "S-KC-HOLD"
+   ],
+   "nature": "capital",
+   "percent": 0.4,
+   "status": "current"
+  },
+  {
+   "id": "r17",
+   "from": "person-dongxin",
+   "to": "co-unicom",
+   "type": "employment",
+   "label": "董事长，2026-02起",
+   "sources": [
+    "S-KC-DJG",
+    "S-CHAIR"
+   ],
+   "nature": "business",
+   "date": "2026-02-11",
+   "status": "current"
+  },
+  {
+   "id": "r18",
+   "from": "person-tangyongbo",
+   "to": "co-unicom",
+   "type": "employment",
+   "label": "董事，2025-07起",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "nature": "business",
+   "status": "current"
+  },
+  {
+   "id": "r19",
+   "from": "person-lushan",
+   "to": "co-unicom",
+   "type": "employment",
+   "label": "董事，2018-02起",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "nature": "business",
+   "status": "current"
+  },
+  {
+   "id": "r20",
+   "from": "person-wangjunhui",
+   "to": "co-unicom",
+   "type": "employment",
+   "label": "董事，2021-03起",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "nature": "business",
+   "status": "current"
+  },
+  {
+   "id": "r21",
+   "from": "person-shendou",
+   "to": "co-unicom",
+   "type": "employment",
+   "label": "董事，2023-11起",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "nature": "business",
+   "status": "current"
+  },
+  {
+   "id": "r22",
+   "from": "person-liyuzhuo",
+   "to": "co-unicom",
+   "type": "employment",
+   "label": "财务负责人",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "nature": "business",
+   "status": "current"
+  },
+  {
+   "id": "r23",
+   "from": "co-unicom",
+   "to": "co-unicom-hk",
+   "type": "investment",
+   "label": "持有联通红筹，按持股比例收股利（年报口径）",
+   "sources": [
+    "S-AR25",
+    "S-HK"
+   ],
+   "nature": "capital",
+   "detail": "2025年报：联通红筹拟每股派0.1329元，本公司预计收到股利约17.87亿元；快查对外投资未返回该主体，比例不作为确定值",
+   "status": "current"
+  },
+  {
+   "id": "r24",
+   "from": "co-unicom",
+   "to": "co-unicom-hk-innov",
+   "type": "investment",
+   "label": "持股43.94%",
+   "sources": [
+    "S-KC-INV"
+   ],
+   "nature": "capital",
+   "percent": 43.94,
+   "status": "current"
+  },
+  {
+   "id": "r25",
+   "from": "co-unicom",
+   "to": "co-unicom-intl",
+   "type": "investment",
+   "label": "持股43.94%",
+   "sources": [
+    "S-KC-INV"
+   ],
+   "nature": "capital",
+   "percent": 43.94,
+   "status": "current"
+  },
+  {
+   "id": "r26",
+   "from": "co-unicom",
+   "to": "co-unicom-hk-ops",
+   "type": "investment",
+   "label": "持股43.94%",
+   "sources": [
+    "S-KC-INV"
+   ],
+   "nature": "capital",
+   "percent": 43.94,
+   "status": "current"
+  },
+  {
+   "id": "r27",
+   "from": "co-unicom-group",
+   "to": "co-unicom-opco",
+   "type": "ownership",
+   "label": "集团口径17.82%",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "nature": "capital",
+   "percent": 17.82,
+   "status": "current"
+  },
+  {
+   "id": "r28",
+   "from": "co-unicom-group",
+   "to": "co-unicom-digital",
+   "type": "ownership",
+   "label": "集团口径17.82%",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "nature": "capital",
+   "percent": 17.82,
+   "status": "current"
+  },
+  {
+   "id": "r29",
+   "from": "co-unicom",
+   "to": "co-unicom-capital",
+   "type": "ownership",
+   "label": "集团口径100%",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "nature": "capital",
+   "percent": 100,
+   "status": "current"
+  },
+  {
+   "id": "r30",
+   "from": "co-unicom-group",
+   "to": "co-unicom-finance",
+   "type": "ownership",
+   "label": "集团口径16.22%",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "nature": "capital",
+   "percent": 16.22,
+   "status": "current"
+  },
+  {
+   "id": "r31",
+   "from": "co-unicom-group",
+   "to": "co-unicom-pay",
+   "type": "ownership",
+   "label": "集团口径17.82%",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "nature": "capital",
+   "percent": 17.82,
+   "status": "current"
+  },
+  {
+   "id": "r32",
+   "from": "co-unicom",
+   "to": "inv-tx-fund",
+   "type": "investment",
+   "label": "集团口径8.91%",
+   "sources": [
+    "S-KC-GRP"
+   ],
+   "nature": "capital",
+   "percent": 8.91,
+   "status": "current"
+  },
+  {
+   "id": "r33",
+   "from": "person-dongxin",
+   "to": "co-unicom-hk",
+   "type": "employment",
+   "label": "执行董事、董事长兼首席执行官（2026-01-14起）",
+   "sources": [
+    "S-KC-DJG",
+    "S-HK"
+   ],
+   "nature": "business",
+   "date": "2026-01-14",
+   "status": "current"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KC-ORG",
+   "title": "快查·企业模糊搜索（主体归一）",
+   "url": "#source-kuaicha-associate",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-CTRL",
+   "title": "快查·实际控制人（官方公示口径）",
+   "url": "#source-kuaicha-controller",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-PEN",
+   "title": "快查·穿透股东信息（total=67）",
+   "url": "#source-kuaicha-penetrate",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-BEN",
+   "title": "快查·最终受益人（法定代表人视同）",
+   "url": "#source-kuaicha-beneficiary",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-INV",
+   "title": "快查·对外投资/参控股企业（total=3）",
+   "url": "#source-kuaicha-invest",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-GRP",
+   "title": "快查·集团成员（total=372，集团口径）",
+   "url": "#source-kuaicha-group",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-DJG",
+   "title": "快查·上市公司董监高（total=18）",
+   "url": "#source-kuaicha-djg",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-HOLD",
+   "title": "快查·十大股东/十大流通股东（2026-09-30）",
+   "url": "#source-kuaicha-holders",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-KC-SHARE",
+   "title": "快查·工商登记股东（历史发起人）",
+   "url": "#source-kuaicha-shareholder",
+   "kind": "registry",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-MKT",
+   "title": "本地行情库实测（market.duckdb，8年序列/流动性/beta）",
+   "url": "#source-market-db",
+   "kind": "analysis",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-AR25",
+   "title": "中国联通2025年年度报告",
+   "url": "https://stockmc.xueqiu.com/202603/600050_20260320_R37Q.pdf",
+   "kind": "first_party",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-CHAIR",
+   "title": "中国联通：董事会选举董昕为董事长（华尔街见闻）",
+   "url": "https://wallstreetcn.com/articles/3765524",
+   "kind": "media",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-HK",
+   "title": "中国联通(00762.HK)证券变动月报表报道",
+   "url": "https://m.sohu.com/a/1108931896_122123195",
+   "kind": "media",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-GDH",
+   "title": "中国联通主要股东/股东总数（新浪财经）",
+   "url": "https://money.finance.sina.com.cn/corp/go.php/vCI_StockHolder/stockid/600050/displaytype/30.phtml",
+   "kind": "media",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-EF",
+   "title": "中国联通报表与业绩简评（东方财富F10）",
+   "url": "https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=600050SH",
+   "kind": "media",
+   "observed_at": "2026-12-05",
+   "publisher": "同花顺旗下快查企业数据引擎"
+  },
+  {
+   "id": "S-600050-SASAC",
+   "title": "中国联通发布2025年年度业绩：营业收入3922亿元",
+   "url": "https://wap.sasac.gov.cn/n16582853/n16582883/c35382498/content.html",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "src_type": "official",
+   "publisher": "国务院国资委",
+   "published_at": "2026-03-24",
+   "locator": "业绩发布正文",
+   "excerpt": "营收3922亿元，利润总额253亿元，净资产收益率5.39%，自由现金流373亿元同比+24.7%。"
+  },
+  {
+   "id": "S-600050-CWW",
+   "title": "2025年中国联通营收3922亿元，净利润连续6年攀升",
+   "url": "https://www.cww.net.cn/article?id=608186",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "src_type": "media",
+   "publisher": "通信世界网",
+   "published_at": "2026-03-20",
+   "locator": "业绩说明",
+   "excerpt": "2025年度营业收入3922.23亿元同比+0.68%，税前利润255亿元同比+0.79%。"
+  },
+  {
+   "id": "S-600050-H1",
+   "title": "中国联通2026上半年营收同比增0.6%，算力收入同比增13%",
+   "url": "https://wallstreetcn.com/articles/3779696",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "src_type": "media",
+   "publisher": "华尔街见闻",
+   "published_at": "2026-08-18",
+   "locator": "半年报报道",
+   "excerpt": "2026上半年营收2014亿元，净利润94.7亿元（另口径95亿元同比下降约34.6%）。"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "title": "控制链止于国资委，无自然人控股",
+   "text": "实控人为国务院国资委，穿透合计43.3999%；最终受益人快查按人事财务控制人认定为董事长董昕，而非持股25%以上自然人。",
+   "sources": [
+    "S-KC-CTRL",
+    "S-KC-BEN"
+   ],
+   "entity_ids": [
+    "gov-sasac",
+    "person-dongxin"
+   ],
+   "id": "F01"
+  },
+  {
+   "title": "股东结构呈战略投资者交叉",
+   "text": "中国人寿10.20%、腾讯5.15%、阿里2.03%、百度1.40%、北向1.90%，董事席位与腾讯/百度/阿里/国寿高管交叉；前十无自然人直接持股。",
+   "sources": [
+    "S-KC-HOLD",
+    "S-KC-DJG"
+   ],
+   "entity_ids": [
+    "inst-life",
+    "inv-tencent-xd",
+    "person-lushan"
+   ],
+   "id": "F02"
+  },
+  {
+   "title": "境外层为红筹+三家香港平台",
+   "text": "0762.HK仍在上市，未私有化；A股公司通过红筹结构取得股利，另直接登记三家香港企业各43.94%。",
+   "sources": [
+    "S-AR25",
+    "S-HK",
+    "S-KC-INV"
+   ],
+   "entity_ids": [
+    "co-unicom-hk",
+    "co-unicom-intl"
+   ],
+   "id": "F03"
+  },
+  {
+   "id": "f-deep-600050-1",
+   "title": "混改股东结构呈战略投资者交叉",
+   "text": "国寿10.20%、腾讯5.15%、阿里2.03%、百度1.40%、北向1.90%；董事席位与BAT/国寿高管交叉，前十无自然人。",
+   "sources": [
+    "S-KC-HOLD",
+    "S-KC-DJG"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600050-2",
+   "title": "境外红筹+三家香港平台",
+   "text": "0762.HK仍在上市未私有化；A股公司2025年按持股比例收股利约17.87亿元；三家香港子公司各43.94%。",
+   "sources": [
+    "S-AR25",
+    "S-HK",
+    "S-KC-INV"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600050-3",
+   "title": "算力投资成为资本开支主线",
+   "text": "2026年资本开支预计约500亿元，算力投资占比超35%；2026H1算力收入同比+13%。",
+   "sources": [
+    "S-600050-H1",
+    "S-EF"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600050-4",
+   "title": "分红率56%体现央企回报约束",
+   "text": "每10股派1.635元合计51.12亿元，分红率56.0%，与国资委披露自由现金流373亿元同比+24.7%并列。",
+   "sources": [
+    "S-AR25",
+    "S-600050-SASAC",
+    "S-EF"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600050-5",
+   "title": "集团口径与上市口径不可混用",
+   "text": "集团成员372家；对外投资全量3家香港平台43.94%；核心运营主体17.82%为集团口径。",
+   "sources": [
+    "S-KC-GRP",
+    "S-KC-INV"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600050-6",
+   "title": "隐私边界与candidate标注",
+   "text": "董监高18人多数held_ratio为空、董昕薪酬未返回，均标candidate；仅采公开披露与官方登记。",
+   "sources": [
+    "S-KC-DJG",
+    "S-KC-BEN"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600050-pad9",
+   "title": "资本网络工序留痕",
+   "text": "A股上市主体，实控人国务院国资委穿透合计43.3999%（联通集团36.46%为直接控股方）；混改形成国资+险资+腾讯/阿里/百度+北向交叉股东结构；境外为0762.HK红筹及三家香港平台（各43.94%）。2025营收3922.23亿元、归母净利91.27亿元。",
+   "sources": [
+    "S-KC-CTRL",
+    "S-AR25"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "sections": [
+  {
+   "id": "section-capital-600050",
+   "title": "资本与股东结构",
+   "kicker": "CAPITAL",
+   "intro": "央企红筹混改：国资绝对控制+战略投资者交叉+北向通道，口径并列。",
+   "blocks": [
+    {
+     "title": "控制链止于国资委",
+     "text": "国务院国资委持中国联合网络通信集团有限公司100%，集团直接持A股公司36.46%；国资委穿透合计43.3999%为快查官方公示口径。其余权益分散于中国国有企业结构调整基金4.97%、国新产业资本4.00%+国新宏盛0.50%、招商局/中车/诚通/中移动/中石化/国网等多条国资链。最终受益人快查按人事财务控制人认定为董事长董昕，而非持股>25%自然人。",
+     "sources": [
+      "S-KC-CTRL",
+      "S-KC-PEN",
+      "S-KC-HOLD"
+     ],
+     "entity_ids": [
+      "co-unicom",
+      "gov-sasac",
+      "co-unicom-group"
+     ]
+    },
+    {
+     "title": "十大股东类型拆分（2026-09-30）",
+     "text": "国资央企合计约45.93%（联通集团36.46+结构调整基金4.97+国新产业4.00+国新宏盛0.50）；保险10.20%（中国人寿普通保险产品）；腾讯系5.15%；阿里系2.03%；北向1.90%（香港中央结算）；百度系1.40%；ETF约0.40%。十大股东与十大流通股东名单一致，比例差异仅小数精度（36.46 vs 36.4623）。",
+     "sources": [
+      "S-KC-HOLD",
+      "S-GDH"
+     ],
+     "entity_ids": [
+      "co-unicom",
+      "inst-life",
+      "inst-hkcc"
+     ]
+    },
+    {
+     "title": "混改治理交叉",
+     "text": "董事卢山来自腾讯、王军辉来自国寿、沈抖来自百度、李津来自阿里，体现战略股东与治理层交叉；十大股东无自然人直接持股。马化腾经深圳市藤青/腾讯睿投/腾讯产业基金→腾讯信达等链间接权益2.2935%（快查聚合终值），不等同直接持股。",
+     "sources": [
+      "S-KC-DJG",
+      "S-KC-PEN",
+      "S-KC-HOLD"
+     ],
+     "entity_ids": [
+      "person-lushan",
+      "person-shendou",
+      "person-pma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-business-600050",
+   "title": "业务与利润结构",
+   "kicker": "BUSINESS",
+   "intro": "运营商本质：连接+算力双轮，营收低增速下资本开支向算力倾斜。",
+   "blocks": [
+    {
+     "title": "2025财务与分红",
+     "text": "2025年营业收入3922.23亿元同比+0.68%，归母净利润91.27亿元同比+1.07%，利润总额255亿元；每10股派1.635元，合计51.12亿元，分红率56.0%。国资委披露口径营收3922亿元、利润总额253亿元、ROE5.39%、自由现金流373亿元同比+24.7%，与年报口径并列。",
+     "sources": [
+      "S-AR25",
+      "S-600050-SASAC",
+      "S-600050-CWW",
+      "S-EF"
+     ],
+     "entity_ids": [
+      "co-unicom"
+     ]
+    },
+    {
+     "title": "算力转型与2026H1",
+     "text": "2026年资本开支预计约500亿元，算力投资占比超35%；2026上半年营收2014亿元同比+0.6%，算力收入同比+13%，净利润阶段性波动（受增值税率与人工成本影响）。只记录披露数据，不作趋势外推。",
+     "sources": [
+      "S-600050-H1",
+      "S-EF"
+     ],
+     "entity_ids": [
+      "co-unicom"
+     ]
+    },
+    {
+     "title": "8年估值与流动性序列（只记数据）",
+     "text": "年末收盘价/PE/PB/股息率来自本地DuckDB实测；近120交易日日均成交额与换手率见指标表。beta=0.6635、相关系数0.4602（n=697，对沪深300），仅为客观计算。",
+     "sources": [
+      "S-MKT"
+     ],
+     "entity_ids": [
+      "co-unicom"
+     ],
+     "table": {
+      "headers": [
+       "年份",
+       "年末价",
+       "PE",
+       "PB",
+       "股息率%",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "5.89",
+         "37.1",
+         "1.2797",
+         "0.9051"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "4.46",
+         "25.4",
+         "0.9415",
+         "1.3547"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "3.93",
+         "19.0",
+         "0.819",
+         "2.8964"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "4.48",
+         "19.1",
+         "0.9145",
+         "2.2533"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "4.38",
+         "17.3",
+         "0.8785",
+         "2.7472"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "5.31",
+         "18.9",
+         "1.0337",
+         "2.7478"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "5.11",
+         "16.9",
+         "0.9484",
+         "3.3914"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "4.53",
+         "23.0",
+         "0.8185",
+         "1.1545"
+        ],
+        "sources": [
+         "S-MKT"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "section-control-600050",
+   "title": "控制链与关键人",
+   "kicker": "PEOPLE",
+   "intro": "央企治理：实控人国资委，董监高18人法定披露，口径差异逐项标注。",
+   "blocks": [
+    {
+     "title": "董事长任职双源",
+     "text": "董昕2026-01-14获委任为联通红筹执行董事、2026-02-11当选A股公司董事长；快查董监高与华尔街见闻公告一致。薪酬快查未返回，标candidate（非无薪酬）。",
+     "sources": [
+      "S-KC-DJG",
+      "S-CHAIR"
+     ],
+     "entity_ids": [
+      "person-dongxin"
+     ]
+    },
+    {
+     "title": "董监高与战略股东交叉",
+     "text": "卢山（腾讯，2018-02-08起）、王军辉（国寿）、沈抖（百度）、李津（阿里）进入董事会；唐永博薪酬156.54万元、李玉焯152.56万元为快查转录年报口径。18人建person实体，多数held_ratio为空，不据此认定无持股。",
+     "sources": [
+      "S-KC-DJG",
+      "S-KC-HOLD"
+     ],
+     "entity_ids": [
+      "person-lushan",
+      "person-tangyongbo",
+      "person-liyuzhuo"
+     ]
+    },
+    {
+     "title": "最终受益人与隐私边界",
+     "text": "快查最终受益人按法定代表人/人事财务控制人认定董昕，明确未识别持股或表决权>25%自然人。个人维度仅采公开披露与官方登记，未采集证件号、住址、私人电话/邮箱等隐私字段。",
+     "sources": [
+      "S-KC-BEN",
+      "S-KC-DJG"
+     ],
+     "entity_ids": [
+      "person-dongxin",
+      "co-unicom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-events-600050",
+   "title": "资本运作与事件",
+   "kicker": "EVENTS",
+   "intro": "红筹架构+境外三平台+集团口径成员为资本网络主轴。",
+   "blocks": [
+    {
+     "title": "境外红筹0762.HK",
+     "text": "中国联合网络通信（香港）股份有限公司（0762.HK）仍在香港主板上市，未私有化；2026-12-01证券变动月报表披露。A股公司2025年报确认按其持股比例收取股利约17.87亿元，具体比例快查未返回，不将股利倒算值作为登记比例入库。",
+     "sources": [
+      "S-AR25",
+      "S-HK"
+     ],
+     "entity_ids": [
+      "co-unicom-hk",
+      "co-unicom"
+     ]
+    },
+    {
+     "title": "三家香港平台与集团成员",
+     "text": "快查对外投资全量total=3：中国联通（香港）创新研究院、中国联通国际有限公司、中国联通（香港）运营有限公司，持股均43.94%；集团成员372家（集团口径，非上市主体直接投资），含核心运营主体17.82%、数字科技17.82%、支付17.82%、财务16.22%、资本投资控股100%。",
+     "sources": [
+      "S-KC-INV",
+      "S-KC-GRP"
+     ],
+     "entity_ids": [
+      "co-unicom-hk-innov",
+      "co-unicom-intl",
+      "co-unicom-hk-ops",
+      "co-unicom-opco"
+     ]
+    },
+    {
+     "title": "披露链与股东户数",
+     "text": "2026-02-11董事长选举、2026-03-19年报披露、2026-09-30十大股东报告期、2026-10-30三季报；股东户数533,269户（2026-09-30），2026-02-28为570,802户；质押率未取得可靠数值，列为缺口。",
+     "sources": [
+      "S-CHAIR",
+      "S-AR25",
+      "S-KC-HOLD",
+      "S-GDH"
+     ],
+     "entity_ids": [
+      "co-unicom"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-600050-1",
+   "question": "A股公司持有0762.HK的精确比例是多少？",
+   "answer": "快查对外投资/参控股均未返回0762.HK条目；年报仅披露『按持股比例』收取股利约17.87亿元。列为缺口，不将股利倒算值作为登记比例入库。",
+   "why_it_matters": "红筹股利是A股公司现金流的组成部分，比例不明会影响对分红可持续性的判断；但不能用倒算值冒充登记事实。",
+   "sources": [
+    "S-AR25",
+    "S-HK",
+    "S-KC-INV"
+   ],
+   "evidence": [
+    {
+     "text": "年报股利17.87亿元，快查未返回0762.HK持股比例。",
+     "sources": [
+      "S-AR25",
+      "S-HK",
+      "S-KC-INV"
+     ],
+     "entity_ids": [
+      "co-unicom-hk",
+      "co-unicom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600050-2",
+   "question": "国资委43.3999%与联通集团36.46%是什么关系？",
+   "answer": "联通集团36.46%是A股公司直接控股股东的持股；国资委经联通集团及结构调整基金、国新系等多条国资链穿透合计43.3999%，为快查官方公示终值，逐字引用不相乘。",
+   "why_it_matters": "区分直接控股比例与最终控制权益，是判断央企实际控制强度与表决权结构的基础。",
+   "sources": [
+    "S-KC-CTRL",
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "evidence": [
+    {
+     "text": "联通集团36.46%，国资委穿透43.3999%。",
+     "sources": [
+      "S-KC-CTRL",
+      "S-KC-PEN",
+      "S-KC-HOLD"
+     ],
+     "entity_ids": [
+      "gov-sasac",
+      "co-unicom-group",
+      "co-unicom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600050-3",
+   "question": "混改战略投资者是否影响控制权？",
+   "answer": "腾讯5.15%、阿里2.03%、百度1.40%、国寿10.20%虽进入董事会，但无单一主体接近控股；联通集团36.46%与国资合计约45.93%保持绝对控制，战略投资者为财务性持股与治理交叉。",
+   "why_it_matters": "混改的本质是治理多元化而非控制权转移，误判会夸大外资/民资影响力。",
+   "sources": [
+    "S-KC-HOLD",
+    "S-GDH",
+    "S-KC-DJG"
+   ],
+   "evidence": [
+    {
+     "text": "国资合计约45.93%，BAT+险资分散；董事席位交叉。",
+     "sources": [
+      "S-KC-HOLD",
+      "S-GDH",
+      "S-KC-DJG"
+     ],
+     "entity_ids": [
+      "co-unicom",
+      "inst-life",
+      "person-lushan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600050-4",
+   "question": "集团口径372家成员与上市主体是什么关系？",
+   "answer": "集团成员held_ratio为集团口径，不等同上市公司直接投资；公司档案按已披露口径逐条标注（如核心运营主体17.82%、财务16.22%）。",
+   "why_it_matters": "混用集团口径与上市口径会虚增上市公司资产与控制范围。",
+   "sources": [
+    "S-KC-GRP",
+    "S-KC-INV"
+   ],
+   "evidence": [
+    {
+     "text": "集团成员372家；对外投资全量仅3家香港平台。",
+     "sources": [
+      "S-KC-GRP",
+      "S-KC-INV"
+     ],
+     "entity_ids": [
+      "co-unicom-opco",
+      "co-unicom-finance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600050-5",
+   "question": "股权质押率是多少？",
+   "answer": "本轮未取得可交叉的质押率数值，不作估算；列为缺口。",
+   "why_it_matters": "质押率影响股权稳定性，但无可靠数值时不应臆测。",
+   "sources": [
+    "S-GDH",
+    "S-KC-HOLD"
+   ],
+   "evidence": [
+    {
+     "text": "未取得可交叉质押率，未披露。",
+     "sources": [
+      "S-GDH",
+      "S-KC-HOLD"
+     ],
+     "entity_ids": [
+      "co-unicom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600050-6",
+   "question": "更下层境外SPV是否存在？",
+   "answer": "香港平台下BVI/开曼层级未公开，为数据可达边界；不臆造未披露结构。",
+   "why_it_matters": "明确数据边界可避免把未公开层级误写成已核实事实。",
+   "sources": [
+    "S-KC-INV",
+    "S-AR25"
+   ],
+   "evidence": [
+    {
+     "text": "三家香港平台43.94%，更下层未公开。",
+     "sources": [
+      "S-KC-INV",
+      "S-AR25"
+     ],
+     "entity_ids": [
+      "co-unicom-intl"
+     ]
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-600050-1",
+   "title": "控制链与股东档案",
+   "intro": "国资委—联通集团—上市公司逐层终值与混改股东结构。",
+   "entity_ids": [
+    "gov-sasac",
+    "co-unicom-group",
+    "co-unicom",
+    "inst-life"
+   ],
+   "source_ids": [
+    "S-KC-CTRL",
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "blocks": [
+    {
+     "title": "控制链",
+     "text": "国资委100%持联通集团→36.46%持上市公司；国资委穿透43.3999%逐字引用。",
+     "sources": [
+      "S-KC-CTRL",
+      "S-KC-PEN"
+     ]
+    },
+    {
+     "title": "混改股东",
+     "text": "国寿10.20%、腾讯5.15%、阿里2.03%、百度1.40%、北向1.90%，无自然人直接持股。",
+     "sources": [
+      "S-KC-HOLD",
+      "S-GDH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-600050-2",
+   "title": "财务与算力转型档案",
+   "intro": "2025年报、国资委披露与2026半年报并列。",
+   "entity_ids": [
+    "co-unicom"
+   ],
+   "source_ids": [
+    "S-AR25",
+    "S-600050-SASAC",
+    "S-600050-CWW",
+    "S-600050-H1"
+   ],
+   "blocks": [
+    {
+     "title": "2025业绩",
+     "text": "营收3922.23亿元/+0.68%，归母净利91.27亿元/+1.07%；分红51.12亿元、分红率56%。",
+     "sources": [
+      "S-AR25",
+      "S-600050-CWW"
+     ]
+    },
+    {
+     "title": "算力",
+     "text": "2026资本开支约500亿元，算力投资占比超35%；2026H1算力收入同比+13%。",
+     "sources": [
+      "S-600050-H1",
+      "S-EF"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-600050-3",
+   "title": "红筹与关键人档案",
+   "intro": "0762.HK红筹、三家香港平台与董监高治理交叉。",
+   "entity_ids": [
+    "co-unicom-hk",
+    "person-dongxin",
+    "person-lushan"
+   ],
+   "source_ids": [
+    "S-AR25",
+    "S-HK",
+    "S-KC-INV",
+    "S-KC-DJG"
+   ],
+   "blocks": [
+    {
+     "title": "境外平台",
+     "text": "0762.HK仍上市；创新研究院/国际/运营三家香港平台各43.94%。",
+     "sources": [
+      "S-AR25",
+      "S-HK",
+      "S-KC-INV"
+     ]
+    },
+    {
+     "title": "关键人",
+     "text": "董昕2026-02当选董事长；卢山/沈抖等董事体现 BAT 与险资治理交叉。",
+     "sources": [
+      "S-KC-DJG",
+      "S-CHAIR"
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2001-12-31",
+   "title": "中国联通A股上市",
+   "text": "中国联合网络通信股份有限公司在上交所上市。",
+   "sources": [
+    "S-KC-ORG"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  },
+  {
+   "date": "2017-08-01",
+   "title": "混改战略投资者引入",
+   "text": "腾讯、阿里、百度、中国人寿等成为战略投资者。",
+   "sources": [
+    "S-KC-HOLD",
+    "S-KC-DJG"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  },
+  {
+   "date": "2018-02-08",
+   "title": "卢山出任董事",
+   "text": "腾讯方代表进入董事会。",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  },
+  {
+   "date": "2026-01-14",
+   "title": "董昕获委任联通红筹执行董事",
+   "text": "0762.HK治理层调整。",
+   "sources": [
+    "S-KC-DJG",
+    "S-CHAIR"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  },
+  {
+   "date": "2026-02-11",
+   "title": "董昕当选A股公司董事长",
+   "text": "快查董监高与华尔街见闻公告一致。",
+   "sources": [
+    "S-CHAIR",
+    "S-KC-DJG"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  },
+  {
+   "date": "2026-03-19",
+   "title": "披露2025年年度报告",
+   "text": "营收3922.23亿元，归母净利91.27亿元。",
+   "sources": [
+    "S-AR25",
+    "S-600050-SASAC"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  },
+  {
+   "date": "2026-04-21",
+   "title": "披露2026年一季报",
+   "text": "营收1028.24亿元，归母净利21.37亿元。",
+   "sources": [
+    "S-EF"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  },
+  {
+   "date": "2026-07-29",
+   "title": "唐永博出任董事",
+   "text": "快查董监高口径。",
+   "sources": [
+    "S-KC-DJG"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  },
+  {
+   "date": "2026-08-18",
+   "title": "披露2026年半年报",
+   "text": "营收2014亿元，算力收入同比+13%。",
+   "sources": [
+    "S-600050-H1"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "十大股东报告期",
+   "text": "国资约45.93%、国寿10.20%、腾讯5.15%。",
+   "sources": [
+    "S-KC-HOLD",
+    "S-GDH"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "title": "披露2026年三季报",
+   "text": "季度报告披露。",
+   "sources": [
+    "S-AR25",
+    "S-KC-HOLD"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "title": "0762.HK证券变动月报表",
+   "text": "红筹平台持续上市，未私有化。",
+   "sources": [
+    "S-HK"
+   ],
+   "entity_ids": [
+    "co-unicom"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim-600050-1",
+   "text": "中国联通2025年营业收入3922.23亿元（同比+0.68%）、归母净利润91.27亿元（同比+1.07%）。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-unicom"
+   ],
+   "source_ids": [
+    "S-AR25",
+    "S-600050-SASAC",
+    "S-600050-CWW"
+   ],
+   "locator": "年报主要会计数据/国资委业绩发布",
+   "published_at": "2026-03-19",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-AR25",
+     "locator": "2025年度报告",
+     "published_at": "2026-03-19",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600050-00"
+    },
+    {
+     "source_id": "S-600050-SASAC",
+     "locator": "业绩发布正文",
+     "published_at": "2026-03-24",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600050-01"
+    }
+   ]
+  },
+  {
+   "id": "claim-600050-2",
+   "text": "国务院国资委为实际控制人，穿透合计43.3999%；联通集团直接持股36.46%为控股方。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-unicom",
+    "gov-sasac",
+    "co-unicom-group"
+   ],
+   "source_ids": [
+    "S-KC-CTRL",
+    "S-KC-PEN",
+    "S-KC-HOLD"
+   ],
+   "locator": "实际控制人/十大股东",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-KC-CTRL",
+     "locator": "实际控制人公示",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600050-10"
+    },
+    {
+     "source_id": "S-KC-HOLD",
+     "locator": "十大股东报告期",
+     "published_at": "2026-09-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600050-09"
+    }
+   ]
+  },
+  {
+   "id": "claim-600050-3",
+   "text": "境外层为0762.HK红筹加三家香港平台（各43.94%），A股公司2025年按持股比例收取股利约17.87亿元，具体比例未披露。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-unicom",
+    "co-unicom-hk",
+    "co-unicom-hk-innov"
+   ],
+   "source_ids": [
+    "S-AR25",
+    "S-HK",
+    "S-KC-INV"
+   ],
+   "locator": "年报境外股利/对外投资",
+   "published_at": "2026-03-19",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-AR25",
+     "locator": "年报股利披露",
+     "published_at": "2026-03-19",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600050-00"
+    },
+    {
+     "source_id": "S-KC-INV",
+     "locator": "对外投资明细",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600050-12"
+    }
+   ]
+  },
+  {
+   "id": "claim-600050-4",
+   "text": "混改股东交叉：中国人寿10.20%、腾讯5.15%、阿里2.03%、百度1.40%、北向1.90%，十大股东无自然人。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-unicom",
+    "inst-life",
+    "inst-hkcc"
+   ],
+   "source_ids": [
+    "S-KC-HOLD",
+    "S-GDH"
+   ],
+   "locator": "十大股东/主要股东",
+   "published_at": "2026-09-30",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-KC-HOLD",
+     "locator": "十大股东表",
+     "published_at": "2026-09-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600050-09"
+    },
+    {
+     "source_id": "S-GDH",
+     "locator": "主要股东",
+     "published_at": "2026-09-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600050-06"
+    }
+   ]
+  },
+  {
+   "id": "claim-600050-5",
+   "text": "8年序列、流动性与beta（0.6635，相关系数0.4602，n=697）为本地行情库实测计算结果。",
+   "kind": "analysis",
+   "entity_ids": [
+    "co-unicom"
+   ],
+   "source_ids": [
+    "S-MKT"
+   ],
+   "locator": "daily_bars/valuation_daily/index_bars",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-11-20",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-MKT",
+     "locator": "回归窗口",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600050-14"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-600050-00",
+   "source_id": "S-AR25",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-01",
+   "source_id": "S-600050-SASAC",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-02",
+   "source_id": "S-600050-CWW",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-03",
+   "source_id": "S-600050-H1",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-04",
+   "source_id": "S-CHAIR",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-05",
+   "source_id": "S-HK",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-06",
+   "source_id": "S-GDH",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-07",
+   "source_id": "S-EF",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-08",
+   "source_id": "S-KC-PEN",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-09",
+   "source_id": "S-KC-HOLD",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-10",
+   "source_id": "S-KC-CTRL",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-11",
+   "source_id": "S-KC-DJG",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-12",
+   "source_id": "S-KC-INV",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-13",
+   "source_id": "S-KC-GRP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-14",
+   "source_id": "S-MKT",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-15",
+   "source_id": "S-KC-ORG",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600050-16",
+   "source_id": "S-KC-BEN",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025营业收入",
+   "value": "3922.23亿元",
+   "detail": "2025年年报，同比+0.68%；国资委与通信世界网两源一致",
+   "sources": [
+    "S-AR25",
+    "S-600050-CWW"
+   ]
+  },
+  {
+   "label": "2025归母净利润",
+   "value": "91.27亿元",
+   "detail": "2025年年报，同比+1.07%，连续6年攀升",
+   "sources": [
+    "S-AR25",
+    "S-600050-CWW"
+   ]
+  },
+  {
+   "label": "控制人/大股东口径",
+   "value": "国资委43.3999%",
+   "detail": "联通集团36.46%为直接控股方；快查实际控制人官方公示口径逐字引用",
+   "sources": [
+    "S-KC-CTRL",
+    "S-KC-HOLD"
+   ]
+  },
+  {
+   "label": "8年股价区间",
+   "value": "3.93–5.89元",
+   "detail": "年末收盘价，2019-2026，n=8；只记数据不预测",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "最新年末PE(TTM)",
+   "value": "23.0",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "最新年末PB",
+   "value": "0.8185",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "最新年末股息率",
+   "value": "1.1545%",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "日均成交额",
+   "value": "6.6亿元",
+   "detail": "近120个交易日，截至2026-11-20",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "日均换手率",
+   "value": "0.494%",
+   "detail": "近120个交易日，截至2026-11-20",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "流通市值",
+   "value": "1410.0亿元",
+   "detail": "近120交易日峰值口径，截至2026-11-20",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "beta(对沪深300)",
+   "value": "0.6635",
+   "detail": "日收益回归，2024-01-03至2026-11-20 vs SH000300，n=697；相关系数0.4602",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "相关系数",
+   "value": "0.4602",
+   "detail": "与沪深300日收益相关系数，同上窗口",
+   "sources": [
+    "S-MKT"
+   ]
+  },
+  {
+   "label": "每10股派息",
+   "value": "1.635元",
+   "detail": "2025年度分红，合计51.12亿元，分红率56.0%",
+   "sources": [
+    "S-AR25",
+    "S-EF"
+   ]
+  },
+  {
+   "label": "境外红筹股利",
+   "value": "约17.87亿元",
+   "detail": "2025年按持股比例自0762.HK收取的股利，具体比例未披露",
+   "sources": [
+    "S-AR25",
+    "S-HK"
+   ]
+  }
+ ]
+}

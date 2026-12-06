@@ -1,0 +1,762 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "江苏银行｜资本网络调查",
+  "subtitle": "无实控人国资系股东结构与城商行龙头画像",
+  "root_id": "co-root",
+  "as_of": "2026-12-04",
+  "summary": "江苏银行为江苏省属城商行龙头，A股上市，无单一实控人；国资系(省政府+国资委穿透)合计约24.08%；2025年营收879.42亿(+8.82%)、归母345.01亿(+8.35%)，资产4.93万亿。",
+  "core_ids": [
+   "co-root"
+  ],
+  "language": "zh-CN"
+ },
+ "entities": [
+  {
+   "id": "co-root",
+   "name": "江苏银行股份有限公司",
+   "type": "company",
+   "importance": 1,
+   "summary": "江苏省属城商行龙头，A股上市(600919.SH)，无单一实际控制人；国资系(江苏省政府/国资委穿透)合计约24%。2025年营收879.42亿元(+8.82%)、归母345.01亿元(+8.35%)，资产总额4.93万亿元。",
+   "short_name": "江苏银行",
+   "aliases": [
+    "JSB"
+   ],
+   "status": "current",
+   "fields": [
+    {
+     "label": "A股代码",
+     "value": "600919.SH",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91320000796544598E",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "袁军",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "1835132.45万人民币",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2007-01-22",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "注册地",
+     "value": "南京市中华路26号",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "所属行业",
+     "value": "货币银行服务",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "label": "员工人数",
+     "value": "21062",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "2025年营业收入879.42亿元，同比增长8.82%；归母净利润345.01亿元，同比增长8.35%；基本每股收益1.76元。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-04-28"
+    },
+    {
+     "text": "截至2025年末资产总额4.93万亿元，同比增长24.78%；利息净收入675.18亿元。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-04-29"
+    },
+    {
+     "text": "2026年一季度末总资产5.58万亿元，营收及归母净利润同比均保持8%以上增长。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-04-28"
+    },
+    {
+     "text": "自上市以来持续保持归母净利润30%的现金分红比例。",
+     "sources": [
+      "S3"
+     ],
+     "date": "2026-04-29"
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "id": "inv-jsgov",
+   "name": "江苏省人民政府",
+   "type": "institution",
+   "importance": 1,
+   "summary": "穿透持股15.7481%，含凤凰出版传媒6.93%、交通控股路径等；无单一实控人但国资系合计最大。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "15.7481%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-jsggzw",
+   "name": "江苏省人民政府国有资产监督管理委员会",
+   "type": "institution",
+   "importance": 1,
+   "summary": "穿透持股8.3309%，含国信集团直接8.0124%+穿透；企查查未查到单一实控人记录。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "8.3309%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "inv-gxjt",
+   "name": "江苏省国信集团有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "江苏省国资委100%控股，直接+穿透持股8.0124%。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "8.0124%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-jsgxgf",
+   "name": "江苏国信股份有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "国信集团控股81.4902%的上市平台，穿透持股5.688%(持江苏国际信托6.98%路径)。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "5.688%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-jsgjtrust",
+   "name": "江苏省国际信托有限责任公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "直接持股6.98%，江苏省属信托平台。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "6.98%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-fenghuang",
+   "name": "江苏凤凰出版传媒集团有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "直接持股6.93%，江苏省属文化出版集团。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "6.93%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-htsc",
+   "name": "华泰证券股份有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "直接持股5.03%，券商同业持股。",
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "5.03%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-jsjtkg",
+   "name": "江苏交通控股有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "直接+穿透持股4.504%，江苏省属交通平台。",
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "4.504%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "inv-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "importance": 1,
+   "summary": "北向资金通道，持股4.18%。",
+   "fields": [
+    {
+     "label": "持股比例",
+     "value": "4.18%",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r01",
+   "from": "inv-jsggzw",
+   "to": "inv-gxjt",
+   "type": "ownership",
+   "label": "江苏省国资委持国信集团100%",
+   "percent": 100.0,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r02",
+   "from": "inv-gxjt",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "国信集团穿透持股8.0124%",
+   "percent": 8.0124,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r03",
+   "from": "inv-gxjt",
+   "to": "inv-jsgxgf",
+   "type": "ownership",
+   "label": "国信集团持江苏国信73.82%",
+   "percent": 73.82,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r04",
+   "from": "inv-jsgxgf",
+   "to": "inv-jsgjtrust",
+   "type": "ownership",
+   "label": "江苏国信持江苏国际信托81.4902%",
+   "percent": 81.4902,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r05",
+   "from": "inv-jsgxgf",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "江苏国信穿透持股5.688%",
+   "percent": 5.688,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r06",
+   "from": "inv-jsgjtrust",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "江苏国际信托直接持股6.98%",
+   "percent": 6.98,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r07",
+   "from": "inv-fenghuang",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "凤凰出版传媒直接持股6.93%",
+   "percent": 6.93,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r08",
+   "from": "inv-htsc",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "华泰证券直接持股5.03%",
+   "percent": 5.03,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r09",
+   "from": "inv-jsjtkg",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "江苏交通控股穿透持股4.504%",
+   "percent": 4.504,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r10",
+   "from": "inv-hkscc",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "北向资金持股4.18%",
+   "percent": 4.18,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r11",
+   "from": "inv-jsgov",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "江苏省政府穿透持股15.7481%",
+   "percent": 15.7481,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "r12",
+   "from": "inv-jsggzw",
+   "to": "co-root",
+   "type": "ownership",
+   "label": "江苏省国资委穿透持股8.3309%",
+   "percent": 8.3309,
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S1"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "同花顺·快查-工商穿透(股东)",
+   "url": "https://open.kuaicha365.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S2",
+   "title": "企查查-实际控制人(未查到记录)",
+   "url": "https://www.qcc.com/",
+   "kind": "registry",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S3",
+   "title": "江苏银行2025年年报(凤凰网财经/界面新闻)",
+   "url": "https://www.jiemian.com/article/14349146.html",
+   "kind": "media",
+   "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S4",
+   "title": "本地行情库 market.duckdb 实测(年度序列/流动性)",
+   "url": "#source-S4",
+   "kind": "analysis",
+   "observed_at": "2026-12-04"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f1",
+   "title": "无单一实控人，国资系合计约24%",
+   "text": "江苏省政府穿透15.7481%+江苏省国资委穿透8.3309%，合计约24.08%；凤凰出版传媒6.93%、江苏国际信托6.98%、华泰证券5.03%等分散持有；企查查确认无单一实控人。",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f2",
+   "title": "2025年营收879.42亿(+8.82%)、归母345.01亿(+8.35%)",
+   "text": "资产总额4.93万亿(+24.78%)，利息净收入675.18亿；2026Q1总资产5.58万亿，营收/归母同比+8%以上；不良率创新低。",
+   "sources": [
+    "S3"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  },
+  {
+   "id": "f3",
+   "title": "股东结构：国资系+同业+北向",
+   "text": "国资系(省政府+国资委穿透)约24.08%；凤凰出版传媒6.93%；江苏国际信托6.98%；华泰证券5.03%；北向4.18%；江苏交通控股4.504%；江苏国信5.688%。",
+   "sources": [
+    "S1"
+   ],
+   "entity_ids": [
+    "co-root"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "sec-overview",
+   "title": "公司概览",
+   "blocks": [
+    {
+     "title": "主营业务",
+     "text": "江苏省属城市商业银行，主营公司金融、零售金融、金融市场业务；A股上市，江苏省属国资背景但无单一实控人。",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "title": "年度序列(2019-2026,年末口径)",
+     "text": "2019股价7.24元/PE 5.7；2020年5.46元；2021年5.83元；2022年7.29元；2023年6.69元；2024年9.82元；2025年10.40元；2026年13.66元。PB长期低于1，2026年0.89。",
+     "sources": [
+      "S4"
+     ],
+     "table": {
+      "headers": [
+       "年度",
+       "收盘价(元)",
+       "PE",
+       "PB",
+       "股息率"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "7.24",
+         "5.7",
+         "0.77",
+         "4.6961"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "5.46",
+         "5.5",
+         "0.68",
+         "3.9798"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "5.83",
+         "4.6",
+         "0.59",
+         "5.4202"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "7.29",
+         "4.4",
+         "0.66",
+         "5.4870"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "6.69",
+         "4.0",
+         "0.59",
+         "6.2028"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "9.82",
+         "5.8",
+         "0.78",
+         "4.7861"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "10.40",
+         "5.6",
+         "0.75",
+         "5.0059"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "13.66",
+         "6.8",
+         "0.89",
+         "4.1294"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "流动性实测",
+     "text": "日均成交额12.20亿元，日均换手率0.556%，自由流通市值2507亿元(本地行情库实测口径)。",
+     "sources": [
+      "S4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sec-network",
+   "title": "资本网络",
+   "blocks": [
+    {
+     "title": "控制链：无单一实控人，国资系分散持有",
+     "text": "江苏省政府穿透15.7481%(凤凰出版传媒6.93%、交通控股路径)、江苏省国资委穿透8.3309%(国信集团8.0124%+穿透)；凤凰出版传媒6.93%、江苏国际信托6.98%、华泰证券5.03%为并列大股东。",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "title": "股东结构拆分",
+     "text": "国资系约24.08%；凤凰出版传媒6.93%；江苏国际信托6.98%；江苏国信5.688%；华泰证券5.03%；北向4.18%；交通控股4.504%。",
+     "sources": [
+      "S1"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "question": "江苏银行有实控人吗？",
+   "answer": "无单一实控人(企查查全量扫描无记录)；国资系(江苏省政府+国资委穿透)合计约24.08%为最大股东群体。",
+   "why_it_matters": "无实控人意味着治理结构分散，重大决策依赖股东协同。",
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "2025年资产扩张为何快？",
+   "answer": "资产总额4.93万亿(+24.78%)，同业资产扩张超六成，零售贷款现负增长(据年报解读)。",
+   "why_it_matters": "资产扩张速度与资产质量需并看。",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "分红政策如何？",
+   "answer": "自上市以来持续保持归母净利润30%的现金分红比例，2025年股息率约5.0%。",
+   "why_it_matters": "高分红是城商行股东回报特征。",
+   "sources": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2007-01-22",
+   "title": "公司设立",
+   "text": "江苏银行股份有限公司在南京设立(合并江苏省内10家城商行)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2016-08-02",
+   "title": "A股上市",
+   "text": "江苏银行在上交所上市(600919.SH)。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "date": "2026-04-28",
+   "title": "2025年报披露",
+   "text": "2025年营收879.42亿元(+8.82%)，归母净利润345.01亿元(+8.35%)，资产总额4.93万亿元。",
+   "entity_ids": [
+    "co-root"
+   ],
+   "sources": [
+    "S3"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "879.42亿元",
+   "detail": "同比+8.82%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "345.01亿元",
+   "detail": "同比+8.35%",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "label": "国资系合计",
+   "value": "约24.08%",
+   "detail": "省政府+国资委穿透",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "label": "自由流通市值",
+   "value": "2507亿元",
+   "detail": "本地行情库实测",
+   "sources": [
+    "S4"
+   ]
+  }
+ ]
+}

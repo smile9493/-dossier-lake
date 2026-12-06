@@ -1,0 +1,4676 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "三一重工 完整资本网络调查（SH600031）",
+  "root_id": "co-sany",
+  "as_of": "2026-12-05",
+  "summary": "民营工程机械龙头：梁稳根合计15.2573%、三一集团22.38%；2025营收892.31亿元(+14.73%)/归母84.08亿元(+41.18%)、海外占比64%；2025-10-28 A+H上市；对外投资166家/集团成员747家。",
+  "core_ids": [
+   "co-sany",
+   "inv-sany-group",
+   "p-liang"
+  ],
+  "language": "zh-CN",
+  "navigation": [
+   {
+    "label": "资本与股东结构",
+    "target": "section-capital"
+   },
+   {
+    "label": "业务与利润结构",
+    "target": "section-business"
+   },
+   {
+    "label": "控制链与关键人",
+    "target": "section-control"
+   },
+   {
+    "label": "资本运作与事件",
+    "target": "section-events"
+   },
+   {
+    "label": "问题",
+    "target": "questions"
+   },
+   {
+    "label": "档案",
+    "target": "archives"
+   },
+   {
+    "label": "时间线",
+    "target": "timeline"
+   },
+   {
+    "label": "来源",
+    "target": "sources"
+   }
+  ],
+  "subtitle": "雅戈尔级证据标准 · 一司一档 · 公开披露与官方登记",
+  "snapshot_at": "2026-12-06"
+ },
+ "entities": [
+  {
+   "id": "co-sany",
+   "name": "三一重工股份有限公司",
+   "type": "company",
+   "summary": "工程机械龙头；上证600031、港交所06031（2025-10-28 A+H上市）",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 5,
+   "facts": [
+    {
+     "text": "统一社会信用代码91110000616800612P；成立1994-11-22；注册资本919500.4437万元；法人向文波；员工28469人",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "text": "上市地：上证主板600031、香港主板06031（快查listed_state）；曾用名三一重工业集团有限公司",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "2025营收/归母净利",
+     "value": "营业收入892.31亿元（+14.73%），归母净利润84.08亿元（+41.18%）",
+     "sources": [
+      "S-SY-AR",
+      "S-SY-CLS"
+     ]
+    },
+    {
+     "label": "营业总收入口径",
+     "value": "897亿元（+14.4%），经营现金流199.8亿元（媒体口径）",
+     "sources": [
+      "S-SY-EAST"
+     ]
+    },
+    {
+     "label": "海外收入",
+     "value": "2025海外收入占比64%（财联社口径）",
+     "sources": [
+      "S-SY-CLS"
+     ]
+    },
+    {
+     "label": "2026三季报",
+     "value": "前三季收入784.13亿元（+18.62%），归母80.04亿元（+12.22%），扣非67.24亿元",
+     "sources": [
+      "S-SY-SOHU"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91110000616800612P；成立1994-11-22；注册资本919,500.4437万元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "A+H上市",
+     "value": "上证600031；2025-10-28港交所06031.HK上市",
+     "sources": [
+      "S-KUAICHA",
+      "S-SY-HK"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-sany-group",
+   "name": "三一集团有限公司",
+   "type": "investor",
+   "summary": "控股股东22.38%（2026-09-30）；法人唐修国，成立2000-10-18，代码91430000722592271H",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 4,
+   "facts": [],
+   "fields": [
+    {
+     "label": "控股股东",
+     "value": "持股22.38%（2026-09-30）；2026-03-31为26.97%（报告期口径）",
+     "sources": [
+      "S-SY-REG-TOP",
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-hk-clear",
+   "name": "香港中央结算有限公司",
+   "type": "institution",
+   "summary": "北向/H股名义持有人，2026-09-30持14.49%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "北向/H股结算",
+     "value": "2026-09-30持股14.49%",
+     "sources": [
+      "S-SY-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-sany-eb",
+   "name": "三一集团有限公司2020年非公开发行可交换公司债券质押专户",
+   "type": "institution",
+   "summary": "可交换债质押专户，持4.60%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "可交换债专户",
+     "value": "持股4.60%",
+     "sources": [
+      "S-SY-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-nssf103",
+   "name": "全国社保基金一零三组合",
+   "type": "institution",
+   "summary": "社保基金，2026-09-30持1.30%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "社保",
+     "value": "全国社保基金一零三组合1.30%",
+     "sources": [
+      "S-SY-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-nssf114",
+   "name": "全国社保基金一一四组合",
+   "type": "institution",
+   "summary": "社保基金，2026-09-30持1.09%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "社保基金，2026-09-30持1.09%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-ruizhong",
+   "name": "瑞众人寿保险有限责任公司-自有资金",
+   "type": "institution",
+   "summary": "险资，2026-09-30持0.54%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "险资",
+     "value": "瑞众人寿0.54%",
+     "sources": [
+      "S-SY-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-adia",
+   "name": "阿布达比投资局-自有资金",
+   "type": "institution",
+   "summary": "QFII，2026-09-30持0.53%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "QFII",
+     "value": "阿布扎比投资局0.53%",
+     "sources": [
+      "S-SY-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-chinalife",
+   "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+   "type": "institution",
+   "summary": "险资账户，2026-09-30持0.50%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "险资账户，2026-09-30持0.50%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-ef",
+   "name": "易方达供给改革灵活配置混合型证券投资基金",
+   "type": "institution",
+   "summary": "公募基金，2026-09-30持0.41%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "公募基金，2026-09-30持0.41%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-renew",
+   "name": "三一重能股份有限公司",
+   "type": "company",
+   "summary": "兄弟上市平台688349.SH；快查集团成员口径100%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "集团上市平台",
+     "value": "三一重能688349.SH（集团口径）",
+     "sources": [
+      "S-SY-REG-GROUP",
+      "S-SANY-MEDIA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-intl",
+   "name": "三一重装国际控股有限公司(三一国际)",
+   "type": "company",
+   "summary": "兄弟港股平台00631.HK（媒体/官网披露）",
+   "sources": [
+    "S-SANY-MEDIA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "集团上市平台",
+     "value": "三一国际00631.HK（集团口径）",
+     "sources": [
+      "S-SY-REG-GROUP",
+      "S-SANY-MEDIA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-SANY-MEDIA",
+     "sources": [
+      "S-SANY-MEDIA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-SANY-MEDIA",
+     "sources": [
+      "S-SANY-MEDIA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-SANY-MEDIA",
+     "sources": [
+      "S-SANY-MEDIA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-hk",
+   "name": "三一重工股份有限公司(香港登记主体)",
+   "type": "company",
+   "summary": "香港登记主体orgid Q11D47A211，2011-09-09注册；对应H股06031.HK",
+   "sources": [
+    "S-SANY-IPO"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "香港登记主体orgid Q11D47A211，2011-09-09注册；对应H股06031.HK",
+     "sources": [
+      "S-SANY-IPO"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-SANY-IPO",
+     "sources": [
+      "S-SANY-IPO"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-SANY-IPO",
+     "sources": [
+      "S-SANY-IPO"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-SANY-IPO",
+     "sources": [
+      "S-SANY-IPO"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liang",
+   "name": "梁稳根",
+   "type": "person",
+   "summary": "董事；1956年生，本科；实控人/最终受益人；持股15.2573%（直接2.56%+经集团12.6973%）；薪酬272,800元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "董事；1956年生，本科；实控人/最终受益人；持股15.2573%（直接2.56%+经集团12.6973%）；薪酬272,800元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "实控人终值",
+     "value": "合计15.2573%（直接2.56%+快查聚合12.6973%）；持集团56.735%",
+     "sources": [
+      "S-KUAICHA",
+      "S-SY-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-xiangwb",
+   "name": "向文波",
+   "type": "person",
+   "summary": "董事长；1962年生，硕士；持股1.7904%（经集团8%）；薪酬1,393,200元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "董事长；1962年生，硕士；持股1.7904%（经集团8%）；薪酬1,393,200元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "董事长",
+     "value": "向文波薪酬139.32万元、持股1.7904%",
+     "sources": [
+      "S-SY-REG-DJG"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-tang",
+   "name": "唐修国",
+   "type": "person",
+   "summary": "三一集团法人/一致行动人；持股1.9583%（经集团8.75%）",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "三一集团法人/一致行动人；持股1.9583%（经集团8.75%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "一致行动人",
+     "value": "唐修国经集团间接持股1.9583%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-mao",
+   "name": "毛中吾",
+   "type": "person",
+   "summary": "自然人股东；持股1.7904%（经集团8%）",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "自然人股东；持股1.7904%（经集团8%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "一致行动人",
+     "value": "毛中吾1.7904%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-yuan",
+   "name": "袁金华",
+   "type": "person",
+   "summary": "自然人股东；持股1.0631%（经集团4.75%）",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "自然人股东；持股1.0631%（经集团4.75%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "自然人股东；持股1.0631%（经集团4.75%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zhou",
+   "name": "周福贵",
+   "type": "person",
+   "summary": "自然人股东；持股0.8101%（直接0.0268%+经集团3.5%）",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "自然人股东；持股0.8101%（直接0.0268%+经集团3.5%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "自然人股东；持股0.8101%（直接0.0268%+经集团3.5%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-yi",
+   "name": "易小刚",
+   "type": "person",
+   "summary": "执行总裁；1963年生，博士；持股0.6714%（经集团3%）；薪酬7,566,600元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "执行总裁；1963年生，博士；持股0.6714%（经集团3%）；薪酬7,566,600元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "执行总裁",
+     "value": "易小刚薪酬756.66万元、持股0.6714%",
+     "sources": [
+      "S-SY-REG-DJG"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-wanghy",
+   "name": "王海燕",
+   "type": "person",
+   "summary": "自然人股东；持股0.6714%（经集团3%）",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "自然人股东；持股0.6714%（经集团3%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "自然人股东；持股0.6714%（经集团3%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-wangzc",
+   "name": "王佐春",
+   "type": "person",
+   "summary": "自然人股东；持股0.2238%（经集团1%）",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "自然人股东；持股0.2238%（经集团1%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "自然人股东；持股0.2238%（经集团1%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zhaoxz",
+   "name": "赵想章",
+   "type": "person",
+   "summary": "自然人股东；持股0.2238%（经集团1%）",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "自然人股东；持股0.2238%（经集团1%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "自然人股东；持股0.2238%（经集团1%）",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-yu",
+   "name": "俞宏福",
+   "type": "person",
+   "summary": "副董事长、总裁；1962年生，硕士；薪酬8,100,300元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "副董事长、总裁；1962年生，硕士；薪酬8,100,300元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "薪酬",
+     "value": "俞宏福810.03万元",
+     "sources": [
+      "S-SY-REG-DJG"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liu",
+   "name": "刘道君",
+   "type": "person",
+   "summary": "职工董事、审计监察总监；1977年生，硕士；薪酬2,796,300元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "职工董事、审计监察总监；1977年生，硕士；薪酬2,796,300元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "职工董事、审计监察总监；1977年生，硕士；薪酬2,796,300元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liangzz",
+   "name": "梁在中",
+   "type": "person",
+   "summary": "董事；1984年生，硕士；三一国际执行董事；薪酬606,900元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "董事；1984年生，硕士；三一国际执行董事；薪酬606,900元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "董事；1984年生，硕士；三一国际执行董事；薪酬606,900元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-lan",
+   "name": "蓝玉权",
+   "type": "person",
+   "summary": "独立董事；1958年生，硕士；薪酬139,100元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "独立董事；1958年生，硕士；薪酬139,100元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "独立董事；1958年生，硕士；薪酬139,100元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-wu",
+   "name": "伍中信",
+   "type": "person",
+   "summary": "独立董事；1966年生，博士；薪酬175,700元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "独立董事；1966年生，博士；薪酬175,700元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "独立董事；1966年生，博士；薪酬175,700元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-xi",
+   "name": "席卿",
+   "type": "person",
+   "summary": "独立董事；1983年生，硕士；薪酬175,700元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "独立董事；1983年生，硕士；薪酬175,700元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "独立董事；1983年生，硕士；薪酬175,700元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-qin",
+   "name": "秦致妤",
+   "type": "person",
+   "summary": "董事会秘书；1984年生，硕士；薪酬2,689,200元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "董事会秘书；1984年生，硕士；薪酬2,689,200元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "董事会秘书；1984年生，硕士；薪酬2,689,200元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-liuhua",
+   "name": "刘华",
+   "type": "person",
+   "summary": "高级副总裁、财务总监；1976年生，硕士；薪酬5,415,400元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "高级副总裁、财务总监；1976年生，硕士；薪酬5,415,400元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "高级副总裁、财务总监；1976年生，硕士；薪酬5,415,400元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zhangke",
+   "name": "张科",
+   "type": "person",
+   "summary": "副总裁；1978年生，硕士；薪酬6,623,300元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "副总裁；1978年生，硕士；薪酬6,623,300元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "副总裁；1978年生，硕士；薪酬6,623,300元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-sun",
+   "name": "孙新良",
+   "type": "person",
+   "summary": "副总裁；1967年生，本科；薪酬6,692,800元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "副总裁；1967年生，本科；薪酬6,692,800元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "副总裁；1967年生，本科；薪酬6,692,800元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-huangjl",
+   "name": "黄建龙",
+   "type": "person",
+   "summary": "高级副总裁；1963年生，硕士；薪酬6,121,100元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "高级副总裁；1963年生，硕士；薪酬6,121,100元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "高级副总裁；1963年生，硕士；薪酬6,121,100元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-xiangra",
+   "name": "向儒安",
+   "type": "person",
+   "summary": "高级副总裁；1972年生，硕士；薪酬5,493,400元",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [
+    {
+     "text": "高级副总裁；1972年生，硕士；薪酬5,493,400元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "高级副总裁；1972年生，硕士；薪酬5,493,400元",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-mining",
+   "name": "上海三一矿山机械有限公司",
+   "type": "company",
+   "summary": "快查对外投资：矿山机械，2026-09-17成立，注册资本1亿元；持股100.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "新增子公司",
+     "value": "上海三一矿山机械100%，注册资本1亿元（2026-09-17）",
+     "sources": [
+      "S-KUAICHA",
+      "S-SY-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-research",
+   "name": "湖州三一重工研究院有限公司",
+   "type": "company",
+   "summary": "快查对外投资：工程和技术研究，2024-07-31成立；持股100.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：工程和技术研究，2024-07-31成立；持股100.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-mota",
+   "name": "三一魔塔能源有限公司",
+   "type": "company",
+   "summary": "快查对外投资：电池/储能，2023-08-30成立；持股100.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：电池/储能，2023-08-30成立；持股100.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-redcube",
+   "name": "三一红象电池有限公司",
+   "type": "company",
+   "summary": "快查对外投资：电池制造，2022-10-27成立；持股76.9231%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "新能源",
+     "value": "三一红象电池76.9231%",
+     "sources": [
+      "S-SY-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-cloud",
+   "name": "三一云联技术有限公司",
+   "type": "company",
+   "summary": "快查对外投资：互联网平台，2022-05-18成立；持股70.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：互联网平台，2022-05-18成立；持股70.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-aerial",
+   "name": "三一高空机械装备有限公司",
+   "type": "company",
+   "summary": "快查对外投资：高空作业装备，2022-02-18成立；持股70.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：高空作业装备，2022-02-18成立；持股70.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-hzn",
+   "name": "三一重机(重庆)有限公司",
+   "type": "company",
+   "summary": "快查对外投资：工程机械制造，2020-09-30成立；持股100.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：工程机械制造，2020-09-30成立；持股100.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-auto",
+   "name": "三一专用汽车有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资：专用汽车，2018-10-30成立；持股100.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：专用汽车，2018-10-30成立；持股100.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-sany-guarantee",
+   "name": "湖南三一融资担保有限公司",
+   "type": "institution",
+   "summary": "快查对外投资：金融牌照（融资担保），注册资本10亿元；持股100.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：金融牌照（融资担保），注册资本10亿元；持股100.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-sany-nguarantee",
+   "name": "湖南三一非融资性担保有限公司",
+   "type": "institution",
+   "summary": "快查对外投资：金融牌照（非融资担保）；持股100.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：金融牌照（非融资担保）；持股100.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-supply",
+   "name": "三一供应链科技(上海)有限公司",
+   "type": "company",
+   "summary": "快查对外投资：供应链科技，2020-09-30成立；持股100.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：供应链科技，2020-09-30成立；持股100.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-hainan",
+   "name": "海南三一机械设备有限责任公司",
+   "type": "company",
+   "summary": "快查对外投资：机械设备租赁，2023-07-31成立；持股100.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：机械设备租赁，2023-07-31成立；持股100.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-wuxi-vc",
+   "name": "无锡三一创业投资合伙企业(有限合伙)",
+   "type": "investor",
+   "summary": "快查对外投资：一级基金/创投，注册资本4.9亿元；持股41.8571%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "一级基金",
+     "value": "无锡三一创投41.8571%",
+     "sources": [
+      "S-SY-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-xiamen",
+   "name": "厦门源峰股权投资基金合伙企业(有限合伙)",
+   "type": "investor",
+   "summary": "快查对外投资：私募股权基金，注册资本166.35亿元；持股1.2023%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：私募股权基金，注册资本166.35亿元；持股1.2023%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-huaxu",
+   "name": "华胥(广州)产业投资基金管理合伙企业(有限合伙)",
+   "type": "investor",
+   "summary": "快查对外投资：产业投资基金；持股77.8667%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：产业投资基金；持股77.8667%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-battery",
+   "name": "蜂巢能源科技股份有限公司",
+   "type": "company",
+   "summary": "快查对外投资：参股动力电池企业；持股0.5788%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "参股",
+     "value": "蜂巢能源0.5788%",
+     "sources": [
+      "S-SY-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inst-sany-sea",
+   "name": "深圳海星智驾科技有限公司",
+   "type": "institution",
+   "summary": "快查对外投资：智能驾驶软件，2021-09-18成立；持股80.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：智能驾驶软件，2021-09-18成立；持股80.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-sany-jin",
+   "name": "湖南三一金票科技有限公司",
+   "type": "company",
+   "summary": "快查对外投资：金融科技/供应链服务；持股100.0%",
+   "sources": [
+    "S-KUAICHA"
+   ],
+   "status": "current",
+   "importance": 2,
+   "facts": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "快查对外投资：金融科技/供应链服务；持股100.0%",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-KUAICHA",
+     "sources": [
+      "S-KUAICHA"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r31-p-liang",
+   "from": "p-liang",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-xiangwb",
+   "from": "p-xiangwb",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "董事长",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-tang",
+   "from": "p-tang",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "三一集团法人/一致行动人",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-mao",
+   "from": "p-mao",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "自然人股东",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-yuan",
+   "from": "p-yuan",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "自然人股东",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-zhou",
+   "from": "p-zhou",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "自然人股东",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-yi",
+   "from": "p-yi",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "执行总裁",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-wanghy",
+   "from": "p-wanghy",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "自然人股东",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-wangzc",
+   "from": "p-wangzc",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "自然人股东",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-zhaoxz",
+   "from": "p-zhaoxz",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "自然人股东",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-yu",
+   "from": "p-yu",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "副董事长、总裁",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-liu",
+   "from": "p-liu",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "职工董事、审计监察总监",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-liangzz",
+   "from": "p-liangzz",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-lan",
+   "from": "p-lan",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "独立董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-wu",
+   "from": "p-wu",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "独立董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-xi",
+   "from": "p-xi",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "独立董事",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-qin",
+   "from": "p-qin",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "董事会秘书",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-liuhua",
+   "from": "p-liuhua",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "高级副总裁、财务总监",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-zhangke",
+   "from": "p-zhangke",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "副总裁",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-sun",
+   "from": "p-sun",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "副总裁",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-huangjl",
+   "from": "p-huangjl",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "高级副总裁",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-p-xiangra",
+   "from": "p-xiangra",
+   "to": "co-sany",
+   "type": "employment",
+   "label": "高级副总裁",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-fb",
+   "from": "p-liang",
+   "to": "co-sany",
+   "type": "beneficial_owner",
+   "label": "快查最终受益人：梁稳根15.2573%（实际控制人视同最终受益人；未穿透出持股25%以上自然人）",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-mining",
+   "from": "co-sany",
+   "to": "co-sany-mining",
+   "type": "ownership",
+   "label": "快查对外投资：矿山机械，2026-09-17成立，注册资本1亿元",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-research",
+   "from": "co-sany",
+   "to": "co-sany-research",
+   "type": "ownership",
+   "label": "快查对外投资：工程和技术研究，2024-07-31成立",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-mota",
+   "from": "co-sany",
+   "to": "co-sany-mota",
+   "type": "ownership",
+   "label": "快查对外投资：电池/储能，2023-08-30成立",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-redcube",
+   "from": "co-sany",
+   "to": "co-sany-redcube",
+   "type": "ownership",
+   "label": "快查对外投资：电池制造，2022-10-27成立",
+   "percent": 76.9231,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-cloud",
+   "from": "co-sany",
+   "to": "co-sany-cloud",
+   "type": "ownership",
+   "label": "快查对外投资：互联网平台，2022-05-18成立",
+   "percent": 70.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-aerial",
+   "from": "co-sany",
+   "to": "co-sany-aerial",
+   "type": "ownership",
+   "label": "快查对外投资：高空作业装备，2022-02-18成立",
+   "percent": 70.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-hzn",
+   "from": "co-sany",
+   "to": "co-sany-hzn",
+   "type": "ownership",
+   "label": "快查对外投资：工程机械制造，2020-09-30成立",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-auto",
+   "from": "co-sany",
+   "to": "co-sany-auto",
+   "type": "ownership",
+   "label": "快查对外投资：专用汽车，2018-10-30成立",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-inst-sany-guarantee",
+   "from": "co-sany",
+   "to": "inst-sany-guarantee",
+   "type": "ownership",
+   "label": "快查对外投资：金融牌照（融资担保），注册资本10亿元",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-inst-sany-nguarantee",
+   "from": "co-sany",
+   "to": "inst-sany-nguarantee",
+   "type": "ownership",
+   "label": "快查对外投资：金融牌照（非融资担保）",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-supply",
+   "from": "co-sany",
+   "to": "co-sany-supply",
+   "type": "ownership",
+   "label": "快查对外投资：供应链科技，2020-09-30成立",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-hainan",
+   "from": "co-sany",
+   "to": "co-sany-hainan",
+   "type": "ownership",
+   "label": "快查对外投资：机械设备租赁，2023-07-31成立",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-inv-wuxi-vc",
+   "from": "co-sany",
+   "to": "inv-wuxi-vc",
+   "type": "ownership",
+   "label": "快查对外投资：一级基金/创投，注册资本4.9亿元",
+   "percent": 41.8571,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-inv-xiamen",
+   "from": "co-sany",
+   "to": "inv-xiamen",
+   "type": "ownership",
+   "label": "快查对外投资：私募股权基金，注册资本166.35亿元",
+   "percent": 1.2023,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-inv-huaxu",
+   "from": "co-sany",
+   "to": "inv-huaxu",
+   "type": "ownership",
+   "label": "快查对外投资：产业投资基金",
+   "percent": 77.8667,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-battery",
+   "from": "co-sany",
+   "to": "co-sany-battery",
+   "type": "ownership",
+   "label": "快查对外投资：参股动力电池企业",
+   "percent": 0.5788,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-inst-sany-sea",
+   "from": "co-sany",
+   "to": "inst-sany-sea",
+   "type": "ownership",
+   "label": "快查对外投资：智能驾驶软件，2021-09-18成立",
+   "percent": 80.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-inv-co-sany-jin",
+   "from": "co-sany",
+   "to": "co-sany-jin",
+   "type": "ownership",
+   "label": "快查对外投资：金融科技/供应链服务",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-1",
+   "from": "p-liang",
+   "to": "inv-sany-group",
+   "type": "ownership",
+   "label": "梁稳根持三一集团56.735%（快查穿透终值）",
+   "percent": 56.735,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-2",
+   "from": "inv-sany-group",
+   "to": "co-sany",
+   "type": "ownership",
+   "label": "控股股东持股22.38%（2026-09-30，20.57亿股）",
+   "percent": 22.38,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-3",
+   "from": "p-liang",
+   "to": "co-sany",
+   "type": "ownership",
+   "label": "直接持股2.56%（2026-09-30，2.358亿股）",
+   "percent": 2.56,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-4",
+   "from": "p-liang",
+   "to": "co-sany",
+   "type": "ownership",
+   "label": "经集团穿透12.6973%（快查聚合终值，不自行相乘）",
+   "percent": 12.6973,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-h0",
+   "from": "inst-hk-clear",
+   "to": "co-sany",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股14.49%",
+   "percent": 14.49,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-h1",
+   "from": "inst-sany-eb",
+   "to": "co-sany",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股4.60%",
+   "percent": 4.6,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-h2",
+   "from": "inst-nssf103",
+   "to": "co-sany",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股1.30%",
+   "percent": 1.3,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-h3",
+   "from": "inst-nssf114",
+   "to": "co-sany",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股1.09%",
+   "percent": 1.09,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-h4",
+   "from": "inst-ruizhong",
+   "to": "co-sany",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股0.54%",
+   "percent": 0.54,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-h5",
+   "from": "inst-adia",
+   "to": "co-sany",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股0.53%",
+   "percent": 0.53,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-h6",
+   "from": "inst-chinalife",
+   "to": "co-sany",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股0.50%",
+   "percent": 0.5,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-h7",
+   "from": "inst-ef",
+   "to": "co-sany",
+   "type": "ownership",
+   "label": "2026-09-30报告期持股0.41%",
+   "percent": 0.41,
+   "date": "2026-09-30",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-g-tang",
+   "from": "p-tang",
+   "to": "inv-sany-group",
+   "type": "ownership",
+   "label": "自然人持有三一集团权益8.7500%（快查穿透）",
+   "percent": 8.75,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-g-xiangwb",
+   "from": "p-xiangwb",
+   "to": "inv-sany-group",
+   "type": "ownership",
+   "label": "自然人持有三一集团权益8.0000%（快查穿透）",
+   "percent": 8.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-g-mao",
+   "from": "p-mao",
+   "to": "inv-sany-group",
+   "type": "ownership",
+   "label": "自然人持有三一集团权益8.0000%（快查穿透）",
+   "percent": 8.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-g-yuan",
+   "from": "p-yuan",
+   "to": "inv-sany-group",
+   "type": "ownership",
+   "label": "自然人持有三一集团权益4.7500%（快查穿透）",
+   "percent": 4.75,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-g-zhou",
+   "from": "p-zhou",
+   "to": "inv-sany-group",
+   "type": "ownership",
+   "label": "自然人持有三一集团权益3.5000%（快查穿透）",
+   "percent": 3.5,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-g-yi",
+   "from": "p-yi",
+   "to": "inv-sany-group",
+   "type": "ownership",
+   "label": "自然人持有三一集团权益3.0000%（快查穿透）",
+   "percent": 3.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-g-wanghy",
+   "from": "p-wanghy",
+   "to": "inv-sany-group",
+   "type": "ownership",
+   "label": "自然人持有三一集团权益3.0000%（快查穿透）",
+   "percent": 3.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-g-wangzc",
+   "from": "p-wangzc",
+   "to": "inv-sany-group",
+   "type": "ownership",
+   "label": "自然人持有三一集团权益1.0000%（快查穿透）",
+   "percent": 1.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-g-zhaoxz",
+   "from": "p-zhaoxz",
+   "to": "inv-sany-group",
+   "type": "ownership",
+   "label": "自然人持有三一集团权益1.0000%（快查穿透）",
+   "percent": 1.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-renew",
+   "from": "inv-sany-group",
+   "to": "co-sany-renew",
+   "type": "ownership",
+   "label": "集团口径持有三一重能100%（快查集团成员）",
+   "percent": 100.0,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "r31-intl",
+   "from": "inv-sany-group",
+   "to": "co-sany-intl",
+   "type": "group_membership",
+   "label": "兄弟港股平台00631.HK（集团口径）",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-SANY-MEDIA"
+   ]
+  },
+  {
+   "id": "r31-hk",
+   "from": "co-sany",
+   "to": "co-sany-hk",
+   "type": "listing",
+   "label": "H股香港登记主体/上市平台06031.HK",
+   "percent": null,
+   "date": "2026-12-05",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-SANY-IPO"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA",
+   "title": "同花顺快查企业数据引擎：工商登记/穿透股东/实控人/最终受益人/对外投资/集团成员/十大股东/董监高（2026-12-05取数）",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-SANY-IPO",
+   "title": "三一集团官网：三一重工港股上市，全球发售约6.32亿股H股、发行价21.30港元、21名基石投资者",
+   "url": "https://m.sanygroup.com/news/15633.html",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-SANY-MEDIA",
+   "title": "财新/证券时报：三一重工2025-10-28登陆港交所(A+H)，发行价21.30港元；三一集团旗下三一重能688349、三一国际00631；梁稳根/唐修国/向文波为一致行动人",
+   "url": "https://www.stcn.com/article/detail/867247.html",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-MKT-600031",
+   "title": "本地行情库DuckDB market.duckdb：2019-2026年度序列、近120日流动性、相对沪深300的beta与相关系数（窗口2024-01-01至2026-11-20，n=697）",
+   "url": "#source-market-600031",
+   "kind": "analysis",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-SY-AR",
+   "title": "三一重工2025年年度报告（巨潮）：营收892.31亿元/归母84.08亿元",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225061378.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "三一重工股份有限公司",
+   "published_at": "2026-03-31",
+   "locator": "主要会计数据"
+  },
+  {
+   "id": "S-SY-ARS",
+   "title": "三一重工2025年年度报告摘要（巨潮）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225061405.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "三一重工股份有限公司",
+   "published_at": "2026-03-31",
+   "locator": "主要会计数据"
+  },
+  {
+   "id": "S-SY-SINA",
+   "title": "三一重工2025年报公告（新浪财经）：国内工程机械温和复苏",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600031&id=12044743",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "三一重工公告",
+   "published_at": "2026-03-31",
+   "locator": "管理层 discussion"
+  },
+  {
+   "id": "S-SY-CLS",
+   "title": "财联社：2025营收892.31亿元（+14.73%）、归母84.08亿元（+41.18%）、海外占比64%",
+   "url": "https://m.cls.cn/detail/2329920",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "财联社",
+   "published_at": "2026-04-01",
+   "locator": "财报解读"
+  },
+  {
+   "id": "S-SY-EAST",
+   "title": "东方财富财富号：2025营业总收入897亿元、经营现金流199.8亿元",
+   "url": "https://caifuhao.eastmoney.com/news/20260404231230023468110",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "东方财富",
+   "published_at": "2026-04-04",
+   "locator": "业绩解读"
+  },
+  {
+   "id": "S-SY-SOHU",
+   "title": "三一重工2026三季报业绩说明会：前三季收入784.13亿元、归母80.04亿元",
+   "url": "https://m.sohu.com/a/1109307338_100053070",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "搜狐财经",
+   "published_at": "2026-12-02",
+   "locator": "业绩说明会"
+  },
+  {
+   "id": "S-SY-HK",
+   "title": "港交所披露易：三一重工06031.HK上市与A+H架构",
+   "url": "#source-sany-hkex",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "香港交易所披露易",
+   "published_at": "2025-10-28",
+   "locator": "上市公告"
+  },
+  {
+   "id": "S-SY-REG-TOP",
+   "title": "快查实测：十大股东2026-09-30（集团22.38%/香港结算14.49%/可交换债专户4.60%）",
+   "url": "#source-sany-top10",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_stock_ten_hold"
+  },
+  {
+   "id": "S-SY-REG-DJG",
+   "title": "快查实测：董监高22人任职/薪酬/持股",
+   "url": "#source-sany-djg",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_main_person_djg"
+  },
+  {
+   "id": "S-SY-REG-INV",
+   "title": "快查实测：对外投资total=166",
+   "url": "#source-sany-inv166",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_invest_abroad"
+  },
+  {
+   "id": "S-SY-REG-GROUP",
+   "title": "快查实测：集团成员total=747",
+   "url": "#source-sany-group747",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_group_member"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f31-1",
+   "title": "工序1 向上穿透至自然人梁稳根",
+   "text": "实控人/最终受益人均为自然人梁稳根，合计15.2573%（直接2.56%+经三一集团56.735%×22.38%路径，快查聚合终值12.6973%）；控股股东三一集团持股22.38%。一致行动人含唐修国、向文波、毛中吾等；无国资委层。",
+   "entity_ids": [
+    "co-sany",
+    "inv-sany-group",
+    "p-liang",
+    "p-tang",
+    "p-xiangwb"
+   ],
+   "sources": [
+    "S-KUAICHA",
+    "S-SANY-MEDIA"
+   ]
+  },
+  {
+   "id": "f31-2",
+   "title": "工序2 向下全量对外投资",
+   "text": "快查 basic_get_invest_abroad 返回 total=166；档案按分类收录重点：产业子公司（矿山机械、重机重庆、专用汽车）、新能源/电池（魔塔能源、红象电池76.9231%、参股蜂巢能源0.5788%）、金融牌照（融资担保/非融资担保）、一级基金（无锡创投41.8571%、厦门源峰1.2023%、华胥基金77.8667%）、智能驾驶（海星智驾80%）。全量计数写入notes.json。",
+   "entity_ids": [
+    "co-sany",
+    "inst-sany-guarantee",
+    "inv-wuxi-vc",
+    "co-sany-battery"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "f31-3",
+   "title": "工序3 横向集团矩阵",
+   "text": "三一集团旗下上市平台：三一重工600031/06031、三一重能688349.SH（集团成员口径100%）、三一国际00631.HK；集团口径成员总数747家。梁稳根/唐修国/向文波为一致行动人（证券时报）。",
+   "entity_ids": [
+    "co-sany",
+    "co-sany-renew",
+    "co-sany-intl",
+    "inv-sany-group"
+   ],
+   "sources": [
+    "S-KUAICHA",
+    "S-SANY-MEDIA"
+   ]
+  },
+  {
+   "id": "f31-4",
+   "title": "工序4 个人股东拓扑",
+   "text": "十大股东中自然人梁稳根直接持股2.56%；穿透口径另有唐修国1.9583%、向文波1.7904%、毛中吾1.7904%、袁金华1.0631%等9名自然人经集团间接持股。董监高22人建person实体：向文波（董事长，薪酬139.32万元，持股1.7904%）、易小刚（执行总裁，756.66万元，持股0.6714%）、俞宏福（810.03万元）等。",
+   "entity_ids": [
+    "co-sany",
+    "p-liang",
+    "p-xiangwb",
+    "p-yi",
+    "p-yu"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "f31-5",
+   "title": "工序5 逆向持股画像",
+   "text": "2026-09-30口径：民营实控人及一致行动人经集团约22.38%+梁稳根直接2.56%；北向/H股结算14.49%；可交换债质押专户4.60%；社保基金2.39%；险资（瑞众0.54+国寿0.50）1.04%；QFII（阿布扎比）0.53%；公募（易方达）0.41%。2026-03-31曾见证金2.42%、中央汇金0.70%（报告期口径，已标historical）。",
+   "entity_ids": [
+    "co-sany",
+    "inst-hk-clear",
+    "inst-sany-eb",
+    "inst-nssf103",
+    "inst-ruizhong",
+    "inst-adia"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "f31-6",
+   "title": "工序6 时间序列（2019-2026，8年）",
+   "text": "本地行情库年度序列：收盘价17.05/34.98/22.80/15.80/13.77/16.48/21.13/19.10元；PE-TTM 13.8/20.5/12.5/43.8/24.7/26.1/23.6/18.9；PB 3.3894/5.5557/3.0168/2.0828/1.7236/1.9696/2.2951/1.8634；股息率1.5075%/1.19%/2.612%/2.8317%/1.1571%/1.3333%/3.1517%/0.9376%。仅记录数据本身。",
+   "entity_ids": [
+    "co-sany"
+   ],
+   "sources": [
+    "S-MKT-600031"
+   ]
+  },
+  {
+   "id": "f31-7",
+   "title": "工序7 流动性",
+   "text": "近120个交易日（窗口截至2026-11-20）：日均成交额14.94亿元，日均换手率0.943%，流通市值1765亿元；股东户数/质押率快查未返回，列为缺口。",
+   "entity_ids": [
+    "co-sany"
+   ],
+   "sources": [
+    "S-MKT-600031",
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "f31-8",
+   "title": "工序8 关联数据",
+   "text": "本地行情库计算（2024-01-01至2026-11-20，n=697）：相对沪深300 beta=0.8078、相关系数0.4817；与徐工机械000425相关系数0.7673、与中国中车601766 0.4328。仅记录结果与窗口。",
+   "entity_ids": [
+    "co-sany"
+   ],
+   "sources": [
+    "S-MKT-600031"
+   ]
+  },
+  {
+   "id": "f31-9",
+   "title": "工序9 多源交叉验证",
+   "text": "①集团持股：快查2026-09-30为22.38%、2026-03-31为26.97%（不同报告期口径，均为登记事实）；②梁稳根持集团权益：快查56.735% vs 港股公告58.24%（不同时点，记录口径差不臆断）；③H股发行价21.30港元、约6.32亿股、21名基石：三一集团官网与财新一致；④实控人梁稳根：快查实控人/最终受益人接口与证券时报一致行动人报道一致。",
+   "entity_ids": [
+    "co-sany",
+    "inv-sany-group",
+    "p-liang",
+    "co-sany-hk"
+   ],
+   "sources": [
+    "S-KUAICHA",
+    "S-SANY-IPO",
+    "S-SANY-MEDIA"
+   ]
+  },
+  {
+   "id": "f31-10",
+   "title": "工序10 境外层下探",
+   "text": "H股06031.HK于2025-10-28在港交所主板挂牌（A+H），全球发售约6.32亿股、发行价21.30港元、21名基石（淡马锡/贝莱德/高瓴等），募资约123亿元；香港登记主体Q11D47A211。兄弟平台三一国际00631.HK持续上市。未发现私有化/退市；再下层BVI/开曼SPV非公开，为数据边界。",
+   "entity_ids": [
+    "co-sany",
+    "co-sany-hk",
+    "co-sany-intl"
+   ],
+   "sources": [
+    "S-SANY-IPO",
+    "S-SANY-MEDIA",
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "id": "f-sy-fin",
+   "title": "2025净利增速远高于收入",
+   "text": "营收892.31亿元（+14.73%）、归母84.08亿元（+41.18%），经营现金流199.8亿元（媒体口径）。",
+   "sources": [
+    "S-SY-AR",
+    "S-SY-CLS",
+    "S-SY-EAST"
+   ],
+   "entity_ids": [
+    "co-sany"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-sy-overseas",
+   "title": "海外占比64%",
+   "text": "2025海外收入占比64%，国内工程机械温和复苏，形成内外双轮结构。",
+   "sources": [
+    "S-SY-CLS",
+    "S-SY-SINA"
+   ],
+   "entity_ids": [
+    "co-sany"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "f-sy-hshare",
+   "title": "A+H双平台",
+   "text": "2025-10-28 H股06031上市，发行价21.30港元、约6.32亿股、21名基石、募资约123亿元。",
+   "sources": [
+    "S-SANY-IPO",
+    "S-SANY-MEDIA"
+   ],
+   "entity_ids": [
+    "co-sany",
+    "co-sany-hk"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-sy-reportgap",
+   "title": "集团持股报告期差",
+   "text": "2026-09-30集团22.38%、2026-03-31为26.97%，均为登记事实，按报告期并列。",
+   "sources": [
+    "S-KUAICHA",
+    "S-SY-REG-TOP"
+   ],
+   "entity_ids": [
+    "co-sany",
+    "inv-sany-group"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "sections": [
+  {
+   "id": "section-capital",
+   "title": "资本与股东结构",
+   "kicker": "资本",
+   "intro": "民营实控人+一致行动人经集团持股，叠加北向、可交换债专户、社保与QFII。",
+   "blocks": [
+    {
+     "title": "自然人实控链",
+     "text": "梁稳根合计15.2573%（直接2.56%+快查聚合12.6973%），持三一集团56.735%；集团持上市主体22.38%（2026-09-30）。2026-03-31集团持股26.97%为不同报告期口径，两者并列不调和。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SY-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-sany",
+      "inv-sany-group",
+      "p-liang"
+     ]
+    },
+    {
+     "title": "十大股东（2026-09-30）",
+     "text": "三一集团22.38%、香港中央结算14.49%、可交换债质押专户4.60%、梁稳根2.56%、社保103组合1.30%、瑞众人寿0.54%、国寿0.50%、阿布扎比投资局0.53%、易方达0.41%。",
+     "sources": [
+      "S-SY-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-sany",
+      "inv-sany-group",
+      "p-liang",
+      "inst-hk-clear",
+      "inst-sany-eb",
+      "inst-nssf103",
+      "inst-ruizhong",
+      "inst-adia",
+      "inst-ef"
+     ]
+    },
+    {
+     "title": "一致行动人与集团矩阵",
+     "text": "唐修国1.9583%、向文波1.7904%、毛中吾1.7904%、袁金华1.0631%经集团间接持股；集团成员747家，兄弟上市平台三一重能688349.SH、三一国际00631.HK。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SY-REG-GROUP",
+      "S-SANY-MEDIA"
+     ],
+     "entity_ids": [
+      "co-sany",
+      "inv-sany-group",
+      "p-tang",
+      "p-xiangwb",
+      "p-mao",
+      "p-yuan",
+      "co-sany-renew",
+      "co-sany-intl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-business",
+   "title": "业务与利润结构",
+   "kicker": "主业",
+   "intro": "工程机械周期回暖 + 海外收入占比64% + 新能源/智能驾驶布局。",
+   "blocks": [
+    {
+     "title": "2025损益基线",
+     "text": "营业收入892.31亿元（同比+14.73%），归母净利润84.08亿元（同比+41.18%）；营业总收入897亿元（+14.4%）、经营现金流199.8亿元为媒体口径。",
+     "sources": [
+      "S-SY-AR",
+      "S-SY-CLS",
+      "S-SY-EAST"
+     ],
+     "entity_ids": [
+      "co-sany"
+     ]
+    },
+    {
+     "title": "海外与周期",
+     "text": "2025海外收入占比64%（财联社口径）；国内工程机械在“大规模设备更新”政策与“机器替人”趋势下温和复苏；2026前三季收入784.13亿元（+18.62%）、归母80.04亿元（+12.22%）。",
+     "sources": [
+      "S-SY-CLS",
+      "S-SY-SINA",
+      "S-SY-SOHU"
+     ],
+     "entity_ids": [
+      "co-sany"
+     ]
+    },
+    {
+     "title": "新业务版图",
+     "text": "对外投资166家：红象电池76.9231%、魔塔能源、无锡创投41.8571%、华胥基金77.8667%、海星智驾80%、蜂巢能源0.5788%；上海三一矿山机械100%。",
+     "sources": [
+      "S-SY-REG-INV",
+      "S-KUAICHA"
+     ],
+     "entity_ids": [
+      "co-sany",
+      "co-sany-redcube",
+      "co-sany-mota",
+      "inv-wuxi-vc",
+      "co-sany-mining"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-control",
+   "title": "控制链与关键人",
+   "kicker": "治理",
+   "intro": "创始人团队持股/薪酬逐字引用；口径差异与上市规则并列。",
+   "blocks": [
+    {
+     "title": "梁稳根终值",
+     "text": "实控人/最终受益人均为梁稳根，合计15.2573%；直接2.56%进入十大股东，快查聚合路径12.6973%逐字引用不自算。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SY-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-sany",
+      "p-liang"
+     ]
+    },
+    {
+     "title": "董监高",
+     "text": "向文波（董事长）薪酬139.32万元、持股1.7904%；易小刚（执行总裁）756.66万元、0.6714%；俞宏福810.03万元；均为快查公示终值。",
+     "sources": [
+      "S-SY-REG-DJG"
+     ],
+     "entity_ids": [
+      "co-sany",
+      "p-xiangwb",
+      "p-yi",
+      "p-yu"
+     ]
+    },
+    {
+     "title": "集团口径差异",
+     "text": "梁稳根持集团权益：快查56.735% vs 港股公告58.24%（不同时点），两条并列；集团持股在不同报告期22.38%/26.97%亦并列。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SANY-IPO"
+     ],
+     "entity_ids": [
+      "co-sany",
+      "inv-sany-group",
+      "p-liang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-events",
+   "title": "资本运作与事件",
+   "kicker": "事件",
+   "intro": "A+H上市、基建与矿山子公司、8年序列与流动性。",
+   "blocks": [
+    {
+     "title": "H股上市",
+     "text": "2025-10-28港交所主板挂牌（06031.HK），全球发售约6.32亿股、发行价21.30港元、21名基石，募资约123亿元；集团官网与财新/证券时报一致。",
+     "sources": [
+      "S-SANY-IPO",
+      "S-SANY-MEDIA",
+      "S-SY-HK"
+     ],
+     "entity_ids": [
+      "co-sany",
+      "co-sany-hk"
+     ]
+    },
+    {
+     "title": "新增主体与集团成员",
+     "text": "2026-09-17上海三一矿山机械成立（100%、注册资本1亿元）；集团成员总数747家。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SY-REG-GROUP"
+     ],
+     "entity_ids": [
+      "co-sany",
+      "co-sany-mining",
+      "inv-sany-group"
+     ]
+    },
+    {
+     "title": "8年序列与流动性",
+     "text": "收盘价2019-2026：17.05/34.98/22.80/15.80/13.77/16.48/21.13/19.10元；2026 PE18.9/PB1.8634/股息率0.9376%；近120日日均成交额14.94亿元、换手率0.943%、流通市值1,765亿元；beta0.8078、相关0.4817（n=697）。",
+     "sources": [
+      "S-MKT-600031"
+     ],
+     "entity_ids": [
+      "co-sany"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-sy-1",
+   "question": "三一重工实际控制人是谁？",
+   "answer": "自然人梁稳根合计15.2573%（直接2.56%+快查聚合12.6973%），三一集团持股22.38%。",
+   "why_it_matters": "民营实控人结构决定分红与再投资取向；集团与上市主体口径要分列。",
+   "sources": [
+    "S-KUAICHA",
+    "S-SY-REG-TOP"
+   ],
+   "evidence": [
+    {
+     "text": "15.2573%/22.38%",
+     "sources": [
+      "S-KUAICHA",
+      "S-SY-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-sany"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-sy-2",
+   "question": "H股上市细节与是否私有化？",
+   "answer": "2025-10-28港交所06031.HK上市，发行价21.30港元、约6.32亿股、21名基石；未发现私有化或退市。",
+   "why_it_matters": "A/H价差与融资渠道影响估值锚。",
+   "sources": [
+    "S-SANY-IPO",
+    "S-SANY-MEDIA"
+   ],
+   "evidence": [
+    {
+     "text": "21.30港元/6.32亿股",
+     "sources": [
+      "S-SANY-IPO",
+      "S-SANY-MEDIA"
+     ],
+     "entity_ids": [
+      "co-sany"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-sy-3",
+   "question": "集团旗下还有哪些上市平台？",
+   "answer": "三一重能688349.SH、三一国际00631.HK，均按集团成员口径记录，非上市主体直接持股。",
+   "why_it_matters": "防止把集团兄弟公司计入上市主体合并范围。",
+   "sources": [
+    "S-SY-REG-GROUP",
+    "S-SANY-MEDIA"
+   ],
+   "evidence": [
+    {
+     "text": "集团口径平台",
+     "sources": [
+      "S-SY-REG-GROUP",
+      "S-SANY-MEDIA"
+     ],
+     "entity_ids": [
+      "co-sany"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-sy-4",
+   "question": "2025业绩弹性来自哪里？",
+   "answer": "营收+14.73%、归母+41.18%、海外收入占比64%，经营现金流199.8亿元（媒体口径）。",
+   "why_it_matters": "利润率弹性与海外结构比收入增速更关键。",
+   "sources": [
+    "S-SY-AR",
+    "S-SY-CLS",
+    "S-SY-EAST"
+   ],
+   "evidence": [
+    {
+     "text": "892.31亿/84.08亿/64%",
+     "sources": [
+      "S-SY-AR",
+      "S-SY-CLS",
+      "S-SY-EAST"
+     ],
+     "entity_ids": [
+      "co-sany"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-sy-5",
+   "question": "集团持股为何有22.38%与26.97%？",
+   "answer": "分别为2026-09-30与2026-03-31十大股东报告期登记事实，按报告期并列，不推断变动原因。",
+   "why_it_matters": "报告期错配会造成持股误判。",
+   "sources": [
+    "S-KUAICHA",
+    "S-SY-REG-TOP"
+   ],
+   "evidence": [
+    {
+     "text": "不同报告期22.38%/26.97%",
+     "sources": [
+      "S-KUAICHA",
+      "S-SY-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-sany"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-sy-6",
+   "question": "董监高持股薪酬如何交叉？",
+   "answer": "向文波1.7904%/139.32万元、易小刚0.6714%/756.66万元，均为快查公示终值；逐字引用不自算。",
+   "why_it_matters": "高管利益一致性判断需以原始披露为准。",
+   "sources": [
+    "S-SY-REG-DJG"
+   ],
+   "evidence": [
+    {
+     "text": "1.7904%/0.6714%",
+     "sources": [
+      "S-SY-REG-DJG"
+     ],
+     "entity_ids": [
+      "co-sany"
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1994-11-22",
+   "title": "三一重工设立",
+   "text": "曾用名三一重工业集团有限公司、湖南三一重工业集团有限公司；代码91110000616800612P。",
+   "entity_ids": [
+    "co-sany"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "date": "2000-10-18",
+   "title": "三一集团有限公司成立",
+   "text": "控股股东，注册资本32288万元，法人唐修国。",
+   "entity_ids": [
+    "inv-sany-group"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "date": "2025-10-28",
+   "title": "H股在港交所主板上市",
+   "text": "全球发售约6.32亿股H股，发行价21.30港元/股，引入21名基石投资者，形成A+H双平台。",
+   "entity_ids": [
+    "co-sany",
+    "co-sany-hk"
+   ],
+   "sources": [
+    "S-SANY-IPO",
+    "S-SANY-MEDIA"
+   ]
+  },
+  {
+   "date": "2026-03-31",
+   "title": "十大股东报告期（历史快照）",
+   "text": "集团持股26.97%、香港结算12.82%、证金2.42%、梁稳根2.56%。",
+   "entity_ids": [
+    "co-sany"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "十大股东报告期（最新）",
+   "text": "集团22.38%、香港结算14.49%、可交换债专户4.60%、梁稳根2.56%、社保103组合1.30%。",
+   "entity_ids": [
+    "co-sany"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "title": "新增矿山机械子公司",
+   "text": "上海三一矿山机械有限公司成立，持股100%，注册资本1亿元。",
+   "entity_ids": [
+    "co-sany"
+   ],
+   "sources": [
+    "S-KUAICHA"
+   ]
+  },
+  {
+   "date": "2026-04-01",
+   "title": "2025年报解读",
+   "text": "营收892.31亿元、归母84.08亿元、海外收入占比64%。",
+   "sources": [
+    "S-SY-CLS"
+   ],
+   "entity_ids": [
+    "co-sany"
+   ]
+  },
+  {
+   "date": "2026-04-04",
+   "title": "现金流口径",
+   "text": "媒体口径营业总收入897亿元、经营现金流199.8亿元。",
+   "sources": [
+    "S-SY-EAST"
+   ],
+   "entity_ids": [
+    "co-sany"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "三季报说明会",
+   "text": "前三季收入784.13亿元（+18.62%）、归母80.04亿元（+12.22%）。",
+   "sources": [
+    "S-SY-SOHU"
+   ],
+   "entity_ids": [
+    "co-sany"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2019-2026收盘价序列(元)",
+   "value": "17.05;34.98;22.80;15.80;13.77;16.48;21.13;19.10",
+   "sources": [
+    "S-MKT-600031"
+   ]
+  },
+  {
+   "label": "2019-2026 PE-TTM",
+   "value": "13.8;20.5;12.5;43.8;24.7;26.1;23.6;18.9",
+   "sources": [
+    "S-MKT-600031"
+   ]
+  },
+  {
+   "label": "2019-2026 PB",
+   "value": "3.3894;5.5557;3.0168;2.0828;1.7236;1.9696;2.2951;1.8634",
+   "sources": [
+    "S-MKT-600031"
+   ]
+  },
+  {
+   "label": "2019-2026股息率(%)",
+   "value": "1.5075;1.19;2.612;2.8317;1.1571;1.3333;3.1517;0.9376",
+   "sources": [
+    "S-MKT-600031"
+   ]
+  },
+  {
+   "label": "日均成交额(近120日,亿元)",
+   "value": "14.94",
+   "sources": [
+    "S-MKT-600031"
+   ]
+  },
+  {
+   "label": "日均换手率(近120日,%)",
+   "value": "0.943",
+   "sources": [
+    "S-MKT-600031"
+   ]
+  },
+  {
+   "label": "流通市值(亿元)",
+   "value": "1765.0",
+   "sources": [
+    "S-MKT-600031"
+   ]
+  },
+  {
+   "label": "beta/相关系数(vs沪深300,2024-01-01至2026-11-20,n=697)",
+   "value": "beta=0.8078; corr=0.4817",
+   "sources": [
+    "S-MKT-600031"
+   ]
+  },
+  {
+   "label": "同业相关系数(同期,n=697)",
+   "value": "000425=0.7673;601766=0.4328",
+   "sources": [
+    "S-MKT-600031"
+   ]
+  },
+  {
+   "label": "2025营业收入",
+   "value": "892.31亿元",
+   "detail": "同比+14.73%；总收入897亿元为媒体口径",
+   "sources": [
+    "S-SY-AR",
+    "S-SY-CLS"
+   ]
+  },
+  {
+   "label": "2025归母净利润",
+   "value": "84.08亿元",
+   "detail": "同比+41.18%",
+   "sources": [
+    "S-SY-AR",
+    "S-SY-CLS"
+   ]
+  },
+  {
+   "label": "经营现金流",
+   "value": "199.8亿元",
+   "detail": "媒体口径",
+   "sources": [
+    "S-SY-EAST"
+   ]
+  },
+  {
+   "label": "海外收入占比",
+   "value": "64%",
+   "detail": "财联社口径",
+   "sources": [
+    "S-SY-CLS"
+   ]
+  },
+  {
+   "label": "实控人合计",
+   "value": "15.2573%",
+   "detail": "梁稳根；直接2.56%+聚合12.6973%",
+   "sources": [
+    "S-KUAICHA",
+    "S-SY-REG-TOP"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "22.38%",
+   "detail": "三一集团，2026-09-30",
+   "sources": [
+    "S-SY-REG-TOP"
+   ]
+  },
+  {
+   "label": "H股发行",
+   "value": "21.30港元/股",
+   "detail": "约6.32亿股、21名基石、募资约123亿元",
+   "sources": [
+    "S-SANY-IPO"
+   ]
+  },
+  {
+   "label": "对外投资/集团成员",
+   "value": "166家 / 747家",
+   "detail": "快查total，两口径分列",
+   "sources": [
+    "S-SY-REG-INV",
+    "S-SY-REG-GROUP"
+   ]
+  },
+  {
+   "label": "2026前三季",
+   "value": "收入784.13亿元/归母80.04亿元",
+   "detail": "同比+18.62%/+12.22%",
+   "sources": [
+    "S-SY-SOHU"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim-sy-fin",
+   "text": "2025年营业收入892.31亿元（同比+14.73%），归母净利润84.08亿元（同比+41.18%）。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-sany"
+   ],
+   "source_ids": [
+    "S-SY-AR",
+    "S-SY-CLS"
+   ],
+   "locator": "年报主要会计数据",
+   "published_at": "2026-03-31",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-SY-AR",
+     "locator": "主要会计数据",
+     "published_at": "2026-03-31",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sy-ar"
+    },
+    {
+     "source_id": "S-SY-CLS",
+     "locator": "财报解读",
+     "published_at": "2026-04-01",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sy-cls"
+    }
+   ]
+  },
+  {
+   "id": "claim-sy-ctrl",
+   "text": "梁稳根合计15.2573%（直接2.56%+快查聚合12.6973%），三一集团持股22.38%（2026-09-30）。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-sany",
+    "p-liang",
+    "inv-sany-group"
+   ],
+   "source_ids": [
+    "S-KUAICHA",
+    "S-SY-REG-TOP"
+   ],
+   "locator": "实控人/十大股东",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-KUAICHA",
+     "locator": "实控人/最终受益人",
+     "published_at": "2026-12-05",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sy-reg"
+    },
+    {
+     "source_id": "S-SY-REG-TOP",
+     "locator": "十大股东2026-09-30",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sy-top"
+    }
+   ]
+  },
+  {
+   "id": "claim-sy-hk",
+   "text": "2025-10-28 H股在港交所主板上市，全球发售约6.32亿股、发行价21.30港元、21名基石、募资约123亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-sany",
+    "co-sany-hk"
+   ],
+   "source_ids": [
+    "S-SANY-IPO",
+    "S-SANY-MEDIA"
+   ],
+   "locator": "集团官网与媒体报道",
+   "published_at": "2025-10-28",
+   "effective_at": null,
+   "as_of": "2025-10-28",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-SANY-IPO",
+     "locator": "港股上市公告",
+     "published_at": "2025-10-28",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sy-ipo"
+    },
+    {
+     "source_id": "S-SANY-MEDIA",
+     "locator": "财新/证券时报",
+     "published_at": "2025-10-28",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sy-media"
+    }
+   ]
+  },
+  {
+   "id": "claim-sy-mkt",
+   "text": "本地行情库实测：2019-2026收盘价15.80–34.98元区间，2026 PE18.9/PB1.8634/股息率0.9376%；beta0.8078。",
+   "kind": "analysis",
+   "entity_ids": [
+    "co-sany"
+   ],
+   "source_ids": [
+    "S-MKT-600031"
+   ],
+   "locator": "daily_bars/valuation_daily/index_bars",
+   "published_at": "2026-11-20",
+   "effective_at": null,
+   "as_of": "2026-11-20",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-MKT-600031",
+     "locator": "序列与回归窗口",
+     "published_at": "2026-11-20",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sy-mkt"
+    }
+   ]
+  },
+  {
+   "id": "claim-sy-person",
+   "text": "向文波持股1.7904%、薪酬139.32万元；易小刚持股0.6714%、薪酬756.66万元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-sany",
+    "p-xiangwb",
+    "p-yi"
+   ],
+   "source_ids": [
+    "S-SY-REG-DJG"
+   ],
+   "locator": "董监高公示",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-SY-REG-DJG",
+     "locator": "listed_get_main_person_djg",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-sy-djg"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-sy-ar",
+   "source_id": "S-SY-AR",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sy-cls",
+   "source_id": "S-SY-CLS",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sy-reg",
+   "source_id": "S-KUAICHA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sy-top",
+   "source_id": "S-SY-REG-TOP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sy-ipo",
+   "source_id": "S-SANY-IPO",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sy-media",
+   "source_id": "S-SANY-MEDIA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sy-mkt",
+   "source_id": "S-MKT-600031",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sy-djg",
+   "source_id": "S-SY-REG-DJG",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sy-east",
+   "source_id": "S-SY-EAST",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sy-sina",
+   "source_id": "S-SY-SINA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sy-sohu",
+   "source_id": "S-SY-SOHU",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-sy-reginv",
+   "source_id": "S-SY-REG-INV",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-sy-control",
+   "title": "民营控制链档案",
+   "intro": "梁稳根—三一集团—上市主体与十大股东。",
+   "entity_ids": [
+    "co-sany",
+    "p-liang",
+    "inv-sany-group",
+    "inst-hk-clear"
+   ],
+   "source_ids": [
+    "S-KUAICHA",
+    "S-SY-REG-TOP"
+   ],
+   "blocks": [
+    {
+     "title": "实控终值",
+     "text": "梁稳根合计15.2573%；集团22.38%；不同报告期26.97%并列。",
+     "sources": [
+      "S-KUAICHA",
+      "S-SY-REG-TOP"
+     ]
+    },
+    {
+     "title": "十大股东",
+     "text": "香港结算14.49%、可交换债专户4.60%、梁稳根2.56%、社保103组合1.30%。",
+     "sources": [
+      "S-SY-REG-TOP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-sy-fin",
+   "title": "财务与周期档案",
+   "intro": "2025年报、海外占比与2026三季报。",
+   "entity_ids": [
+    "co-sany"
+   ],
+   "source_ids": [
+    "S-SY-AR",
+    "S-SY-CLS",
+    "S-SY-EAST",
+    "S-SY-SOHU"
+   ],
+   "blocks": [
+    {
+     "title": "2025损益",
+     "text": "营收892.31亿元（+14.73%）、归母84.08亿元（+41.18%）；海外占比64%。",
+     "sources": [
+      "S-SY-AR",
+      "S-SY-CLS"
+     ]
+    },
+    {
+     "title": "后续口径",
+     "text": "总收入897亿元、现金流199.8亿元；2026前三季784.13/80.04亿元。",
+     "sources": [
+      "S-SY-EAST",
+      "S-SY-SOHU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-sy-events",
+   "title": "A+H与投资档案",
+   "intro": "H股上市、对外投资与集团平台。",
+   "entity_ids": [
+    "co-sany",
+    "co-sany-hk",
+    "co-sany-renew",
+    "co-sany-intl"
+   ],
+   "source_ids": [
+    "S-SANY-IPO",
+    "S-SANY-MEDIA",
+    "S-SY-REG-INV"
+   ],
+   "blocks": [
+    {
+     "title": "H股上市",
+     "text": "2025-10-28，21.30港元/股、约6.32亿股、21名基石、募资约123亿元。",
+     "sources": [
+      "S-SANY-IPO"
+     ]
+    },
+    {
+     "title": "投资矩阵",
+     "text": "对外投资166家；红象电池76.9231%、海星智驾80%、蜂巢能源0.5788%。",
+     "sources": [
+      "S-SY-REG-INV"
+     ]
+    }
+   ]
+  }
+ ]
+}

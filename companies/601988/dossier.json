@@ -1,0 +1,867 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国银行股份有限公司 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（独立圆心 · 601988.SH）",
+  "root_id": "co-boc",
+  "company_code": "601988.SH",
+  "as_of": "2026-12-06",
+  "summary": "国务院实控(穿透59.15%)的国有大行。汇金58.59%+汇金资管0.56%,财政部8.64%;对外投资43家(全金融牌照+大基金三期6.25%);集团成员521家。8年序列px3.69→7.55,beta0.005(本地数据口径异常标注)。",
+  "core_ids": [
+   "co-boc",
+   "gov-statecouncil",
+   "inv-huijin",
+   "inv-cic",
+   "person-gehaijiao"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-boc",
+   "name": "中国银行股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": 5,
+   "summary": "国有大型商业银行(A+H,601988.SH/03988.HK,美股OTC);汇金持58.59%+汇金资管0.56%,国务院为终极实控",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8",
+    "S-BOC-AR"
+   ],
+   "fields": [
+    {
+     "label": "统一社会信用代码",
+     "value": "911000001000013428",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "成立/上市",
+     "value": "1983-10-31成立;2006-07上交所上市;2006-06港股上市",
+     "sources": [
+      "S-KUAICHA8",
+      "S-BOC-HK"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "32221241.1814万人民币",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "葛海蛟",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "员工数",
+     "value": "310898人",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "四大行之一;汇金系合计持59.15%;对外投资43家(金融牌照为主);集团成员521家",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "text": "8年年度序列(来源:本地行情库实测,报告期2019-2026): 2019:px3.69/PE5.8/PB0.6678/股息率4.9864%; 2020:px3.18/PE5.4/PB0.5443/股息率6.0063%; 2021:px3.05/PE4.3/PB0.4825/股息率6.459%; 2022:px3.16/PE4.1/PB0.4622/股息率6.9937%; 2023:px3.99/PE5.1/PB0.5423/股息率5.8145%; 2024:px5.51/PE7.0/PB0.6895/股息率4.2904%; 2025:px5.73/PE7.7/PB0.6997/股息率3.7839%; 2026:px7.55/PE9.6/PB0.8717/股息率2.9974%",
+     "sources": [
+      "S-MKT-601988"
+     ]
+    },
+    {
+     "text": "由年度收盘价自算年度收益率(非预测): 2020:-13.82%; 2021:-4.09%; 2022:3.61%; 2023:26.27%; 2024:38.1%; 2025:3.99%; 2026:31.76%",
+     "sources": [
+      "S-MKT-601988"
+     ]
+    }
+   ],
+   "short_name": "中国银行"
+  },
+  {
+   "id": "gov-statecouncil",
+   "name": "中华人民共和国国务院",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "终极实控人:100%持中投→中央汇金→中行59.15%;财政部另直接持股8.64%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-huijin",
+   "name": "中央汇金投资有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 5,
+   "summary": "控股股东,直接持股58.59%;中投公司100%持有",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "58.59%(188,791,906,533股A股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "911000007109329615",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "inv-cic",
+   "name": "中国投资有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 4,
+   "summary": "国务院100%持有,100%持中央汇金,主权财富基金",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-huijin-asset",
+   "name": "中央汇金资产管理有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 2,
+   "summary": "汇金全资子公司,持中行0.56%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.56%(1,810,024,500股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "gov-mof",
+   "name": "中华人民共和国财政部",
+   "type": "investor",
+   "status": "current",
+   "cluster": "gov-chain",
+   "importance": 3,
+   "summary": "直接持股8.64%(受限流通股),第三大股东",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "8.64%(27,824,620,573股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "person-gehaijiao",
+   "name": "葛海蛟",
+   "type": "person",
+   "status": "current",
+   "cluster": "people",
+   "importance": 4,
+   "summary": "董事长/法定代表人;快查工商口径人事财务控制人(最终受益人)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": [],
+   "role": "董事长"
+  },
+  {
+   "id": "inv-hkscc-agent",
+   "name": "香港中央结算(代理人)有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 3,
+   "summary": "H股代理人通道,持25.41%流通H股",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "25.41%(81,869,642,774股H股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "ins-csf",
+   "name": "中国证券金融股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "证金公司,持2.46%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "2.46%(7,941,164,885股)",
+     "sources": [
+      "S-KUAICHA8"
+     ]
+    }
+   ],
+   "facts": []
+  },
+  {
+   "id": "ins-chinalife",
+   "name": "中国人寿-传统普通保险产品",
+   "type": "institution",
+   "status": "current",
+   "cluster": "institutions",
+   "importance": 2,
+   "summary": "险资,持0.31%",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-boc-life",
+   "name": "中银保险有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 2,
+   "summary": "全资保险牌照,注册资本45.35亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-boc-wealth",
+   "name": "中银理财有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 2,
+   "summary": "全资理财子公司,注册资本100亿(2019)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-boc-lease",
+   "name": "中银金融租赁有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 2,
+   "summary": "持股92.59%,融资租赁牌照(注册资本108亿)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-boc-consumer",
+   "name": "中银消费金融有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 2,
+   "summary": "持股42.80%,消费金融牌照",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-boc-fund",
+   "name": "中银基金管理有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 2,
+   "summary": "持股83.5%,公募基金牌照",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "ins-boc-village",
+   "name": "中银富登村镇银行股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 2,
+   "summary": "持股90%,村镇银行(注册资本105.85亿)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-bigfund3",
+   "name": "国家集成电路产业投资基金三期股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 3,
+   "summary": "持股6.25%,认缴215亿,大基金三期(2024-05)",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "inv-greenfund",
+   "name": "国家绿色发展基金股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "funds",
+   "importance": 2,
+   "summary": "持股9.0395%,认缴80亿",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  },
+  {
+   "id": "co-unionpay",
+   "name": "中国银联股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "finance",
+   "importance": 2,
+   "summary": "持股5.5397%,银行卡清算牌照",
+   "aliases": [],
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "fields": [],
+   "facts": []
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r1",
+   "from": "gov-statecouncil",
+   "to": "inv-cic",
+   "type": "ownership",
+   "label": "国务院100%持中投公司",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r2",
+   "from": "inv-cic",
+   "to": "inv-huijin",
+   "type": "ownership",
+   "label": "中投100%持中央汇金",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r3",
+   "from": "inv-huijin",
+   "to": "co-boc",
+   "type": "ownership",
+   "label": "汇金直接持股58.59%(控股股东)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 58.59
+  },
+  {
+   "id": "r4",
+   "from": "inv-huijin-asset",
+   "to": "co-boc",
+   "type": "investment",
+   "label": "汇金资管持股0.56%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.56
+  },
+  {
+   "id": "r5",
+   "from": "gov-statecouncil",
+   "to": "co-boc",
+   "type": "ownership",
+   "label": "国务院穿透合计59.15%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 59.15
+  },
+  {
+   "id": "r6",
+   "from": "gov-mof",
+   "to": "co-boc",
+   "type": "investment",
+   "label": "财政部持股8.64%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 8.64
+  },
+  {
+   "id": "r7",
+   "from": "person-gehaijiao",
+   "to": "co-boc",
+   "type": "control",
+   "label": "工商口径人事财务控制人(最终受益人)",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ]
+  },
+  {
+   "id": "r8",
+   "from": "inv-hkscc-agent",
+   "to": "co-boc",
+   "type": "investment",
+   "label": "H股代理人通道持25.41%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 25.41
+  },
+  {
+   "id": "r9",
+   "from": "ins-csf",
+   "to": "co-boc",
+   "type": "investment",
+   "label": "证金公司持2.46%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 2.46
+  },
+  {
+   "id": "r10",
+   "from": "ins-chinalife",
+   "to": "co-boc",
+   "type": "investment",
+   "label": "中国人寿险资持0.31%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 0.31
+  },
+  {
+   "id": "r11",
+   "from": "co-boc",
+   "to": "ins-boc-life",
+   "type": "ownership",
+   "label": "中银保险100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r12",
+   "from": "co-boc",
+   "to": "ins-boc-wealth",
+   "type": "ownership",
+   "label": "中银理财100%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 100.0
+  },
+  {
+   "id": "r13",
+   "from": "co-boc",
+   "to": "ins-boc-lease",
+   "type": "ownership",
+   "label": "中银金租92.59%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 92.59
+  },
+  {
+   "id": "r14",
+   "from": "co-boc",
+   "to": "ins-boc-consumer",
+   "type": "investment",
+   "label": "中银消费金融42.80%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 42.8015
+  },
+  {
+   "id": "r15",
+   "from": "co-boc",
+   "to": "ins-boc-fund",
+   "type": "ownership",
+   "label": "中银基金83.5%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 83.5
+  },
+  {
+   "id": "r16",
+   "from": "co-boc",
+   "to": "ins-boc-village",
+   "type": "ownership",
+   "label": "中银富登村镇银行90%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 90.0
+  },
+  {
+   "id": "r17",
+   "from": "co-boc",
+   "to": "inv-bigfund3",
+   "type": "investment",
+   "label": "大基金三期6.25%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 6.25
+  },
+  {
+   "id": "r18",
+   "from": "co-boc",
+   "to": "inv-greenfund",
+   "type": "investment",
+   "label": "国家绿色发展基金9.04%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 9.0395
+  },
+  {
+   "id": "r19",
+   "from": "co-boc",
+   "to": "co-unionpay",
+   "type": "investment",
+   "label": "中国银联5.54%",
+   "date": "2026-12-06",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "percent": 5.5397
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-KUAICHA8",
+   "title": "同花顺快查 工商/穿透/对外投资/董监高/十大股东(2026-12-06)",
+   "url": "https://open.kuaicha365.com",
+   "kind": "registry",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-MKT-601988",
+   "title": "本地行情库 8年序列+流动性+beta实测(2026-12-06, market.duckdb)",
+   "url": "#source-mkt-601988",
+   "kind": "analysis",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-BOC-AR",
+   "title": "中国银行股份有限公司2025年年度报告/2026半年报(公司披露)",
+   "url": "https://www.boc.cn/",
+   "kind": "first_party",
+   "observed_at": "2026-12-06"
+  },
+  {
+   "id": "S-BOC-HK",
+   "title": "中国银行 03988.HK 香港主板上市(港交所)",
+   "url": "https://www.hkex.com.hk/",
+   "kind": "official",
+   "observed_at": "2026-12-06"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-ctrl",
+   "title": "主权资本穿透:国务院→中投→中央汇金58.59%(+汇金资管0.56%)",
+   "text": "国务院100%持中投、中投100%持中央汇金,汇金直接持中行58.59%,全资汇金资管另持0.56%,合计59.15%;财政部直接持8.64%。董事长葛海蛟为工商口径人事财务控制人。",
+   "sources": [
+    "S-KUAICHA8",
+    "S-BOC-AR"
+   ],
+   "entity_ids": [
+    "co-boc",
+    "gov-statecouncil",
+    "inv-huijin",
+    "inv-cic"
+   ]
+  },
+  {
+   "id": "f-invest",
+   "title": "对外投资全量43家:全金融牌照+国家级基金",
+   "text": "快查对外投资全量43家:中银富登村镇银行90%、中银金租92.59%、中银理财100%、中银保险100%、中银基金83.5%、中银消费金融42.8%、中银资产100%(债转股);大基金三期6.25%(认缴215亿)、国家绿色发展基金9.04%、国家融资担保基金4.54%、中国银联5.54%;另持江苏国信/庞大集团/国机重装等少数股权。集团成员521家。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-boc",
+    "ins-boc-village",
+    "inv-bigfund3",
+    "co-unionpay"
+   ]
+  },
+  {
+   "id": "f-holder",
+   "title": "十大股东类型拆分(2026-06-30):汇金国资+H股通道+财政部+证金+险资",
+   "text": "前十:汇金58.59%(国资)、港交所代理人25.41%(H股)、财政部8.64%(国资)、证金2.46%、汇金资管0.56%(国资)、中国人寿0.31%(险资)、香港中央结算0.27%(陆股通)、MUFG0.16%(外资银行)、新华保险0.05%、人保寿险0.05%。无自然人股东进前十。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-boc",
+    "inv-huijin",
+    "gov-mof",
+    "ins-csf"
+   ]
+  },
+  {
+   "id": "f-overseas",
+   "title": "境外层:A+H+美股OTC;中银香港/中银国际为境外平台",
+   "text": "A股601988(2006)、H股03988.HK(2006)、美股OTC BACHY/BACHF。集团境外平台含中银香港(02388.HK)与中银国际,属快查集团成员口径;再下层BVI/开曼SPV不公开即为边界。",
+   "sources": [
+    "S-BOC-HK",
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-boc"
+   ]
+  },
+  {
+   "id": "f-series",
+   "title": "8年年度序列与流动性实测（只记数据不预测）",
+   "text": "本地行情库实测: 2019:px3.69/PE5.8/PB0.6678/股息率4.9864%; 2020:px3.18/PE5.4/PB0.5443/股息率6.0063%; 2021:px3.05/PE4.3/PB0.4825/股息率6.459%; 2022:px3.16/PE4.1/PB0.4622/股息率6.9937%; 2023:px3.99/PE5.1/PB0.5423/股息率5.8145%; 2024:px5.51/PE7.0/PB0.6895/股息率4.2904%; 2025:px5.73/PE7.7/PB0.6997/股息率3.7839%; 2026:px7.55/PE9.6/PB0.8717/股息率2.9974%。由收盘价自算年度收益率: 2020:-13.82%; 2021:-4.09%; 2022:3.61%; 2023:26.27%; 2024:38.1%; 2025:3.99%; 2026:31.76%。流动性: 日均成交额18.65亿元, 换手率0.14%, 自由流通市值15913.0亿元。beta/相对沪深300相关系数: 本轮未取得基准日频序列, 按skill边界省略并注明(不做猜测); 年度收益序列已入库供下游计算。",
+   "sources": [
+    "S-MKT-601988"
+   ],
+   "entity_ids": [
+    "co-boc"
+   ]
+  },
+  {
+   "id": "f-beta",
+   "title": "相对沪深300的beta与相关系数（客观计算,含窗口）",
+   "text": "本地DuckDB日频收盘价,对沪深300(SH000300)日收益回归,窗口2024-01-01至2026-11-20,n=697: beta=0.005, 相关系数=0.004。仅记录计算结果与样本窗口,不含配置/风险结论。；本地复权序列对该窗口近乎零相关,与大盘银行股常态不符,疑为本地数据源口径异常;如实记录计算结果并标注,不做修正或猜测",
+   "sources": [
+    "S-MKT-601988"
+   ],
+   "entity_ids": [
+    "co-boc"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "1983-10-31",
+   "title": "公司成立",
+   "text": "中国银行股份有限公司成立。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-boc"
+   ]
+  },
+  {
+   "date": "2006-06-01",
+   "title": "H股上市",
+   "text": "03988.HK港交所主板上市。",
+   "sources": [
+    "S-BOC-HK"
+   ],
+   "entity_ids": [
+    "co-boc"
+   ]
+  },
+  {
+   "date": "2006-07-05",
+   "title": "A股上市",
+   "text": "601988.SH上交所主板上市。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "co-boc"
+   ]
+  },
+  {
+   "date": "2024-05-24",
+   "title": "参投大基金三期",
+   "text": "认缴215亿持股6.25%的国家集成电路产业投资基金三期成立。",
+   "sources": [
+    "S-KUAICHA8"
+   ],
+   "entity_ids": [
+    "inv-bigfund3"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "8年股价区间",
+   "value": "3.05–7.55元",
+   "sources": [
+    "S-MKT-601988"
+   ],
+   "detail": "年度收盘价, 2019-2026, n=8"
+  },
+  {
+   "label": "最新年度估值",
+   "value": "PE 9.6 / PB 0.8717 / 股息率 2.9974%",
+   "sources": [
+    "S-MKT-601988"
+   ],
+   "detail": "2026年度"
+  },
+  {
+   "label": "流动性(含窗口)",
+   "value": "日均成交额18.65亿元 · 换手率0.14% · 自由流通市值15913.0亿元",
+   "sources": [
+    "S-MKT-601988"
+   ],
+   "detail": "本地行情库实测窗口; 不含冲击成本/仓位建议"
+  }
+ ],
+ "assets": []
+}
