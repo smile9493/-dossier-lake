@@ -46,6 +46,41 @@
      "sources": [
       "S001"
      ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1994-06-06",
+     "sources": [
+      "S-WEB"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "236412.2864万元",
+     "sources": [
+      "S-WEB"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91310000607216596U",
+     "sources": [
+      "S-WEB"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "杨国平",
+     "sources": [
+      "S-WEB"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "上海市",
+     "sources": [
+      "S-WEB"
+     ]
     }
    ]
   }
@@ -56,6 +91,13 @@
    "id": "S001",
    "title": "大众交通2025年财务数据（搜狐证券）",
    "url": "https://q.stock.sohu.com/cn/600611/index_kp.shtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-WEB",
+   "title": "工商登记信息（WebSearch 公司简介/工商公告页交叉，2026-12-07）",
+   "url": "#source-WEB-88CHA-MISS",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

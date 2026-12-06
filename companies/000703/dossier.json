@@ -61,6 +61,41 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1996-08-13",
+     "sources": [
+      "S-WEB"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "411158.8968万元",
+     "sources": [
+      "S-WEB"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "9145050019822966X4",
+     "sources": [
+      "S-WEB"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "邱奕博",
+     "sources": [
+      "S-WEB"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "广西钦州市钦州港临海大道68号",
+     "sources": [
+      "S-WEB"
+     ]
     }
    ]
   }
@@ -79,6 +114,13 @@
    "title": "恒逸石化2025年净利润同比+10.43%拟10派0.5元",
    "url": "https://www.yicai.com/news/103133015.html",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-WEB",
+   "title": "工商登记信息（WebSearch 公司简介/工商公告页交叉，2026-12-07）",
+   "url": "#source-WEB-88CHA-MISS",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

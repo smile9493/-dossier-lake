@@ -54,6 +54,20 @@
      "sources": [
       "S-88CHA"
      ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "倪俊龙",
+     "sources": [
+      "S-WEB"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "安徽省安庆市纺织南路80号",
+     "sources": [
+      "S-WEB"
+     ]
     }
    ]
   }
@@ -78,6 +92,13 @@
    "id": "S-88CHA",
    "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
    "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-WEB",
+   "title": "工商登记信息（WebSearch 公司简介/工商公告页交叉，2026-12-07）",
+   "url": "#source-WEB-88CHA-MISS",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

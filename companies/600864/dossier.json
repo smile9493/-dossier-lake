@@ -54,6 +54,27 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "208057.05万元",
+     "sources": [
+      "S-WEB"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "杜晓权",
+     "sources": [
+      "S-WEB"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "黑龙江省哈尔滨市",
+     "sources": [
+      "S-WEB"
+     ]
     }
    ]
   }
@@ -72,6 +93,13 @@
    "title": "哈投股份2025年年度报告：EPS 0.17元、现金分红比例30.51%",
    "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600864&id=12182931",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-WEB",
+   "title": "工商登记信息（WebSearch 公司简介/工商公告页交叉，2026-12-07）",
+   "url": "#source-WEB-88CHA-MISS",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],
