@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "广州越秀资本控股集团股份有限公司 资本网络调查",
+  "subtitle": "中信证券8.54%——券商影子股越秀系国资平台",
+  "root_id": "co-yuexiu",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "越秀资本(000987.SZ)持中信证券8.54%(含间接持股，2025年报)，是券商影子股。2025年营收78.43亿(+4.13%)、归母净利35.19亿(+53.42%)，EPS 0.6821、每股净资产6.4421。PB约0.96、股息率4.86%。越秀集团持~44%为控股股东（广州国资）。越秀租赁为融资租赁子公司。",
+  "core_ids": [
+   "co-yuexiu",
+   "co-citic-sec"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-yuexiu",
+   "name": "广州越秀资本控股集团股份有限公司",
+   "short_name": "越秀资本",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000987.SZ)，持中信证券8.54%(含间接)。2025年营收78.43亿(+4.13%)、归母净利35.19亿(+53.42%)，EPS 0.6821、每股净资产6.4421。PB约0.96、股息率4.86%。越秀集团~44%控股(广州国资)。越秀租赁为融资租赁子公司。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000987.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "控股股东",
+     "value": "广州越秀集团约44%（广州国资）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "PB",
+     "value": "0.96（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "股息率",
+     "value": "4.86%（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "持中信证券",
+     "value": "8.54%（含间接持股，2025年报）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "78.43亿元（同比+4.13%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "35.19亿元（同比+53.42%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "6.4421元",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-citic-sec",
+   "name": "中信证券股份有限公司",
+   "short_name": "中信证券",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 5,
+   "summary": "上交所主板(600030.SH)头部券商。越秀资本持8.54%(含间接)，为重要股东。2025年投资收益25.2亿来自中信证券持股。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "越秀资本持股",
+     "value": "8.54%（含间接持股）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-yuexiu-group",
+   "name": "广州越秀集团股份有限公司",
+   "short_name": "越秀集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 4,
+   "summary": "越秀资本控股股东，持约44%。广州国资旗下综合集团。",
+   "sources": [
+    "S001"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "约44%（控股股东，广州国资）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-yuexiu-lease",
+   "name": "越秀融资租赁有限公司",
+   "short_name": "越秀租赁",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "越秀资本子公司，融资租赁。2025年6月完成增资，注册资本115.28亿港元，资本实力位居外商系融资租赁公司前列。新能源业务贡献59.2%营收。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "注册资本",
+     "value": "115.28亿港元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "新能源业务占比",
+     "value": "59.2%营收",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-yuexiu-citic",
+   "from": "co-yuexiu",
+   "to": "co-citic-sec",
+   "type": "investment",
+   "label": "持股8.54%（含间接，重要股东）",
+   "percent": 8.54,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "id": "rel-group-yuexiu",
+   "from": "co-yuexiu-group",
+   "to": "co-yuexiu",
+   "type": "ownership",
+   "label": "控股约44%",
+   "percent": 44.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "越秀资本前十大股东与每股净资产（东方财富，2025年报）",
+   "url": "https://data.eastmoney.com/stockdata/000987.html",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "越秀资本2025年年度报告（营收78.43亿+4.13%、归母净利35.19亿+53.42%、持中信证券8.54%）",
+   "url": "https://cj.sina.cn/articles/view/1698921891/65437da300101uldy",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S003",
+   "title": "越秀资本PB与股息率（用户提供，2026-11-20）",
+   "url": "#source-YX-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-citic-shadow",
+   "title": "持中信证券8.54%——头部券商影子股",
+   "text": "越秀资本持中信证券8.54%(含间接持股)，是头部券商影子股。2025年从中信证券获投资收益25.2亿。中信证券是券商龙头，越秀资本持股市值/自身市值构成折价逻辑。PB 0.96接近净资产，股息率4.86%。",
+   "sources": [
+    "S002",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-yuexiu",
+    "co-citic-sec"
+   ]
+  },
+  {
+   "id": "finding-profit-surge",
+   "title": "2025年归母净利+53.42%——投资收益驱动",
+   "text": "越秀资本2025年归母净利35.19亿(+53.42%)，主因中信证券投资收益25.2亿+新能源业务转型深化。营收78.43亿(+4.13%)但净利增速远超营收，投资收益贡献显著。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-yuexiu"
+   ]
+  },
+  {
+   "id": "finding-gz-soe",
+   "title": "广州国资控股——越秀集团44%",
+   "text": "越秀资本由广州越秀集团持~44%控股，广州国资旗下金融平台。越秀租赁为融资租赁子公司，新能源业务贡献59.2%营收，转型深化。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "entity_ids": [
+    "co-yuexiu",
+    "co-yuexiu-group",
+    "co-yuexiu-lease"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1993-01-01",
+   "title": "越秀资本前身成立",
+   "text": "广州越秀资本控股集团前身成立，后深交所上市(000987)。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-yuexiu"
+   ]
+  },
+  {
+   "date": "2025-06-01",
+   "title": "越秀租赁完成增资",
+   "text": "越秀租赁完成增资，注册资本达115.28亿港元，资本实力位居外商系融资租赁公司前列。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-yuexiu-lease"
+   ]
+  },
+  {
+   "date": "2026-04-08",
+   "title": "2025年年报披露：净利+53.42%",
+   "text": "越秀资本披露2025年年报：营收78.43亿(+4.13%)、归母净利35.19亿(+53.42%)，持中信证券8.54%。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-yuexiu"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "PB",
+   "value": "0.96",
+   "detail": "2026-11-20",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "股息率",
+   "value": "4.86%",
+   "detail": "2026-11-20",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "持中信证券",
+   "value": "8.54%",
+   "detail": "含间接持股，2025年报",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年营收",
+   "value": "78.43亿元",
+   "detail": "同比+4.13%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "35.19亿元",
+   "detail": "同比+53.42%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "6.4421元",
+   "detail": "2025年报",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "EPS",
+   "value": "0.6821元",
+   "detail": "2025年报",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "越秀资本持中信证券8.54%(含间接持股，2025年报)，PB 0.96、股息率4.86%。",
+   "kind": "fact",
+   "sources": [
+    "S002",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-yuexiu",
+    "co-citic-sec"
+   ],
+   "source_ids": [
+    "S002",
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c2",
+   "text": "越秀资本2025年营收78.43亿(+4.13%)、归母净利35.19亿(+53.42%)，投资收益25.2亿来自中信证券。",
+   "kind": "fact",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-yuexiu"
+   ],
+   "source_ids": [
+    "S002"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c3",
+   "text": "越秀集团持约44%为控股股东（广州国资）。",
+   "kind": "fact",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-yuexiu",
+    "co-yuexiu-group"
+   ],
+   "source_ids": [
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

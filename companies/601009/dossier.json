@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "南京银行股份有限公司 资本网络调查",
+  "subtitle": "南京高科的资产端——城商行国资+外资双股东结构",
+  "root_id": "co-njbank",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "南京银行(601009.SH)是南京高科持9.00%的资产端城商行。2025年营收555.42亿(+10.48%)、归母净利218.07亿(+8.08%)。法国巴黎银行为第一大股东(~14%)，南京紫金投资~12%国资，南京高科9.00%，江苏交通控股~9%。国资+外资双股东结构稳定。2026H1营收315.96亿(+10.94%)、归母净利136.50亿(+8.17%)。中期每股派0.3062元。",
+  "core_ids": [
+   "co-njbank",
+   "co-njgaoke"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-njbank",
+   "name": "南京银行股份有限公司",
+   "short_name": "南京银行",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(601009.SH)城商行。2025年营收555.42亿(+10.48%)、归母净利218.07亿(+8.08%)。法国巴黎银行~14%为第一大股东，南京紫金投资~12%国资，南京高科9.00%，江苏交通控股~9%。国资+外资双股东结构。2026H1营收315.96亿(+10.94%)、归母净利136.50亿(+8.17%)。中期每股派0.3062元。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "601009.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "第一大股东",
+     "value": "法国巴黎银行约14%（QFII/外资）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "第二大股东",
+     "value": "南京紫金投资集团约12%（南京国资）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "第三大股东",
+     "value": "南京高科9.00%（10.34亿股）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "第四大股东",
+     "value": "江苏交通控股约9%（江苏国资）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "555.42亿元（同比+10.48%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "218.07亿元（同比+8.08%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2026H1营收",
+     "value": "315.96亿元（同比+10.94%）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "2026H1归母净利",
+     "value": "136.50亿元（同比+8.17%）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "中期分红",
+     "value": "每股派0.3062元（含税）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-njgaoke",
+   "name": "南京高科股份有限公司",
+   "short_name": "南京高科",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 4,
+   "summary": "南京银行第三大股东(9.00%)，影子股。详见独立档案 600064。",
+   "sources": [
+    "S001"
+   ],
+   "fields": [
+    {
+     "label": "持南京银行",
+     "value": "9.00%（10.34亿股，第三大股东）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-bnp",
+   "name": "法国巴黎银行",
+   "short_name": "法巴银行",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 4,
+   "summary": "南京银行第一大股东，约持14%（含QFII）。外资战略投资者，长期稳定持股。",
+   "sources": [
+    "S001"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "约14%（含QFII，第一大股东）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zijin",
+   "name": "南京紫金投资集团有限责任公司",
+   "short_name": "紫金投资",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 4,
+   "summary": "南京银行第二大股东，约持12%。南京国资旗下投资平台。",
+   "sources": [
+    "S001"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "约12%（第二大股东，南京国资）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-gaoke-njbank",
+   "from": "co-njgaoke",
+   "to": "co-njbank",
+   "type": "investment",
+   "label": "持股9.00%（第三大股东）",
+   "percent": 9.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "id": "rel-bnp-njbank",
+   "from": "co-bnp",
+   "to": "co-njbank",
+   "type": "investment",
+   "label": "持股约14%（第一大股东，QFII/外资）",
+   "percent": 14.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "id": "rel-zijin-njbank",
+   "from": "co-zijin",
+   "to": "co-njbank",
+   "type": "investment",
+   "label": "持股约12%（第二大股东，南京国资）",
+   "percent": 12.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "南京银行前十大股东（新浪财经，2026-09-30报告期）",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/go.php/vCI_StockHolder/stockid/601009.phtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "南京银行2025年年度报告摘要（营收555.42亿+10.48%、归母净利218.07亿+8.08%、中期每股派0.3062元）",
+   "url": "https://www.njcb.com.cn/njcb/2026-04/23/89a3db3b549a49d08ea09f672dc9534f/2026042310072999895.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S003",
+   "title": "南京银行2026年中报（营收315.96亿+10.94%、归母净利136.50亿+8.17%）",
+   "url": "https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=sh601009&color=b",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-dual-structure",
+   "title": "国资+外资双股东结构——法巴14%+紫金12%+高科9%+交控9%",
+   "text": "南京银行股东结构独特：法国巴黎银行~14%为第一大股东(外资)，南京紫金投资~12%国资，南京高科9.00%，江苏交通控股~9%国资。前四大股东合计约44%，国资+外资双轨稳定，无单一实控人。与广发证券『三剑客无实控人』不同，南京银行是『国资+外资共治』型。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-njbank",
+    "co-bnp",
+    "co-zijin",
+    "co-njgaoke"
+   ]
+  },
+  {
+   "id": "finding-stable-growth",
+   "title": "营收净利双稳增——2025年+10.48%/+8.08%，2026H1延续",
+   "text": "南京银行2025年营收555.42亿(+10.48%)、归母净利218.07亿(+8.08%)；2026H1营收315.96亿(+10.94%)、归母净利136.50亿(+8.17%)。城商行中增长稳健，非息收入占比十年首降。",
+   "sources": [
+    "S002",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-njbank"
+   ]
+  },
+  {
+   "id": "finding-dividend",
+   "title": "中期分红每股0.3062元——高股息城商行",
+   "text": "南京银行2025年中期利润分配每股派0.3062元(含税)，以总股本123.64亿股为基数。稳定分红是南京高科持9%获取权益法收益的基础。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-njbank"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1996-01-01",
+   "title": "南京银行成立",
+   "text": "南京银行成立，后上交所上市(601009)。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-njbank"
+   ]
+  },
+  {
+   "date": "2026-04-23",
+   "title": "2025年年报披露",
+   "text": "南京银行披露2025年年报：营收555.42亿(+10.48%)、归母净利218.07亿(+8.08%)。中期每股派0.3062元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-njbank"
+   ]
+  },
+  {
+   "date": "2026-08-18",
+   "title": "2026年中报披露",
+   "text": "南京银行发布2026年中报：营收315.96亿(+10.94%)、归母净利136.50亿(+8.17%)。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-njbank"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "555.42亿元",
+   "detail": "同比+10.48%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "218.07亿元",
+   "detail": "同比+8.08%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2026H1营收",
+   "value": "315.96亿元",
+   "detail": "同比+10.94%",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "2026H1归母净利",
+   "value": "136.50亿元",
+   "detail": "同比+8.17%",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "第一大股东",
+   "value": "法国巴黎银行约14%",
+   "detail": "外资/QFII",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "第三大股东",
+   "value": "南京高科9.00%",
+   "detail": "10.34亿股",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "中期分红",
+   "value": "每股0.3062元",
+   "detail": "含税，2025中期",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "南京银行法国巴黎银行~14%为第一大股东(外资)，南京紫金投资~12%国资，南京高科9.00%，江苏交通控股~9%国资。",
+   "kind": "fact",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-njbank",
+    "co-bnp",
+    "co-zijin",
+    "co-njgaoke"
+   ],
+   "source_ids": [
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c2",
+   "text": "南京银行2025年营收555.42亿(+10.48%)、归母净利218.07亿(+8.08%)。",
+   "kind": "fact",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-njbank"
+   ],
+   "source_ids": [
+    "S002"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c3",
+   "text": "南京银行2025年中期每股派0.3062元(含税)。",
+   "kind": "fact",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-njbank"
+   ],
+   "source_ids": [
+    "S002"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

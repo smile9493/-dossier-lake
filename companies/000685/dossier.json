@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中山公用事业集团股份有限公司 资本网络调查",
+  "subtitle": "广发三剑客之一：持广发8.78%，高股息5.49%但影子属性最弱",
+  "root_id": "co-zs-utility",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "中山公用(000685.SZ)是广发证券第四大股东(8.78%)，广发三剑客之一。持广发127亿/自身148亿=86%，折价率最低、影子属性最弱（水务主业较重）。2025年营收46.12亿、归母净利18.79亿(+56.77%)创历史新高，每股净资产13.04。PB约0.71，股息率5.49%。中山投控持48.73%为控股股东（中山国资）。董事长郭敬谊。",
+  "core_ids": [
+   "co-zs-utility",
+   "co-gf-sec"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-zs-utility",
+   "name": "中山公用事业集团股份有限公司",
+   "short_name": "中山公用",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000685.SZ)，广发证券第四大股东(8.78%)。主业水务/环保/固废处理，影子属性弱。2025年营收46.12亿、归母净利18.79亿(+56.77%)，每股净资产13.04。PB约0.71，股息率5.49%。中山投控48.73%控股（中山国资）。董事长郭敬谊。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000685.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "控股股东",
+     "value": "中山投资控股集团48.73%（中山国资）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "董事长",
+     "value": "郭敬谊",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "PB",
+     "value": "0.71（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "股息率",
+     "value": "5.49%（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "持广发",
+     "value": "8.78%（6.87亿股，第四大股东）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "13.04元（2025年报）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "折价率",
+     "value": "持广发127亿/自身148亿=86%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-gf-sec",
+   "name": "广发证券股份有限公司",
+   "short_name": "广发证券",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 5,
+   "summary": "头部券商(000776.SZ/1776.HK)。中山公用持8.78%（第四大股东），广发三剑客之一。详见独立档案 000776。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "中山公用持股",
+     "value": "8.78%（6.87亿股，第四大股东）",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zs-invest",
+   "name": "中山投资控股集团有限公司",
+   "short_name": "中山投控",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 4,
+   "summary": "中山公用控股股东，持48.73%。中山国资旗下投资平台。",
+   "sources": [
+    "S001"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "48.73%（控股股东）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-citic-asset",
+   "name": "中国中信金融资产管理股份有限公司",
+   "short_name": "中信金融资产",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "中山公用第二大股东，持1.19亿股(8.05%)。中信集团旗下AMC。",
+   "sources": [
+    "S001"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "约8.05%（1.19亿股，第二大股东）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-zsutility-gf",
+   "from": "co-zs-utility",
+   "to": "co-gf-sec",
+   "type": "investment",
+   "label": "持股8.78%（第四大股东）",
+   "percent": 8.78,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "rel-zs-invest-utility",
+   "from": "co-zs-invest",
+   "to": "co-zs-utility",
+   "type": "ownership",
+   "label": "控股48.73%",
+   "percent": 48.73,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "中山公用前十大股东（新浪财经，2026-09-30报告期）",
+   "url": "https://money.finance.sina.com.cn/corp/go.php/vCI_StockHolder/stockid/000685/displaytype/30.phtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "中山公用2025年年度报告（营收46.12亿、归母净利18.79亿+56.77%、每股净资产13.04）",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=000685&id=12198820",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S003",
+   "title": "广发证券估值与三剑客折价率（吉林敖东档案交叉引用，2026-11-20）",
+   "url": "#source-GF-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-weakest-shadow",
+   "title": "三剑客中影子属性最弱：折价率86%，水务主业较重",
+   "text": "中山公用是广发三剑客中折价率最低(86%)、影子属性最弱的一家。持广发127亿/自身148亿=86%，低于敖东(117%)和成大(124%)。原因是水务/环保主业较重，自身盈利能力较强（2025年归母净利18.79亿+56.77%），不完全是『白送主业』的纯影子股。",
+   "sources": [
+    "S003",
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zs-utility",
+    "co-gf-sec"
+   ]
+  },
+  {
+   "id": "finding-high-dividend",
+   "title": "高股息5.49%——红利属性与影子股属性叠加",
+   "text": "中山公用PB仅0.71，股息率5.49%，兼具破净折价与高股息红利属性。2025年归母净利18.79亿创历史新高(+56.77%)，分红能力较强。是三剑客中『红利+折价』双属性最突出的一家。",
+   "sources": [
+    "S003",
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zs-utility"
+   ]
+  },
+  {
+   "id": "finding-citic-second",
+   "title": "中信金融资产8.05%为第二大股东——AMC入驻",
+   "text": "中信金融资产(中信集团旗下AMC)持中山公用约8.05%为第二大股东，与中山投控(48.73%)构成国资+AMC双层股东结构。2026年险企溢价接盘5%股份事件引发关注。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-zs-utility",
+    "co-citic-asset"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1997-01-01",
+   "title": "中山公用成立",
+   "text": "中山公用事业集团成立，后深交所上市(000685)。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-zs-utility"
+   ]
+  },
+  {
+   "date": "2026-04-01",
+   "title": "险企溢价接盘5%股份",
+   "text": "2026年险企溢价接盘中山公用5%股份，引发市场关注。中山投控持股48.73%。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-zs-utility"
+   ]
+  },
+  {
+   "date": "2026-04-25",
+   "title": "2025年年报披露：净利创历史新高",
+   "text": "中山公用披露2025年年报：营收46.12亿、归母净利18.79亿(+56.77%)创历史新高，每股净资产13.04。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zs-utility"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "总市值",
+   "value": "约148亿元",
+   "detail": "2026-11-20",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "PB",
+   "value": "0.71",
+   "detail": "2026-11-20",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "股息率",
+   "value": "5.49%",
+   "detail": "2026-11-20",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "持广发比例",
+   "value": "8.78%",
+   "detail": "6.87亿股，第四大股东",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "持广发市值",
+   "value": "约127亿元",
+   "detail": "=自身市值86%",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "2025年营收",
+   "value": "46.12亿元",
+   "detail": "2025年报",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "18.79亿元",
+   "detail": "同比+56.77%，创历史新高",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "13.04元",
+   "detail": "2025年报",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "中山公用持广发证券8.78%（第四大股东），持广发市值127亿/自身148亿=86%，折价率最低。",
+   "kind": "fact",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-zs-utility",
+    "co-gf-sec"
+   ],
+   "source_ids": [
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c2",
+   "text": "中山公用2025年归母净利18.79亿(+56.77%)创历史新高，PB 0.71、股息率5.49%。",
+   "kind": "fact",
+   "sources": [
+    "S002",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-zs-utility"
+   ],
+   "source_ids": [
+    "S002",
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c3",
+   "text": "中山投控持48.73%为控股股东（中山国资），中信金融资产持约8.05%为第二大股东。",
+   "kind": "fact",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-zs-utility",
+    "co-zs-invest"
+   ],
+   "source_ids": [
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "江苏国泰国际集团股份有限公司 资本网络调查",
+  "subtitle": "瑞泰新材68.18%+新点软件19.28%——实业控股+高股息6.77%",
+  "root_id": "co-jiangsugt",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "江苏国泰(002091.SZ)持瑞泰新材68.18%(锂电材料子公司)+新点软件19.28%，PB 0.75、股息率6.77%。实业控股+高股息型，非纯影子股。2025年每10股派3元。瑞泰新材2025年营收20.51亿(-2.42%)、归母净利2.22亿(+162.85%)。张家港市国资为实控人。董事长张子燕。",
+  "core_ids": [
+   "co-jiangsugt",
+   "co-ruitai"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-jiangsugt",
+   "name": "江苏国泰国际集团股份有限公司",
+   "short_name": "江苏国泰",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(002091.SZ)，持瑞泰新材68.18%(锂电材料)+新点软件19.28%。主业供应链贸易+新能源材料。PB 0.75、股息率6.77%。2025年每10股派3元。张家港市国资为实控人。董事长张子燕。瑞泰新材2025年归母净利2.22亿(+162.85%)。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "002091.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "实控人",
+     "value": "张家港市国资委",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "董事长",
+     "value": "张子燕",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "PB",
+     "value": "0.75（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "股息率",
+     "value": "6.77%（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "持瑞泰新材",
+     "value": "68.18%（控股，锂电材料子公司）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "持新点软件",
+     "value": "19.28%",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派3元（含税）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-ruitai",
+   "name": "江苏瑞泰新能源材料股份有限公司",
+   "short_name": "瑞泰新材",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 4,
+   "summary": "创业板(301238.SZ)锂电材料子公司。江苏国泰持68.18%为控股股东。2025年营收20.51亿(-2.42%)、归母净利2.22亿(+162.85%)。主营锂离子电池材料+硅烷偶联剂。2026年减持天际股份获投资收益。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "301238.SZ（创业板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "江苏国泰持股",
+     "value": "68.18%（控股股东）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "20.51亿元（同比-2.42%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "2.22亿元（同比+162.85%）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-xindian",
+   "name": "新点软件股份有限公司",
+   "short_name": "新点软件",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "江苏国泰持19.28%的参股公司，软件/数字化政务。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "江苏国泰持股",
+     "value": "19.28%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-gt-ruitai",
+   "from": "co-jiangsugt",
+   "to": "co-ruitai",
+   "type": "ownership",
+   "label": "持股68.18%（控股，锂电材料子公司）",
+   "percent": 68.18,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "id": "rel-gt-xindian",
+   "from": "co-jiangsugt",
+   "to": "co-xindian",
+   "type": "investment",
+   "label": "持股19.28%（参股）",
+   "percent": 19.28,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "瑞泰新材前十大股东（搜狐证券，江苏国泰持68.18%）",
+   "url": "https://q.stock.sohu.com/cn/301238/zygd.shtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "江苏国泰2025年年度报告摘要（每10股派3元、瑞泰新材营收20.51亿-2.42%/归母净利2.22亿+162.85%）",
+   "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-25/6a73ce48-d88e-446a-a4f1-018a08e54dc1.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S003",
+   "title": "江苏国泰PB与股息率及新点软件持股（用户提供，2026-11-20）",
+   "url": "#source-JSGT-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-68pct-control",
+   "title": "瑞泰新材68.18%控股——实业控股型，非纯影子股",
+   "text": "江苏国泰持瑞泰新材68.18%为控股股东(非参股)，瑞泰新材是并表子公司(创业板301238)。江苏国泰是『实业控股+高股息』型，非纯影子股。瑞泰新材2025年归母净利2.22亿(+162.85%)，并表贡献。PB 0.75、股息率6.77%。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-jiangsugt",
+    "co-ruitai"
+   ]
+  },
+  {
+   "id": "finding-high-dividend",
+   "title": "股息率6.77%——全组最高",
+   "text": "江苏国泰股息率6.77%，是P0七家中股息率最高。PB 0.75破净，每10股派3元。高股息+破净+锂电材料成长性，兼具红利与成长属性。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-jiangsugt"
+   ]
+  },
+  {
+   "id": "finding-ruitai-surge",
+   "title": "瑞泰新材2025年归母净利+162.85%——锂电材料反转",
+   "text": "瑞泰新材2025年归母净利2.22亿(+162.85%)，营收20.51亿(-2.42%)。净利大增主因产品结构优化+成本下降。2026年瑞泰新材减持天际股份获投资收益约3.9亿(一季度)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-jiangsugt",
+    "co-ruitai"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1996-01-01",
+   "title": "江苏国泰成立",
+   "text": "江苏国泰国际集团成立，后深交所上市(002091)。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-jiangsugt"
+   ]
+  },
+  {
+   "date": "2021-09-01",
+   "title": "瑞泰新材创业板上市",
+   "text": "瑞泰新材(301238)创业板IPO，江苏国泰持68.18%为控股股东。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-jiangsugt",
+    "co-ruitai"
+   ]
+  },
+  {
+   "date": "2026-04-25",
+   "title": "2025年年报披露",
+   "text": "江苏国泰披露2025年年报：每10股派3元，瑞泰新材营收20.51亿(-2.42%)、归母净利2.22亿(+162.85%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-jiangsugt",
+    "co-ruitai"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "PB",
+   "value": "0.75",
+   "detail": "2026-11-20",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "股息率",
+   "value": "6.77%",
+   "detail": "2026-11-20，全组最高",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "持瑞泰新材",
+   "value": "68.18%",
+   "detail": "控股，锂电材料子公司301238",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "持新点软件",
+   "value": "19.28%",
+   "detail": "参股",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派3元",
+   "detail": "2025年度，含税",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "瑞泰新材2025年营收",
+   "value": "20.51亿元",
+   "detail": "同比-2.42%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "瑞泰新材2025年归母净利",
+   "value": "2.22亿元",
+   "detail": "同比+162.85%",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "江苏国泰持瑞泰新材68.18%(控股，锂电材料子公司301238)+新点软件19.28%，PB 0.75、股息率6.77%。",
+   "kind": "fact",
+   "sources": [
+    "S001",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-jiangsugt",
+    "co-ruitai",
+    "co-xindian"
+   ],
+   "source_ids": [
+    "S001",
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c2",
+   "text": "江苏国泰2025年每10股派3元(含税)，瑞泰新材2025年归母净利2.22亿(+162.85%)。",
+   "kind": "fact",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-jiangsugt",
+    "co-ruitai"
+   ],
+   "source_ids": [
+    "S002"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c3",
+   "text": "张家港市国资委为实控人，董事长张子燕。",
+   "kind": "fact",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-jiangsugt"
+   ],
+   "source_ids": [
+    "S002"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

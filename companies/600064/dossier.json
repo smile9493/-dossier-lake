@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "南京高科股份有限公司 资本网络调查",
+  "subtitle": "南京银行10%+栖霞建设8.72%，PB 0.60股息4.56%——指标最像雅戈尔的影子股",
+  "root_id": "co-njgaoke",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "南京高科(600064.SH)持南京银行9.00%(10.34亿股)+栖霞建设8.72%，PB 0.60、股息率4.56%，是指标最像雅戈尔（投资驱动型+破净+高股息）的影子股。2025年营收34.18亿(+72.61%)、归母净利18.30亿(+6.09%)，每10股派3.2元。南京新港开发持34.74%为控股股东（南京国资）。2026年未涨，预期差最大。",
+  "core_ids": [
+   "co-njgaoke",
+   "co-njbank",
+   "co-qixia"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-njgaoke",
+   "name": "南京高科股份有限公司",
+   "short_name": "南京高科",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600064.SH)，持南京银行9.00%(10.34亿股)+栖霞建设8.72%。主业房地产+市政基建+股权投资。2025年营收34.18亿(+72.61%)、归母净利18.30亿(+6.09%)，EPS 1.058。PB 0.60、股息率4.56%。南京新港开发34.74%控股（南京国资）。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600064.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "控股股东",
+     "value": "南京新港开发有限公司34.74%（南京国资）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "PB",
+     "value": "0.60（2026-11-20，深度破净）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "股息率",
+     "value": "4.56%（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "持南京银行",
+     "value": "9.00%（10.34亿股，第三大股东）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "持栖霞建设",
+     "value": "8.72%（第五大股东）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "34.18亿元（同比+72.61%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "18.30亿元（同比+6.09%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派3.2元（含税）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-njbank",
+   "name": "南京银行股份有限公司",
+   "short_name": "南京银行",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 5,
+   "summary": "上交所主板(601009.SH)城商行。南京高科持9.00%(10.34亿股)为第三大股东。2025年营收555.42亿(+10.48%)、归母净利218.07亿(+8.08%)。法国巴黎银行为第一大股东(~14%)。详见独立档案 601009。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "南京高科持股",
+     "value": "9.00%（10.34亿股，第三大股东）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "555.42亿元（同比+10.48%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "218.07亿元（同比+8.08%）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-qixia",
+   "name": "南京栖霞建设股份有限公司",
+   "short_name": "栖霞建设",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 3,
+   "summary": "上交所主板(600533.SH)房地产公司。南京高科持8.72%为第五大股东。",
+   "sources": [
+    "S001"
+   ],
+   "fields": [
+    {
+     "label": "南京高科持股",
+     "value": "8.72%（第五大股东）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-njxg",
+   "name": "南京新港开发有限公司",
+   "short_name": "南京新港",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 4,
+   "summary": "南京高科控股股东，持34.74%。南京国资旗下开发平台。",
+   "sources": [
+    "S001"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "34.74%（控股股东）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-gaoke-njbank",
+   "from": "co-njgaoke",
+   "to": "co-njbank",
+   "type": "investment",
+   "label": "持股9.00%（第三大股东）",
+   "percent": 9.0,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "id": "rel-gaoke-qixia",
+   "from": "co-njgaoke",
+   "to": "co-qixia",
+   "type": "investment",
+   "label": "持股8.72%（第五大股东）",
+   "percent": 8.72,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "id": "rel-xingang-gaoke",
+   "from": "co-njxg",
+   "to": "co-njgaoke",
+   "type": "ownership",
+   "label": "控股34.74%",
+   "percent": 34.74,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "南京高科前十大股东（搜狐证券，2026-09-30报告期）",
+   "url": "https://q.stock.sohu.com/cn/600064/ltgd.shtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "南京高科2025年年度报告摘要（营收34.18亿+72.61%、归母净利18.30亿+6.09%、每10股派3.2元）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225145519.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S003",
+   "title": "南京高科PB与股息率（用户提供，2026-11-20）",
+   "url": "#source-NJG-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-most-like-youger",
+   "title": "指标最像雅戈尔：投资驱动+破净+高股息+2026未涨",
+   "text": "南京高科PB 0.60、股息率4.56%，持南京银行9.00%+栖霞建设8.72%，是指标最像雅戈尔（投资驱动型+破净+高股息）的影子股。2026年未涨，预期差最大。与雅戈尔『利润靠宁波银行权益法』同构，但南京银行体量更大(218亿净利)、分红更稳定。",
+   "sources": [
+    "S003",
+    "S002"
+   ],
+   "entity_ids": [
+    "co-njgaoke",
+    "co-njbank"
+   ]
+  },
+  {
+   "id": "finding-increase-9pct",
+   "title": "南京高科增持南京银行重回9%",
+   "text": "2025年南京高科增持南京银行，持股由8.94%增至9.00%，在『南银转债』提前赎回导致持股稀释后再次拉回9%字头。年内多家上市银行股东出手增持。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-njgaoke",
+    "co-njbank"
+   ]
+  },
+  {
+   "id": "finding-revenue-surge",
+   "title": "2025年营收+72.61%——房地产结转放量",
+   "text": "南京高科2025年营收34.18亿(+72.61%)，归母净利18.30亿(+6.09%)。营收大增主因房地产项目结转，但净利增速远低于营收，毛利率承压。每10股派3.2元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-njgaoke"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1996-01-01",
+   "title": "南京高科成立",
+   "text": "南京高科股份有限公司成立，后上交所上市(600064)。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-njgaoke"
+   ]
+  },
+  {
+   "date": "2025-08-04",
+   "title": "增持南京银行重回9%",
+   "text": "南京高科增持南京银行，持股由8.94%增至9.00%，在『南银转债』提前赎回稀释后拉回9%字头。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-njgaoke",
+    "co-njbank"
+   ]
+  },
+  {
+   "date": "2026-04-23",
+   "title": "2025年年报披露",
+   "text": "南京高科披露2025年年报：营收34.18亿(+72.61%)、归母净利18.30亿(+6.09%)、每10股派3.2元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-njgaoke"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "PB",
+   "value": "0.60",
+   "detail": "2026-11-20，深度破净",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "股息率",
+   "value": "4.56%",
+   "detail": "2026-11-20",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "持南京银行",
+   "value": "9.00%",
+   "detail": "10.34亿股，第三大股东",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "持栖霞建设",
+   "value": "8.72%",
+   "detail": "第五大股东",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "2025年营收",
+   "value": "34.18亿元",
+   "detail": "同比+72.61%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "18.30亿元",
+   "detail": "同比+6.09%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "EPS",
+   "value": "1.058元",
+   "detail": "2025年报",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派3.2元",
+   "detail": "2025年度",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "南京高科持南京银行9.00%(10.34亿股，第三大股东)+栖霞建设8.72%，PB 0.60、股息率4.56%。",
+   "kind": "fact",
+   "sources": [
+    "S002",
+    "S001",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-njgaoke",
+    "co-njbank",
+    "co-qixia"
+   ],
+   "source_ids": [
+    "S002",
+    "S001",
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c2",
+   "text": "南京高科2025年营收34.18亿(+72.61%)、归母净利18.30亿(+6.09%)，每10股派3.2元。",
+   "kind": "fact",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-njgaoke"
+   ],
+   "source_ids": [
+    "S002"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c3",
+   "text": "南京新港开发持34.74%为控股股东（南京国资）。",
+   "kind": "fact",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-njgaoke",
+    "co-njxg"
+   ],
+   "source_ids": [
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

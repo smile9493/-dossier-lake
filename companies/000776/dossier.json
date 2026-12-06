@@ -1,0 +1,519 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "广发证券股份有限公司 资本网络调查",
+  "subtitle": "无实控人头部券商——广发三剑客（敖东/成大/公用）的共同资产端",
+  "root_id": "co-gf-sec",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "广发证券(000776.SZ/1776.HK)是头部券商，长期处于无实控人状态。吉林敖东(16.01%)、辽宁成大(12.4%)、中山公用(8.78%)三大影子股东20余年稳定持股，合称「广发三剑客」。三剑客自身均为上市公司，持广发市值/自身市值比：敖东117%、成大124%、公用86%——前两家持股市值已超自身全部市值。2025前三季营收261.64亿、归母净利109.34亿；2026H1营收268.83亿(+74.59%)、归母净利116.52亿(+80.10%)。PB约1.02（2026-11-20），是影子股折价链条的锚点资产。",
+  "core_ids": [
+   "co-gf-sec",
+   "co-aodong-gf",
+   "co-liaoning-chengda-gf",
+   "co-zs-utility-gf"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-gf-sec",
+   "name": "广发证券股份有限公司",
+   "short_name": "广发证券",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000776.SZ)+港交所(1776.HK)上市头部券商。无实控人，吉林敖东/辽宁成大/中山公用三大影子股东20余年稳定持股。2025前三季营收261.64亿、归母净利109.34亿；2026H1营收268.83亿(+74.59%)、归母净利116.52亿(+80.10%)。PB约1.02。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000776.SZ / 1776.HK",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "总市值",
+     "value": "约1444亿元（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "PB",
+     "value": "约1.02（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "2025前三季营收",
+     "value": "261.64亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025前三季归母净利",
+     "value": "109.34亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2026H1营收",
+     "value": "268.83亿元（同比+74.59%）",
+     "sources": [
+      "S004"
+     ]
+    },
+    {
+     "label": "2026H1归母净利",
+     "value": "116.52亿元（同比+80.10%）",
+     "sources": [
+      "S004"
+     ]
+    },
+    {
+     "label": "实控人",
+     "value": "无实控人（股东高度分散，无单一控股方）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-aodong-gf",
+   "name": "吉林敖东药业集团股份有限公司",
+   "short_name": "吉林敖东",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 5,
+   "summary": "广发证券第二大股东(16.01%)，A股典型券商影子股。自身市值198亿 vs 持广发231亿，折价率117%。详见独立档案 000623。",
+   "sources": [
+    "S001",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "持广发",
+     "value": "16.01%（12.53亿股，第二大股东，权益法）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "折价率",
+     "value": "持广发市值231亿/自身市值198亿=117%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-liaoning-chengda-gf",
+   "name": "辽宁成大股份有限公司",
+   "short_name": "辽宁成大",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 4,
+   "summary": "广发证券第三大股东(12.4%)，广发三剑客之一。持广发179亿/自身145亿=124%，折价最深。辽宁国资委为实控人。详见独立档案 600739。",
+   "sources": [
+    "S001",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "持广发",
+     "value": "12.4%（12.50亿股，第三大股东）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "折价率",
+     "value": "持广发179亿/自身145亿=124%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zs-utility-gf",
+   "name": "中山公用事业集团股份有限公司",
+   "short_name": "中山公用",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 4,
+   "summary": "广发证券第四大股东(8.78%)，广发三剑客之一。持广发127亿/自身148亿=86%，影子属性最弱（水务主业较重）。详见独立档案 000685。",
+   "sources": [
+    "S001",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "持广发",
+     "value": "8.78%（6.87亿股，第四大股东）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "折价率",
+     "value": "持广发127亿/自身148亿=86%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-hk-clearing",
+   "name": "香港中央结算(代理人)有限公司",
+   "short_name": "香港中央结算",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 3,
+   "summary": "广发证券H股名义持有人，持24.06%（1.70亿股），为第一大股东（但系H股结算代理，非实际控制人）。",
+   "sources": [
+    "S001"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "24.06%（1.70亿股，流通H股）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-aodong-gf",
+   "from": "co-aodong-gf",
+   "to": "co-gf-sec",
+   "type": "investment",
+   "label": "持股16.01%（第二大股东，权益法）",
+   "percent": 16.01,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "id": "rel-chengda-gf",
+   "from": "co-liaoning-chengda-gf",
+   "to": "co-gf-sec",
+   "type": "investment",
+   "label": "持股12.4%（第三大股东）",
+   "percent": 12.4,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "id": "rel-zsutility-gf",
+   "from": "co-zs-utility-gf",
+   "to": "co-gf-sec",
+   "type": "investment",
+   "label": "持股8.78%（第四大股东）",
+   "percent": 8.78,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "id": "rel-gf-aodong",
+   "from": "co-gf-sec",
+   "to": "co-aodong-gf",
+   "type": "ownership",
+   "label": "反向持股3.6%（交叉持股）",
+   "percent": 3.6,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "广发证券前十大股东（新浪财经，2026-09-30报告期）",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/go.php/vCI_StockHolder/stockid/000776.phtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "广发证券2025年三季报：营收261.64亿、归母净利109.34亿",
+   "url": "https://cj.sina.cn/articles/view/5570287027/14c03d5b302001jqzu",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S003",
+   "title": "广发证券估值与三剑客折价率（吉林敖东档案交叉引用，2026-11-20）",
+   "url": "#source-GF-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S004",
+   "title": "广发证券2026年中期业绩：营收268.83亿(+74.59%)、归母净利116.52亿(+80.10%)",
+   "url": "https://stock.finance.sina.com.cn/stock/view/paper.php?symbol=sh000001&reportid=841395704397",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-no-controller",
+   "title": "无实控人——三剑客稳定持股20余年，控制权分散",
+   "text": "广发证券长期处于无实控人状态。吉林敖东(16.01%)、辽宁成大(12.4%)、中山公用(8.78%)三大影子股东20多年来均为前三大股东，形成稳定分散的股权结构。三家合计持广发37.19%，但各自为独立上市公司，无单一控股方。广发证券另反向持吉林敖东3.6%，形成交叉持股。",
+   "sources": [
+    "S001",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-gf-sec",
+    "co-aodong-gf",
+    "co-liaoning-chengda-gf",
+    "co-zs-utility-gf"
+   ]
+  },
+  {
+   "id": "finding-three-swordsmen-discount",
+   "title": "广发三剑客折价率：敖东117%/成大124%/公用86%",
+   "text": "广发证券是影子股折价链条的锚点资产。三剑客持广发市值/自身市值：吉林敖东117%、辽宁成大124%、中山公用86%。前两家持股市值已超自身全部市值，市场按『折价买广发+白送主业资产』定价。广发2025年涨+35.8%，三剑客仅+8~26%，涨幅被折价稀释。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-gf-sec",
+    "co-aodong-gf",
+    "co-liaoning-chengda-gf",
+    "co-zs-utility-gf"
+   ]
+  },
+  {
+   "id": "finding-h1-surge",
+   "title": "2026H1业绩爆发：营收+74.59%、归母净利+80.10%",
+   "text": "2026H1广发证券实现营收268.83亿(+74.59%)、归母净利116.52亿(+80.10%)，多业务收入同比高增，国际子公司利润+77%。业绩爆发是三剑客折价收敛的潜在催化剂。",
+   "sources": [
+    "S004"
+   ],
+   "entity_ids": [
+    "co-gf-sec"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1994-01-01",
+   "title": "广发证券成立",
+   "text": "广发证券前身广发银行证券部，1994年改制为广发证券。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-gf-sec"
+   ]
+  },
+  {
+   "date": "2010-01-01",
+   "title": "借壳延边公路上市深交所",
+   "text": "广发证券借壳延边公路(000776)登陆深交所。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-gf-sec"
+   ]
+  },
+  {
+   "date": "2015-01-01",
+   "title": "广发股权之争：中民投系欲间接控股",
+   "text": "中民投系资金拟通过入股辽宁成大间接控股广发证券，引发控制权争夺。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-gf-sec",
+    "co-liaoning-chengda-gf"
+   ]
+  },
+  {
+   "date": "2020-05-01",
+   "title": "辽宁成大增持争第一",
+   "text": "2020-05辽宁成大增持志在第一大股东；吉林敖东当月两次增持H股应对。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-gf-sec",
+    "co-aodong-gf",
+    "co-liaoning-chengda-gf"
+   ]
+  },
+  {
+   "date": "2026-08-30",
+   "title": "2026H1业绩爆发",
+   "text": "广发证券发布中期业绩：营收268.83亿(+74.59%)、归母净利116.52亿(+80.10%)，多业务高增。",
+   "sources": [
+    "S004"
+   ],
+   "entity_ids": [
+    "co-gf-sec"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "总市值",
+   "value": "约1444亿元",
+   "detail": "2026-11-20",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "PB",
+   "value": "约1.02",
+   "detail": "2026-11-20",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "2025前三季营收",
+   "value": "261.64亿元",
+   "detail": "2025Q3报告",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025前三季归母净利",
+   "value": "109.34亿元",
+   "detail": "2025Q3报告",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2026H1营收",
+   "value": "268.83亿元",
+   "detail": "同比+74.59%",
+   "sources": [
+    "S004"
+   ]
+  },
+  {
+   "label": "2026H1归母净利",
+   "value": "116.52亿元",
+   "detail": "同比+80.10%",
+   "sources": [
+    "S004"
+   ]
+  },
+  {
+   "label": "三剑客合计持股",
+   "value": "37.19%",
+   "detail": "敖东16.01%+成大12.4%+公用8.78%",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "广发证券无实控人，吉林敖东/辽宁成大/中山公用三大影子股东20余年稳定持股，合计37.19%。",
+   "kind": "fact",
+   "sources": [
+    "S001",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-gf-sec",
+    "co-aodong-gf",
+    "co-liaoning-chengda-gf",
+    "co-zs-utility-gf"
+   ],
+   "source_ids": [
+    "S001",
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c2",
+   "text": "广发证券2026H1营收268.83亿(+74.59%)、归母净利116.52亿(+80.10%)，业绩爆发。",
+   "kind": "fact",
+   "sources": [
+    "S004"
+   ],
+   "entity_ids": [
+    "co-gf-sec"
+   ],
+   "source_ids": [
+    "S004"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c3",
+   "text": "广发证券PB约1.02（2026-11-20），是影子股折价链条的锚点资产。",
+   "kind": "fact",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-gf-sec"
+   ],
+   "source_ids": [
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

@@ -1,0 +1,509 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "辽宁成大股份有限公司 资本网络调查",
+  "subtitle": "广发三剑客之一：持广发12.4%+成大生物54.67%，折价最深124%",
+  "root_id": "co-liaoning-chengda",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "辽宁成大(600739.SH)是广发证券第三大股东(12.4%)，广发三剑客之一。持广发179亿/自身145亿=124%，折价最深。核心资产为广发证券12.4%+成大生物54.67%（疫苗子公司）。辽宁国资委为实控人，辽宁成大集团持11.11%为控股股东。2025年报已披露，董事长徐飚。PB约0.47。",
+  "core_ids": [
+   "co-liaoning-chengda",
+   "co-gf-sec",
+   "co-chengda-bio"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-liaoning-chengda",
+   "name": "辽宁成大股份有限公司",
+   "short_name": "辽宁成大",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600739.SH)，广发证券第三大股东(12.4%)。主业为供应链贸易+能源开发+生物制药（成大生物54.67%）。持广发179亿/自身145亿=124%，折价最深。辽宁国资委实控，辽宁成大集团持11.11%为控股股东。董事长徐飚。PB约0.47。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600739.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "控股股东",
+     "value": "辽宁成大集团11.11%（辽宁国资）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "实控人",
+     "value": "辽宁省国资委",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "董事长",
+     "value": "徐飚",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "PB",
+     "value": "0.47（2026-11-20，长期深度破净）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "持广发",
+     "value": "12.4%（12.50亿股，第三大股东）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "持成大生物",
+     "value": "54.67%（疫苗子公司，科创板上市）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "折价率",
+     "value": "持广发179亿/自身145亿=124%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-gf-sec",
+   "name": "广发证券股份有限公司",
+   "short_name": "广发证券",
+   "type": "institution",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 5,
+   "summary": "头部券商(000776.SZ/1776.HK)。辽宁成大持12.4%（第三大股东），是利润主要来源。与吉林敖东(16.01%)、中山公用(8.78%)合称「广发三剑客」。详见独立档案 000776。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "辽宁成大持股",
+     "value": "A股12.4%（12.50亿股，第三大股东）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "广发总市值",
+     "value": "约1444亿元（2026-11-20）",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-chengda-bio",
+   "name": "辽宁成大生物股份有限公司",
+   "short_name": "成大生物",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 4,
+   "summary": "辽宁成大持股54.67%的疫苗子公司，科创板上市(688739)。主营人用狂犬病疫苗等。2024年营收16.76亿(-4.22%)、归母净利3.34亿(-28.4%)。研发投入占净资产4.52%。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "688739.SH（科创板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "辽宁成大持股",
+     "value": "54.67%",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2024年营收",
+     "value": "16.76亿元（同比-4.22%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2024年归母净利",
+     "value": "3.34亿元（同比-28.4%）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-aodong",
+   "name": "吉林敖东药业集团股份有限公司",
+   "short_name": "吉林敖东",
+   "type": "institution",
+   "status": "current",
+   "cluster": "peer",
+   "importance": 3,
+   "summary": "广发三剑客对照组：持广发16.01%（第二大股东），折价率117%。详见独立档案 000623。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "持广发",
+     "value": "16.01%（第二大股东）",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-zs-utility",
+   "name": "中山公用事业集团股份有限公司",
+   "short_name": "中山公用",
+   "type": "institution",
+   "status": "current",
+   "cluster": "peer",
+   "importance": 3,
+   "summary": "广发三剑客对照组：持广发8.78%（第四大股东），折价率86%，影子属性最弱。详见独立档案 000685。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "持广发",
+     "value": "8.78%（第四大股东）",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-group-ln",
+   "name": "辽宁成大集团有限公司",
+   "short_name": "成大集团",
+   "type": "investor",
+   "status": "current",
+   "cluster": "control",
+   "importance": 3,
+   "summary": "辽宁成大控股股东，持11.11%。辽宁国资旗下。",
+   "sources": [
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "11.11%（控股股东）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-chengda-gf",
+   "from": "co-liaoning-chengda",
+   "to": "co-gf-sec",
+   "type": "investment",
+   "label": "持股12.4%（第三大股东）",
+   "percent": 12.4,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "id": "rel-chengda-bio",
+   "from": "co-liaoning-chengda",
+   "to": "co-chengda-bio",
+   "type": "ownership",
+   "label": "持股54.67%（控股，疫苗子公司）",
+   "percent": 54.67,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "id": "rel-group-chengda",
+   "from": "co-group-ln",
+   "to": "co-liaoning-chengda",
+   "type": "ownership",
+   "label": "控股11.11%（辽宁国资）",
+   "percent": 11.11,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "辽宁成大前十大股东（含广发证券、成大生物持股）",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/go.php/vCI_StockHolder/stockid/600739.phtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "辽宁成大2025年年度报告摘要（董事长徐飚、成大集团11.11%）",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600739&id=12183119",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S003",
+   "title": "广发证券估值与三剑客折价率（吉林敖东档案交叉引用，2026-11-20）",
+   "url": "#source-GF-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-deepest-discount",
+   "title": "折价最深：持广发179亿/自身145亿=124%",
+   "text": "辽宁成大是广发三剑客中折价最深的一家：持广发12.4%对应市值约179亿，而自身总市值仅145亿。持股市值已达自身市值的124%，市场按『八折买广发+白送成大生物疫苗+供应链贸易全部资产』定价。PB仅0.47，深度破净。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-liaoning-chengda",
+    "co-gf-sec"
+   ]
+  },
+  {
+   "id": "finding-soe-control",
+   "title": "辽宁国资控股——成大集团11.11%，与民企影子股对照",
+   "text": "辽宁成大由辽宁成大集团(11.11%)控股，实控人为辽宁省国资委。与吉林敖东（管理层集体控股）、中山公用（中山投控48.73%国资控股）不同，成大是国资直接控股的影子股，控制权稳定但治理结构不同。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-liaoning-chengda"
+   ]
+  },
+  {
+   "id": "finding-bio-subsidiary",
+   "title": "成大生物54.67%——疫苗子公司提供第二资产支柱",
+   "text": "辽宁成大持股54.67%的成大生物(688739.SH)是科创板疫苗公司，2024年营收16.76亿、归母净利3.34亿。成大生物提供除广发外的第二资产支柱，但体量远小于广发持仓。研发投入占净资产4.52%。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "entity_ids": [
+    "co-liaoning-chengda",
+    "co-chengda-bio"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1993-06-01",
+   "title": "辽宁成大成立",
+   "text": "辽宁成大股份有限公司成立，后上交所上市(600739)。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-liaoning-chengda"
+   ]
+  },
+  {
+   "date": "2015-01-01",
+   "title": "广发股权之争：中民投系欲间接控股广发",
+   "text": "中民投系资金拟通过入股辽宁成大间接控股广发证券（当时辽宁成大第一大股东），引发控制权争夺。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-liaoning-chengda",
+    "co-gf-sec"
+   ]
+  },
+  {
+   "date": "2020-05-01",
+   "title": "辽宁成大增持争第一大股东",
+   "text": "2020-05辽宁成大增持志在广发第一大股东；吉林敖东当月两次增持H股应对。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-liaoning-chengda",
+    "co-gf-sec"
+   ]
+  },
+  {
+   "date": "2025-03-01",
+   "title": "新一届董事会走马上任",
+   "text": "辽宁成大新一届董事会成立，徐飚任董事长。21世纪经济报道深度分析公司走向。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-liaoning-chengda"
+   ]
+  },
+  {
+   "date": "2026-04-25",
+   "title": "2025年年报披露",
+   "text": "辽宁成大披露2025年年度报告，董事长徐飚，成大集团持11.11%为控股股东。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-liaoning-chengda"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "总市值",
+   "value": "约145亿元",
+   "detail": "2026-11-20",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "PB",
+   "value": "0.47",
+   "detail": "深度破净",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "持广发比例",
+   "value": "12.4%",
+   "detail": "12.50亿股，第三大股东",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "持广发市值",
+   "value": "约179亿元",
+   "detail": "=自身市值124%",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "持成大生物",
+   "value": "54.67%",
+   "detail": "疫苗子公司，科创板688739",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "辽宁成大集团11.11%",
+   "detail": "辽宁国资实控",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "辽宁成大持广发证券12.4%（第三大股东），持广发市值179亿/自身市值145亿=124%，折价最深。",
+   "kind": "fact",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-liaoning-chengda",
+    "co-gf-sec"
+   ],
+   "source_ids": [
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c2",
+   "text": "辽宁成大由辽宁成大集团(11.11%)控股，实控人为辽宁省国资委。",
+   "kind": "fact",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-liaoning-chengda"
+   ],
+   "source_ids": [
+    "S002"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  },
+  {
+   "id": "c3",
+   "text": "辽宁成大持成大生物54.67%，疫苗子公司提供第二资产支柱。",
+   "kind": "fact",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-liaoning-chengda",
+    "co-chengda-bio"
+   ],
+   "source_ids": [
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": "2026-12-07",
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}
