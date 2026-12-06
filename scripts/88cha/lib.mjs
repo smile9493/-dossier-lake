@@ -48,11 +48,33 @@ export function fixMojibake(s) {
 export const stripEm = (s) => String(s || "").replace(/<\/?em>/g, "");
 export const parseJsonLoose = (t) => { try { return JSON.parse(t); } catch { return JSON.parse(fixMojibake(t)); } };
 
+// 容器重建后旧 Chromium 的 SingletonLock 可能残留（记录旧主机名-pid），导致启动报
+// "profile appears to be in use by another Chromium process on another computer"。
+// 仅当锁记录的主机名与当前主机名不同才清理；Windows 宿主不走 symlink 机制，跳过。
+function clearStaleProfileLock(dir) {
+  if (process.platform === "win32") return;
+  try {
+    const lockPath = path.join(dir, "SingletonLock");
+    let target = "";
+    try { target = fs.readlinkSync(lockPath); }
+    catch {
+      try { target = fs.readFileSync(lockPath, "utf8"); } catch { return; }
+    }
+    const host = String(target).split("-")[0];
+    if (host && host !== os.hostname()) {
+      for (const name of ["SingletonLock", "SingletonSocket", "SingletonCookie"]) {
+        try { fs.unlinkSync(path.join(dir, name)); } catch {}
+      }
+    }
+  } catch {}
+}
+
 export async function launchBrowser({ profileDir, headless = true } = {}) {
   const chrome = findChrome();
   if (!chrome) throw new Error("未找到 Chrome/Chromium，可用 CHROME_PATH 指定");
   const dir = profileDir || process.env.CHA88_PROFILE || DEFAULT_PROFILE;
   fs.mkdirSync(dir, { recursive: true });
+  clearStaleProfileLock(dir);
   const args = ["--lang=zh-CN", "--no-first-run", "--disable-dev-shm-usage",
     "--disable-blink-features=AutomationControlled", "--disable-features=Translate"];
   if (process.env.CHA88_NO_SANDBOX === "1" || process.getuid?.() === 0) args.push("--no-sandbox");
