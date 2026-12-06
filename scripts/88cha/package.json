@@ -1,0 +1,9 @@
+{
+  "name": "dossier-lake-88cha",
+  "private": true,
+  "type": "module",
+  "description": "88查企业查询 CLI（自用账号，puppeteer-core 驱动本机 Chrome）",
+  "dependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}
