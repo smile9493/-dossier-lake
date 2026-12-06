@@ -59,7 +59,7 @@ py -3 scripts/bootstrap.py --download-models # 缺模型自动下载（约 4.6GB
 **容器 sidecar（推荐，已进 `docker compose`）**：`make up` 会一并起 `cha88` 服务（node + chromium，微信扫码登录，profile 存 `data/88cha-profile`；仅绑 127.0.0.1，无鉴权不暴露局域网）
 
 ```bash
-# 打开登录页（实时预览二维码/自动检测/换码），微信扫码完成登录
+# 打开登录页：手机号+短信验证码，或微信扫码（实时预览/自动检测/换码）
 open http://127.0.0.1:8866/login
 # 查询（Windows 控制台请用 UTF-8 文件体，避免中文被按 GBK 发送）
 echo '{"q":"贵州茅台"}' > req.json && curl -X POST 127.0.0.1:8866/query -H 'Content-Type: application/json' --data-binary @req.json

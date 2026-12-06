@@ -417,7 +417,7 @@ def fengniao_query(tool: str, args_json: str = "{}") -> dict:
 
 def cha88_query(q: str, timeout: int = 120) -> dict:
     """88查（compose 服务 cha88，sidecar 无头 Chrome）：企业检索 + 企业卡片 + AI 概览。
-    登录（微信扫码）见 http://<宿主>:8866/login 登录页，登录态存 data/88cha-profile 卷；
+    登录（手机号+验证码 或 微信扫码）见 http://<宿主>:8866/login 登录页，登录态存 data/88cha-profile 卷；
     未登录也能查基础信息。"""
     base = (secret("CHA88_URL") or os.environ.get("CHA88_URL") or "http://cha88:8866").rstrip("/")
     body = json.dumps({"q": q}).encode("utf-8")

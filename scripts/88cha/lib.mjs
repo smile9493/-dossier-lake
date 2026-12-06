@@ -182,6 +182,114 @@ export async function queryOne(page, cap, q) {
   };
 }
 
+// ── 88查 passport 登录页（手机登录 / 扫码登录 两个 tab）──
+export const PASSPORT_URL =
+  "https://passport.88cha.com/havanaone/login/login.htm?bizName=cbu_88cha&bizEntrance=cbu_88cha_pc&returnUrl=" +
+  encodeURIComponent("https://88cha.com/search");
+
+export async function openLoginPage(page) {
+  await page.goto(PASSPORT_URL, { waitUntil: "networkidle2", timeout: 45000 });
+  await sleep(1500);
+  return { ok: true, url: page.url() };
+}
+
+// 按可见文本点击（登录页 tab/按钮）
+export async function clickText(page, text) {
+  return page.evaluate((t) => {
+    const els = [...document.querySelectorAll("div,span,a,button,li")]
+      .filter((e) => (e.innerText || "").trim() === t && e.children.length < 2);
+    const hit = els[els.length - 1];
+    if (!hit) return false;
+    hit.click();
+    return true;
+  }, text);
+}
+
+async function fillByPlaceholder(page, placeholder, value) {
+  const el = await page.$(`input[placeholder="${placeholder}"]`);
+  if (!el) return false;
+  await el.click({ clickCount: 3 });
+  await page.keyboard.press("Backspace");
+  await el.type(String(value), { delay: 30 });
+  return true;
+}
+
+// 手机登录：填手机号 + 点「获取验证码」（可能触发阿里滑块，返回 captcha 提示）
+export async function sendSms(page, phone) {
+  await clickText(page, "手机登录");
+  await sleep(500);
+  if (!(await fillByPlaceholder(page, "请输入手机号", phone))) {
+    return { ok: false, error: "找不到手机号输入框" };
+  }
+  const clicked = await clickText(page, "获取验证码");
+  await sleep(1500);
+  const captcha = await page.evaluate(() => {
+    const t = document.body.innerText || "";
+    return /滑块|拖动|安全验证|人机验证/.test(t) ||
+      !!document.querySelector("#nocaptcha, [id*=nocaptcha], iframe[src*=punish], iframe[src*=captcha]");
+  });
+  return { ok: clicked && !captcha, captcha: captcha || undefined,
+           error: captcha ? "触发安全验证，需人工处理" : (clicked ? undefined : "找不到「获取验证码」按钮") };
+}
+
+// 填验证码 → 勾协议 → 提交登录 → 回 88cha.com 复核
+export async function submitSms(page, cap, code) {
+  if (!(await fillByPlaceholder(page, "请输入验证码", code))) {
+    return { ok: false, logged_in: false, error: "找不到验证码输入框" };
+  }
+  await page.evaluate(() => {
+    const cb = document.querySelector('input[type="checkbox"]');
+    if (cb && !cb.checked) cb.click();
+  });
+  await clickText(page, "登录");
+  // 等跳转或登录态变化
+  const t0 = Date.now();
+  let logged = false;
+  while (Date.now() - t0 < 20000) {
+    await sleep(800);
+    if (cap.loggedIn === true) { logged = true; break; }
+    const u = page.url();
+    if (/88cha\.com/.test(u) && !/passport/.test(u)) { logged = true; break; }
+  }
+  // 回应用域再复核一次（触发 getuseraccount）
+  await page.goto(BASE + "/search", { waitUntil: "networkidle2", timeout: 45000 }).catch(() => {});
+  await waitFor(() => cap.loggedIn !== null, 10000);
+  logged = !!cap.loggedIn;
+  return { ok: true, logged_in: logged,
+           error: logged ? undefined : "未检测到登录成功（可能是验证码错误或还需手机端确认）" };
+}
+
+// 切到「扫码登录」tab
+export async function showQrTab(page) {
+  await clickText(page, "手机登录"); // 确保在登录页默认态
+  await sleep(300);
+  return clickText(page, "扫码登录");
+}
+
+// 登录页截图：优先裁剪到二维码附近（扫码 tab），否则回退整页
+export async function screenshotLogin(page) {
+  try {
+    const box = await page.evaluate(() => {
+      const imgs = [...document.querySelectorAll("img")]
+        .filter((i) => i.offsetParent && i.width >= 120 && i.height >= 120);
+      const img = imgs.find((i) => /passport|qr|login/i.test(i.src || "")) || imgs[0];
+      if (!img) return null;
+      const r = img.getBoundingClientRect();
+      return { x: r.x, y: r.y, w: r.width, h: r.height };
+    });
+    if (!box) return await page.screenshot({ type: "png" });
+    const padX = 70, padTop = 110, padBottom = 80;
+    const vp = page.viewport() || { width: 1440, height: 900 };
+    const x = Math.max(0, box.x - padX);
+    const y = Math.max(0, box.y - padTop);
+    const width = Math.max(1, Math.min(box.w + padX * 2, vp.width - x));
+    const height = Math.max(1, Math.min(box.h + padTop + padBottom, vp.height - y));
+    return await page.screenshot({ type: "png", clip: { x, y, width, height } });
+  } catch {
+    return null;
+  }
+}
+
 // 登录弹层仍在时，只截 iframe 区域（用于登录页实时预览，不重新导航）
 export async function captureLoginFrame(page) {
   const frame = await page.$("iframe[src*='passport.88cha.com']").catch(() => null);
