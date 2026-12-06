@@ -1024,14 +1024,14 @@
   {
    "id": "S-MINE-601000-KUAICHA",
    "title": "快查 股东穿透+对外投资(2026-12-03)",
-   "url": "open.kuaicha365.com",
+   "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
   },
   {
    "id": "S-MINE-601000-KUAICHA-P23",
    "title": "快查 对外投资p2/p3+股东p2/p3(2026-12-03)",
-   "url": "open.kuaicha365.com",
+   "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
   }
