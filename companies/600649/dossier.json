@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "上海城投控股股份有限公司 资本网络调查",
+  "subtitle": "西部证券10.26%+恒润股份29%——PB 0.40低PB但股息弱",
+  "root_id": "co-ctkg",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "城投控股(600649.SH)持西部证券10.26%+恒润股份29%，PB 0.40（深度破净）。2025年每股净资产8.41，营收8.53亿(-63.55%)、净利726.65万(-69.20%)。上海国资为实控人。低PB但股息弱，地产+股权投资型。",
+  "core_ids": [
+   "co-ctkg"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-ctkg",
+   "name": "上海城投控股股份有限公司",
+   "short_name": "城投控股",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600649.SH)，持西部证券10.26%+恒润股份29%。2025年每股净资产8.41，营收8.53亿(-63.55%)、净利726.65万(-69.20%)。PB 0.40深度破净。上海国资为实控人。低PB但股息弱，地产+股权投资型。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600649.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "PB",
+     "value": "0.40（2026-11-20，深度破净）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "8.41元（2025年报）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "8.53亿元（同比-63.55%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年净利",
+     "value": "726.65万元（同比-69.20%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "持西部证券",
+     "value": "10.26%",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "持恒润股份",
+     "value": "29%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "城投控股2025年年度报告摘要",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600649&id=12034058",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "城投控股2025年财务数据：每股净资产8.41、营收8.53亿-63.55%、净利726.65万-69.20%",
+   "url": "https://q.stock.sohu.com/cn/600649/index.shtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S003",
+   "title": "城投控股PB与持股（用户提供，2026-11-20）",
+   "url": "#source-CT-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-low-pb",
+   "title": "PB 0.40深度破净——低PB但股息弱",
+   "text": "城投控股PB仅0.40，每股净资产8.41元，但2025年营收8.53亿(-63.55%)、净利726.65万(-69.20%)，盈利能力极弱。持西部证券10.26%+恒润股份29%提供股权价值，但主业地产拖累。低PB+弱盈利+弱股息，影子股属性偏弱。",
+   "sources": [
+    "S002",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-ctkg"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-28",
+   "title": "2025年年报披露",
+   "text": "城投控股披露2025年年报：每股净资产8.41，营收8.53亿(-63.55%)、净利726.65万(-69.20%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-ctkg"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "PB",
+   "value": "0.40",
+   "detail": "2026-11-20，深度破净",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "8.41元",
+   "detail": "2025年报",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年营收",
+   "value": "8.53亿元",
+   "detail": "同比-63.55%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年净利",
+   "value": "726.65万元",
+   "detail": "同比-69.20%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "持西部证券",
+   "value": "10.26%",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "持恒润股份",
+   "value": "29%",
+   "sources": [
+    "S003"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "城投控股持西部证券10.26%+恒润股份29%，PB 0.40，2025年每股净资产8.41、营收8.53亿(-63.55%)、净利726.65万(-69.20%)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-ctkg"
+   ],
+   "source_ids": [
+    "S002",
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

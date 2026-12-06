@@ -1,0 +1,230 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "华电国际电力股份有限公司 资本网络调查",
+  "subtitle": "华电新能26.78%——公用事业型持股，防御属性",
+  "root_id": "co-huadian",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "华电国际(600027.SH)是华电新能(600930.SH)控股股东，持26.78%。2025年营收1260亿(-10.9%)、归母净利60.70亿(+1.4%)，每股净资产4.361。电力主业公用事业型，华电新能新能源子公司提供第二增长曲线。央企华电集团为实控人。",
+  "core_ids": [
+   "co-huadian",
+   "co-huadian-xinneng"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-huadian",
+   "name": "华电国际电力股份有限公司",
+   "short_name": "华电国际",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600027.SH)，华电新能控股股东(26.78%)。2025年营收1260亿(-10.9%)、归母净利60.70亿(+1.4%)，每股净资产4.361。电力主业公用事业型，防御属性强。华电集团为实控人(央企)。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600027.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "实控人",
+     "value": "中国华电集团（央企）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "1260亿元（同比-10.9%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "60.70亿元（同比+1.4%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "4.361元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "持华电新能",
+     "value": "26.78%（控股股东）",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-huadian-xinneng",
+   "name": "华电新能源集团股份有限公司",
+   "short_name": "华电新能",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 4,
+   "summary": "上交所主板(600930.SH)，华电国际持26.78%为控股股东。新能源发电平台，风电/光伏。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600930.SH（上交所主板）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "华电国际持股",
+     "value": "26.78%（控股股东）",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-huadian-xinneng",
+   "from": "co-huadian",
+   "to": "co-huadian-xinneng",
+   "type": "ownership",
+   "label": "持股26.78%（控股，新能源子公司）",
+   "percent": 26.78,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "华电国际2025年年度报告摘要",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600027&id=12025248",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "华电国际2025年年报：营收1260亿-10.9%、归母净利60.70亿+1.4%",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202604011820936560_1.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S003",
+   "title": "华电新能持股比例（用户提供，2026-11-20）",
+   "url": "#source-HD-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-xinneng-control",
+   "title": "持华电新能26.78%——新能源子公司第二增长曲线",
+   "text": "华电国际持华电新能(600930)26.78%为控股股东。华电新能为新能源发电平台(风电/光伏)，提供传统电力主业外的第二增长曲线。华电国际2025年营收1260亿(-10.9%)但归母净利60.70亿(+1.4%)，新能源并表增厚利润。",
+   "sources": [
+    "S002",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-huadian",
+    "co-huadian-xinneng"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-27",
+   "title": "2025年年报披露",
+   "text": "华电国际披露2025年年报：营收1260亿(-10.9%)、归母净利60.70亿(+1.4%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-huadian"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "1260亿元",
+   "detail": "同比-10.9%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "60.70亿元",
+   "detail": "同比+1.4%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "4.361元",
+   "detail": "2025年报",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "持华电新能",
+   "value": "26.78%",
+   "detail": "控股，新能源子公司600930",
+   "sources": [
+    "S003"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "华电国际持华电新能(600930)26.78%为控股股东，2025年营收1260亿(-10.9%)、归母净利60.70亿(+1.4%)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-huadian",
+    "co-huadian-xinneng"
+   ],
+   "source_ids": [
+    "S002",
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

@@ -1,0 +1,91 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国宝安集团股份有限公司 资本网络调查",
+  "subtitle": "贝特瑞42.15%+马应龙29.27%——投资控股型，新能源+医药双平台",
+  "root_id": "co-baoan",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "中国宝安(000009.SZ)持贝特瑞(835185.BJ)42.15%+马应龙(600993.SH)29.27%，投资控股型。2025三季报营收168.12亿(+14.87%)、归母净利2.83亿(-26.51%)。贝特瑞为北交所锂电负极龙头，马应龙为医药(痔疮药)龙头。无实控人(股权分散)。",
+  "core_ids": ["co-baoan","co-btr","co-myl"],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-baoan",
+   "name": "中国宝安集团股份有限公司",
+   "short_name": "中国宝安",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000009.SZ)，持贝特瑞42.15%+马应龙29.27%。2025三季报营收168.12亿(+14.87%)、归母净利2.83亿(-26.51%)。投资控股型。贝特瑞为北交所锂电负极龙头，马应龙为医药龙头。无实控人(股权分散)。",
+   "sources": ["S001","S002","S003"],
+   "fields": [
+    {"label":"证券代码","value":"000009.SZ（深交所主板）","sources":["S001"]},
+    {"label":"2025三季报营收","value":"168.12亿元（同比+14.87%）","sources":["S002"]},
+    {"label":"2025三季报归母净利","value":"2.83亿元（同比-26.51%）","sources":["S002"]},
+    {"label":"持贝特瑞","value":"42.15%（控股股东）","sources":["S003"]},
+    {"label":"持马应龙","value":"29.27%（第一大股东）","sources":["S003"]}
+   ]
+  },
+  {
+   "id": "co-btr",
+   "name": "贝特瑞新材料集团股份有限公司",
+   "short_name": "贝特瑞",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 5,
+   "summary": "北交所(835185.BJ)锂电负极材料龙头。中国宝安持42.15%为控股股东。2025半年报每股净资产11.01。",
+   "sources": ["S003"],
+   "fields": [
+    {"label":"证券代码","value":"835185.BJ（北交所）","sources":["S003"]},
+    {"label":"中国宝安持股","value":"42.15%（控股股东）","sources":["S003"]},
+    {"label":"每股净资产","value":"11.01元","sources":["S003"]}
+   ]
+  },
+  {
+   "id": "co-myl",
+   "name": "马应龙药业集团股份有限公司",
+   "short_name": "马应龙",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 4,
+   "summary": "上交所主板(600993.SH)痔疮药龙头。中国宝安持29.27%为第一大股东。",
+   "sources": ["S003"],
+   "fields": [
+    {"label":"证券代码","value":"600993.SH（上交所主板）","sources":["S003"]},
+    {"label":"中国宝安持股","value":"29.27%（第一大股东）","sources":["S003"]}
+   ]
+  }
+ ],
+ "relationships": [
+  {"id":"rel-baoan-btr","from":"co-baoan","to":"co-btr","type":"ownership","label":"持股42.15%（控股，锂电负极）","percent":42.15,"status":"current","nature":"capital","sources":["S003"]},
+  {"id":"rel-baoan-myl","from":"co-baoan","to":"co-myl","type":"ownership","label":"持股29.27%（第一大股东，医药）","percent":29.27,"status":"current","nature":"capital","sources":["S003"]}
+ ],
+ "sources": [
+  {"id":"S001","title":"中国宝安2025年半年度报告摘要","url":"https://cj.sina.cn/articles/view/5570287027/14c03d5b302001iemc","kind":"official","observed_at":"2026-12-07"},
+  {"id":"S002","title":"中国宝安2025年三季报：营收168.12亿+14.87%、归母净利2.83亿-26.51%","url":"https://m.jiemian.com/article/13572762.html","kind":"official","observed_at":"2026-12-07"},
+  {"id":"S003","title":"贝特瑞/马应龙持股情况（中国宝安持贝特瑞42.15%/马应龙29.27%，用户提供+搜狐交叉）","url":"https://q.stock.sohu.com/cn/835185/zygd_2.shtml","kind":"registry","observed_at":"2026-12-07"}
+ ],
+ "findings": [
+  {"id":"finding-dual-platform","title":"贝特瑞42.15%+马应龙29.27%——新能源+医药双平台投资控股","text":"中国宝安持贝特瑞(835185)42.15%为控股股东(锂电负极龙头)+马应龙(600993)29.27%为第一大股东(痔疮药龙头)。『新能源+医药』双平台投资控股型。2025三季报归母净利2.83亿(-26.51%)，利润波动大。","sources":["S002","S003"],"entity_ids":["co-baoan","co-btr","co-myl"]}
+ ],
+ "timeline": [
+  {"date":"2025-10-31","title":"2025年三季报披露","text":"中国宝安发布2025年三季报：营收168.12亿(+14.87%)、归母净利2.83亿(-26.51%)。","sources":["S002"],"entity_ids":["co-baoan"]}
+ ],
+ "metrics": [
+  {"label":"2025三季报营收","value":"168.12亿元","detail":"同比+14.87%","sources":["S002"]},
+  {"label":"2025三季报归母净利","value":"2.83亿元","detail":"同比-26.51%","sources":["S002"]},
+  {"label":"持贝特瑞","value":"42.15%","detail":"控股，北交所835185","sources":["S003"]},
+  {"label":"持马应龙","value":"29.27%","detail":"第一大股东，600993","sources":["S003"]}
+ ],
+ "claims": [
+  {"id":"c1","text":"中国宝安持贝特瑞(835185)42.15%(控股)+马应龙(600993)29.27%(第一大股东)，2025三季报营收168.12亿(+14.87%)、归母净利2.83亿(-26.51%)。","kind":"fact","entity_ids":["co-baoan","co-btr","co-myl"],"source_ids":["S002","S003"],"locator":"见来源","published_at":null,"effective_at":null,"as_of":"2026-12-07","accessed_at":"2026-12-07","evidence":[]}
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

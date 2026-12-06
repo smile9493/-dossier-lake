@@ -1,0 +1,75 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "武汉长江通信产业集团股份有限公司 资本网络调查",
+  "subtitle": "长飞光纤14.35%——资产重估型，PB 2.44非红利型",
+  "root_id": "co-yzcomm",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "长江通信(600345.SH)持长飞光纤14.35%+东湖高新3.16%，PB 2.44（资产重估型，非红利型）。2025年营收10.22亿(+10.60%)、归母净利2.19亿(+28.41%)。长飞光纤(601869.SH)为光纤光缆龙头，长江通信持14.35%为第二大股东。",
+  "core_ids": ["co-yzcomm","co-yofc"],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-yzcomm",
+   "name": "武汉长江通信产业集团股份有限公司",
+   "short_name": "长江通信",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600345.SH)，持长飞光纤14.35%+东湖高新3.16%。2025年营收10.22亿(+10.60%)、归母净利2.19亿(+28.41%)。PB 2.44，资产重估型（长飞光纤市值贡献大）。武汉国资为实控人。",
+   "sources": ["S001","S002","S003"],
+   "fields": [
+    {"label":"证券代码","value":"600345.SH（上交所主板）","sources":["S001"]},
+    {"label":"PB","value":"2.44（2026-11-20，资产重估型）","sources":["S003"]},
+    {"label":"2025年营收","value":"10.22亿元（同比+10.60%）","sources":["S002"]},
+    {"label":"2025年归母净利","value":"2.19亿元（同比+28.41%）","sources":["S002"]},
+    {"label":"持长飞光纤","value":"14.35%（第二大股东）","sources":["S002"]},
+    {"label":"持东湖高新","value":"3.16%","sources":["S002"]}
+   ]
+  },
+  {
+   "id": "co-yofc",
+   "name": "长飞光纤光缆股份有限公司",
+   "short_name": "长飞光纤",
+   "type": "company",
+   "status": "current",
+   "cluster": "capital",
+   "importance": 4,
+   "summary": "上交所主板(601869.SH)光纤光缆龙头。长江通信持14.35%为第二大股东，华信邮电持21.72%为第一大股东。",
+   "sources": ["S002"],
+   "fields": [
+    {"label":"证券代码","value":"601869.SH（上交所主板）","sources":["S002"]},
+    {"label":"长江通信持股","value":"14.35%（第二大股东）","sources":["S002"]}
+   ]
+  }
+ ],
+ "relationships": [
+  {"id":"rel-yzcomm-yofc","from":"co-yzcomm","to":"co-yofc","type":"investment","label":"持股14.35%（第二大股东）","percent":14.35,"status":"current","nature":"capital","sources":["S002"]}
+ ],
+ "sources": [
+  {"id":"S001","title":"长江通信2025年年度报告摘要","url":"https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600345&id=12217491","kind":"official","observed_at":"2026-12-07"},
+  {"id":"S002","title":"长江通信2025年年度报告：持长飞光纤14.35%、营收10.22亿+10.60%、归母净利2.19亿+28.41%","url":"https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600345&id=12217505","kind":"official","observed_at":"2026-12-07"},
+  {"id":"S003","title":"长江通信PB（用户提供，2026-11-20）","url":"#source-YZ-VALUATION","kind":"registry","observed_at":"2026-12-07"}
+ ],
+ "findings": [
+  {"id":"finding-yofc-asset","title":"持长飞光纤14.35%——资产重估型，PB 2.44非红利型","text":"长江通信持长飞光纤(601869)14.35%为第二大股东。长飞光纤是光纤光缆龙头，市值贡献大，使长江通信PB 2.44（资产重估型），与雅戈尔/敖东等PB<1的红利型影子股不同。2025年归母净利2.19亿(+28.41%)，第二增长曲线有望驱动全年业绩。","sources":["S002","S003"],"entity_ids":["co-yzcomm","co-yofc"]}
+ ],
+ "timeline": [
+  {"date":"2026-04-28","title":"2025年年报披露","text":"长江通信披露2025年年报：营收10.22亿(+10.60%)、归母净利2.19亿(+28.41%)，持长飞光纤14.35%。","sources":["S002"],"entity_ids":["co-yzcomm"]}
+ ],
+ "metrics": [
+  {"label":"PB","value":"2.44","detail":"2026-11-20，资产重估型","sources":["S003"]},
+  {"label":"2025年营收","value":"10.22亿元","detail":"同比+10.60%","sources":["S002"]},
+  {"label":"2025年归母净利","value":"2.19亿元","detail":"同比+28.41%","sources":["S002"]},
+  {"label":"持长飞光纤","value":"14.35%","detail":"第二大股东，601869","sources":["S002"]}
+ ],
+ "claims": [
+  {"id":"c1","text":"长江通信持长飞光纤14.35%(第二大股东)+东湖高新3.16%，PB 2.44，2025年营收10.22亿(+10.60%)、归母净利2.19亿(+28.41%)。","kind":"fact","entity_ids":["co-yzcomm","co-yofc"],"source_ids":["S002","S003"],"locator":"见来源","published_at":null,"effective_at":null,"as_of":"2026-12-07","accessed_at":"2026-12-07","evidence":[]}
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

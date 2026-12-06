@@ -1,0 +1,230 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "上海市北高新股份有限公司 资本网络调查",
+  "subtitle": "数据港32.98%——园区+数据资产，上海国资",
+  "root_id": "co-shibei",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "市北高新(600604.SH)持数据港(603881.SH)32.98%（市北集团持45.08%为控股股东）。2025年营收16.78亿(+105.74%)，但净利-2.40亿(亏损)。园区开发+数据中心资产，上海国资为实控人。数据港为IDC龙头，市北高新持32.98%为第一大股东。",
+  "core_ids": [
+   "co-shibei",
+   "co-dataport"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-shibei",
+   "name": "上海市北高新股份有限公司",
+   "short_name": "市北高新",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600604.SH)，持数据港32.98%。2025年营收16.78亿(+105.74%)，净利-2.40亿(亏损)。园区开发+数据中心资产。上海国资为实控人，市北集团持45.08%为控股股东。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600604.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "控股股东",
+     "value": "市北集团45.08%（上海国资）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "16.78亿元（同比+105.74%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年净利",
+     "value": "-2.40亿元（亏损）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "持数据港",
+     "value": "32.98%（第一大股东）",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-dataport",
+   "name": "上海数据港股份有限公司",
+   "short_name": "数据港",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 4,
+   "summary": "上交所主板(603881.SH)IDC数据中心龙头。市北高新持32.98%为第一大股东。2025年每股净资产3.92。",
+   "sources": [
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "603881.SH（上交所主板）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "市北高新持股",
+     "value": "32.98%（第一大股东）",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "3.92元",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "rel-shibei-dataport",
+   "from": "co-shibei",
+   "to": "co-dataport",
+   "type": "ownership",
+   "label": "持股32.98%（第一大股东，IDC）",
+   "percent": 32.98,
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S003"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "市北高新2025年半年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600604&id=12515417",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "市北高新2025年财务数据：营收16.78亿+105.74%、净利-2.40亿",
+   "url": "https://q.stock.sohu.com/cn/600604/index.shtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S003",
+   "title": "数据港2025年年报摘要：市北高新持32.98%为第一大股东",
+   "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260417/18363066545d4e39b091a7b2a5e60461.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-dataport-asset",
+   "title": "持数据港32.98%——园区+数据资产，上海国资",
+   "text": "市北高新持数据港(603881)32.98%为第一大股东。数据港为IDC数据中心龙头，市北高新通过数据港获得数据资产价值。2025年市北高新营收16.78亿(+105.74%)但净利-2.40亿(亏损)，园区开发拖累。数据港每股净资产3.92，提供资产重估逻辑。",
+   "sources": [
+    "S002",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-shibei",
+    "co-dataport"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-18",
+   "title": "数据港2025年年报披露",
+   "text": "数据港披露2025年年报：市北高新持32.98%为第一大股东。",
+   "sources": [
+    "S003"
+   ],
+   "entity_ids": [
+    "co-shibei",
+    "co-dataport"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "16.78亿元",
+   "detail": "同比+105.74%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年净利",
+   "value": "-2.40亿元",
+   "detail": "亏损",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "持数据港",
+   "value": "32.98%",
+   "detail": "第一大股东，603881",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "数据港每股净资产",
+   "value": "3.92元",
+   "sources": [
+    "S003"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "市北高新持数据港(603881)32.98%(第一大股东)，2025年营收16.78亿(+105.74%)、净利-2.40亿(亏损)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-shibei",
+    "co-dataport"
+   ],
+   "source_ids": [
+    "S002",
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

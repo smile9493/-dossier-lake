@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "苏州新区高新技术产业股份有限公司 资本网络调查",
+  "subtitle": "苏州银行3.25%+赛伍技术26.51%——地方国资+产业投资",
+  "root_id": "co-suzhou-gx",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "苏州高新(600736.SH)持苏州银行3.25%+赛伍技术26.51%，地方国资+产业投资型。2025年营收5.35亿、净利2528.57万。2026前三季净利5.05亿(+81.41%)。苏州国资为实控人。赛伍技术(603212)为光伏材料子公司，苏州银行为城商行参股。",
+  "core_ids": [
+   "co-suzhou-gx"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-suzhou-gx",
+   "name": "苏州新区高新技术产业股份有限公司",
+   "short_name": "苏州高新",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600736.SH)，持苏州银行3.25%+赛伍技术26.51%。2025年营收5.35亿、净利2528.57万。2026前三季净利5.05亿(+81.41%)。苏州国资为实控人。地方国资+产业投资型。",
+   "sources": [
+    "S001",
+    "S002",
+    "S003"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600736.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "实控人",
+     "value": "苏州国资委",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "5.35亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年净利",
+     "value": "2528.57万元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2026前三季净利",
+     "value": "5.05亿元（同比+81.41%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "持苏州银行",
+     "value": "3.25%",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "label": "持赛伍技术",
+     "value": "26.51%",
+     "sources": [
+      "S003"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "苏州高新2025年年度报告摘要",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600736&id=12216791",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "苏州高新2025年财务数据与2026前三季净利5.05亿+81.41%",
+   "url": "https://quote.eastmoney.com/sh600736.html",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S003",
+   "title": "苏州高新持股（用户提供，2026-11-20）",
+   "url": "#source-SZ-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "finding-dual-hold",
+   "title": "苏州银行3.25%+赛伍技术26.51%——地方国资+产业投资",
+   "text": "苏州高新持苏州银行3.25%(城商行参股)+赛伍技术26.51%(光伏材料子公司603212)。地方国资+产业投资型。2026前三季净利5.05亿(+81.41%)，利润大增主因投资收益+园区开发放量。",
+   "sources": [
+    "S002",
+    "S003"
+   ],
+   "entity_ids": [
+    "co-suzhou-gx"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-28",
+   "title": "2025年年报披露",
+   "text": "苏州高新披露2025年年报：营收5.35亿、净利2528.57万。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-suzhou-gx"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "5.35亿元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年净利",
+   "value": "2528.57万元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2026前三季净利",
+   "value": "5.05亿元",
+   "detail": "同比+81.41%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "持苏州银行",
+   "value": "3.25%",
+   "sources": [
+    "S003"
+   ]
+  },
+  {
+   "label": "持赛伍技术",
+   "value": "26.51%",
+   "sources": [
+    "S003"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "苏州高新持苏州银行3.25%+赛伍技术26.51%，2025年营收5.35亿、净利2528.57万，2026前三季净利5.05亿(+81.41%)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-suzhou-gx"
+   ],
+   "source_ids": [
+    "S002",
+    "S003"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

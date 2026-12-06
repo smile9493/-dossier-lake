@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "大族激光科技产业集团股份有限公司 资本网络调查",
+  "subtitle": "大族数控72.77%——科技型控股，激光装备龙头",
+  "root_id": "co-hans",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "大族激光(002008.SZ)持大族数控72.77%（2026-06-30），科技型控股。2025年营收187.59亿(+27.00%)、归母净利11.90亿(-29.77%)，每股净资产18.29(2025年报)/25.55(2026Q3)。激光装备龙头，大族数控(301200.SZ)为PCB钻孔设备子公司。",
+  "core_ids": ["co-hans","co-hans-cnc"],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-hans",
+   "name": "大族激光科技产业集团股份有限公司",
+   "short_name": "大族激光",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(002008.SZ)，持大族数控72.77%。2025年营收187.59亿(+27.00%)、归母净利11.90亿(-29.77%)，每股净资产18.29(2025)/25.55(2026Q3)。激光装备龙头，大族数控为PCB钻孔设备子公司。",
+   "sources": ["S001","S002","S003"],
+   "fields": [
+    {"label":"证券代码","value":"002008.SZ（深交所主板）","sources":["S001"]},
+    {"label":"2025年营收","value":"187.59亿元（同比+27.00%）","sources":["S002"]},
+    {"label":"2025年归母净利","value":"11.90亿元（同比-29.77%）","sources":["S002"]},
+    {"label":"每股净资产","value":"18.29元（2025年报）/25.55元（2026Q3）","sources":["S002"]},
+    {"label":"持大族数控","value":"72.77%（2026-06-30，控股）","sources":["S003"]}
+   ]
+  },
+  {
+   "id": "co-hans-cnc",
+   "name": "深圳市大族数控科技股份有限公司",
+   "short_name": "大族数控",
+   "type": "company",
+   "status": "current",
+   "cluster": "sub",
+   "importance": 4,
+   "summary": "深交所创业板(301200.SZ)PCB钻孔设备子公司。大族激光持72.77%为控股股东。2026Q1营收高增。",
+   "sources": ["S003"],
+   "fields": [
+    {"label":"证券代码","value":"301200.SZ（创业板）","sources":["S003"]},
+    {"label":"大族激光持股","value":"72.77%（控股股东，2026-06-30）","sources":["S003"]}
+   ]
+  }
+ ],
+ "relationships": [
+  {"id":"rel-hans-cnc","from":"co-hans","to":"co-hans-cnc","type":"ownership","label":"持股72.77%（控股，PCB设备子公司）","percent":72.77,"status":"current","nature":"capital","sources":["S003"]}
+ ],
+ "sources": [
+  {"id":"S001","title":"大族激光2025年年度报告摘要","url":"https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002008&id=12103601","kind":"official","observed_at":"2026-12-07"},
+  {"id":"S002","title":"大族激光2025年净利润11.90亿同比下降29.77%，营收187.59亿+27.00%","url":"https://www.cls.cn/detail/2346636","kind":"official","observed_at":"2026-12-07"},
+  {"id":"S003","title":"大族数控前十大股东（大族激光持72.77%，2026-06-30）","url":"https://q.stock.sohu.com/cn/301200/ltgd/c671d41861e736aca83e78f903a000d2.shtml","kind":"registry","observed_at":"2026-12-07"}
+ ],
+ "findings": [
+  {"id":"finding-cnc-control","title":"持大族数控72.77%——科技型控股，激光装备+PCB设备双主业","text":"大族激光持大族数控(301200)72.77%为控股股东。大族数控为PCB钻孔设备龙头，与大族激光激光装备主业形成『激光+PCB』双主业结构。2025年大族激光营收187.59亿(+27.00%)但归母净利11.90亿(-29.77%)，增收不增利，毛利率承压。","sources":["S002","S003"],"entity_ids":["co-hans","co-hans-cnc"]}
+ ],
+ "timeline": [
+  {"date":"2026-04-17","title":"2025年年报披露","text":"大族激光披露2025年年报：营收187.59亿(+27.00%)、归母净利11.90亿(-29.77%)。","sources":["S002"],"entity_ids":["co-hans"]}
+ ],
+ "metrics": [
+  {"label":"2025年营收","value":"187.59亿元","detail":"同比+27.00%","sources":["S002"]},
+  {"label":"2025年归母净利","value":"11.90亿元","detail":"同比-29.77%","sources":["S002"]},
+  {"label":"每股净资产","value":"18.29元","detail":"2025年报","sources":["S002"]},
+  {"label":"持大族数控","value":"72.77%","detail":"控股，2026-06-30，301200","sources":["S003"]}
+ ],
+ "claims": [
+  {"id":"c1","text":"大族激光持大族数控(301200)72.77%(控股)，2025年营收187.59亿(+27.00%)、归母净利11.90亿(-29.77%)。","kind":"fact","entity_ids":["co-hans","co-hans-cnc"],"source_ids":["S002","S003"],"locator":"见来源","published_at":null,"effective_at":null,"as_of":"2026-12-07","accessed_at":"2026-12-07","evidence":[]}
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}
