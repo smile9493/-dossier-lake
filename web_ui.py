@@ -2313,7 +2313,7 @@ def config_page(request):
          "风鸟 Web 端「账户设置 > API Key」生成；MCP 里 discover(\"风鸟\") 后 call(\"fengniao\")"),
         ("爱企查 MCP", "AQC_API_KEY（服务端 .env）",
          "agent.aiqicha.com 开通；MCP 里 discover(\"企业\") 后 call(\"aqc\")"),
-        ("88查 sidecar", "http://127.0.0.1:8866/login/qr（微信扫码）",
+        ("88查 sidecar", "http://127.0.0.1:8866/login（微信扫码，自动检测）",
          "compose 服务 cha88；登录态存 data/88cha-profile；MCP 里 call(\"88cha\") 查询，未登录也能查基础信息"),
         ("企查查 QCC", "宿主 MCP 设置（OAuth）", "无需本地密钥；授权后以完整登记名/18 位代码查询"),
         ("CCTV 搜索", "CCTV_KEY（api.cctv.mba）", "该服务控制台申请/购买；可选通道"),

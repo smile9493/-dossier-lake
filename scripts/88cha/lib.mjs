@@ -182,6 +182,17 @@ export async function queryOne(page, cap, q) {
   };
 }
 
+// 登录弹层仍在时，只截 iframe 区域（用于登录页实时预览，不重新导航）
+export async function captureLoginFrame(page) {
+  const frame = await page.$("iframe[src*='passport.88cha.com']").catch(() => null);
+  if (!frame) return null;
+  try {
+    return await frame.screenshot({ type: "png" });
+  } catch {
+    return null;
+  }
+}
+
 // 打开登录弹层（passport.88cha.com iframe，微信扫码），返回二维码 PNG
 export async function openLoginQr(page) {
   await page.goto(BASE + "/search", { waitUntil: "networkidle2", timeout: 45000 }).catch(() => {});

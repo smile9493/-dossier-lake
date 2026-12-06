@@ -64,7 +64,7 @@
     { "name": "通达信 tdx-tq", "prefix": "mcp__tdx-tq__", "state": "已接入", "auth": "宿主 MCP 连本机通达信终端", "role": "A 股实时快照/板块成分/选股，资本网络下探起点", "degrade": "用 MARKET_DB 离线行情" },
     { "name": "moomoo（富途）", "prefix": "mcp__moomoo__", "state": "已接入", "auth": "宿主 MCP + moomoo OpenAPI 账号", "role": "港股/美股股东、机构持仓、实时 K 线、财报", "degrade": "港美股股东回退公开检索" },
     { "name": "风鸟 Fengniao（REST）", "prefix": "rest://fengniao", "state": "已接入", "auth": "服务端 FN_API_KEY（URL 参数 apikey）", "role": "工商/股东/董监高/对外投资/变更/风险司法（被执行/失信/限高/经营异常/严重违法/行政处罚）", "degrade": "风鸟未配 → 用爱企查 aqc/快查替代" },
-    { "name": "88查 sidecar（REST）", "prefix": "rest://cha88", "state": "已接入", "auth": "微信扫码（127.0.0.1:8866/login/qr），登录态存 data/88cha-profile", "role": "企业检索/企业卡片/AI 概览（补充源，非法定披露口径）", "degrade": "未登录仅基础信息；sidecar 未起则不可用" },
+    { "name": "88查 sidecar（REST）", "prefix": "rest://cha88", "state": "已接入", "auth": "微信扫码（127.0.0.1:8866/login 登录页），登录态存 data/88cha-profile", "role": "企业检索/企业卡片/AI 概览（补充源，非法定披露口径）", "degrade": "未登录仅基础信息；sidecar 未起则不可用" },
     { "name": "CCTV prism-search", "prefix": "mcp__cctv__", "state": "已接入", "auth": "MCP 网关 Bearer <CCTV_KEY>", "role": "实时搜索 + 回原文（search/read_page/deep_search）", "degrade": "走其它搜索通道" },
     { "name": "firecrawl", "prefix": "mcp__firecrawl__", "state": "已接入", "auth": "宿主 MCP（Firecrawl 账号或免费档）", "role": "深爬/批量抓取/crawl/map 站点结构", "degrade": "单页回退浏览器直读" },
     { "name": "本地行情库 MARKET_DB", "prefix": "local://market_db", "state": "已接入", "auth": "本地文件（ds_config 登记路径）", "role": "十大股东/财务/绩效结构化核验（离线旁证）", "degrade": "跳过行情富化，标注「无行情」" },
