@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "牧原食品股份有限公司 资本网络调查",
+  "subtitle": "MSCIA50——生猪龙头，营收1441.45亿，净利154.87亿-13.39%",
+  "root_id": "co-muyuan",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "牧原股份(002714.SZ)生猪养殖龙头。2025年营收1441.45亿(+4.49%)、归母净利154.87亿(-13.39%)，增收不增利。2025中报负责人曹治年。",
+  "core_ids": [
+   "co-muyuan"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-muyuan",
+   "name": "牧原食品股份有限公司",
+   "short_name": "牧原股份",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(002714.SZ)生猪养殖龙头。2025年营收1441.45亿(+4.49%)、归母净利154.87亿(-13.39%)，增收不增利。2025中报负责人曹治年。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "002714.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "1441.45亿元（同比+4.49%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "154.87亿元（同比-13.39%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "负责人",
+     "value": "曹治年（2025中报）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "牧原股份2025年年度报告",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002714&id=12029096",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "牧原股份2025年净利润154.87亿元同比下降13.39%",
+   "url": "https://wap.eastmoney.com/a/202603273687186214.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-muyuan",
+   "title": "生猪龙头营收1441.45亿——净利154.87亿-13.39%增收不增利",
+   "text": "牧原股份2025年营收1441.45亿(+4.49%)、归母净利154.87亿(-13.39%)，增收不增利。生猪价格下行周期利润承压。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-muyuan"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-27",
+   "title": "2025年年报披露",
+   "text": "牧原股份披露2025年年报：营收1441.45亿(+4.49%)、归母净利154.87亿(-13.39%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-muyuan"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "1441.45亿元",
+   "detail": "同比+4.49%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "154.87亿元",
+   "detail": "同比-13.39%",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "牧原股份2025年营收1441.45亿(+4.49%)、归母净利154.87亿(-13.39%)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-muyuan"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

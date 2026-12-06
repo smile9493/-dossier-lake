@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "美的集团股份有限公司 资本网络调查",
+  "subtitle": "MSCIA50——白电龙头，营收4564.52亿，净利439.45亿",
+  "root_id": "co-midea",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "美的集团(000333.SZ)白电龙头。2025年营收4564.52亿(+12.11%)、归母净利439.45亿(+14.03%)。2026H1营收2610.52亿(+3.46%)、归母净利264.46亿(+1.66%)。",
+  "core_ids": [
+   "co-midea"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-midea",
+   "name": "美的集团股份有限公司",
+   "short_name": "美的集团",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000333.SZ)白电龙头。2025年营收4564.52亿(+12.11%)、归母净利439.45亿(+14.03%)。2026H1营收2610.52亿(+3.46%)、归母净利264.46亿(+1.66%)。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000333.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "4564.52亿元（同比+12.11%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "439.45亿元（同比+14.03%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2026H1营收",
+     "value": "2610.52亿元（同比+3.46%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2026H1归母净利",
+     "value": "264.46亿元（同比+1.66%）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "美的集团2025年年度报告",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletin.php?stockid=000333&Page=3",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "美的集团2025年净利润439.45亿元同比增长14.03%",
+   "url": "https://finance.ifeng.com/c/8rvEVnwvMkC",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-midea",
+   "title": "白电龙头营收4564.52亿+12.11%——净利439.45亿+14.03%",
+   "text": "美的集团2025年营收4564.52亿(+12.11%)、归母净利439.45亿(+14.03%)。2026H1营收2610.52亿(+3.46%)、归母净利264.46亿(+1.66%)。白电龙头稳健增长。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-midea"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-30",
+   "title": "2025年年报披露",
+   "text": "美的集团披露2025年年报：营收4564.52亿(+12.11%)、归母净利439.45亿(+14.03%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-midea"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "4564.52亿元",
+   "detail": "同比+12.11%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "439.45亿元",
+   "detail": "同比+14.03%",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "美的集团2025年营收4564.52亿(+12.11%)、归母净利439.45亿(+14.03%)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-midea"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

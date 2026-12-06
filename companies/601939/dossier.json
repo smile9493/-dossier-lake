@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国建设银行股份有限公司 资本网络调查",
+  "subtitle": "富时A50——国有大行，营收7610亿，净利3398亿",
+  "root_id": "co-ccb",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "建设银行(601939.SH/0939.HK)国有大行。2025年营收7610.49亿(+1.88%)、净利润3397.90亿，每股净资产13.24。董事长张金良。",
+  "core_ids": [
+   "co-ccb"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-ccb",
+   "name": "中国建设银行股份有限公司",
+   "short_name": "建设银行",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(601939.SH)+港交所(0939.HK)国有大行。2025年营收7610.49亿(+1.88%)、净利润3397.90亿，每股净资产13.24。董事长张金良。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "601939.SH / 0939.HK",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "7610.49亿元（同比+1.88%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年净利润",
+     "value": "3397.90亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "13.24元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "董事长",
+     "value": "张金良",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "建设银行2025年年度报告摘要",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601939&id=12033783",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "建设银行2025年年度报告（董事长张金良）",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032702172_c.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-bank",
+   "title": "国有大行营收7610亿——稳健增长",
+   "text": "建设银行2025年营收7610.49亿(+1.88%)、净利润3397.90亿，每股净资产13.24。董事长张金良。国有大行稳健增长。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-ccb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-28",
+   "title": "2025年年报披露",
+   "text": "建设银行披露2025年年报：营收7610.49亿(+1.88%)、净利润3397.90亿。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-ccb"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "7610.49亿元",
+   "detail": "同比+1.88%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年净利润",
+   "value": "3397.90亿元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "13.24元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "建设银行2025年营收7610.49亿(+1.88%)、净利润3397.90亿，每股净资产13.24元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-ccb"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

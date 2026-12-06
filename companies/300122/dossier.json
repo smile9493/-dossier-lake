@@ -1,0 +1,138 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "重庆智飞生物制品股份有限公司 资本网络调查",
+  "subtitle": "MSCIA50——疫苗龙头，2025巨亏147.23亿（计提）",
+  "root_id": "co-zhifei",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "智飞生物(300122.SZ)疫苗龙头。2025年营收89.58亿(-65.61%)、归母净利-147.23亿（巨亏，上年盈利20.18亿，主因计提）。代理产品断崖。",
+  "core_ids": [
+   "co-zhifei"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-zhifei",
+   "name": "重庆智飞生物制品股份有限公司",
+   "short_name": "智飞生物",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所创业板(300122.SZ)疫苗龙头。2025年营收89.58亿(-65.61%)、归母净利-147.23亿（巨亏，上年盈利20.18亿，主因计提）。代理产品断崖。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "300122.SZ（创业板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "89.58亿元（同比-65.61%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "-147.23亿元（巨亏，上年盈利20.18亿）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "智飞生物2025年年度报告",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300122&id=12235997",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "智飞生物2025年实现营业总收入89.58亿元归母净亏损147.23亿",
+   "url": "https://wap.eastmoney.com/a/202604283721937126.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-zhifei",
+   "title": "疫苗龙头2025巨亏147.23亿——营收-65.61%",
+   "text": "智飞生物2025年营收89.58亿(-65.61%)、归母净利-147.23亿（上年盈利20.18亿），主因大额计提及代理产品（默沙东HPV疫苗）销售断崖。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zhifei"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-28",
+   "title": "2025年年报披露：巨亏",
+   "text": "智飞生物披露2025年年报：营收89.58亿(-65.61%)、归母净利-147.23亿。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zhifei"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "89.58亿元",
+   "detail": "同比-65.61%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "-147.23亿元",
+   "detail": "巨亏",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "智飞生物2025年营收89.58亿(-65.61%)、归母净利-147.23亿（巨亏）。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-zhifei"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

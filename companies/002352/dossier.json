@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "顺丰控股股份有限公司 资本网络调查",
+  "subtitle": "MSCIA50——快递龙头，营收首破3000亿，净利111.17亿",
+  "root_id": "co-sf",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "顺丰控股(002352.SZ)快递龙头。2025年营收3082.27亿(+8.37%)首破3000亿、归母净利111.17亿(+9.31%)，每10股派4.3元。时效快递1310.5亿(+7.2%)。实控人王卫。",
+  "core_ids": [
+   "co-sf"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-sf",
+   "name": "顺丰控股股份有限公司",
+   "short_name": "顺丰控股",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(002352.SZ)快递龙头。2025年营收3082.27亿(+8.37%)首破3000亿、归母净利111.17亿(+9.31%)，每10股派4.3元。时效快递1310.5亿(+7.2%)。实控人王卫。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "002352.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "3082.27亿元（同比+8.37%，首破3000亿）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "111.17亿元（同比+9.31%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "时效快递",
+     "value": "1310.5亿元（同比+7.2%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派4.3元（含税）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "实控人",
+     "value": "王卫（明德控股为母公司）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "顺丰控股2025年年度报告",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002352&id=12042946",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "顺丰控股2025年净利润同比+9.31%拟10派4.3元",
+   "url": "https://wap.eastmoney.com/a/202603303689001132.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-sf",
+   "title": "营收首破3000亿、净利111.17亿+9.31%——快递龙头",
+   "text": "顺丰控股2025年营收3082.27亿(+8.37%)首破3000亿、归母净利111.17亿(+9.31%)，每10股派4.3元。时效快递1310.5亿(+7.2%)。实控人王卫。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-sf"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-31",
+   "title": "2025年年报披露",
+   "text": "顺丰控股披露2025年年报：营收3082.27亿(+8.37%)、归母净利111.17亿(+9.31%)，每10股派4.3元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-sf"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "3082.27亿元",
+   "detail": "同比+8.37%，首破3000亿",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "111.17亿元",
+   "detail": "同比+9.31%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派4.3元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "顺丰控股2025年营收3082.27亿(+8.37%)、归母净利111.17亿(+9.31%)，每10股派4.3元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-sf"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

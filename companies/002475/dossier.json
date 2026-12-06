@@ -1,0 +1,130 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "立讯精密工业股份有限公司 资本网络调查",
+  "subtitle": "富时A50——消费电子龙头，A+H上市",
+  "root_id": "co-luxshare",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "立讯精密(002475.SZ/2475.HK)消费电子龙头。2025年归母净利78.43亿（2024年66.44亿）。负责人王来春。消费电子+通信数据中心+汽车+医疗。",
+  "core_ids": [
+   "co-luxshare"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-luxshare",
+   "name": "立讯精密工业股份有限公司",
+   "short_name": "立讯精密",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(002475.SZ)+港交所(2475.HK)消费电子龙头。2025年归母净利78.43亿(2024年66.44亿)。负责人王来春。消费电子+通信数据中心+汽车+医疗。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "002475.SZ / 2475.HK",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "78.43亿元（2024年66.44亿元）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "负责人",
+     "value": "王来春",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "立讯精密2025年年度报告",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002475&id=12091103",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "立讯精密H股上市文件：2025年净利润78.43亿元",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082401865_c.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-luxshare",
+   "title": "消费电子龙头净利78.43亿——A+H双平台",
+   "text": "立讯精密2025年归母净利78.43亿(2024年66.44亿)，消费电子+通信数据中心+汽车+医疗多领域。负责人王来春。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-luxshare"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-08-24",
+   "title": "H股上市披露",
+   "text": "立讯精密H股(2475.HK)上市文件披露：2025年净利润78.43亿元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-luxshare"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年归母净利",
+   "value": "78.43亿元",
+   "detail": "2024年66.44亿元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "立讯精密2025年归母净利78.43亿元（2024年66.44亿元）。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-luxshare"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

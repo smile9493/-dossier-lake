@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "京沪高速铁路股份有限公司 资本网络调查",
+  "subtitle": "富时A50——高铁龙头，营收430.62亿，净利131.72亿",
+  "root_id": "co-jhgt",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "京沪高铁(601816.SH)高铁运营龙头。2025年营收430.62亿(+2.15%)、归母净利131.72亿(+3.16%)，EPS 0.269，每股净资产4.23。每10股派0.954元。负责人刘洪润。",
+  "core_ids": [
+   "co-jhgt"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-jhgt",
+   "name": "京沪高速铁路股份有限公司",
+   "short_name": "京沪高铁",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(601816.SH)高铁运营龙头。2025年营收430.62亿(+2.15%)、归母净利131.72亿(+3.16%)，EPS 0.269，每股净资产4.23。每10股派0.954元。负责人刘洪润。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "601816.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "430.62亿元（同比+2.15%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "131.72亿元（同比+3.16%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "EPS",
+     "value": "0.269元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "4.23元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派0.954元（含税）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "负责人",
+     "value": "刘洪润",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "京沪高铁2025年年度报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225132016.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "京沪高铁2025年净利润同比+3.16%拟10派0.954元",
+   "url": "https://stcn.com/article/detail/3767706.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-rail",
+   "title": "高铁龙头营收430.62亿——稳健分红",
+   "text": "京沪高铁2025年营收430.62亿(+2.15%)、归母净利131.72亿(+3.16%)，EPS 0.269，每股净资产4.23，每10股派0.954元。高铁运营龙头，稳健分红。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-jhgt"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-21",
+   "title": "2025年年报披露",
+   "text": "京沪高铁披露2025年年报：营收430.62亿(+2.15%)、归母净利131.72亿(+3.16%)，每10股派0.954元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-jhgt"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "430.62亿元",
+   "detail": "同比+2.15%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "131.72亿元",
+   "detail": "同比+3.16%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派0.954元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "京沪高铁2025年营收430.62亿(+2.15%)、归母净利131.72亿(+3.16%)，每10股派0.954元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-jhgt"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

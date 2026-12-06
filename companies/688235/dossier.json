@@ -1,0 +1,138 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "百济神州有限公司 资本网络调查",
+  "subtitle": "富时A50——创新药龙头，2025首次盈利14.61亿",
+  "root_id": "co-beigene",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "百济神州(688235.SH/6160.HK/OBG.US)创新药龙头。2025年营收382.25亿(+40.46%)、净利润14.61亿（上市以来首次盈利，上年亏损49.78亿）。",
+  "core_ids": [
+   "co-beigene"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-beigene",
+   "name": "百济神州有限公司",
+   "short_name": "百济神州",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所科创板(688235.SH)+港交所(6160.HK)+纳斯达克(OGN.US)创新药龙头。2025年营收382.25亿(+40.46%)、净利润14.61亿（上市以来首次盈利，上年亏损49.78亿）。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "688235.SH / 6160.HK / OGN.US",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "382.25亿元（同比+40.46%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年净利润",
+     "value": "14.61亿元（首次盈利，上年亏损49.78亿）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "百济神州2025年年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688235&id=12090723",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "百济神州2025年净利润14.61亿元上市以来首次实现盈利",
+   "url": "https://finance.ifeng.com/c/8sKGSI6cjzH",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-biopharma",
+   "title": "创新药龙头首次盈利14.61亿——营收+40.46%",
+   "text": "百济神州2025年营收382.25亿(+40.46%)、净利润14.61亿，上市以来首次实现盈利（上年亏损49.78亿）。产品收入377.70亿(+39.9%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-beigene"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-14",
+   "title": "2025年年报披露：首次盈利",
+   "text": "百济神州披露2025年年报：营收382.25亿(+40.46%)、净利润14.61亿，首次盈利。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-beigene"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "382.25亿元",
+   "detail": "同比+40.46%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年净利润",
+   "value": "14.61亿元",
+   "detail": "首次盈利",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "百济神州2025年营收382.25亿(+40.46%)、净利润14.61亿（首次盈利）。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-beigene"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

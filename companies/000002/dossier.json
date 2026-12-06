@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "万科企业股份有限公司 资本网络调查",
+  "subtitle": "MSCIA50——地产龙头，2025承压，净负债率123.5%",
+  "root_id": "co-vanke",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "万科A(000002.SZ)地产龙头。2025年净负债率123.5%(+42.9pct)、资产负债率76.9%(+3.2pct)。2025Q1营收379.95亿(-38.31%)、归母净利-62.46亿。第一大股东深铁集团。董事长黄力平。",
+  "core_ids": [
+   "co-vanke"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-vanke",
+   "name": "万科企业股份有限公司",
+   "short_name": "万科A",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000002.SZ)地产龙头。2025年净负债率123.5%(+42.9pct)、资产负债率76.9%(+3.2pct)。2025Q1营收379.95亿(-38.31%)、归母净利-62.46亿。第一大股东深铁集团。董事长黄力平。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000002.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "净负债率",
+     "value": "123.5%（较2024年底+42.9pct）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "资产负债率",
+     "value": "76.9%（较2024年底+3.2pct）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025Q1营收",
+     "value": "379.95亿元（同比-38.31%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025Q1归母净利",
+     "value": "-62.46亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "第一大股东",
+     "value": "深铁集团",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "董事长",
+     "value": "黄力平",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "万科A2025年年度报告",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=000002&id=12053173",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "万科A2025年年度报告摘要：净负债率123.5%",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=000002&id=12053152",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-vanke",
+   "title": "地产承压——净负债率123.5%，2025Q1亏损62.46亿",
+   "text": "万科A 2025年净负债率123.5%(+42.9pct)、资产负债率76.9%(+3.2pct)。2025Q1营收379.95亿(-38.31%)、归母净利-62.46亿。地产行业深度调整，深铁集团为第一大股东。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-vanke"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-01",
+   "title": "2025年年报披露",
+   "text": "万科A披露2025年年报：净负债率123.5%、资产负债率76.9%。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-vanke"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "净负债率",
+   "value": "123.5%",
+   "detail": "+42.9pct",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "资产负债率",
+   "value": "76.9%",
+   "detail": "+3.2pct",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025Q1归母净利",
+   "value": "-62.46亿元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "万科A 2025年净负债率123.5%、资产负债率76.9%，2025Q1归母净利-62.46亿。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-vanke"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

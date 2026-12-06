@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "成都新易盛通信技术股份有限公司 资本网络调查",
+  "subtitle": "富时A50——光模块，净利95.32亿+235.89%",
+  "root_id": "co-eoptolink",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "新易盛(300502.SZ)光模块。2025年营收248.42亿(+187.29%)、归母净利95.32亿(+235.89%)，EPS 9.61。每10股转4股派10元。负责人高光荣。",
+  "core_ids": [
+   "co-eoptolink"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-eoptolink",
+   "name": "成都新易盛通信技术股份有限公司",
+   "short_name": "新易盛",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所创业板(300502.SZ)光模块。2025年营收248.42亿(+187.29%)、归母净利95.32亿(+235.89%)，EPS 9.61。每10股转4股派10元。负责人高光荣。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "300502.SZ（创业板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "248.42亿元（同比+187.29%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "95.32亿元（同比+235.89%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "EPS",
+     "value": "9.61元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "分红方案",
+     "value": "每10股转4股派10元（含税）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "负责人",
+     "value": "高光荣",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "新易盛2025年年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300502&id=12173345",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "新易盛2025年净利润同比+236%拟10转4派10元",
+   "url": "https://wap.eastmoney.com/a/202604233716525880.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-eoptolink",
+   "title": "光模块净利95.32亿+235.89%——AI算力爆发",
+   "text": "新易盛2025年营收248.42亿(+187.29%)、归母净利95.32亿(+235.89%)，EPS 9.61，每10股转4股派10元。光模块AI算力需求爆发。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-eoptolink"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-24",
+   "title": "2025年年报披露",
+   "text": "新易盛披露2025年年报：营收248.42亿(+187.29%)、归母净利95.32亿(+235.89%)，每10股转4股派10元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-eoptolink"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "248.42亿元",
+   "detail": "同比+187.29%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "95.32亿元",
+   "detail": "同比+235.89%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "分红方案",
+   "value": "每10股转4股派10元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "新易盛2025年营收248.42亿(+187.29%)、归母净利95.32亿(+235.89%)，每10股转4股派10元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-eoptolink"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

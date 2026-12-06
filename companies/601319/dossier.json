@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国人民保险集团股份有限公司 资本网络调查",
+  "subtitle": "富时A50——保险集团，总资产破2万亿，净利630.33亿",
+  "root_id": "co-picc",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "中国人保(601319.SH)保险集团。2025年净利润630.33亿(+9.0%)，总资产突破2万亿，每股净资产7.0元。董事长丁向群。人保财险+人保寿险+人保健康。",
+  "core_ids": [
+   "co-picc"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-picc",
+   "name": "中国人民保险集团股份有限公司",
+   "short_name": "中国人保",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(601319.SH)保险集团。2025年净利润630.33亿(+9.0%)，总资产突破2万亿，每股净资产7.0元。董事长丁向群。人保财险+人保寿险+人保健康。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "601319.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年净利润",
+     "value": "630.33亿元（同比+9.0%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "总资产",
+     "value": "突破2万亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "7.0元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "董事长",
+     "value": "丁向群",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "中国人保2025年年度报告摘要",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601319&id=12024147",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "中国人保总资产突破2万亿元净利润同比增长9.0%",
+   "url": "https://www.21jingji.com/article/20260327/herald/b9cc8bbbbb9bc38bf7d2d48a368be1b9.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-insurance",
+   "title": "保险集团净利630.33亿+9.0%——总资产破2万亿",
+   "text": "中国人保2025年净利润630.33亿(+9.0%)，总资产突破2万亿，每股净资产7.0元。董事长丁向群。人保财险+人保寿险+人保健康三支柱。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-picc"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-27",
+   "title": "2025年年报披露",
+   "text": "中国人保披露2025年年报：净利润630.33亿(+9.0%)，总资产突破2万亿。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-picc"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年净利润",
+   "value": "630.33亿元",
+   "detail": "同比+9.0%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "总资产",
+   "value": "突破2万亿元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "7.0元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "中国人保2025年净利润630.33亿(+9.0%)，总资产突破2万亿，每股净资产7.0元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-picc"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

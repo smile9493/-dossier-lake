@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "苏州天孚光通信股份有限公司 资本网络调查",
+  "subtitle": "富时A50——光器件龙头，净利20.17亿+50.15%",
+  "root_id": "co-tfc",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "天孚通信(300394.SZ)光器件龙头。2025年营收51.63亿(+58.79%)、归母净利20.17亿(+50.15%)，每10股转4股派7元。董事长邹支农。研发投入2.67亿。",
+  "core_ids": [
+   "co-tfc"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-tfc",
+   "name": "苏州天孚光通信股份有限公司",
+   "short_name": "天孚通信",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所创业板(300394.SZ)光器件龙头。2025年营收51.63亿(+58.79%)、归母净利20.17亿(+50.15%)，每10股转4股派7元。董事长邹支农。研发投入2.67亿。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "300394.SZ（创业板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "51.63亿元（同比+58.79%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "20.17亿元（同比+50.15%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "研发投入",
+     "value": "2.67亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "分红方案",
+     "value": "每10股转4股派7元（含税）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "董事长",
+     "value": "邹支农",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "天孚通信2025年年度报告摘要",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225082704.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "天孚通信2025年净利润20.17亿元同比+50.15%拟10转4派7元",
+   "url": "https://wap.eastmoney.com/a/202604083697382434.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-tfc",
+   "title": "光器件龙头净利20.17亿+50.15%——AI算力光器件",
+   "text": "天孚通信2025年营收51.63亿(+58.79%)、归母净利20.17亿(+50.15%)，每10股转4股派7元。董事长邹支农，研发投入2.67亿。H股上市契机推进全球产能协同。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-tfc"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-08",
+   "title": "2025年年报披露",
+   "text": "天孚通信披露2025年年报：营收51.63亿(+58.79%)、归母净利20.17亿(+50.15%)，每10股转4股派7元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-tfc"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "51.63亿元",
+   "detail": "同比+58.79%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "20.17亿元",
+   "detail": "同比+50.15%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "分红方案",
+   "value": "每10股转4股派7元",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "天孚通信2025年营收51.63亿(+58.79%)、归母净利20.17亿(+50.15%)，每10股转4股派7元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-tfc"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

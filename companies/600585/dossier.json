@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "安徽海螺水泥股份有限公司 资本网络调查",
+  "subtitle": "MSCIA50——水泥龙头，营收825.32亿，净利81.13亿+5.42%",
+  "root_id": "co-conch",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "海螺水泥(600585.SH)水泥龙头。2025年营收825.32亿(-9.33%)、归母净利81.13亿(+5.42%)，每股净资产36.46。负责人杨军。行业最赚钱企业。",
+  "core_ids": [
+   "co-conch"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-conch",
+   "name": "安徽海螺水泥股份有限公司",
+   "short_name": "海螺水泥",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600585.SH)水泥龙头。2025年营收825.32亿(-9.33%)、归母净利81.13亿(+5.42%)，每股净资产36.46。负责人杨军。行业最赚钱企业。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600585.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "825.32亿元（同比-9.33%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "81.13亿元（同比+5.42%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "36.46元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "负责人",
+     "value": "杨军",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "海螺水泥2025年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600585&id=12015403",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "海螺水泥2025年净利润超80亿元实现稳增长",
+   "url": "https://static.weeklyonstock.com/26/0328/zbf190734.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-conch",
+   "title": "水泥龙头营收825.32亿——净利81.13亿+5.42%稳增长",
+   "text": "海螺水泥2025年营收825.32亿(-9.33%)、归母净利81.13亿(+5.42%)，每股净资产36.46。负责人杨军。行业最赚钱企业，逆势稳增长。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-conch"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-25",
+   "title": "2025年年报披露",
+   "text": "海螺水泥披露2025年年报：营收825.32亿(-9.33%)、归母净利81.13亿(+5.42%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-conch"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "825.32亿元",
+   "detail": "同比-9.33%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "81.13亿元",
+   "detail": "同比+5.42%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "36.46元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "海螺水泥2025年营收825.32亿(-9.33%)、归母净利81.13亿(+5.42%)，每股净资产36.46元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-conch"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

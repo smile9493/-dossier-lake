@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中际旭创股份有限公司 资本网络调查",
+  "subtitle": "富时A50——光模块龙头，净利翻倍至108亿",
+  "root_id": "co-zjxc",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "中际旭创(300308.SZ)光模块龙头。2025年营收382.40亿(+60.25%)、归母净利107.99亿(+108.81%)，每10股派10元。总资产452.89亿、净资产316.21亿。AI算力驱动。",
+  "core_ids": [
+   "co-zjxc"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-zjxc",
+   "name": "中际旭创股份有限公司",
+   "short_name": "中际旭创",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所创业板(300308.SZ)光模块龙头。2025年营收382.40亿(+60.25%)、归母净利107.99亿(+108.81%)，每10股派10元。总资产452.89亿、净资产316.21亿。AI算力驱动。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "300308.SZ（创业板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "382.40亿元（同比+60.25%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "107.99亿元（同比+108.81%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "总资产",
+     "value": "452.89亿元（同比+56.89%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "净资产",
+     "value": "316.21亿元（同比+55.82%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派10元（含税）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "中际旭创2025年年度报告（每10股派10元）",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300308&id=12041853",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "中际旭创2025年净利润翻倍至108亿元光模块业务驱动",
+   "url": "https://wallstreetcn.com/articles/3766386",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-optical",
+   "title": "光模块龙头净利翻倍至108亿——AI算力驱动",
+   "text": "中际旭创2025年营收382.40亿(+60.25%)、归母净利107.99亿(+108.81%)，ROE创新高。光模块业务驱动AI算力需求，每10股派10元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zjxc"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-31",
+   "title": "2025年年报披露",
+   "text": "中际旭创披露2025年年报：营收382.40亿(+60.25%)、归母净利107.99亿(+108.81%)，每10股派10元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zjxc"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "382.40亿元",
+   "detail": "同比+60.25%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "107.99亿元",
+   "detail": "同比+108.81%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派10元",
+   "detail": "含税",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "中际旭创2025年营收382.40亿(+60.25%)、归母净利107.99亿(+108.81%)，每10股派10元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-zjxc"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

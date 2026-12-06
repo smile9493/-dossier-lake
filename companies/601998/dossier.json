@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中信银行股份有限公司 资本网络调查",
+  "subtitle": "富时A50——股份行，资产破10万亿，净利706.18亿",
+  "root_id": "co-citic-bank",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "中信银行(601998.SH)股份行。2025年营收2124.75亿(-0.55%)、归母净利706.18亿(+2.98%)，每股净资产13.01，资产首破10万亿。每10股派1.93元。",
+  "core_ids": [
+   "co-citic-bank"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-citic-bank",
+   "name": "中信银行股份有限公司",
+   "short_name": "中信银行",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(601998.SH)股份行。2025年营收2124.75亿(-0.55%)、归母净利706.18亿(+2.98%)，每股净资产13.01，资产首破10万亿。每10股派1.93元。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "601998.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "2124.75亿元（同比-0.55%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "706.18亿元（同比+2.98%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "13.01元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "总资产",
+     "value": "首破10万亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派1.93元（含税）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "中信银行2025年年度报告摘要",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601998&id=12008287",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "中信银行2025年净利润706.18亿同比+2.98%拟10派1.93元",
+   "url": "https://finance.eastmoney.com/a/202603223679773742.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-citicbank",
+   "title": "资产破10万亿、净利706.18亿+2.98%——股份行",
+   "text": "中信银行2025年营收2124.75亿(-0.55%)、归母净利706.18亿(+2.98%)，每股净资产13.01，资产首破10万亿，每10股派1.93元。分红比例提升。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-citic-bank"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-22",
+   "title": "2025年年报披露",
+   "text": "中信银行披露2025年年报：营收2124.75亿(-0.55%)、归母净利706.18亿(+2.98%)，每10股派1.93元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-citic-bank"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "2124.75亿元",
+   "detail": "同比-0.55%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "706.18亿元",
+   "detail": "同比+2.98%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派1.93元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "中信银行2025年营收2124.75亿(-0.55%)、归母净利706.18亿(+2.98%)，每10股派1.93元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-citic-bank"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

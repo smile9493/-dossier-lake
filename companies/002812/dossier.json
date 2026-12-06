@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "云南恩捷新材料股份有限公司 资本网络调查",
+  "subtitle": "MSCIA50——隔膜龙头，营收136.33亿，净利1.43亿扭亏",
+  "root_id": "co-enjie",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "恩捷股份(002812.SZ)锂电隔膜龙头。2025年营收136.33亿(+34.13%)、归母净利1.43亿（扭亏，上年亏损）。每股净资产26.50。董事长李晓明(Paul Xiaoming Lee)。实控人李晓明家族。",
+  "core_ids": [
+   "co-enjie"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-enjie",
+   "name": "云南恩捷新材料股份有限公司",
+   "short_name": "恩捷股份",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(002812.SZ)锂电隔膜龙头。2025年营收136.33亿(+34.13%)、归母净利1.43亿（扭亏）。每股净资产26.50。董事长李晓明(Paul Xiaoming Lee)。实控人李晓明家族。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "002812.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "136.33亿元（同比+34.13%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "1.43亿元（扭亏）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "26.50元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "董事长",
+     "value": "李晓明（Paul Xiaoming Lee）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "恩捷股份2025年年度报告摘要",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002812&id=12145650",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "恩捷股份2025年年报净利润1.43亿元扭亏为盈",
+   "url": "https://news.qq.com/rain/a/20260423A01HSX00",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-enjie",
+   "title": "隔膜龙头营收136.33亿+34.13%——净利1.43亿扭亏",
+   "text": "恩捷股份2025年营收136.33亿(+34.13%)、归母净利1.43亿（扭亏，上年亏损）。经历行业产能集中释放、价格下行深度洗牌后V型反转。每股净资产26.50。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-enjie"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-23",
+   "title": "2025年年报披露：扭亏",
+   "text": "恩捷股份披露2025年年报：营收136.33亿(+34.13%)、归母净利1.43亿（扭亏）。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-enjie"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "136.33亿元",
+   "detail": "同比+34.13%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "1.43亿元",
+   "detail": "扭亏",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "26.50元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "恩捷股份2025年营收136.33亿(+34.13%)、归母净利1.43亿（扭亏）。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-enjie"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}
