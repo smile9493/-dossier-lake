@@ -52,6 +52,26 @@ services:
       GUPIAO_USER: ${GUPIAO_USER:-}
       GUPIAO_PASS: ${GUPIAO_PASS:-}
       AQC_API_KEY: ${AQC_API_KEY:-}
+      FN_API_KEY: ${FN_API_KEY:-}
+      FN_API_BASE_URL: ${FN_API_BASE_URL:-}
+      CHA88_URL: ${CHA88_URL:-http://cha88:8866}
       LLM_BASE_URL: ${LLM_BASE_URL:-}
       LLM_API_KEY: ${LLM_API_KEY:-}
       LLM_MODEL: ${LLM_MODEL:-}
+
+  # 88查 sidecar：node + chromium，无头浏览器查询（微信扫码登录，profile 持久化）
+  # 登录二维码：http://127.0.0.1:8866/login/qr ；查询接口 POST /query {"q":"公司名"}
+  # 无鉴权服务，仅绑回环，不暴露局域网
+  cha88:
+    build:
+      context: ./scripts/88cha
+    image: ${CHA88_IMAGE:-cha88:local}
+    container_name: dossier-lake-cha88
+    restart: unless-stopped
+    shm_size: "1gb"
+    ports:
+      - "127.0.0.1:8866:8866"
+    volumes:
+      - ./data/88cha-profile:/profile
+    environment:
+      CHA88_PORT: "8866"

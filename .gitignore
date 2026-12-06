@@ -42,6 +42,9 @@ data/mine/_*_market.json
 data/mine/_make_*.py
 data/mine/_*_val.json
 
+# 个人维度挖掘中间片段（数据已合入档案+库，不入库）
+data/mine/_person_pilot_*.json
+
 # 本地枢纽挖掘档案（只在本地 main 留存，不进公开仓库；数据已入 research.duckdb）
 companies/co-*/
 companies/gz-*/
@@ -53,3 +56,9 @@ companies/six-*/
 companies/hk-*/
 companies/601333/
 data/mine/hub_manifest.json
+
+# Node 本地依赖（scripts/88cha 的 puppeteer-core）
+node_modules/
+
+# 88查 sidecar 浏览器 profile（登录态，含 cookie，勿入库）
+data/88cha-profile/

@@ -52,6 +52,31 @@ py -3 scripts/bootstrap.py --download-models # 缺模型自动下载（约 4.6GB
 
 完整键表与降级行为见技能配置表 [skills/capital-network-investigation/references/config-registry.md](skills/capital-network-investigation/references/config-registry.md)。
 
+## 补充数据源：88查（自用账号）
+
+`scripts/88cha/` 提供两种形态（都基于 puppeteer-core 拦截 mtop JSON，不逆向签名；未登录也能查基础信息）：
+
+**容器 sidecar（推荐，已进 `docker compose`）**：`make up` 会一并起 `cha88` 服务（node + chromium，微信扫码登录，profile 存 `data/88cha-profile`；仅绑 127.0.0.1，无鉴权不暴露局域网）
+
+```bash
+# 打开二维码，微信扫码完成登录
+open http://127.0.0.1:8866/login/qr
+# 查询（Windows 控制台请用 UTF-8 文件体，避免中文被按 GBK 发送）
+echo '{"q":"贵州茅台"}' > req.json && curl -X POST 127.0.0.1:8866/query -H 'Content-Type: application/json' --data-binary @req.json
+# MCP：discover("88查") → call("88cha", '{"q":"贵州茅台"}')
+```
+
+**宿主机 CLI（调试用）**：
+
+```bash
+cd scripts/88cha && npm install          # 仅首次
+node 88cha.mjs --login                  # 有头窗口微信扫码，登录态存 ~/.dossier-lake/88cha-profile
+node 88cha.mjs "贵州茅台"                # 无头查询 → JSON（企业卡片×N + AI 概览）
+node 88cha.mjs --status                 # 检查登录态
+```
+
+- 边界：单账号低频自用；触发滑块/验证码时明确报错（CLI 退出码 2），用 `--headed` 人工处理后重试；不绕过验证
+
 ## 文档
 
 - [docs/deployment.md](docs/deployment.md) — 部署细节：TEI 镜像选型、内存调优、ETL、检索评测、MCP 鉴权与反代、数据同步

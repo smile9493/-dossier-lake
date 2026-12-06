@@ -5,12 +5,13 @@
 > 版权归原作者所有（原作者仓库未附许可证，使用请遵循其意愿）。同时感谢 [linux.do](https://linux.do) 社区的分享。
 > 本目录是其在 dossier-lake 项目中的发布副本（含项目化适配与配置表）。
 
-本目录内置两个调查技能，供支持 Agent Skills 的宿主（Qoder / Claude 等）使用：
+本目录内置三个技能，供支持 Agent Skills 的宿主（Qoder / Claude 等）使用：
 
 | 技能 | 用途 |
 |---|---|
 | `company-background-investigation` | 单公司深度背景调查（人物/产品/经营/证据 → dossier.json + HTML） |
 | `capital-network-investigation` | 资本网络深挖（持股/控股链/实控人/被投绩效） |
+| `fengniao-search` | 风鸟（Riskbird）企业查询数据源 skill（工商/股东/董监高/对外投资/风险司法；Node ≥18，需 `FN_API_KEY`） |
 
 ## 安装
 

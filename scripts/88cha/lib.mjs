@@ -1,0 +1,190 @@
+// 88查共享逻辑：CLI（88cha.mjs）与 sidecar 服务（server.mjs）共用
+import fs from "fs";
+import os from "os";
+import path from "path";
+import puppeteer from "puppeteer-core";
+
+export const BASE = "https://88cha.com";
+export const DEFAULT_PROFILE = path.join(os.homedir(), ".dossier-lake", "88cha-profile");
+
+const CHROME_CANDIDATES = [
+  process.env.CHROME_PATH,
+  "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe",
+  "/usr/bin/chromium",
+  "/usr/bin/chromium-browser",
+  "/usr/bin/google-chrome",
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+].filter(Boolean);
+
+export function findChrome() {
+  for (const p of CHROME_CANDIDATES) {
+    try { if (fs.existsSync(p)) return p; } catch {}
+  }
+  return null;
+}
+
+export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+export async function waitFor(fn, timeoutMs, stepMs = 400) {
+  const t0 = Date.now();
+  while (Date.now() - t0 < timeoutMs) {
+    if (fn()) return true;
+    await sleep(stepMs);
+  }
+  return false;
+}
+
+// SSE 响应无 charset 时整段被按 latin1 解码：先按原样解析 JSON，再只修复文本值
+export function fixMojibake(s) {
+  if (/[ÃÂèåéæç]/.test(s) && !/[\u4e00-\u9fa5]/.test(s)) {
+    try {
+      const t = Buffer.from(s, "latin1").toString("utf8");
+      if (/[\u4e00-\u9fa5]/.test(t)) return t;
+    } catch {}
+  }
+  return s;
+}
+export const stripEm = (s) => String(s || "").replace(/<\/?em>/g, "");
+export const parseJsonLoose = (t) => { try { return JSON.parse(t); } catch { return JSON.parse(fixMojibake(t)); } };
+
+export async function launchBrowser({ profileDir, headless = true } = {}) {
+  const chrome = findChrome();
+  if (!chrome) throw new Error("未找到 Chrome/Chromium，可用 CHROME_PATH 指定");
+  const dir = profileDir || process.env.CHA88_PROFILE || DEFAULT_PROFILE;
+  fs.mkdirSync(dir, { recursive: true });
+  const args = ["--lang=zh-CN", "--no-first-run", "--disable-dev-shm-usage",
+    "--disable-blink-features=AutomationControlled", "--disable-features=Translate"];
+  if (process.env.CHA88_NO_SANDBOX === "1" || process.getuid?.() === 0) args.push("--no-sandbox");
+  const browser = await puppeteer.launch({
+    executablePath: chrome,
+    headless: headless ? "new" : false,
+    userDataDir: dir,
+    defaultViewport: { width: 1440, height: 900 },
+    args,
+  });
+  return browser;
+}
+
+export async function newPage(browser) {
+  const page = await browser.newPage();
+  const ua = (await browser.userAgent()).replace("HeadlessChrome", "Chrome");
+  await page.setUserAgent(ua);
+  return page;
+}
+
+// 挂载一次，长期复用：把 mtop 响应解析进 cap
+export function attachCapture(page) {
+  const cap = { loggedIn: null, companies: null, summary: "", summaryAt: 0, summaryDone: false, captcha: false, lastUserAcct: "" };
+  page.on("response", async (res) => {
+    const name = (res.url().match(/mtop\.([a-zA-Z0-9.]+)/) || [])[1];
+    if (!name) return;
+    try {
+      if (name === "com.alibaba.business.query.getuseraccount") {
+        const b = await res.text();
+        cap.lastUserAcct = b.slice(0, 400);
+        cap.loggedIn = /"SUCCESS::/.test(b) && !/SESSION_EXPIRED/.test(b);
+      } else if (name === "com.alibaba.business.query.recommendcompany") {
+        const j = parseJsonLoose(await res.text());
+        cap.companies = (j?.data?.data || []).map((c) => ({
+          ent_name: stripEm(c.ent_name),
+          social_credit_code: c.social_credit_code || "",
+          legal_name: c.legal_name || "",
+          reg_cap: c.reg_cap || c.reg_cap_num || "",
+          es_date: c.es_date || "",
+          ent_status: c.ent_status || "",
+          address: c.address || "",
+          labels: c.ability_label_outside || "",
+          company_id: c.companyId || "",
+          modules: (c.sorted_module || []).filter((m) => m.display).map((m) => m.name),
+        }));
+      } else if (name === "com.alibaba.business.query.supersearchreasoning") {
+        const raw = await res.text();
+        for (const line of raw.split("\n")) {
+          const m = line.match(/^data:\s*(\{.*\})$/);
+          if (!m) continue;
+          try {
+            const j = JSON.parse(m[1]);
+            let d = typeof j.data === "string" ? JSON.parse(j.data) : j.data;
+            if (d && typeof d.data === "string" && d.data.trim().startsWith("{")) {
+              try { d = JSON.parse(d.data); } catch {}
+            }
+            if (d && typeof d.summary === "string") {
+              const summary = fixMojibake(d.summary);
+              if (summary.length > cap.summary.length) {
+                cap.summary = summary;
+                cap.summaryAt = Date.now();
+              }
+              if (d.phase === "text" && /^(end|finish|finished|completed)$/.test(String(d.status))) {
+                cap.summaryDone = true;
+              }
+            }
+          } catch {}
+        }
+      }
+    } catch {}
+  });
+  page.on("response", (res) => {
+    if (!cap.captcha && /nocaptcha|punish|captcha/i.test(res.url())) cap.captcha = true;
+  });
+  return cap;
+}
+
+export async function checkLogin(page, cap) {
+  cap.loggedIn = null;
+  await page.goto(BASE + "/search", { waitUntil: "networkidle2", timeout: 45000 }).catch(() => {});
+  await waitFor(() => cap.loggedIn !== null, 10000);
+  return { logged_in: !!cap.loggedIn, raw: cap.lastUserAcct.slice(0, 200) };
+}
+
+export async function queryOne(page, cap, q) {
+  cap.companies = null; cap.summary = ""; cap.summaryAt = 0; cap.summaryDone = false; cap.captcha = false;
+  const url = BASE + "/AIReply?query=" + encodeURIComponent(q) + "&toolType=AISearch";
+  await page.goto(url, { waitUntil: "networkidle2", timeout: 45000 }).catch(() => {});
+  // 等公司卡片 + AI 总结：总结结束或连续 4s 无新增即视为稳定
+  await waitFor(
+    () => cap.summaryDone || (cap.companies !== null && cap.summaryAt > 0 && Date.now() - cap.summaryAt > 4000),
+    70000, 500
+  );
+  await sleep(1200);
+  const bodyText = await page.evaluate(() => (document.body.innerText || "").slice(0, 4000)).catch(() => "");
+  const captcha = cap.captcha || /滑块|拖动滑块|安全验证|人机验证/.test(bodyText);
+  return {
+    query: q,
+    url: page.url(),
+    logged_in: !!cap.loggedIn,
+    captcha: captcha || undefined,
+    company_count: cap.companies ? cap.companies.length : 0,
+    companies: cap.companies || [],
+    ai_summary: cap.summary || undefined,
+  };
+}
+
+// 打开登录弹层（passport.88cha.com iframe，微信扫码），返回二维码 PNG
+export async function openLoginQr(page) {
+  await page.goto(BASE + "/search", { waitUntil: "networkidle2", timeout: 45000 }).catch(() => {});
+  const trigger = await page.$(".ant-dropdown-trigger");
+  if (!trigger) return { ok: false, error: "未找到用户菜单" };
+  await trigger.hover();
+  await sleep(1000);
+  await trigger.click().catch(() => {});
+  await sleep(1000);
+  const clicked = await page.evaluate(() => {
+    const nodes = [...document.querySelectorAll("*")]
+      .filter((e) => (e.innerText || "").trim() === "立即登录" && e.children.length < 2);
+    if (!nodes.length) return false;
+    nodes[nodes.length - 1].click();
+    return true;
+  });
+  if (!clicked) return { ok: false, error: "未出现「立即登录」入口（可能已登录）" };
+  let frame = null;
+  for (let i = 0; i < 30; i++) {
+    frame = await page.$("iframe[src*='passport.88cha.com']");
+    if (frame) break;
+    await sleep(500);
+  }
+  if (!frame) return { ok: false, error: "登录弹层未加载" };
+  await sleep(2500); // 等二维码渲染
+  const png = await frame.screenshot({ type: "png" });
+  return { ok: true, png };
+}

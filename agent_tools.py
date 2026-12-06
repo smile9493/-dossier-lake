@@ -354,6 +354,84 @@ def aqc_query(server: str, tool: str, args_json: str = "{}") -> dict:
     return _remote_mcp_call(url, tool, args, auth_token=key)
 
 
+# ────────────────────────────── fengniao_query（风鸟 Riskbird 企业查询） ──────────────────────────────
+
+_FN_BASE_DEFAULT = "https://m.riskbird.com/prod-qbb-api"
+
+# tool_id → dataDimension 的 version 参数（风鸟维度编码）
+_FN_DIMENSIONS = {
+    "biz_basic_info": "B1", "biz_shareholders": "B2", "biz_executives": "B3",
+    "biz_investments": "B4", "biz_changes": "B5",
+    "risk_executed": "C2", "risk_dishonest": "C3", "risk_limit_consumption": "C4",
+    "risk_abnormal_operation": "D1", "risk_serious_illegal": "D2",
+    "risk_admin_penalty": "D11",
+}
+
+
+def fengniao_query(tool: str, args_json: str = "{}") -> dict:
+    """风鸟（Riskbird）企业查询 REST 代理，key 服务端持有（FN_API_KEY）。
+    先 biz_fuzzy_search{"key"} 取 entid（主体消歧后再继续），
+    再按维度 tool{"entid"} 查询：工商/股东/董监高/对外投资/变更/被执行/失信/限高/经营异常/严重违法/行政处罚。"""
+    key = secret("FN_API_KEY") or os.environ.get("FN_API_KEY")
+    if not key:
+        return {"ok": False, "error": "FN_API_KEY 未配置"}
+    if tool == "biz_fuzzy_search":
+        path, required, allowed = "/skills/searchHint", ["key"], {"key"}
+    elif tool in _FN_DIMENSIONS:
+        path, required = "/skills/dataDimension", ["entid"]
+        allowed = {"entid"}
+    else:
+        return {"ok": False, "error": "tool 须为 biz_fuzzy_search 或 " + "/".join(sorted(_FN_DIMENSIONS))}
+    try:
+        args = json.loads(args_json) if args_json else {}
+    except json.JSONDecodeError as exc:
+        return {"ok": False, "error": f"args_json 解析失败: {exc}"}
+    if not isinstance(args, dict):
+        return {"ok": False, "error": "args_json 根必须是对象"}
+    missing = [k for k in required if not str(args.get(k) or "").strip()]
+    if missing:
+        return {"ok": False, "error": f"缺少参数 {','.join(missing)}"}
+
+    import urllib.parse
+    base = (secret("FN_API_BASE_URL") or os.environ.get("FN_API_BASE_URL")
+            or _FN_BASE_DEFAULT).rstrip("/")
+    q = {"apikey": key}
+    if tool in _FN_DIMENSIONS:
+        q["version"] = _FN_DIMENSIONS[tool]
+    q.update({k: str(args[k]) for k in allowed if args.get(k) is not None})
+    url = base + path + "?" + urllib.parse.urlencode(q)
+    try:
+        with urllib.request.urlopen(url, timeout=25) as r:
+            body = json.loads(r.read().decode("utf-8", "replace"))
+    except Exception as exc:  # noqa: BLE001 —— 网络/限流失败统一降级为错误说明
+        msg = str(exc).replace(key, "***")  # 异常文本可能带 URL，抹掉 apikey
+        return {"ok": False, "provider": "fengniao", "tool": tool,
+                "error": f"{type(exc).__name__}: {msg}"[:200]}
+    ok = str(body.get("code")) in ("0", "20000") or bool(body.get("success"))
+    return {"ok": ok, "provider": "fengniao", "tool": tool,
+            "code": body.get("code"), "msg": body.get("msg", ""), "data": body.get("data")}
+
+
+# ────────────────────────────── cha88_query（88查 sidecar，无头 Chrome） ──────────────────────────────
+
+
+def cha88_query(q: str, timeout: int = 120) -> dict:
+    """88查（compose 服务 cha88，sidecar 无头 Chrome）：企业检索 + 企业卡片 + AI 概览。
+    登录（微信扫码）见 http://<宿主>:8866/login/qr，登录态存 data/88cha-profile 卷；
+    未登录也能查基础信息。"""
+    base = (secret("CHA88_URL") or os.environ.get("CHA88_URL") or "http://cha88:8866").rstrip("/")
+    body = json.dumps({"q": q}).encode("utf-8")
+    req = urllib.request.Request(base + "/query", data=body,
+                                 headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read().decode("utf-8", "replace"))
+    except urllib.error.HTTPError as exc:
+        return {"ok": False, "error": f"88cha HTTP {exc.code}"}
+    except Exception as exc:  # noqa: BLE001 —— sidecar 未起/超时统一降级
+        return {"ok": False, "error": f"88cha sidecar 不可达: {type(exc).__name__}"}
+
+
 # ────────────────────────────── cninfo_query（巨潮公告/定期报告） ──────────────────────────────
 
 _CNINFO_CAT = {

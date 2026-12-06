@@ -24,6 +24,9 @@
 | `CCTV_KEY` | CCTV 搜索网关（prism-search，api.cctv.mba/mcp，Bearer 鉴权） | 空 | 是 | 用其它检索通道（见 §4） |
 | `CCTV_MCP_URL` | 同上网关的 MCP 端点 | `https://api.cctv.mba/mcp` | 否 | 同上 |
 | `KUAICHA_API_KEY` | 同花顺·快查 MCP 密钥 | MCP 客户端自行读取 | 是 | 快查工具不可用 → 用企查查 QCC MCP 或网页检索替代 |
+| `AQC_API_KEY` | 爱企查企业数据 MCP 密钥（Bearer，`aqc` 工具） | 空 | 是 | aqc 工具返回未配置 → 用风鸟/快查/企查查替代 |
+| `FN_API_KEY` | 风鸟 Riskbird 企业查询密钥（REST URL 参数 `apikey`，`fengniao` 工具 / `skills/fengniao-search`） | 空 | 是 | fengniao 工具返回未配置 → 用爱企查 aqc/快查替代 |
+| `FN_API_BASE_URL` | 风鸟接口地址覆盖（仅内部联调） | `https://m.riskbird.com/prod-qbb-api` | 否 | 用官方生产地址 |
 
 > **下方服务端/容器键**（`TEI_*`/`MCP_*`/`PIP_INDEX_URL`/`HF_ENDPOINT`/`WEB_SESSION_HOURS`/`DOSSIER_IMAGE`）与完整键总表统一在
 > `config/schema.json`（机器可读，`/setup` 页与 ds_config.py 共用，DESIGN §4.5）。下表为容器侧摘要：
@@ -75,6 +78,8 @@
 |---|---|---|---|
 | 企查查 QCC | 登记/实控人/受益所有人/风险司法/交叉核验（双库比对主源） | 宿主 MCP OAuth（无本地密钥） | 工商细节退回快查或公开页面 |
 | 同花顺·快查 | 工商基座/股东穿透/对外投资/控股关系，主结构性数据 | 宿主 MCP + `KUAICHA_API_KEY` | 用企查查 QCC 或网页替代 |
+| 风鸟 Fengniao | 工商/股东/董监高/对外投资/变更/风险司法（被执行人/失信/限高/经营异常/严重违法/行政处罚） | 服务端 REST + `FN_API_KEY`（`fengniao` 工具；宿主侧可装 `skills/fengniao-search` 走 Node） | 用爱企查 aqc/快查替代 |
+| 88查 sidecar | 企业检索/企业卡片/AI 概览（补充源，非法定披露） | compose 服务 `cha88`（无头 Chrome，微信扫码登录） | 用风鸟/爱企查替代 |
 | 通达信 tdx-tq | A 股实时快照/板块成分/选股，资本网络下探起点 | 宿主 MCP 连本机通达信终端 | 用 `MARKET_DB` 离线行情 |
 
 ### 行情与港美股
@@ -117,6 +122,8 @@ agent 取数**优先走这一个 MCP 入口**（`http://<host>:8790/mcp`，Beare
 | `cninfo` | 巨潮：十大股东 / 北向(香港中央结算) / 股东户数 / 公告关键词检索 | `call("cninfo",'{"tool":"holders","args_json":"{\"code\":\"600519\"}"}')`；`tool` 取 `holders`/`northbound`/`announcements`(带 `keyword`)。**本地缓存**：orgId 映射一次性下载(6269档,30天)+holders/northbound 结果缓存24h（`refresh:true` 强刷），不每次爬巨潮（反爬/限速） |
 | `sec_edgar` | 美股/中概：company / filings(20-F等) / facts(us-gaap 财报数值) | `call("sec_edgar",'{"tool":"facts","args_json":"{\"ticker\":\"BABA\",\"tag\":\"Revenues\"}"}')` |
 | `aqc` | **爱企查企业数据 MCP**（一手商业源）：工商/股东/对外投资、风险司法(失信/执行/限高)、知产(商标/专利/ICP/软著)、经营、高管 | `call("aqc",'{"server":"company","tool":"aqc_search_companies","args_json":"{\"keyword\":\"贵州茅台\"}"}')`；`server` ∈ company/risk/ipr/operation/executives/common，`tool`:工具体名或 `__list__` 列该 server 全部工具 |
+| `fengniao` | **风鸟 Riskbird 企业查询 REST**（`FN_API_KEY`）：模糊搜索→工商/股东/董监高/对外投资/变更/被执行/失信/限高/经营异常/严重违法/行政处罚 | `call("fengniao",'{"tool":"biz_fuzzy_search","args_json":"{\"key\":\"贵州茅台\"}"}')` 取 entid，再 `call("fengniao",'{"tool":"biz_executives","args_json":"{\"entid\":\"...\"}"}')`；维度 tool：`biz_basic_info/biz_shareholders/biz_executives/biz_investments/biz_changes/risk_executed/risk_dishonest/risk_limit_consumption/risk_abnormal_operation/risk_serious_illegal/risk_admin_penalty` |
+| `88cha` | **88查 sidecar**（compose 服务 `cha88`，无头 Chrome）：企业检索 + 企业卡片 + AI 概览；登录（微信扫码 `:8866/login/qr`）解锁更多 | `call("88cha",'{"q":"贵州茅台"}')`；登录态存 `data/88cha-profile`，未登录也能查基础信息 |
 | `fund` | 公募基金季报十大重仓（`search`→`holdings`） | `search{keyword}` 得 code/org_id → `holdings{code,org_id}` |
 | `tdx_query` | 通达信实时快照/K线/板块/选股（后缀码 600519.SH） | `call("tdx_query",'{"tool":"snapshot","args_json":"{\"stock_code\":\"600519.SH\"}"}')` |
 | `gupiao_query` | NAS 行情 API：历史K线/估值/北向/两融/行业 | `call("gupiao_query",'{"path":"engine/kline/SH600519","params_json":"{\"days\":60}"}')` |

@@ -68,6 +68,8 @@ from agent_tools import cninfo_query as _cninfo
 from agent_tools import sec_edgar as _sec
 from agent_tools import fund_query as _fundq
 from agent_tools import aqc_query as _aqc
+from agent_tools import fengniao_query as _fnq
+from agent_tools import cha88_query as _cha88
 
 DB_PATH = os.environ.get("RESEARCH_DB", "research.duckdb")
 MCP_ENABLE_WRITE = os.environ.get("MCP_ENABLE_WRITE", "0") == "1"
@@ -666,6 +668,15 @@ TOOL_REGISTRY: dict[str, dict] = {
             "keywords": ["企业", "工商", "股东", "对外投资", "风险", "司法", "失信", "被执行", "限高",
                          "商标", "专利", "爱企查", "aqc", "实控人", "高管"],
             "params": "server:company/risk/ipr/operation/executives/common, tool:工具体名|'__list__'列工具, args_json"},
+    "fengniao": {"provider": "fengniao", "fn": _fnq,
+                 "desc": "风鸟(Riskbird)企业查询 REST：工商/股东/董监高/对外投资/变更/被执行/失信/限高/经营异常/严重违法/行政处罚",
+                 "keywords": ["企业", "工商", "股东", "董监高", "高管", "对外投资", "变更", "被执行人",
+                             "失信", "限高", "经营异常", "严重违法", "行政处罚", "风鸟", "fengniao", "riskbird"],
+                 "params": "tool:biz_fuzzy_search(先取 entid) | biz_basic_info/biz_shareholders/biz_executives/biz_investments/biz_changes/risk_*(entid), args_json"},
+    "88cha": {"provider": "88cha", "fn": _cha88,
+              "desc": "88查（容器 sidecar 无头浏览器）：企业检索+企业卡片(法人/资本/状态/信用码)+AI 概览，微信扫码登录可解锁更多",
+              "keywords": ["88查", "88cha", "企业", "工商", "AI概览", "企业背调", "查公司", "股东", "主要成员"],
+              "params": "q:str(公司简称或全称，如 \"贵州茅台\")"},
 }
 
 
