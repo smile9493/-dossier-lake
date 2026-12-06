@@ -1394,14 +1394,14 @@
   {
    "id": "S-MINE-601318-KUAICHA",
    "title": "快查企业数据引擎 持股穿透+对外投资",
-   "url": "open.kuaicha365.com",
+   "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
   },
   {
    "id": "S-MINE-601318-QCC",
    "title": "企查查 实控人扫描+统一信用代码",
-   "url": "qcc.com",
+   "url": "https://qcc.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
   }

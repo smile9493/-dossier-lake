@@ -548,7 +548,7 @@
    "label": "广发信德任敖东医药基金GP",
    "percent": null,
    "status": "current",
-   "nature": "management",
+   "nature": "capital",
    "sources": [
     "S-MINE-000623-KUAICHA"
    ],
@@ -679,7 +679,7 @@
   {
    "id": "S-MINE-000623-KUAICHA",
    "title": "快查 股东穿透+对外投资(2026-12-03)",
-   "url": "open.kuaicha365.com",
+   "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
   }
