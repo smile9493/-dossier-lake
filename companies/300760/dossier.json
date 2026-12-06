@@ -4,7 +4,7 @@
   "title": "迈瑞医疗 完整资本网络调查",
   "subtitle": "资本网络穿透调查（ETF成分扩散）",
   "root_id": "co-mindray",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "李西廷27.07%(经Smartco新加坡)+徐航16.25%(经Magnifice HK)双创始人；区域子公司矩阵+珠海彤昇8.5亿投资平台。",
   "core_ids": [
    "co-mindray",
@@ -74,10 +74,77 @@
    "summary": "创始人/实控人27.07%(经Smartco 26.99%+直持0.08%)",
    "aliases": [],
    "sources": [
-    "S-300760-KUAICHA"
+    "S-300760-KUAICHA",
+    "S-PERSON-300760-AQC",
+    "S-PERSON-300760-CNINFO",
+    "S-PERSON-300760-LOCAL",
+    "S-PERSON-300760-MOOMOO",
+    "S-PERSON-300760-QCC"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "董事长/非独立董事，本届任期2017-01-05至今（企查查）；moomoo：Chairman/Director，起始2016-01-01（起始日口径差，candidate）；aqc公司董监高名单仅返回5名董事、未含李西廷（名单覆盖不全，不据此推断离任）",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-AQC",
+      "S-PERSON-300760-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "1,005,381股/0.083%（企查查）；moomoo shares=1005381（股数一致）；本地档案另记经QUIET WELL（新加坡，李西廷100%）→Smartco Development Limited持26.99%+直接0.08%，穿透合计27.07%（聚合终值逐字引用）",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-MOOMOO",
+      "S-PERSON-300760-LOCAL"
+     ]
+    },
+    {
+     "label": "实际控制人",
+     "value": "企查查实际控制人：李西廷、徐航（两人，未返回持股比例）；本地档案记李西廷穿透27.07%为第一大股东",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-LOCAL"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1951年生，新加坡国籍；中国科学技术大学物理系低温物理专业1976年11月毕业；曾任中科院武汉物理研究所研究员（期间赴法国国家科学研究中心访问学者两年）、深圳安科高技术股份有限公司；1991年3月创办深圳迈瑞生物医疗电子有限公司，历任董事、总经理、总裁、联席CEO、执行董事长；现任集团董事长（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300760-MOOMOO"
+     ]
+    },
+    {
+     "label": "股权质押/风险核查",
+     "value": "巨潮多次披露『控股股东部分股份质押/解除质押公告』（最近2026-11-10、2026-11-02解除质押；2026-10-12质押）——公告主体为公司控股股东（法人层面），未逐份核对是否涉及李西廷个人名下质押，标candidate；个人失信/被执行/限高未采到（aqc额度不足，candidate）",
+     "sources": [
+      "S-PERSON-300760-CNINFO",
+      "S-PERSON-300760-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "创始人、董事长、非独立董事、共同实际控制人",
+   "career": [
+    {
+     "date": "2017-01-05",
+     "title": "任董事长至今",
+     "text": "企查查本届任期自2017-01-05；moomoo起始2016-01-01列Chairman/Director，按换届口径差标candidate。",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-MOOMOO"
+     ]
+    },
+    {
+     "date": "1991-03-01",
+     "title": "创办迈瑞",
+     "text": "moomoo履历：1991年3月创办深圳迈瑞生物医疗电子有限公司，历任董事、总经理、总裁、联席CEO、执行董事长；此前在中科院武汉物数所与深圳安科任职。",
+     "sources": [
+      "S-PERSON-300760-MOOMOO"
+     ]
+    }
+   ]
   },
   {
    "id": "co-mr-magnifice",
@@ -106,10 +173,77 @@
    "summary": "联合创始人16.25%(经Magnifice HK 66.32%→24.50%)",
    "aliases": [],
    "sources": [
-    "S-300760-KUAICHA"
+    "S-300760-KUAICHA",
+    "S-PERSON-300760-AQC",
+    "S-PERSON-300760-CNINFO",
+    "S-PERSON-300760-LOCAL",
+    "S-PERSON-300760-MOOMOO",
+    "S-PERSON-300760-QCC"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "非独立董事，本届任期2019-11-15至今（企查查）；moomoo：Director，起始2016-01-01（起始日口径差，candidate）；aqc公司名单未含徐航（覆盖不全）",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-AQC",
+      "S-PERSON-300760-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股与穿透",
+     "value": "企查查主要人员表持股数/比例为空、moomoo shares=null——两源均未返回本人直接持股；本地档案记持Magnifice (HK) Limited 66.32%，Magnifice HK持上市公司24.50%，穿透16.25%（聚合终值逐字引用，不自行相乘）",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-MOOMOO",
+      "S-PERSON-300760-LOCAL"
+     ]
+    },
+    {
+     "label": "实际控制人",
+     "value": "企查查实际控制人：李西廷、徐航（两人，未返回持股比例）；本地档案记徐航穿透16.25%为第二大股东",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-LOCAL"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1962年生，中国香港国籍；清华大学计算机学士（1984-07）、电子工程硕士（1987-06），中欧国际工商学院MBA（2005-03）；曾任职深圳安科，1991年3月联合创办迈瑞；2003-12起任深圳市鹏瑞集团有限公司董事，2007-12至2024-12任该公司总经理（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300760-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）；控股股东质押公告未逐份核对至本人名下",
+     "sources": [
+      "S-PERSON-300760-AQC",
+      "S-PERSON-300760-CNINFO"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "联合创始人、非独立董事、共同实际控制人",
+   "career": [
+    {
+     "date": "2019-11-15",
+     "title": "任非独立董事至今",
+     "text": "企查查本届任期自2019-11-15；moomoo起始2016-01-01列Director，按换届口径差标candidate。",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-MOOMOO"
+     ]
+    },
+    {
+     "date": "1991-03-01",
+     "title": "联合创办迈瑞",
+     "text": "moomoo履历：1991年3月与李西廷联合创办迈瑞；另任鹏瑞集团董事（2003-12起）、总经理（2007-12至2024-12）。",
+     "sources": [
+      "S-PERSON-300760-MOOMOO"
+     ]
+    }
+   ]
   },
   {
    "id": "co-mr-everunion",
@@ -318,6 +452,134 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-300760-wuhao",
+   "name": "吴昊",
+   "role": "非独立董事、总经理",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "非独立董事/总经理，本届任期2019-11-15至今（企查查）；moomoo：Director/General Manager，起始2017-01-05（起始日口径差，candidate）；aqc公司名单未含吴昊（覆盖不全）",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-MOOMOO",
+      "S-PERSON-300760-AQC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "124,200股/0.0102%（企查查）；moomoo shares=124200（两源一致）",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1972年生，中国国籍，无境外永久居留权；北京大学光华管理学院EMBA（2013-07）；1995-07至1999-01任职迈瑞，1999年公司成立后历任国内营销系统区域经理助理/销售总监/副总裁/高级副总裁（1999-01至2010-07）、战略发展部高级副总裁（2010-08至2013-05）、战略发展部总经理兼外科事业部总经理（2013-06至2015-05）、副总经理（2014-05至2016-02）、执行副总裁（2016-03至2020-10），2020-11起任总经理（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300760-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300760-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2020-11-01",
+     "title": "任总经理",
+     "text": "moomoo履历：2020年11月起任总经理；企查查本届任期2019-11-15至今（起始日口径差，candidate）。",
+     "sources": [
+      "S-PERSON-300760-MOOMOO",
+      "S-PERSON-300760-QCC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "公开履历",
+     "text": "北大光华EMBA，1995年起长期任职迈瑞，历经营销、战略发展、外科事业部等多岗位（moomoo单源）。",
+     "sources": [
+      "S-PERSON-300760-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-300760-QCC",
+    "S-PERSON-300760-AQC",
+    "S-PERSON-300760-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-300760-chengminghe",
+   "name": "成明和",
+   "role": "非独立董事",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "非独立董事，本届任期2019-11-15至今（企查查）；moomoo：Director，起始2016-01-01（起始日口径差，candidate）；aqc公司名单未含此人（覆盖不全）",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-MOOMOO",
+      "S-PERSON-300760-AQC"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查持股数/比例为空、moomoo shares=null——两源均未返回持股",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与年龄",
+     "value": "硕士，65岁（moomoo高管数据，单源candidate；企查查/aqc未返回学历）",
+     "sources": [
+      "S-PERSON-300760-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300760-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2019-11-15",
+     "title": "任非独立董事至今",
+     "text": "企查查本届任期自2019-11-15、moomoo起始2016-01-01列Director，按换届口径差标candidate。",
+     "sources": [
+      "S-PERSON-300760-QCC",
+      "S-PERSON-300760-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-300760-QCC",
+    "S-PERSON-300760-AQC",
+    "S-PERSON-300760-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 3,
+   "aliases": [],
+   "summary": "非独立董事；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -600,6 +862,34 @@
    "sources": [
     "S-300760-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-300760-p-person-300760-wuhao",
+   "from": "p-person-300760-wuhao",
+   "to": "co-mindray",
+   "type": "employment",
+   "label": "吴昊·非独立董事、总经理",
+   "text": "吴昊任co-mindray非独立董事、总经理（公开披露/官方登记）。 任期口径：非独立董事/总经理，本届任期2019-11-15至今（企查查）；moomoo：Director/General Manager，起始2017-01-05（起始日口径差，candidate）；aqc公司名单未含吴昊（覆盖不全）。",
+   "date": "2019-11-15",
+   "sources": [
+    "S-PERSON-300760-QCC",
+    "S-PERSON-300760-AQC",
+    "S-PERSON-300760-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-300760-p-person-300760-chengminghe",
+   "from": "p-person-300760-chengminghe",
+   "to": "co-mindray",
+   "type": "employment",
+   "label": "成明和·非独立董事",
+   "text": "成明和任co-mindray非独立董事（公开披露/官方登记）。 任期口径：非独立董事，本届任期2019-11-15至今（企查查）；moomoo：Director，起始2016-01-01（起始日口径差，candidate）；aqc公司名单未含此人（覆盖不全）。",
+   "date": "2019-11-15",
+   "sources": [
+    "S-PERSON-300760-QCC",
+    "S-PERSON-300760-AQC",
+    "S-PERSON-300760-MOOMOO"
+   ]
   }
  ],
  "sources": [
@@ -609,6 +899,41 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-300760-QCC",
+   "title": "企查查主要人员/实际控制人（深圳迈瑞生物医疗电子股份有限公司，2026-12-05）",
+   "url": "#source-PERSON-300760-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300760-AQC",
+   "title": "爱企查 aqc 董监高名单（迈瑞医疗，2026-12-05；仅返回5名董事，个人维度接口因额度不足未取到）",
+   "url": "#source-PERSON-300760-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300760-MOOMOO",
+   "title": "moomoo 上市公司高管列表与履历（SZ.300760，2026-12-05）",
+   "url": "#source-PERSON-300760-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300760-CNINFO",
+   "title": "巨潮资讯 300760 控股股东股份质押/解除质押公告清单（2025-03至2026-11，2026-12-05访问）",
+   "url": "#source-PERSON-300760-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300760-LOCAL",
+   "title": "本地档案既有股东/穿透事实（300760 原 dossier，源自快查）",
+   "url": "#source-PERSON-300760-LOCAL",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -638,6 +963,78 @@
     "co-mr-industrial",
     "co-mr-research"
    ]
+  },
+  {
+   "id": "f-person-300760-1",
+   "title": "双创始人共同实控、穿透持股为本地聚合终值",
+   "text": "企查查实际控制人列李西廷、徐航两人（未返回比例）；本地档案记李西廷经QUIET WELL→Smartco穿透27.07%、徐航经Magnifice HK（持66.32%）穿透16.25%；两人直接持股口径分别为1,005,381股/0.083%（企查查与moomoo股数一致）与未返回。",
+   "sources": [
+    "S-PERSON-300760-QCC",
+    "S-PERSON-300760-MOOMOO",
+    "S-PERSON-300760-LOCAL"
+   ],
+   "entity_ids": [
+    "person-li-xt",
+    "person-xu-h"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-300760-2",
+   "title": "aqc董监高名单覆盖不全",
+   "text": "企查查返回22人、moomoo返回22人、aqc仅返回5名董事（许静/胡善荣/高圣平/孔昱/周先意），未含李西廷、徐航、吴昊、成明和——按名单覆盖差异记录，不推断离任。",
+   "sources": [
+    "S-PERSON-300760-QCC",
+    "S-PERSON-300760-AQC",
+    "S-PERSON-300760-MOOMOO"
+   ],
+   "entity_ids": [
+    "person-li-xt",
+    "person-xu-h",
+    "p-person-300760-wuhao",
+    "p-person-300760-chengminghe"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-300760-3",
+   "title": "控股股东质押公告频繁但归属待核",
+   "text": "巨潮2025-03至2026-11累计20条『控股股东部分股份质押/解除质押公告』（如2026-10-12质押、2026-11-02与11-10解除质押）；公告主体为公司控股股东（法人层面），未逐份核对是否涉及李西廷/徐航个人名下质押，标candidate，不作个人风险结论。",
+   "sources": [
+    "S-PERSON-300760-CNINFO"
+   ],
+   "entity_ids": [
+    "person-li-xt",
+    "person-xu-h"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-300760-4",
+   "title": "个人风险维度采集缺口",
+   "text": "aqc仅取到公司董监高名单，4名对象的关联企业/对外投资/失信/被执行/限高接口因体验金余额不足全部失败；标candidate，不据此断言无记录。",
+   "sources": [
+    "S-PERSON-300760-AQC"
+   ],
+   "entity_ids": [
+    "person-li-xt",
+    "person-xu-h",
+    "p-person-300760-wuhao",
+    "p-person-300760-chengminghe"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-300760",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-300760-QCC"
+   ],
+   "entity_ids": [
+    "co-mindray"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

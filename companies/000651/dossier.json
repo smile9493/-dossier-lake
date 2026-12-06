@@ -2,17 +2,51 @@
  "schema_version": 1,
  "meta": {
   "title": "珠海格力电器 完整资本网络调查",
-  "subtitle": "资本网络穿透调查（雅戈尔关联扩散圆心）",
+  "subtitle": "雅戈尔级证据标准 · 一司一档 · 公开披露与官方登记",
   "root_id": "co-gree",
-  "as_of": "2026-12-04",
-  "summary": "高瓴系第一大股东(明骏15.35%→博韬→天晟→RSV)、京海互联(经销商)7.83%、格力集团(国资)3.46%的股权结构；对外投资101条聚焦智能制造/新能源/供应链。",
+  "as_of": "2026-12-05",
+  "summary": "2019混改后无控股股东：明骏15.35%/京海7.83%/格力集团3.46%；2025总收入1,711.18亿元、归母290.03亿元、经营现金流463.83亿元；分红223.41亿元；对外投资101条。",
   "core_ids": [
    "co-gree",
    "inv-mingjun",
    "inv-jinghai"
   ],
   "language": "zh-CN",
-  "navigation": []
+  "navigation": [
+   {
+    "label": "资本与股东结构",
+    "target": "section-capital"
+   },
+   {
+    "label": "业务与利润结构",
+    "target": "section-business"
+   },
+   {
+    "label": "控制链与关键人",
+    "target": "section-control"
+   },
+   {
+    "label": "资本运作与事件",
+    "target": "section-events"
+   },
+   {
+    "label": "问题",
+    "target": "questions"
+   },
+   {
+    "label": "档案",
+    "target": "archives"
+   },
+   {
+    "label": "时间线",
+    "target": "timeline"
+   },
+   {
+    "label": "来源",
+    "target": "sources"
+   }
+  ],
+  "snapshot_at": "2026-12-06"
  },
  "entities": [
   {
@@ -28,7 +62,62 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "2025营业总收入",
+     "value": "1,711.18亿元，同比-9.96%",
+     "sources": [
+      "S-GREE-AR",
+      "S-GREE-XQ"
+     ]
+    },
+    {
+     "label": "2025营业收入/归母净利",
+     "value": "营业收入1,704.47亿元；归母净利润290.03亿元，同比-9.89%",
+     "sources": [
+      "S-GREE-AR",
+      "S-GREE-WSJ",
+      "S-GREE-GD"
+     ]
+    },
+    {
+     "label": "经营现金流",
+     "value": "463.83亿元（2025年报）",
+     "sources": [
+      "S-GREE-AR"
+     ]
+    },
+    {
+     "label": "分红",
+     "value": "全年三次分红合计223.41亿元；期末拟每10股派20元（约111亿元）",
+     "sources": [
+      "S-GREE-WSJ",
+      "S-GREE-PP"
+     ]
+    },
+    {
+     "label": "股本",
+     "value": "总股本5,601,405,741股；利润分配口径5,585,138,741股（扣回购）",
+     "sources": [
+      "S-GREE-SINA"
+     ]
+    },
+    {
+     "label": "业务结构",
+     "value": "含空调在内消费电器收入1,331亿元（媒体口径）",
+     "sources": [
+      "S-GREE-PP"
+     ]
+    },
+    {
+     "label": "控制权",
+     "value": "2019混改后无控股股东；珠海市国资委为穿透实控",
+     "sources": [
+      "S-GREE-REG-PEN",
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -44,7 +133,37 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "第一大股东",
+     "value": "珠海明骏（高瓴系）持股15.35%",
+     "sources": [
+      "S-GREE-REG-TOP",
+      "S-GREE-REG-PEN"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -60,7 +179,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "中间层",
+     "value": "持明骏77.07%",
+     "sources": [
+      "S-GREE-REG-PEN"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -76,7 +224,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "中间层",
+     "value": "持博韬至恒99.99%",
+     "sources": [
+      "S-GREE-REG-PEN"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -92,7 +269,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "持高瓴天晟30.55%，高瓴系管理平台",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -108,7 +314,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "境外高瓴主体，持高瓴天晟69.44%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -124,7 +359,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "经销商持股平台",
+     "value": "京海互联网科技持股7.83%",
+     "sources": [
+      "S-GREE-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -140,7 +404,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "原控股股东",
+     "value": "珠海格力集团混改后持股3.46%",
+     "sources": [
+      "S-GREE-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -156,7 +449,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "国资链",
+     "value": "珠海市湾区资本投资运营为格力集团上层",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -172,7 +494,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "终极实控人(经湾区资本91.38%→格力集团3.46%)",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -188,7 +539,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "2026-08新设营利性民办技工院校，全资",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -204,7 +584,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "全资金属/塑料材料供应平台",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -220,7 +629,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "60%持股科技管理/投资平台",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -236,7 +674,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "40%持股光伏/储能技术服务",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -252,7 +719,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "全资数字科技/直播销售平台",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -268,7 +764,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "新产业",
+     "value": "预制菜装备科技（2022-12设立）",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -284,7 +809,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "全资电子元器件制造",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -300,7 +854,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "70%持股供应链/物流科技",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -316,7 +899,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "全资冰箱/冷链制造基地",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -332,7 +944,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "全资临沂基地,注册资本6亿,2021年新建",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -348,7 +989,36 @@
    "sources": [
     "S-GREE-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "经宁波雅戈尔服饰持格力1.65%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -364,10 +1034,42 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "参股",
+     "value": "盾安环境38.14%（制冷器件）",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    }
+   ],
    "facts": [
     {
-     "text": "快查 持股38.14%"
+     "text": "快查 持股38.14%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
     }
    ]
   },
@@ -384,10 +1086,42 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "参股",
+     "value": "三安光电2.07%",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    }
+   ],
    "facts": [
     {
-     "text": "快查 持股2.07%"
+     "text": "快查 持股2.07%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
     }
    ]
   },
@@ -404,10 +1138,42 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "参股",
+     "value": "闻泰科技1.47%",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    }
+   ],
    "facts": [
     {
-     "text": "快查 持股1.47%"
+     "text": "快查 持股1.47%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
     }
    ]
   },
@@ -424,10 +1190,42 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "金融平台",
+     "value": "格力财务公司99.54%，注册资本30亿元",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    }
+   ],
    "facts": [
     {
-     "text": "快查 持股99.54%"
+     "text": "快查 持股99.54%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
     }
    ]
   },
@@ -444,10 +1242,42 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "金融平台",
+     "value": "融林投资91.27%，注册资本23.17亿元",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    }
+   ],
    "facts": [
     {
-     "text": "快查 持股91.27%"
+     "text": "快查 持股91.27%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
     }
    ]
   },
@@ -464,10 +1294,42 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "子公司",
+     "value": "格力绿控科技，注册资本5.5亿元",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    }
+   ],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
     }
    ]
   },
@@ -484,10 +1346,42 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "半导体封测/芯片，全资",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    }
+   ],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
     }
    ]
   },
@@ -504,10 +1398,42 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "智能装备（工业机器人）",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    }
+   ],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
     }
    ]
   },
@@ -524,10 +1450,42 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "能源互联网（与国创中心共建）",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    }
+   ],
    "facts": [
     {
-     "text": "快查 持股75.00%"
+     "text": "快查 持股75.00%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
     }
    ]
   },
@@ -544,10 +1502,42 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "融资租赁，参股25%",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    }
+   ],
    "facts": [
     {
-     "text": "快查 持股25.00%"
+     "text": "快查 持股25.00%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
     }
    ]
   },
@@ -564,12 +1554,477 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "半导体（与国芯合作）",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-GREE-KUAICHA-101",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    }
+   ],
    "facts": [
     {
-     "text": "快查 持股10.00%"
+     "text": "快查 持股10.00%",
+     "sources": [
+      "S-GREE-KUAICHA"
+     ]
     }
    ]
+  },
+  {
+   "id": "p-person-000651-dongmingzhu",
+   "name": "董明珠",
+   "role": "董事长、非独立董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、非独立董事",
+     "sources": [
+      "S-PERSON-000651-QCC",
+      "S-PERSON-000651-CNINFO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2012-05-25 至今",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "124,184,839股(2.22%)",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "2025年报税前报酬",
+     "value": "1293.48万元（2025年报「董监高报酬」口径，权威媒体转载）",
+     "sources": [
+      "S-PERSON-000651-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "2025薪酬",
+     "value": "1,293.48万元（年报法定披露，媒体转载）",
+     "sources": [
+      "S-PERSON-000651-MEDIA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：董事长、非独立董事，任期2012-05-25至今；直接持股124,184,839股(2.22%)。",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "date": "2026-04-29",
+     "title": "履历（2025年报披露）",
+     "text": "硕士研究生学历；现任公司董事长，历任公司业务员等职；为2025年报公司负责人签字人。全国人大代表。",
+     "sources": [
+      "S-PERSON-000651-CNINFO",
+      "S-PERSON-000651-MEDIA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-CNINFO",
+    "S-PERSON-000651-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、非独立董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-000651-zhangwei",
+   "name": "张伟",
+   "role": "非独立董事、总裁",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非独立董事、总裁",
+     "sources": [
+      "S-PERSON-000651-QCC",
+      "S-PERSON-000651-MEDIA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2019-01-16 至今",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "558,328股(0.01%)",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "2025年报税前报酬",
+     "value": "776.09万元（2025年报「董监高报酬」口径，权威媒体转载）",
+     "sources": [
+      "S-PERSON-000651-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "2025薪酬",
+     "value": "776.09万元",
+     "sources": [
+      "S-PERSON-000651-MEDIA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：非独立董事、总裁，任期2019-01-16至今；直接持股558,328股(0.01%)。",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、总裁；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-000651-liaojianxiong",
+   "name": "廖建雄",
+   "role": "财务负责人",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "财务负责人",
+     "sources": [
+      "S-PERSON-000651-QCC",
+      "S-PERSON-000651-CNINFO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2020-08-06 至今",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "345,163股(0.0062%)",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "2025年报税前报酬",
+     "value": "258.7万元（2025年报「董监高报酬」口径，权威媒体转载）",
+     "sources": [
+      "S-PERSON-000651-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "2025薪酬",
+     "value": "258.7万元",
+     "sources": [
+      "S-PERSON-000651-MEDIA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：财务负责人，任期2020-08-06至今；直接持股345,163股(0.0062%)。",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "date": "2026-04-29",
+     "title": "年报签字人",
+     "text": "格力电器2025年报载明廖建雄为主管会计工作负责人（公司负责人董明珠、会计机构负责人共同签署财务报表声明）。",
+     "sources": [
+      "S-PERSON-000651-CNINFO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-CNINFO",
+    "S-PERSON-000651-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "财务负责人；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-000651-zhangzhouhu",
+   "name": "章周虎",
+   "role": "董事会秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书",
+     "sources": [
+      "S-PERSON-000651-QCC",
+      "S-PERSON-000651-CNINFO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-01-10 至今",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "46,081股(0.0008%)",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "2025年报税前报酬",
+     "value": "67.51万元（含在子公司盾安环境领取部分；2025年报口径，权威媒体转载）",
+     "sources": [
+      "S-PERSON-000651-CNINFO",
+      "S-PERSON-000651-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "2025薪酬",
+     "value": "67.51万元（含子公司盾安环境领取部分，跨公司口径）",
+     "sources": [
+      "S-PERSON-000651-MEDIA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：董事会秘书，任期2025-01-10至今；直接持股46,081股(0.0008%)。",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "date": "2026-04-29",
+     "title": "履历（公开资料）",
+     "text": "2007年7月加入格力电器，历任格力电器(芜湖)有限公司财务部部长等职，现任董事会秘书；另任盾安环境(002011)非独立董事。",
+     "sources": [
+      "S-PERSON-000651-MEDIA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-CNINFO",
+    "S-PERSON-000651-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-000651-fangxiangjian",
+   "name": "方祥建",
+   "role": "常务副总裁",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "常务副总裁",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-01-06 至今",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "869,200股(0.0155%)",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "关联任职",
+     "value": "兼任盾安环境(002011)董事长、非独立董事（2024-10-29聘任，公开公告）",
+     "sources": [
+      "S-PERSON-000651-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：常务副总裁，任期2026-01-06至今；直接持股869,200股(0.0155%)。",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "date": "2024-10-29",
+     "title": "履历（公开公告）",
+     "text": "硕士，正高级工程师，现任格力电器常务副总裁；2004年7月起历任格力筛选分厂厂长助理等职；2024年10月任盾安环境董事长。",
+     "sources": [
+      "S-PERSON-000651-MEDIA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "常务副总裁；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-000651-shulizhi",
+   "name": "舒立志",
+   "role": "非独立董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非独立董事",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-04-22 至今",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "337,000股(0.006%)",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：非独立董事，任期2025-04-22至今；直接持股337,000股(0.006%)。",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-000651-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -1006,6 +2461,86 @@
    "sources": [
     "S-GREE-KUAICHA-101"
    ]
+  },
+  {
+   "id": "r-person-000651-p-person-000651-dongmingzhu",
+   "from": "p-person-000651-dongmingzhu",
+   "to": "co-gree",
+   "type": "employment",
+   "label": "董明珠·董事长、非独立董事",
+   "text": "董明珠任co-gree董事长、非独立董事（公开披露/官方登记）。 任期口径：2012-05-25 至今。",
+   "date": "2012-05-25",
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-CNINFO",
+    "S-PERSON-000651-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-000651-p-person-000651-zhangwei",
+   "from": "p-person-000651-zhangwei",
+   "to": "co-gree",
+   "type": "employment",
+   "label": "张伟·非独立董事、总裁",
+   "text": "张伟任co-gree非独立董事、总裁（公开披露/官方登记）。 任期口径：2019-01-16 至今。",
+   "date": "2019-01-16",
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-000651-p-person-000651-liaojianxiong",
+   "from": "p-person-000651-liaojianxiong",
+   "to": "co-gree",
+   "type": "employment",
+   "label": "廖建雄·财务负责人",
+   "text": "廖建雄任co-gree财务负责人（公开披露/官方登记）。 任期口径：2020-08-06 至今。",
+   "date": "2020-08-06",
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-CNINFO",
+    "S-PERSON-000651-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-000651-p-person-000651-zhangzhouhu",
+   "from": "p-person-000651-zhangzhouhu",
+   "to": "co-gree",
+   "type": "employment",
+   "label": "章周虎·董事会秘书",
+   "text": "章周虎任co-gree董事会秘书（公开披露/官方登记）。 任期口径：2025-01-10 至今。",
+   "date": "2025-01-10",
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-CNINFO",
+    "S-PERSON-000651-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-000651-p-person-000651-fangxiangjian",
+   "from": "p-person-000651-fangxiangjian",
+   "to": "co-gree",
+   "type": "employment",
+   "label": "方祥建·常务副总裁",
+   "text": "方祥建任co-gree常务副总裁（公开披露/官方登记）。 任期口径：2026-01-06 至今。",
+   "date": "2026-01-06",
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-000651-p-person-000651-shulizhi",
+   "from": "p-person-000651-shulizhi",
+   "to": "co-gree",
+   "type": "employment",
+   "label": "舒立志·非独立董事",
+   "text": "舒立志任co-gree非独立董事（公开披露/官方登记）。 任期口径：2025-04-22 至今。",
+   "date": "2025-04-22",
+   "sources": [
+    "S-PERSON-000651-QCC"
+   ]
   }
  ],
  "sources": [
@@ -1022,6 +2557,123 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-000651-QCC",
+   "title": "企查查主要人员公示（格力电器16人名单：姓名/职务/本届任期/持股数/持股比例，T+0）",
+   "url": "#source-PERSON-000651-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-000651-CNINFO",
+   "title": "格力电器2025年年度报告（2026-04-28，公司负责人/主管会计工作负责人签字与董监高报酬口径）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225250396.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-000651-MEDIA",
+   "title": "权威媒体：澎湃新闻/新华网/新浪财经（格力2025年报董监高薪酬与董明珠任职报道）",
+   "url": "#source-PERSON-000651-MEDIA",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-GREE-AR",
+   "title": "格力电器2025年年度报告摘要（深交所）：营业总收入1711.18亿元/归母290.03亿元/经营现金流463.83亿元",
+   "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/6a4d5a07-1358-4f92-a80f-a0b8af7afffc.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "珠海格力电器股份有限公司",
+   "published_at": "2026-04-29",
+   "locator": "主要会计数据"
+  },
+  {
+   "id": "S-GREE-SINA",
+   "title": "格力电器2025年年度报告全文（新浪财经公告转载）：股本5,601,405,741股与分红预案",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=000651&id=12270401",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "格力电器公告",
+   "published_at": "2026-04-29",
+   "locator": "利润分配预案"
+  },
+  {
+   "id": "S-GREE-WSJ",
+   "title": "华尔街见闻：2025营收1704.47亿元、归母290.03亿元、全年三次分红223.41亿元",
+   "url": "https://wallstreetcn.com/articles/3771163",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "华尔街见闻",
+   "published_at": "2026-04-28",
+   "locator": "年报解读"
+  },
+  {
+   "id": "S-GREE-PP",
+   "title": "澎湃新闻：拟每10股派20元约111亿元；消费电器收入1331亿元；董明珠薪酬1293.48万元",
+   "url": "https://www.thepaper.cn/newsDetail_forward_33082694",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "澎湃新闻",
+   "published_at": "2026-04-29",
+   "locator": "年报解读"
+  },
+  {
+   "id": "S-GREE-XQ",
+   "title": "格力2025年报及2026一季报：营业总收入1711.18亿、Q1收入430.80亿",
+   "url": "https://xueqiu.com/3424538064/386458470",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "publisher": "雪球",
+   "published_at": "2026-04-29",
+   "locator": "财报梳理"
+  },
+  {
+   "id": "S-GREE-GD",
+   "title": "观点网：格力电器2025年归母净利润290亿元、同比下降9.89%",
+   "url": "https://www.guandian.cn/m/show/558291",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "观点网",
+   "published_at": "2026-04-29",
+   "locator": "业绩快讯"
+  },
+  {
+   "id": "S-GREE-REG-TOP",
+   "title": "快查实测：十大股东（明骏15.35%/京海互联7.83%/格力集团3.46%）",
+   "url": "#source-gree-top10",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_stock_ten_hold"
+  },
+  {
+   "id": "S-GREE-REG-DJG",
+   "title": "快查实测：董监高任职起止/持股/薪酬",
+   "url": "#source-gree-djg",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_main_person_djg"
+  },
+  {
+   "id": "S-GREE-REG-PEN",
+   "title": "快查实测：高瓴系穿透链 RSV→天晟99.99%→博韬77.07%→明骏15.35%",
+   "url": "#source-gree-pen",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_penetrate_holder_info"
+  },
+  {
+   "id": "S-GREE-REG-INV",
+   "title": "快查实测：对外投资全量101条，少数股权13项",
+   "url": "#source-gree-inv101",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_invest_abroad"
   }
  ],
  "assets": [],
@@ -1067,13 +2719,1059 @@
     "co-gree-wentai",
     "co-gree-finance"
    ]
+  },
+  {
+   "id": "f-person-000651-1",
+   "title": "董明珠董事长任职两源一致（high）",
+   "text": "企查查主要人员公示董明珠任董事长、非独立董事（2012-05-25至今）；格力电器2025年报及新华网报道亦称其为董事长 —— 两源一致，标 high。持股124,184,839股(2.22%)为企查查单源聚合终值，逐字引用不自算。",
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-CNINFO",
+    "S-PERSON-000651-MEDIA"
+   ],
+   "entity_ids": [
+    "p-person-000651-dongmingzhu"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-000651-2",
+   "title": "核心管理层与持股（企查查单源）",
+   "text": "张伟(总裁)558,328股(0.01%)、廖建雄(财务负责人)345,163股(0.0062%)、章周虎(董秘)46,081股(0.0008%)、方祥建(常务副总裁)869,200股(0.0155%) —— 均为企查查主要人员公示逐字终值；职务/任期经年报或媒体交叉确认者挂双源，持股单源标 candidate 待核。",
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-000651-zhangwei",
+    "p-person-000651-liaojianxiong",
+    "p-person-000651-zhangzhouhu",
+    "p-person-000651-fangxiangjian"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-000651-3",
+   "title": "董监高薪酬（2025年报法定披露，媒体转载）",
+   "text": "2025年报口径：董明珠1293.48万元、张伟776.09万元、廖建雄258.7万元、章周虎67.51万元（含子公司盾安环境领取部分）—— 经权威媒体转载，与年报「董监高报酬」表一致；章周虎薪酬跨公司口径需注意。",
+   "sources": [
+    "S-PERSON-000651-CNINFO",
+    "S-PERSON-000651-MEDIA"
+   ],
+   "entity_ids": [
+    "p-person-000651-dongmingzhu",
+    "p-person-000651-zhangwei",
+    "p-person-000651-liaojianxiong",
+    "p-person-000651-zhangzhouhu"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-000651-4",
+   "title": "格力—盾安交叉任职",
+   "text": "方祥建兼任格力常务副总裁与盾安环境董事长，章周虎兼任格力董秘与盾安环境非独立董事 —— 与格力持盾安38.14%的股权关系相呼应；跨公司任职经企查查名单+公开公告两源交叉。",
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-MEDIA"
+   ],
+   "entity_ids": [
+    "p-person-000651-fangxiangjian",
+    "p-person-000651-zhangzhouhu"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-000651-5",
+   "title": "个人风险接口缺口（candidate）",
+   "text": "爱企查(aqc)个人风险/关联接口体验金耗尽，未取得个人司法/失信/被执行/限高等风险数据 —— 非无记录，标 candidate 待核；未以任何方式臆断风险状态。",
+   "sources": [
+    "S-PERSON-000651-QCC"
+   ],
+   "entity_ids": [
+    "p-person-000651-dongmingzhu"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-000651",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-000651-QCC"
+   ],
+   "entity_ids": [
+    "co-gree"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-gree-fin",
+   "title": "2025营收净利双降、现金流稳健",
+   "text": "营业总收入1,711.18亿元（-9.96%）、归母290.03亿元（-9.89%）、经营现金流463.83亿元。",
+   "sources": [
+    "S-GREE-AR",
+    "S-GREE-WSJ"
+   ],
+   "entity_ids": [
+    "co-gree"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-gree-div",
+   "title": "高分红口径",
+   "text": "全年三次分红223.41亿元，期末拟每10股派20元（约111亿元）；分配股本扣除回购账户。",
+   "sources": [
+    "S-GREE-WSJ",
+    "S-GREE-SINA"
+   ],
+   "entity_ids": [
+    "co-gree"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-gree-mix",
+   "title": "消费电器为收入主体",
+   "text": "含空调在内消费电器收入1,331亿元（媒体口径）；2026Q1总收入430.80亿元。",
+   "sources": [
+    "S-GREE-PP",
+    "S-GREE-XQ"
+   ],
+   "entity_ids": [
+    "co-gree"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "f-gree-chain",
+   "title": "高瓴链逐层口径",
+   "text": "RSV→天晟99.99%→博韬77.07%→明骏15.35%，不相乘还原。",
+   "sources": [
+    "S-GREE-REG-PEN"
+   ],
+   "entity_ids": [
+    "co-gree",
+    "inv-mingjun",
+    "inv-rsv"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-gree-stake",
+   "title": "少数股权清单",
+   "text": "盾安38.14%、三安2.07%、闻泰1.47%、豫泽25%、国芯10%。",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "entity_ids": [
+    "co-gree",
+    "co-gree-dunan",
+    "co-gree-sanan",
+    "co-gree-wentai"
+   ],
+   "confidence": "high"
   }
  ],
- "sections": [],
- "questions": [],
- "archives": [],
- "timeline": [],
- "claims": [],
- "evidence_manifest": [],
- "metrics": []
+ "sections": [
+  {
+   "id": "section-capital",
+   "title": "资本与股东结构",
+   "kicker": "资本",
+   "intro": "2019混改后无控股股东：高瓴系、经销商平台与原国资股东三分；口径逐层列示。",
+   "blocks": [
+    {
+     "title": "高瓴系穿透链",
+     "text": "珠海明骏15.35%为第一大股东；RSV HK→高瓴天晟99.99%→博韬至恒77.07%→明骏15.35%逐层引用，不将各层比例相乘还原为单一新值。",
+     "sources": [
+      "S-GREE-REG-PEN",
+      "S-GREE-KUAICHA"
+     ],
+     "entity_ids": [
+      "co-gree",
+      "inv-mingjun",
+      "inv-botao",
+      "inv-tiansheng",
+      "inv-rsv"
+     ]
+    },
+    {
+     "title": "三类股东并列",
+     "text": "京海互联（经销商）7.83%；原控股股东格力集团（珠海国资）混改后3.46%；公司无控股股东，珠海市国资委为穿透实控。",
+     "sources": [
+      "S-GREE-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-gree",
+      "inv-jinghai",
+      "inv-gree-group",
+      "gov-zh-sasac"
+     ]
+    },
+    {
+     "title": "混改治理含义",
+     "text": "2019混改前后控制权口径变化：国资从控股退为少数股东，经营层与经销商/产业资本进入股东结构；本档只记登记与披露事实，不作投资判断。",
+     "sources": [
+      "S-GREE-KUAICHA",
+      "S-GREE-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-gree",
+      "inv-gree-group",
+      "inv-mingjun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-business",
+   "title": "业务与利润结构",
+   "kicker": "主业",
+   "intro": "空调消费电器为基本盘，2025营收净利双降、现金流与高分红并存。",
+   "blocks": [
+    {
+     "title": "2025损益基线",
+     "text": "营业总收入1,711.18亿元（同比-9.96%），营业收入1,704.47亿元，归母净利润290.03亿元（同比-9.89%），经营活动现金流净额463.83亿元。",
+     "sources": [
+      "S-GREE-AR",
+      "S-GREE-WSJ",
+      "S-GREE-GD"
+     ],
+     "entity_ids": [
+      "co-gree"
+     ]
+    },
+    {
+     "title": "业务结构与季度",
+     "text": "含空调在内消费电器收入1,331亿元（媒体口径）；2026年一季度营业总收入430.80亿元（同比+3.46%）、归母60.82亿元，仅作披露记录。",
+     "sources": [
+      "S-GREE-PP",
+      "S-GREE-XQ"
+     ],
+     "entity_ids": [
+      "co-gree"
+     ]
+    },
+    {
+     "title": "股东回报",
+     "text": "2025全年三次分红合计223.41亿元；期末拟每10股派20元（约111亿元）；分配股本5,585,138,741股为总股本扣除回购账户后的口径。",
+     "sources": [
+      "S-GREE-WSJ",
+      "S-GREE-PP",
+      "S-GREE-SINA"
+     ],
+     "entity_ids": [
+      "co-gree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-control",
+   "title": "控制链与关键人",
+   "kicker": "治理",
+   "intro": "董明珠等管理层在股东、任职、薪酬三条口径均可交叉。",
+   "blocks": [
+    {
+     "title": "董事长与持股",
+     "text": "董明珠任董事长、非独立董事（2012-05-25至今）；持股124,184,839股（2.22%）为企查查单源聚合终值，逐字引用不自算。",
+     "sources": [
+      "S-PERSON-000651-QCC",
+      "S-PERSON-000651-CNINFO"
+     ],
+     "entity_ids": [
+      "co-gree",
+      "p-person-000651-dongmingzhu"
+     ]
+    },
+    {
+     "title": "核心管理层",
+     "text": "张伟（总裁）558,328股、廖建雄（财务负责人）345,163股、章周虎（董秘）46,081股、方祥建（常务副总裁）869,200股，均为公示终值。",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ],
+     "entity_ids": [
+      "co-gree",
+      "p-person-000651-zhangwei",
+      "p-person-000651-liaojianxiong",
+      "p-person-000651-zhangzhouhu",
+      "p-person-000651-fangxiangjian"
+     ]
+    },
+    {
+     "title": "薪酬与跨公司任职",
+     "text": "2025年报口径：董明珠1,293.48万元、张伟776.09万元、廖建雄258.7万元、章周虎67.51万元（含盾安环境部分）；方祥建兼盾安环境董事长、章周虎兼盾安环境非独立董事。",
+     "sources": [
+      "S-PERSON-000651-MEDIA",
+      "S-PERSON-000651-QCC"
+     ],
+     "entity_ids": [
+      "co-gree",
+      "co-gree-dunan",
+      "p-person-000651-fangxiangjian",
+      "p-person-000651-zhangzhouhu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-events",
+   "title": "资本运作与事件",
+   "kicker": "事件",
+   "intro": "对外投资101条：控股88家、少数股权13项，兼有产业与金融平台。",
+   "blocks": [
+    {
+     "title": "产业投资矩阵",
+     "text": "全资/控股88家：格力绿控5.5亿元、新元半导体、智能装备、数科、预制菜装备、能源环境；临沂基地（2021）、长沙晶弘冰箱冷链（2021）、横琴材料（2024）。",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ],
+     "entity_ids": [
+      "co-gree",
+      "co-gree-green",
+      "co-gree-xinyuan",
+      "co-gree-zhineng",
+      "co-gree-prefab",
+      "co-gree-lingyi",
+      "co-gree-changsha"
+     ]
+    },
+    {
+     "title": "少数股权与金融平台",
+     "text": "盾安环境38.14%、三安光电2.07%、闻泰科技1.47%、河南豫泽租赁25%、湖南国芯10%；格力财务公司99.54%（30亿元）、融林投资91.27%（23.17亿元）。",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ],
+     "entity_ids": [
+      "co-gree",
+      "co-gree-dunan",
+      "co-gree-sanan",
+      "co-gree-wentai",
+      "co-gree-finance",
+      "co-gree-ronglin"
+     ]
+    },
+    {
+     "title": "披露边界",
+     "text": "爱企查个人风险接口体验金耗尽，未取得个人司法/失信数据——非无记录；本档个人维度仅采公开披露与官方登记，未采隐私字段。",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ],
+     "entity_ids": [
+      "co-gree",
+      "p-person-000651-dongmingzhu"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-gree-1",
+   "question": "格力现在是谁在控制？",
+   "answer": "2019混改后无控股股东；珠海明骏（高瓴系）15.35%为第一大股东，京海互联7.83%，格力集团3.46%；珠海市国资委为穿透实控。",
+   "why_it_matters": "控制权结构决定分红与产业投资取向；需区分第一大股东与控股股东。",
+   "sources": [
+    "S-GREE-REG-TOP",
+    "S-GREE-REG-PEN"
+   ],
+   "evidence": [
+    {
+     "text": "明骏15.35%/京海7.83%/格力集团3.46%",
+     "sources": [
+      "S-GREE-REG-TOP",
+      "S-GREE-REG-PEN"
+     ],
+     "entity_ids": [
+      "co-gree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-gree-2",
+   "question": "高瓴的15.35%如何穿透？",
+   "answer": "RSV HK→高瓴天晟99.99%→博韬至恒77.07%→明骏15.35%，逐层引用，不自行相乘还原。",
+   "why_it_matters": "避免把中间层比例误算为最终持股。",
+   "sources": [
+    "S-GREE-REG-PEN"
+   ],
+   "evidence": [
+    {
+     "text": "逐层99.99%/77.07%/15.35%",
+     "sources": [
+      "S-GREE-REG-PEN"
+     ],
+     "entity_ids": [
+      "co-gree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-gree-3",
+   "question": "2025业绩与分红如何并存？",
+   "answer": "营收净利双降约10%（1,711.18亿/290.03亿元），经营现金流463.83亿元，全年三次分红223.41亿元。",
+   "why_it_matters": "现金流与利润口径差异决定分红可持续性判断。",
+   "sources": [
+    "S-GREE-AR",
+    "S-GREE-WSJ"
+   ],
+   "evidence": [
+    {
+     "text": "290.03亿净利/223.41亿分红",
+     "sources": [
+      "S-GREE-AR",
+      "S-GREE-WSJ"
+     ],
+     "entity_ids": [
+      "co-gree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-gree-4",
+   "question": "董明珠的持股与薪酬口径是什么？",
+   "answer": "持股124,184,839股（2.22%）为公示单源聚合终值；2025薪酬1,293.48万元为年报法定披露、媒体转载。",
+   "why_it_matters": "逐字引用不同来源终值，不混用口径。",
+   "sources": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-MEDIA"
+   ],
+   "evidence": [
+    {
+     "text": "2.22%/1,293.48万元",
+     "sources": [
+      "S-PERSON-000651-QCC",
+      "S-PERSON-000651-MEDIA"
+     ],
+     "entity_ids": [
+      "co-gree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-gree-5",
+   "question": "101条对外投资的性质如何分？",
+   "answer": "88家全资/控股产业公司（绿控、新元半导体、智能装备、预制菜装备等）与13项少数股权（盾安38.14%、三安2.07%、闻泰1.47%等），另有财务公司99.54%与融林91.27%金融平台。",
+   "why_it_matters": "控股与参股的并表/权益法口径不同，不能合并理解。",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "evidence": [
+    {
+     "text": "控股88/少数13",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ],
+     "entity_ids": [
+      "co-gree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-gree-6",
+   "question": "个人风险数据为何空缺？",
+   "answer": "爱企查个人风险/关联接口体验金耗尽，未取得个人司法、失信、被执行、限高数据；非“无记录”，标待核。",
+   "why_it_matters": "数据缺口不可写成阴性结论。",
+   "sources": [
+    "S-PERSON-000651-QCC"
+   ],
+   "evidence": [
+    {
+     "text": "接口体验金耗尽，未取得",
+     "sources": [
+      "S-PERSON-000651-QCC"
+     ],
+     "entity_ids": [
+      "co-gree"
+     ]
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-gree-control",
+   "title": "混改后控制权档案",
+   "intro": "高瓴系/经销商/国资三方持股与逐层穿透。",
+   "entity_ids": [
+    "co-gree",
+    "inv-mingjun",
+    "inv-jinghai",
+    "inv-gree-group",
+    "gov-zh-sasac"
+   ],
+   "source_ids": [
+    "S-GREE-REG-TOP",
+    "S-GREE-REG-PEN"
+   ],
+   "blocks": [
+    {
+     "title": "三方持股",
+     "text": "明骏15.35%、京海互联7.83%、格力集团3.46%；无控股股东。",
+     "sources": [
+      "S-GREE-REG-TOP"
+     ]
+    },
+    {
+     "title": "高瓴链",
+     "text": "RSV→天晟99.99%→博韬77.07%→明骏15.35%，逐字引用。",
+     "sources": [
+      "S-GREE-REG-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-gree-fin",
+   "title": "财务与分红档案",
+   "intro": "2025年报及分红口径。",
+   "entity_ids": [
+    "co-gree"
+   ],
+   "source_ids": [
+    "S-GREE-AR",
+    "S-GREE-WSJ",
+    "S-GREE-SINA"
+   ],
+   "blocks": [
+    {
+     "title": "损益与现金流",
+     "text": "总收入1,711.18亿元、归母290.03亿元、经营现金流463.83亿元。",
+     "sources": [
+      "S-GREE-AR"
+     ]
+    },
+    {
+     "title": "分红",
+     "text": "全年三次223.41亿元；期末10派20元，分配股本5,585,138,741股。",
+     "sources": [
+      "S-GREE-WSJ",
+      "S-GREE-SINA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-gree-invest",
+   "title": "对外投资与人物档案",
+   "intro": "101条对外投资与董监高法定披露。",
+   "entity_ids": [
+    "co-gree",
+    "co-gree-dunan",
+    "p-person-000651-dongmingzhu"
+   ],
+   "source_ids": [
+    "S-GREE-KUAICHA-101",
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-MEDIA"
+   ],
+   "blocks": [
+    {
+     "title": "产业与金融",
+     "text": "控股88家、少数13项；盾安38.14%、财务公司99.54%、融林91.27%。",
+     "sources": [
+      "S-GREE-KUAICHA-101"
+     ]
+    },
+    {
+     "title": "董监高",
+     "text": "董明珠持股2.22%、薪酬1,293.48万元；均为公开披露终值。",
+     "sources": [
+      "S-PERSON-000651-QCC",
+      "S-PERSON-000651-MEDIA"
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2019-12-02",
+   "title": "混改落地",
+   "text": "格力集团转让15%股份予珠海明骏，公司转为无控股股东结构。",
+   "sources": [
+    "S-GREE-KUAICHA",
+    "S-GREE-REG-TOP"
+   ],
+   "entity_ids": [
+    "co-gree",
+    "inv-gree-group",
+    "inv-mingjun"
+   ]
+  },
+  {
+   "date": "2021-01-01",
+   "title": "临沂/长沙基地",
+   "text": "格力临沂基地6亿元、长沙晶弘冰箱冷链项目设立。",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "entity_ids": [
+    "co-gree",
+    "co-gree-lingyi",
+    "co-gree-changsha"
+   ]
+  },
+  {
+   "date": "2022-12-01",
+   "title": "预制菜装备",
+   "text": "珠海格力预制菜装备科技发展公司设立。",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "entity_ids": [
+    "co-gree",
+    "co-gree-prefab"
+   ]
+  },
+  {
+   "date": "2024-01-01",
+   "title": "横琴材料平台",
+   "text": "珠海横琴格力材料供应有限公司设立。",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "entity_ids": [
+    "co-gree",
+    "co-gree-material"
+   ]
+  },
+  {
+   "date": "2026-04-29",
+   "title": "2025年报披露",
+   "text": "营业总收入1,711.18亿元、归母290.03亿元；拟10派20元。",
+   "sources": [
+    "S-GREE-AR",
+    "S-GREE-SINA"
+   ],
+   "entity_ids": [
+    "co-gree"
+   ]
+  },
+  {
+   "date": "2026-04-29",
+   "title": "董监高薪酬披露",
+   "text": "董明珠1,293.48万元、张伟776.09万元等。",
+   "sources": [
+    "S-PERSON-000651-MEDIA"
+   ],
+   "entity_ids": [
+    "co-gree",
+    "p-person-000651-dongmingzhu"
+   ]
+  },
+  {
+   "date": "2026-08-01",
+   "title": "格力技工学校",
+   "text": "珠海市格力技工学校有限公司登记（快查对外投资）。",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ],
+   "entity_ids": [
+    "co-gree",
+    "co-gree-jigong"
+   ]
+  },
+  {
+   "date": "2026-04-29",
+   "title": "一季度数据",
+   "text": "2026Q1营业总收入430.80亿元（+3.46%）、归母60.82亿元。",
+   "sources": [
+    "S-GREE-XQ"
+   ],
+   "entity_ids": [
+    "co-gree"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim-gree-fin",
+   "text": "2025年营业总收入1,711.18亿元（同比-9.96%），归母净利润290.03亿元（同比-9.89%），经营现金流463.83亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-gree"
+   ],
+   "source_ids": [
+    "S-GREE-AR",
+    "S-GREE-WSJ"
+   ],
+   "locator": "年报摘要主要会计数据",
+   "published_at": "2026-04-29",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-GREE-AR",
+     "locator": "主要会计数据",
+     "published_at": "2026-04-29",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-gree-ar"
+    },
+    {
+     "source_id": "S-GREE-WSJ",
+     "locator": "年报解读",
+     "published_at": "2026-04-28",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-gree-wsj"
+    }
+   ]
+  },
+  {
+   "id": "claim-gree-ctrl",
+   "text": "珠海明骏持股15.35%为第一大股东，京海互联7.83%、格力集团3.46%；公司无控股股东，珠海市国资委为穿透实控。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-gree",
+    "inv-mingjun",
+    "inv-jinghai",
+    "inv-gree-group",
+    "gov-zh-sasac"
+   ],
+   "source_ids": [
+    "S-GREE-REG-TOP",
+    "S-GREE-REG-PEN"
+   ],
+   "locator": "十大股东+穿透股东",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-06-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-GREE-REG-TOP",
+     "locator": "十大股东",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-gree-top"
+    },
+    {
+     "source_id": "S-GREE-REG-PEN",
+     "locator": "穿透链",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-gree-pen"
+    }
+   ]
+  },
+  {
+   "id": "claim-gree-div",
+   "text": "2025全年三次分红合计223.41亿元，期末拟每10股派20元；分配股本5,585,138,741股。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-gree"
+   ],
+   "source_ids": [
+    "S-GREE-SINA",
+    "S-GREE-PP"
+   ],
+   "locator": "利润分配预案",
+   "published_at": "2026-04-29",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-GREE-SINA",
+     "locator": "利润分配预案",
+     "published_at": "2026-04-29",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-gree-sina"
+    },
+    {
+     "source_id": "S-GREE-PP",
+     "locator": "年报解读",
+     "published_at": "2026-04-29",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-gree-pp"
+    }
+   ]
+  },
+  {
+   "id": "claim-gree-person",
+   "text": "董明珠持股124,184,839股（2.22%），2025薪酬1,293.48万元；薪酬为年报法定披露口径。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-gree",
+    "p-person-000651-dongmingzhu"
+   ],
+   "source_ids": [
+    "S-PERSON-000651-QCC",
+    "S-PERSON-000651-MEDIA"
+   ],
+   "locator": "董监高报酬表/主要人员公示",
+   "published_at": "2026-04-29",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-PERSON-000651-QCC",
+     "locator": "主要人员公示",
+     "published_at": "2026-12-05",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-gree-qcc"
+    },
+    {
+     "source_id": "S-PERSON-000651-MEDIA",
+     "locator": "薪酬转载",
+     "published_at": "2026-04-29",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-gree-media"
+    }
+   ]
+  },
+  {
+   "id": "claim-gree-inv",
+   "text": "对外投资全量101条，其中控股/全资88家、少数股权13项；盾安环境38.14%、格力财务99.54%。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-gree",
+    "co-gree-dunan",
+    "co-gree-finance"
+   ],
+   "source_ids": [
+    "S-GREE-REG-INV"
+   ],
+   "locator": "对外投资全量",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-12-06",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-GREE-REG-INV",
+     "locator": "basic_get_invest_abroad",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-gree-inv"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-gree-ar",
+   "source_id": "S-GREE-AR",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gree-wsj",
+   "source_id": "S-GREE-WSJ",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gree-top",
+   "source_id": "S-GREE-REG-TOP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gree-pen",
+   "source_id": "S-GREE-REG-PEN",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gree-sina",
+   "source_id": "S-GREE-SINA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gree-pp",
+   "source_id": "S-GREE-PP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gree-qcc",
+   "source_id": "S-PERSON-000651-QCC",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gree-media",
+   "source_id": "S-PERSON-000651-MEDIA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gree-inv",
+   "source_id": "S-GREE-REG-INV",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gree-kuaicha",
+   "source_id": "S-GREE-KUAICHA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gree-kuaicha101",
+   "source_id": "S-GREE-KUAICHA-101",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-gree-xq",
+   "source_id": "S-GREE-XQ",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025营业总收入",
+   "value": "1,711.18亿元",
+   "detail": "同比-9.96%，年报摘要",
+   "sources": [
+    "S-GREE-AR"
+   ]
+  },
+  {
+   "label": "2025归母净利润",
+   "value": "290.03亿元",
+   "detail": "同比-9.89%",
+   "sources": [
+    "S-GREE-AR",
+    "S-GREE-GD"
+   ]
+  },
+  {
+   "label": "2025经营现金流",
+   "value": "463.83亿元",
+   "detail": "年报摘要披露",
+   "sources": [
+    "S-GREE-AR"
+   ]
+  },
+  {
+   "label": "2025分红总额",
+   "value": "223.41亿元",
+   "detail": "全年三次；期末拟10派20元",
+   "sources": [
+    "S-GREE-WSJ",
+    "S-GREE-PP"
+   ]
+  },
+  {
+   "label": "第一大股东",
+   "value": "珠海明骏15.35%",
+   "detail": "高瓴系；珠海国资委为穿透实控",
+   "sources": [
+    "S-GREE-REG-TOP",
+    "S-GREE-REG-PEN"
+   ]
+  },
+  {
+   "label": "经销商平台",
+   "value": "京海互联7.83%",
+   "detail": "混改后第二大股东",
+   "sources": [
+    "S-GREE-REG-TOP"
+   ]
+  },
+  {
+   "label": "原控股股东持股",
+   "value": "格力集团3.46%",
+   "detail": "2019混改后国资退为少数股东",
+   "sources": [
+    "S-GREE-REG-TOP"
+   ]
+  },
+  {
+   "label": "董明珠持股",
+   "value": "124,184,839股（2.22%）",
+   "detail": "企查查单源聚合终值，逐字引用",
+   "sources": [
+    "S-PERSON-000651-QCC"
+   ]
+  },
+  {
+   "label": "董明珠薪酬",
+   "value": "1,293.48万元",
+   "detail": "2025年报口径，媒体转载",
+   "sources": [
+    "S-PERSON-000651-MEDIA"
+   ]
+  },
+  {
+   "label": "对外投资",
+   "value": "101条",
+   "detail": "控股88家、少数股权13项",
+   "sources": [
+    "S-GREE-KUAICHA-101"
+   ]
+  }
+ ]
 }

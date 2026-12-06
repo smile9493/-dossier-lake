@@ -4,7 +4,7 @@
   "title": "山西汾酒 完整资本网络调查",
   "subtitle": "资本网络穿透调查（ETF成分扩散）",
   "root_id": "co-fenjiu",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "汾酒集团57.33%控股(山西省国资委51.60%实控)+华创鑫睿9.17%；销售体系+原粮基地+检测中心全产业链布局。",
   "core_ids": [
    "co-fenjiu",
@@ -334,6 +334,430 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-600809-yuanqingmao",
+   "name": "袁清茂",
+   "role": "董事长、董事、党委书记",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、董事、党委书记；兼山西杏花村汾酒集团有限责任公司党委书记、董事长",
+     "sources": [
+      "S-PERSON-600809-KUAICHA",
+      "S-PERSON-600809-CNINFO",
+      "S-PERSON-600809-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2022-01-07 至 2028-09-19（快查公告口径）",
+     "sources": [
+      "S-PERSON-600809-KUAICHA",
+      "S-PERSON-600809-CNINFO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "不持有公司股份——2025-09-04《关于董事会换届选举的公告》原文「截至本公告披露日，袁清茂先生未持有公司股份」；快查held_ratio为空，与公告一致",
+     "sources": [
+      "S-PERSON-600809-CNINFO",
+      "S-PERSON-600809-WEB"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1046600.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600809-KUAICHA",
+      "S-PERSON-600809-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "研究生学历，正高级会计师；1969年11月生",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-09-20",
+     "title": "董事长、董事（现任）",
+     "text": "公开履历：历任太原高新技术产业开发总公司总经理、山西省供销社财务处处长、山西兴合资产经营管理有限公司总经理、山西省供销合作社联合社党组成员/副主任、山西省交通厅党组成员/副厅长兼总会计师、山西交通控股集团党委书记/董事长、山西路桥股份党委书记/董事长；现任汾酒集团党委书记/董事长、汾酒股份党委书记/董事长。",
+     "sources": [
+      "S-PERSON-600809-KUAICHA",
+      "S-PERSON-600809-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO",
+    "S-PERSON-600809-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、董事、党委书记；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600809-lizhenhuan",
+   "name": "李振寰",
+   "role": "副董事长、董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长、董事；汾酒集团党委专职副书记、副董事长，股份公司党委专职副书记",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2022-06-08 至 2028-09-19",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "966300.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600809-KUAICHA",
+      "S-PERSON-600809-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科、经济学学士，正高级会计师；1968年9月生",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-09-20",
+     "title": "副董事长、董事（现任）",
+     "text": "公开履历：历任山西省土产日用杂品公司副科长/科长、山西国际电力集团财务部主管、格盟国际高级经理/董事/副总经理/工会主席、山西国际能源集团党委委员/副总经理/工会主席；现任汾酒集团党委专职副书记、副董事长，股份公司党委专职副书记、副董事长。",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长、董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600809-wuyuefei",
+   "name": "武跃飞",
+   "role": "副董事长、董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长、董事；汾酒集团党委副书记、副董事长、总经理",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-05-29 至 2028-09-19",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查 annual_salary 字段为空",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "西安交通大学本科、中央党校在职研究生；1968年生",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-09-20",
+     "title": "副董事长、董事（现任）",
+     "text": "公开履历：历任吕梁市离石区区委常委/宣传部部长、石楼县县长、柳林县县长、汾阳市委书记、朔州市副市长、朔州市委常委/常务副市长；现任汾酒集团党委副书记、副董事长、总经理，股份公司党委副书记、副董事长。",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600809-KUAICHA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长、董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600809-liuweihua",
+   "name": "刘卫华",
+   "role": "副董事长、董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长、董事；汾酒集团党委委员、副总经理、工会主席",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2015-05-18 至 2028-09-19",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1025200.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600809-KUAICHA",
+      "S-PERSON-600809-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科，高级经济师、高级政工师；1971年8月生",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-09-20",
+     "title": "副董事长、董事（现任）",
+     "text": "公开履历：历任汾酒集团人事劳资部副科长/人事部副部长/部长、股份公司董秘兼办公室主任、汾酒集团董事长助理、汾酒销售公司党委书记/执行董事/经理、汾酒集团专职党委副书记/副董事长/副总经理；现任汾酒集团党委委员、副总经理、工会主席，股份公司党委副书记、副董事长。",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长、董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600809-zhangyongyong",
+   "name": "张永踊",
+   "role": "副总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总经理、汾酒营销中心主任；汾酒销售公司党委书记、董事长",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-02-05 至 2028-09-19",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1735100.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600809-KUAICHA",
+      "S-PERSON-600809-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "工商管理硕士；1973年生",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-09-20",
+     "title": "副总经理（现任）",
+     "text": "公开履历：历任汾酒销售公司广州营销处副经理/山西省区经理、汾酒销售公司党委委员/常务副总经理、股份公司总经理助理、汾酒营销中心副主任、竹叶青产业公司党委书记/执行董事；现任股份公司副总经理、汾酒营销中心主任，汾酒销售公司党委书记/董事长，山西汾酒创意定制有限公司董事长。",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600809-songyapeng",
+   "name": "宋亚鹏",
+   "role": "总会计师、总经理助理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总会计师、总经理助理（高管）",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-02-05 至 2028-09-19",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "951700.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600809-KUAICHA",
+      "S-PERSON-600809-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科，高级会计师；1974年生",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-07-29",
+     "title": "总经理助理、总会计师（现任）",
+     "text": "公开履历：历任汾酒集团财务部副科长、股份公司财务部副部长、汾酒集团纪委副书记/监察审计部部长、总审计师/审计部部长/监事会工作部部长、股份公司监事/总审计师/审计部部长；现任股份公司总经理助理，快查2026-07-29公告口径记总会计师。",
+     "sources": [
+      "S-PERSON-600809-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "总会计师、总经理助理；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -658,6 +1082,84 @@
    "sources": [
     "S-600809-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-600809-p-person-600809-yuanqingmao",
+   "from": "p-person-600809-yuanqingmao",
+   "to": "co-fenjiu",
+   "type": "employment",
+   "label": "袁清茂·董事长、董事、党委书记",
+   "text": "袁清茂任co-fenjiu董事长、董事、党委书记（公开披露/官方登记）。 任期口径：2022-01-07 至 2028-09-19（快查公告口径）。",
+   "date": "2022-01-07",
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO",
+    "S-PERSON-600809-WEB"
+   ]
+  },
+  {
+   "id": "r-person-600809-p-person-600809-lizhenhuan",
+   "from": "p-person-600809-lizhenhuan",
+   "to": "co-fenjiu",
+   "type": "employment",
+   "label": "李振寰·副董事长、董事",
+   "text": "李振寰任co-fenjiu副董事长、董事（公开披露/官方登记）。 任期口径：2022-06-08 至 2028-09-19。",
+   "date": "2022-06-08",
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600809-p-person-600809-wuyuefei",
+   "from": "p-person-600809-wuyuefei",
+   "to": "co-fenjiu",
+   "type": "employment",
+   "label": "武跃飞·副董事长、董事",
+   "text": "武跃飞任co-fenjiu副董事长、董事（公开披露/官方登记）。 任期口径：2025-05-29 至 2028-09-19。",
+   "date": "2025-05-29",
+   "sources": [
+    "S-PERSON-600809-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-person-600809-p-person-600809-liuweihua",
+   "from": "p-person-600809-liuweihua",
+   "to": "co-fenjiu",
+   "type": "employment",
+   "label": "刘卫华·副董事长、董事",
+   "text": "刘卫华任co-fenjiu副董事长、董事（公开披露/官方登记）。 任期口径：2015-05-18 至 2028-09-19。",
+   "date": "2015-05-18",
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600809-p-person-600809-zhangyongyong",
+   "from": "p-person-600809-zhangyongyong",
+   "to": "co-fenjiu",
+   "type": "employment",
+   "label": "张永踊·副总经理",
+   "text": "张永踊任co-fenjiu副总经理（公开披露/官方登记）。 任期口径：2024-02-05 至 2028-09-19。",
+   "date": "2024-02-05",
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600809-p-person-600809-songyapeng",
+   "from": "p-person-600809-songyapeng",
+   "to": "co-fenjiu",
+   "type": "employment",
+   "label": "宋亚鹏·总会计师、总经理助理",
+   "text": "宋亚鹏任co-fenjiu总会计师、总经理助理（公开披露/官方登记）。 任期口径：2024-02-05 至 2028-09-19。",
+   "date": "2024-02-05",
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO"
+   ]
   }
  ],
  "sources": [
@@ -667,6 +1169,27 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-600809-KUAICHA",
+   "title": "快查上市企业董监高信息（职务/任职起止/履历/薪酬/持股，公告日期2025-09-20等）",
+   "url": "#source-PERSON-600809-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600809-CNINFO",
+   "title": "巨潮资讯：山西汾酒《关于董事会换届选举的公告》（2025-09-04，含董监高持股声明）及年度报告",
+   "url": "#source-PERSON-600809-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600809-WEB",
+   "title": "权威媒体/公司史料：袁清茂接任汾酒集团及股份公司董事长（财联社/公司官网等）",
+   "url": "#source-PERSON-600809-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -696,6 +1219,65 @@
     "co-fj-yuangliang",
     "co-fj-testing"
    ]
+  },
+  {
+   "id": "f-person-600809-1",
+   "title": "董事长袁清茂任职与不持股双源印证",
+   "text": "快查记袁清茂2022-01-07起任董事长至2028-09-19；巨潮2025-09-04董事会换届公告与权威媒体均载其为汾酒集团/股份公司党委书记、董事长，且公告原文明确「截至本公告披露日，袁清茂先生未持有公司股份」，与快查held_ratio为空一致。两源一致。",
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO",
+    "S-PERSON-600809-WEB"
+   ],
+   "entity_ids": [
+    "p-person-600809-yuanqingmao"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600809-2",
+   "title": "薪酬单源转录、其余持股未取得",
+   "text": "李振寰966300元、刘卫华1025200元、张永踊1735100元、宋亚鹏951700元等薪酬为快查转录年报口径，巨潮核到公告载体但未逐项开PDF；除袁清茂外五人held_ratio为空，直接持股未取得。均标candidate。",
+   "sources": [
+    "S-PERSON-600809-KUAICHA",
+    "S-PERSON-600809-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-600809-lizhenhuan",
+    "p-person-600809-liuweihua",
+    "p-person-600809-zhangyongyong",
+    "p-person-600809-songyapeng"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600809-3",
+   "title": "个人风险维度缺口",
+   "text": "爱企查个人风险接口额度不足，六人风险维度均未取得（非无记录），标candidate；企查查get_key_personnel本轮积分余额不足，名单改用快查。",
+   "sources": [
+    "S-PERSON-600809-KUAICHA"
+   ],
+   "entity_ids": [
+    "p-person-600809-yuanqingmao",
+    "p-person-600809-lizhenhuan",
+    "p-person-600809-wuyuefei",
+    "p-person-600809-liuweihua",
+    "p-person-600809-zhangyongyong",
+    "p-person-600809-songyapeng"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-600809",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-600809-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-fenjiu"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

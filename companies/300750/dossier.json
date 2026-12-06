@@ -4,7 +4,7 @@
   "title": "宁德时代 完整资本网络调查",
   "subtitle": "资本网络穿透调查（ETF成分扩散）",
   "root_id": "co-catl",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "曾毓群22.04%+黄世霖9.09%+裴振华系3.91%创始人团队控股；储能科技50亿+时代电服63亿+奇瑞合资51%+水电参股。",
   "core_ids": [
    "co-catl",
@@ -58,10 +58,76 @@
    "summary": "创始人/实控人,经厦门瑞庭22.04%+经香港瑞华9.92%合计约22.04%",
    "aliases": [],
    "sources": [
-    "S-300750-KUAICHA"
+    "S-300750-KUAICHA",
+    "S-PERSON-300750-AQC",
+    "S-PERSON-300750-LOCAL",
+    "S-PERSON-300750-MOOMOO",
+    "S-PERSON-300750-QCC"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "董事长/非独立董事/总经理，本届任期2017-06-05至今（企查查）；aqc登记『董事长，总经理』；moomoo：Chairman/Director/General Manager，起始2017-06-05（三源一致；moomoo另记总经理自2022-08起）",
+     "sources": [
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-AQC",
+      "S-PERSON-300750-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "企查查主要人员表持股数/比例为空；moomoo shares=null——两源均未返回本人直接持股；本地档案记经厦门瑞庭（曾毓群持100%）持22.04%、经香港瑞华（曾毓群持45%）9.92%，合计约22.04%（穿透终值逐字引用）",
+     "sources": [
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-MOOMOO",
+      "S-PERSON-300750-LOCAL"
+     ]
+    },
+    {
+     "label": "实际控制人",
+     "value": "企查查实际控制人：曾毓群，总持股比例22.04%（聚合终值逐字引用，不自行相乘）",
+     "sources": [
+      "S-PERSON-300750-QCC"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1968年生，中国香港永久居民；上海交通大学1989年7月学士、2006年物理学博士；2011年12月创办本公司，2013-05前任董事、2017-06起董事长、2022-08起总经理；此前任新能源科技有限公司总裁/CEO/董事、宁德新能源科技董事长、东莞新能源科技董事长兼总经理、TDK（东京证交所6762）副总裁/高级副总裁（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300750-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc体验金余额不足，个人维度接口调用失败（2026-12-05，candidate，不据此断言无记录）",
+     "sources": [
+      "S-PERSON-300750-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "创始人、董事长、非独立董事、总经理、实际控制人",
+   "career": [
+    {
+     "date": "2017-06-05",
+     "title": "任董事长至今",
+     "text": "企查查本届任期与moomoo起始日一致；aqc登记董事长/总经理。",
+     "sources": [
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-MOOMOO",
+      "S-PERSON-300750-AQC"
+     ]
+    },
+    {
+     "date": "2022-08-01",
+     "title": "兼任总经理",
+     "text": "moomoo高管履历：2022年8月起任总经理，与企查查『董事长、非独立董事、总经理』一致。",
+     "sources": [
+      "S-PERSON-300750-MOOMOO",
+      "S-PERSON-300750-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "co-hk-ruihua",
@@ -90,10 +156,72 @@
    "summary": "联合创始人9.09%",
    "aliases": [],
    "sources": [
-    "S-300750-KUAICHA"
+    "S-300750-KUAICHA",
+    "S-PERSON-300750-AQC",
+    "S-PERSON-300750-CNINFO",
+    "S-PERSON-300750-LOCAL",
+    "S-PERSON-300750-MOOMOO",
+    "S-PERSON-300750-QCC",
+    "S-PERSON-300750-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "持股",
+     "value": "持宁德时代9.09%（本地档案既有事实，源自快查）；2025-11询价转让前公开报道称持股10.21%，口径随时点变化，保留两口径（candidate）",
+     "sources": [
+      "S-PERSON-300750-LOCAL",
+      "S-PERSON-300750-WEB"
+     ]
+    },
+    {
+     "label": "持股变动",
+     "value": "2025-11-14披露询价转让计划书拟转让45,632,363股/1.00%（新浪财经/腾讯新闻）；巨潮2025-11-24披露『股东询价转让结果报告书暨持股5%以上股东权益变动触及5%整数倍的提示性公告』及中金公司核查报告——官方公告+媒体互证",
+     "sources": [
+      "S-PERSON-300750-CNINFO",
+      "S-PERSON-300750-WEB"
+     ]
+    },
+    {
+     "label": "任职状态",
+     "value": "腾讯新闻2025-11-17称其为『前副董事长』；企查查2025-12-25后13名主要人员名单、aqc 12人名单、moomoo 14人名单均无黄世霖——现任职务未获官方名单支持",
+     "sources": [
+      "S-PERSON-300750-WEB",
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-AQC",
+      "S-PERSON-300750-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300750-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "联合创始人、原副董事长、自然人股东",
+   "career": [
+    {
+     "date": "2025-11-24",
+     "title": "询价转让减持",
+     "text": "巨潮公告确认询价转让结果及权益变动触及5%整数倍；媒体报道转让45,632,363股，约占公司总股本1%，接盘方含UBS、摩根大通等机构（媒体口径candidate）。",
+     "sources": [
+      "S-PERSON-300750-CNINFO",
+      "S-PERSON-300750-WEB"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "联合创始人身份核查",
+     "text": "本地档案记为持股9.09%的联合创始人；媒体报道称其为前副董事长；现任董监高三份名单均未收录。",
+     "sources": [
+      "S-PERSON-300750-LOCAL",
+      "S-PERSON-300750-WEB",
+      "S-PERSON-300750-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "co-nb-lianhe",
@@ -122,10 +250,59 @@
    "summary": "持宁波联合创新79.91%→穿透3.91%",
    "aliases": [],
    "sources": [
-    "S-300750-KUAICHA"
+    "S-300750-KUAICHA",
+    "S-PERSON-300750-AQC",
+    "S-PERSON-300750-CNINFO",
+    "S-PERSON-300750-LOCAL",
+    "S-PERSON-300750-QCC",
+    "S-PERSON-300750-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "持宁波联合创新79.91%（本地档案既有事实，源自快查；IPO法律意见书亦载79.91%财产份额，两源一致）；经宁波联合创新（持宁德时代4.89%）穿透3.91%（本地档案聚合终值，逐字引用；媒体曾载间接5.42%为不同时点口径，candidate）",
+     "sources": [
+      "S-PERSON-300750-LOCAL",
+      "S-PERSON-300750-WEB"
+     ]
+    },
+    {
+     "label": "个人背景",
+     "value": "1959年生（宁德时代IPO法律意见书，官方披露文件）；中国基金报/腾讯新闻称其为天华超净实控人、宁波联创受益所有人和实际控制人（媒体口径candidate）",
+     "sources": [
+      "S-PERSON-300750-WEB"
+     ]
+    },
+    {
+     "label": "持股变动",
+     "value": "新浪财经2026-05报道：宁波联合创新2020-06至07集中竞价减持约830万股、均价183.9元/股，裴振华累计套现超250亿元（媒体单源candidate；巨潮已确认存在询价转让/减持类公告但未逐人核对）",
+     "sources": [
+      "S-PERSON-300750-WEB",
+      "S-PERSON-300750-CNINFO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300750-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "自然人股东（宁波联合创新实际控制人）、天华超净实控人",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "股东身份核查",
+     "text": "本地档案与IPO法律意见书两源一致：裴振华持宁波联合创新79.91%，经该平台穿透宁德时代3.91%；未见于公司现任董监高名单，不虚构任职。",
+     "sources": [
+      "S-PERSON-300750-LOCAL",
+      "S-PERSON-300750-WEB",
+      "S-PERSON-300750-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "person-li-ping",
@@ -138,10 +315,68 @@
    "summary": "持4.27%",
    "aliases": [],
    "sources": [
-    "S-300750-KUAICHA"
+    "S-300750-KUAICHA",
+    "S-PERSON-300750-AQC",
+    "S-PERSON-300750-LOCAL",
+    "S-PERSON-300750-MOOMOO",
+    "S-PERSON-300750-QCC"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "副董事长/非独立董事，本届任期2017-06-05至今（企查查）；aqc登记『副董事长』；moomoo：Vice Director/Director，起始2015-12-01（起始日口径差，candidate；moomoo另记2014-11至2017-06任董事长）",
+     "sources": [
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-AQC",
+      "S-PERSON-300750-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "197,460,277股/4.27%（企查查）；moomoo shares=197460277（股数一致）；本地档案记4.27%",
+     "sources": [
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-MOOMOO",
+      "S-PERSON-300750-LOCAL"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1968年生，中国国籍持香港身份证；复旦大学1989年7月学士、中欧国际工商学院2005年9月EMBA；2014-10加入公司，2014-11至2017-06任董事长、2017-06起副董事长；2014-01起任上海世达投资管理有限公司执行董事，2019-05至2026-02任上海庞谷动力科技董事长（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300750-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300750-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "副董事长、非独立董事",
+   "career": [
+    {
+     "date": "2017-06-05",
+     "title": "任副董事长至今",
+     "text": "企查查本届任期自2017-06-05；moomoo起始2015-12-01并载2014-11至2017-06任董事长，按换届口径差标candidate。",
+     "sources": [
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-MOOMOO",
+      "S-PERSON-300750-AQC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "公开履历",
+     "text": "复旦学士、中欧EMBA；上海世达投资执行董事（2014-01起）、上海庞谷动力科技董事长（2019-05至2026-02）（moomoo单源）。",
+     "sources": [
+      "S-PERSON-300750-MOOMOO"
+     ]
+    }
+   ]
   },
   {
    "id": "inv-hkex-catl",
@@ -334,6 +569,135 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-300750-panjian",
+   "name": "潘健",
+   "role": "联席董事长、非独立董事",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "联席董事长/非独立董事，本届任期2018-12-14至今（企查查）；aqc登记『董事』；moomoo：Co-Chairman/Director，2025-01起联席董事长、2017-06至2025-01副董事长（起始日口径差，candidate）",
+     "sources": [
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-AQC",
+      "S-PERSON-300750-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查持股数/比例为空，moomoo shares=null——两源均未返回持股",
+     "sources": [
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1976年生，中国香港永久居民，芝加哥大学MBA（2005-03）；曾在科尔尼、贝恩任管理咨询顾问，MBK Partners投资基金副总裁，鼎晖投资管理（香港）董事总经理；曾任港股绿叶制药非执行董事、A股晨光文具（603899）董事（2011至2017-05）及2023-04起独立董事（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300750-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300750-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-01-01",
+     "title": "任联席董事长",
+     "text": "moomoo载2025年1月起联席董事长，此前2017-06至2025-01副董事长；企查查本届任期2018-12-14至今（换届口径差，candidate）。",
+     "sources": [
+      "S-PERSON-300750-MOOMOO",
+      "S-PERSON-300750-QCC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "公开履历",
+     "text": "芝加哥MBA，科尔尼/贝恩/MBK/鼎晖背景，兼具港股绿叶制药与A股晨光文具董事经历（moomoo单源）。",
+     "sources": [
+      "S-PERSON-300750-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-300750-QCC",
+    "S-PERSON-300750-AQC",
+    "S-PERSON-300750-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "联席董事长、非独立董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-300750-zhoujia",
+   "name": "周佳",
+   "role": "副董事长、非独立董事",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "副董事长/非独立董事，本届任期2018-12-14至今（企查查）；aqc登记『副董事长』；moomoo：Vice Director/Director，起始2015-12-01（起始日口径差，candidate）",
+     "sources": [
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-AQC",
+      "S-PERSON-300750-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查持股数/比例为空，moomoo shares=null——两源均未返回持股",
+     "sources": [
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与年龄",
+     "value": "硕士，48岁（moomoo高管数据，单源candidate；企查查/aqc未返回学历）",
+     "sources": [
+      "S-PERSON-300750-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300750-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2018-12-14",
+     "title": "任副董事长至今",
+     "text": "企查查本届任期自2018-12-14、aqc登记副董事长；moomoo起始2015-12-01，按换届口径差标candidate。",
+     "sources": [
+      "S-PERSON-300750-QCC",
+      "S-PERSON-300750-AQC",
+      "S-PERSON-300750-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-300750-QCC",
+    "S-PERSON-300750-AQC",
+    "S-PERSON-300750-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长、非独立董事；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -630,6 +994,50 @@
    "sources": [
     "S-300750-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-300750-person-zeng",
+   "from": "person-zeng",
+   "to": "co-catl",
+   "type": "employment",
+   "label": "曾毓群·创始人、董事长、非独立董事、总经理、实际控制人",
+   "text": "曾毓群任co-catl创始人、董事长、非独立董事、总经理、实际控制人（公开披露/官方登记）。 任期口径：董事长/非独立董事/总经理，本届任期2017-06-05至今（企查查）；aqc登记『董事长，总经理』；moomoo：Chairman/Director/General Manager，起始2017-06-05（三源一致；moomoo另记总经理自2022-08起）。",
+   "date": "2017-06-05",
+   "sources": [
+    "S-300750-KUAICHA",
+    "S-PERSON-300750-AQC",
+    "S-PERSON-300750-LOCAL",
+    "S-PERSON-300750-MOOMOO",
+    "S-PERSON-300750-QCC"
+   ]
+  },
+  {
+   "id": "r-person-300750-p-person-300750-panjian",
+   "from": "p-person-300750-panjian",
+   "to": "co-catl",
+   "type": "employment",
+   "label": "潘健·联席董事长、非独立董事",
+   "text": "潘健任co-catl联席董事长、非独立董事（公开披露/官方登记）。 任期口径：联席董事长/非独立董事，本届任期2018-12-14至今（企查查）；aqc登记『董事』；moomoo：Co-Chairman/Director，2025-01起联席董事长、2017-06至2025-01副董事长（起始日口径差，candidate）。",
+   "date": "2018-12-14",
+   "sources": [
+    "S-PERSON-300750-QCC",
+    "S-PERSON-300750-AQC",
+    "S-PERSON-300750-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-300750-p-person-300750-zhoujia",
+   "from": "p-person-300750-zhoujia",
+   "to": "co-catl",
+   "type": "employment",
+   "label": "周佳·副董事长、非独立董事",
+   "text": "周佳任co-catl副董事长、非独立董事（公开披露/官方登记）。 任期口径：副董事长/非独立董事，本届任期2018-12-14至今（企查查）；aqc登记『副董事长』；moomoo：Vice Director/Director，起始2015-12-01（起始日口径差，candidate）。",
+   "date": "2018-12-14",
+   "sources": [
+    "S-PERSON-300750-QCC",
+    "S-PERSON-300750-AQC",
+    "S-PERSON-300750-MOOMOO"
+   ]
   }
  ],
  "sources": [
@@ -639,6 +1047,48 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-300750-QCC",
+   "title": "企查查主要人员/实际控制人（宁德时代新能源科技股份有限公司，2026-12-05）",
+   "url": "#source-PERSON-300750-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300750-AQC",
+   "title": "爱企查 aqc 董监高名单（宁德时代，2026-12-05；个人维度接口因额度不足未取到）",
+   "url": "#source-PERSON-300750-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300750-MOOMOO",
+   "title": "moomoo 上市公司高管列表与履历（SZ.300750，2026-12-05）",
+   "url": "#source-PERSON-300750-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300750-CNINFO",
+   "title": "巨潮资讯 300750 询价转让公告清单（2025-11/2026-04，2026-12-05访问）",
+   "url": "#source-PERSON-300750-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300750-LOCAL",
+   "title": "本地档案既有股东/穿透事实（300750 原 dossier，源自快查）",
+   "url": "#source-PERSON-300750-LOCAL",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300750-WEB",
+   "title": "公开报道：新浪财经/腾讯新闻/中国基金报/IPO法律意见书（2026-12-05访问）",
+   "url": "#source-PERSON-300750-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -668,6 +1118,78 @@
     "co-catl-dianfu",
     "co-catl-yalong"
    ]
+  },
+  {
+   "id": "f-person-300750-1",
+   "title": "曾毓群实控人地位与企业任职三源一致",
+   "text": "企查查总持股比例22.04%，本地档案记厦门瑞庭22.04%（曾持100%）+香港瑞华9.92%（曾持45%）汇聚；企查查/aqc/moomoo均列董事长兼总经理，任期2017-06-05一致。企查查主要人员表与moomoo均未按个人直接持股披露，避免将平台持股误记为个人直接持股。",
+   "sources": [
+    "S-PERSON-300750-QCC",
+    "S-PERSON-300750-AQC",
+    "S-PERSON-300750-MOOMOO",
+    "S-PERSON-300750-LOCAL"
+   ],
+   "entity_ids": [
+    "person-zeng"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-300750-2",
+   "title": "李平为副董事长且持股四源一致",
+   "text": "197,460,277股/4.27%（企查查）、moomoo shares=197460277、本地档案4.27%；aqc登记副董事长；moomoo起始2015-12-01与企查查2017-06-05为换届口径差（candidate）。",
+   "sources": [
+    "S-PERSON-300750-QCC",
+    "S-PERSON-300750-MOOMOO",
+    "S-PERSON-300750-AQC",
+    "S-PERSON-300750-LOCAL"
+   ],
+   "entity_ids": [
+    "person-li-ping"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-300750-3",
+   "title": "黄世霖2025-11询价转让为官方披露+媒体互证",
+   "text": "巨潮2025-11-24结果报告书与中金核查报告确认询价转让及权益变动；新浪财经/腾讯新闻载转让45,632,363股/1%，转让后比例口径由10.21%降至5%以下区间（2026-04再有一次询价转让结果公告），具体比例以巨潮报告书为准（媒体数字标candidate）。",
+   "sources": [
+    "S-PERSON-300750-CNINFO",
+    "S-PERSON-300750-WEB"
+   ],
+   "entity_ids": [
+    "person-huang"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-300750-4",
+   "title": "个人风险维度采集缺口",
+   "text": "aqc公司董监高名单取到12人，但6名对象的关联企业/对外投资/失信/被执行/限高接口因体验金余额不足全部失败；标candidate，不据此断言无记录。",
+   "sources": [
+    "S-PERSON-300750-AQC"
+   ],
+   "entity_ids": [
+    "person-zeng",
+    "person-huang",
+    "person-pei",
+    "person-li-ping",
+    "p-person-300750-panjian",
+    "p-person-300750-zhoujia"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-300750",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-300750-QCC"
+   ],
+   "entity_ids": [
+    "co-catl"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

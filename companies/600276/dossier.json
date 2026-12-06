@@ -4,7 +4,7 @@
   "title": "恒瑞医药 完整资本网络调查",
   "subtitle": "资本网络穿透调查（ETF成分扩散）",
   "root_id": "co-hr",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "孙飘扬经恒瑞集团23.16%+岑均达系(启创达远14.35%→芊盈→曜业→香港捷远11.14%)双管理层；对外投资45条=制造基地+基金矩阵+数字科技。",
   "core_ids": [
    "co-hr",
@@ -58,10 +58,74 @@
    "summary": "创始人/实控人21.48%(直持10%+经集团20.66%+经海润0.19%+经宏大0.63%)",
    "aliases": [],
    "sources": [
-    "S-HENGRUI-KUAICHA"
+    "S-HENGRUI-KUAICHA",
+    "S-PERSON-600276-AQC",
+    "S-PERSON-600276-MOOMOO",
+    "S-PERSON-600276-QCC",
+    "S-PERSON-600276-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "董事长、非独立董事，本届任期2003-12-01至今（企查查）；moomoo列Chairman/Director，起始1997-04-01（任职一致、起始日口径差，candidate）；aqc工商登记为董事长/董事/法定代表人",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-MOOMOO",
+      "S-PERSON-600276-AQC"
+     ]
+    },
+    {
+     "label": "实际控制人持股",
+     "value": "总持股比例21.4844%（企查查服务端聚合终值，逐字引用，不自行相乘）",
+     "sources": [
+      "S-PERSON-600276-QCC"
+     ]
+    },
+    {
+     "label": "上市公司直接持股",
+     "value": "企查查主要人员表持股数为空、moomoo shares=null，两源一致：未在董监高名单披露直接持股",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联28家、对外投资302条（当前返回前100条）。直接对外投资含江苏恒瑞医药集团89.22%、无锡宏大投资25.43%、无锡海润医药科技10%、上海沙烁新材料80%、成都盛迪医药1.215562%、上海甫弘生物医药50%、瑞利迪（上海）40%",
+     "sources": [
+      "S-PERSON-600276-AQC"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1958年生，博士；1982-07中国药科大学化学制药学士、2004-12南京大学有机化学博士；1982-08入职，历任连云港制药厂厂长、1997-04起任董事、1997-04至2020-01任董事长、2021-08复任董事长；第十四届全国人大代表（moomoo单源candidate；新浪财经/中国药科大学页面交叉印证1958年生、博士、1997年起任董事）",
+     "sources": [
+      "S-PERSON-600276-MOOMOO",
+      "S-PERSON-600276-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05；企查查积分耗尽后未做第二源风险复核，candidate）",
+     "sources": [
+      "S-PERSON-600276-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、非独立董事、实际控制人",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "董事长、实际控制人",
+     "text": "企查查认定孙飘扬为实际控制人（总持股21.4844%）并列董事长/非独立董事本届任期2003-12-01至今；aqc工商登记为法定代表人/董事长/董事；moomoo列Chairman/Director，起始1997-04-01，起始日口径差标candidate。",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-AQC",
+      "S-PERSON-600276-MOOMOO"
+     ]
+    }
+   ]
   },
   {
    "id": "co-hr-qichuang",
@@ -154,10 +218,55 @@
    "summary": "经启创达远多条链穿透3.21%",
    "aliases": [],
    "sources": [
-    "S-HENGRUI-KUAICHA"
+    "S-HENGRUI-KUAICHA",
+    "S-PERSON-600276-AQC",
+    "S-PERSON-600276-MOOMOO",
+    "S-PERSON-600276-QCC"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "穿透持股",
+     "value": "经上海启创达远企业管理有限公司等多层主体穿透持江苏恒瑞医药3.2146%；直持启创达远16.6667%（dossier既有企查查/快查聚合终值，2026-12-04；本次企查查积分耗尽未再复核，candidate）",
+     "sources": [
+      "S-PERSON-600276-QCC"
+     ]
+    },
+    {
+     "label": "未在董监高名单",
+     "value": "企查查15人主要人员名单、aqc 11人主要人员名单、moomoo 16人高管名单均未列岑均达，其身份为关键个人股东而非在任董监高",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-AQC",
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "个人维度数据可得性",
+     "value": "aqc以『企业全称+personName=岑均达』双锚定检索提示未找到匹配主体，无法锁定，未采到关联企业/对外投资/风险明细（candidate，不据此断言无记录）",
+     "sources": [
+      "S-PERSON-600276-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "aqc未锁定主体，未采到失信/被执行/限高记录；不作『无记录』结论（candidate，2026-12-05）",
+     "sources": [
+      "S-PERSON-600276-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "关键个人股东（启创达远系顶层，非董监高）",
+   "career": [
+    {
+     "date": "2026-12-04",
+     "title": "关键个人股东（穿透持股）",
+     "text": "dossier既有调查显示岑均达通过上海启创达远企业管理有限公司（持上市公司14.35%）等多层主体穿透持股3.2146%，属个人维度关键股东；本次未获新增官方渠道数据。注：任务描述提及『刘均达』，dossier实际存在的person实体为『岑均达』(id=person-cen)，已按dossier实体merge。",
+     "sources": [
+      "S-PERSON-600276-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "co-hr-yuankang",
@@ -318,6 +427,207 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-600276-daihongbin",
+   "name": "戴洪斌",
+   "role": "副董事长、非独立董事",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "副董事长、非独立董事，2025-04-02至今（企查查）；aqc登记为董事；moomoo列Vice Director/Director，起始2020-01-16（任职一致、起始日口径差，candidate）",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-AQC",
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "1,708,842股/0.0257%（企查查）；moomoo shares=1,708,842（两源一致）",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1976年生，博士；2000-06中南财经政法大学法学+经济学学士、2011-06武汉大学公共管理硕士、2024-06中国药科大学药学博士；2000-07入职，历任办公室主任、董秘（2003-2016）、副总（2013-2022）、总经理（2022-05至2025-04）（moomoo单源candidate）",
+     "sources": [
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联10家，含苏州恒瑞医疗器械法定代表人/董事、浙江恒瑞医药法定代表人/董事、成都盛迪医药股东/董事0.121556%；对外投资1笔：成都盛迪医药0.121556%",
+     "sources": [
+      "S-PERSON-600276-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）",
+     "sources": [
+      "S-PERSON-600276-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-04-02",
+     "title": "任副董事长、非独立董事",
+     "text": "企查查本届任期自2025-04-02；moomoo列Vice Director/Director（起始2020-01-16，口径差标candidate）；此前2022-05至2025-04任总经理。",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600276-QCC",
+    "S-PERSON-600276-AQC",
+    "S-PERSON-600276-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长、非独立董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600276-fengji",
+   "name": "冯佶",
+   "role": "董事、总裁、首席运营官",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "董事、总裁、首席运营官，2025-04-02至今（企查查）；aqc登记董事、经理；moomoo列Director/General Manager (President)/COO，起始2025-04-02（三源一致）",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-AQC",
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查持股数为空、moomoo shares=null，两源一致：未披露直接持股",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1970年生女，1994-07上海交大医学院临床医学学士、2011-12圣路易斯华盛顿大学奥林商学院MBA；1994-1998瑞金医院神经科医师、2000年前后诺华制药、2003起阿斯利康20余年（2017-2018中国总经理、2019-2022亚洲高级副总裁、2022-11全球洞察与业务卓越高级副总裁）（moomoo单源candidate）",
+     "sources": [
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联3家，含上海盛迪医药法定代表人/董事长/经理、恒瑞医药董事/经理、上海海椒金谷网络科技100%（已注销）；对外投资1笔：上海海椒金谷100%（注销）",
+     "sources": [
+      "S-PERSON-600276-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05；失信接口首次网络失败后重试成功）",
+     "sources": [
+      "S-PERSON-600276-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-04-02",
+     "title": "任董事、总裁、COO",
+     "text": "企查查本届任期与moomoo起始日一致（2025-04-02），aqc登记为董事/经理，三源一致。",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-MOOMOO",
+      "S-PERSON-600276-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600276-QCC",
+    "S-PERSON-600276-AQC",
+    "S-PERSON-600276-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事、总裁、首席运营官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600276-liujianjun",
+   "name": "刘健俊",
+   "role": "首席财务官（财务负责人）",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "首席财务官（财务负责人），2021-11-19至今（企查查）；moomoo列Chief Financial Officer，起始2021-11-19（两源一致）",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查持股数为空、moomoo shares=null，两源一致：未披露直接持股",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与执业资质",
+     "value": "1977年生，1999-12香港理工大学会计学士、2005-12专业会计硕士、2012-06上海财大金融博士；ACCA（2003）、HKICPA（2004）、CICPA（2015）、CFA（2013）会员（moomoo单源candidate）",
+     "sources": [
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "履历",
+     "value": "2008-03至2019-09毕马威华振会计师事务所、2019-10至2021-05任审计合伙人；2021-06加入公司任子公司副总、2021-11任CFO，负责财务/内控（moomoo单源candidate）",
+     "sources": [
+      "S-PERSON-600276-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "aqc以企业全称+刘健俊双锚定提示未找到匹配主体、无法锁定，未采到失信/被执行/限高记录（candidate，不据此断言无记录，2026-12-05）",
+     "sources": [
+      "S-PERSON-600276-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2021-11-19",
+     "title": "任首席财务官",
+     "text": "企查查本届任期与moomoo起始日一致（2021-11-19）；此前在毕马威华振任职逾11年、2019-2021任审计合伙人。",
+     "sources": [
+      "S-PERSON-600276-QCC",
+      "S-PERSON-600276-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600276-QCC",
+    "S-PERSON-600276-MOOMOO",
+    "S-PERSON-600276-AQC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "首席财务官（财务负责人）；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -642,6 +952,48 @@
    "sources": [
     "S-HENGRUI-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-600276-p-person-600276-daihongbin",
+   "from": "p-person-600276-daihongbin",
+   "to": "co-hr",
+   "type": "employment",
+   "label": "戴洪斌·副董事长、非独立董事",
+   "text": "戴洪斌任co-hr副董事长、非独立董事（公开披露/官方登记）。 任期口径：副董事长、非独立董事，2025-04-02至今（企查查）；aqc登记为董事；moomoo列Vice Director/Director，起始2020-01-16（任职一致、起始日口径差，candidate）。",
+   "date": "2025-04-02",
+   "sources": [
+    "S-PERSON-600276-QCC",
+    "S-PERSON-600276-AQC",
+    "S-PERSON-600276-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-600276-p-person-600276-fengji",
+   "from": "p-person-600276-fengji",
+   "to": "co-hr",
+   "type": "employment",
+   "label": "冯佶·董事、总裁、首席运营官",
+   "text": "冯佶任co-hr董事、总裁、首席运营官（公开披露/官方登记）。 任期口径：董事、总裁、首席运营官，2025-04-02至今（企查查）；aqc登记董事、经理；moomoo列Director/General Manager (President)/COO，起始2025-04-02（三源一致）。",
+   "date": "2025-04-02",
+   "sources": [
+    "S-PERSON-600276-QCC",
+    "S-PERSON-600276-AQC",
+    "S-PERSON-600276-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-600276-p-person-600276-liujianjun",
+   "from": "p-person-600276-liujianjun",
+   "to": "co-hr",
+   "type": "employment",
+   "label": "刘健俊·首席财务官（财务负责人）",
+   "text": "刘健俊任co-hr首席财务官（财务负责人）（公开披露/官方登记）。 任期口径：首席财务官（财务负责人），2021-11-19至今（企查查）；moomoo列Chief Financial Officer，起始2021-11-19（两源一致）。",
+   "date": "2021-11-19",
+   "sources": [
+    "S-PERSON-600276-QCC",
+    "S-PERSON-600276-MOOMOO",
+    "S-PERSON-600276-AQC"
+   ]
   }
  ],
  "sources": [
@@ -651,6 +1003,41 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-600276-QCC",
+   "title": "企查查 主要人员/实际控制人（江苏恒瑞医药，2026-12-05）",
+   "url": "#source-PERSON-600276-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600276-AQC",
+   "title": "爱企查 aqc 董监高名单/人员关联投资与风险（江苏恒瑞医药，2026-12-05）",
+   "url": "#source-PERSON-600276-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600276-MOOMOO",
+   "title": "moomoo 上市公司高管列表与履历（SH.600276，含薪酬/学历，2026-12-05）",
+   "url": "#source-PERSON-600276-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600276-CNINFO",
+   "title": "巨潮资讯 600276 年报公告清单（2026-12-05）",
+   "url": "#source-PERSON-600276-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600276-WEB",
+   "title": "公开报道/高校页面交叉核验（孙飘扬简历，2026-12-05）",
+   "url": "#source-PERSON-600276-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -680,6 +1067,81 @@
     "co-hr-yuankang",
     "co-hr-wuhan"
    ]
+  },
+  {
+   "id": "f-person-600276-1",
+   "title": "孙飘扬为实际控制人，董事长任职三源一致",
+   "text": "企查查认定孙飘扬为实际控制人、总持股21.4844%（服务端聚合终值逐字引用），列董事长/非独立董事本届任期2003-12-01至今；aqc登记法定代表人/董事长/董事；moomoo列Chairman/Director起始1997-04-01（任职一致、起始日口径差）。1958年生、博士、1997年起任董事经moomoo与公开报道/高校页面交叉一致。",
+   "sources": [
+    "S-PERSON-600276-QCC",
+    "S-PERSON-600276-AQC",
+    "S-PERSON-600276-MOOMOO",
+    "S-PERSON-600276-WEB"
+   ],
+   "entity_ids": [
+    "person-sun"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600276-2",
+   "title": "新增三名关键高管，戴洪斌持股两源一致",
+   "text": "戴洪斌1,708,842股/0.0257%（企查查与moomoo shares一致）、冯佶董事/总裁/COO三源一致、刘健俊CFO两源一致（2021-11-19）。冯佶、刘健俊的直接持股两源均未披露。",
+   "sources": [
+    "S-PERSON-600276-QCC",
+    "S-PERSON-600276-AQC",
+    "S-PERSON-600276-MOOMOO"
+   ],
+   "entity_ids": [
+    "p-person-600276-daihongbin",
+    "p-person-600276-fengji",
+    "p-person-600276-liujianjun"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600276-3",
+   "title": "个人风险核查：三人无记录，两人aqc未锁定",
+   "text": "孙飘扬、戴洪斌、冯佶失信/被执行/限高均无记录（aqc，2026-12-05）；刘健俊、岑均达aqc双锚定未找到匹配主体、无法锁定，标candidate不据此断言无记录。",
+   "sources": [
+    "S-PERSON-600276-AQC"
+   ],
+   "entity_ids": [
+    "person-sun",
+    "person-cen",
+    "p-person-600276-daihongbin",
+    "p-person-600276-fengji",
+    "p-person-600276-liujianjun"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600276-4",
+   "title": "年报披露通道已确认，薪酬未逐页核对",
+   "text": "巨潮公告清单确认恒瑞医药2025年年度报告于2026-03-25披露、2026年半年度报告于2026-08-19披露；本次未逐页核对年报董监高报酬表，moomoo薪酬/学历/履历均为单源candidate。",
+   "sources": [
+    "S-PERSON-600276-CNINFO",
+    "S-PERSON-600276-MOOMOO"
+   ],
+   "entity_ids": [
+    "person-sun",
+    "p-person-600276-daihongbin",
+    "p-person-600276-fengji",
+    "p-person-600276-liujianjun"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-600276",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-600276-QCC"
+   ],
+   "entity_ids": [
+    "co-hr"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

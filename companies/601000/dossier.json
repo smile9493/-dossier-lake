@@ -4,7 +4,7 @@
   "title": "唐山港 完整资本网络调查（红利ETF成分）",
   "subtitle": "高股息防御画像 + 完整资本拓扑 + 多源交叉验证",
   "root_id": "co-tsport",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-05",
   "language": "zh",
   "summary": "北方重要港口(601000),唐山港口实业集团控股44.88%。类债券红利:2023-25营收58/57/57亿、归母19.2/19.8/20.0亿几乎不变。网络最简单:全资港口子公司群(铁路运输/物流/维修/物业/新能源),无上市持股、无金融平台。股息3.87%,PE14.54,市值约306亿。",
   "core_ids": [
@@ -271,7 +271,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股84.00%"
+     "text": "快查 持股84.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -291,7 +294,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -311,7 +317,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -331,7 +340,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股60.00%"
+     "text": "快查 持股60.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -351,7 +363,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股30.00%"
+     "text": "快查 持股30.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -371,7 +386,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -391,7 +409,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -411,7 +432,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -431,7 +455,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -451,7 +478,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -471,7 +501,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股95.00%"
+     "text": "快查 持股95.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -491,7 +524,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股70.00%"
+     "text": "快查 持股70.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -511,7 +547,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股1.01%"
+     "text": "快查 持股1.01%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -531,9 +570,354 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股0.74%"
+     "text": "快查 持股0.74%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
+  },
+  {
+   "id": "p-person-601000-chenlixin",
+   "name": "陈立新",
+   "role": "董事长,非独立董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长,非独立董事",
+     "sources": [
+      "S-PERSON-601000-QCC",
+      "S-PERSON-601000-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-12-11 至今",
+     "sources": [
+      "S-PERSON-601000-QCC",
+      "S-PERSON-601000-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "出生年月(公开简历，单源candidate)",
+     "value": "1973年11月生（公司董事长选举公告简历/百度百科，candidate）",
+     "sources": [
+      "S-PERSON-601000-WEB"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：董事长,非独立董事；本届任期 2024-12-11 至今。",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "任职交叉核验",
+     "text": "新浪财经/东方财富F10载2024年11月任党委书记、2024年12月起任董事、董事长；百度百科载2024年12月经董事会选举任董事长；新浪财经2024-12-12《关于选举公司董事长》公告附件列其简历。企查查2024-12-11起始日与公告月份一致。",
+     "sources": [
+      "S-PERSON-601000-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601000-QCC",
+    "S-PERSON-601000-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长,非独立董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601000-lihaitao",
+   "name": "李海涛",
+   "role": "副董事长,非独立董事,总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长,非独立董事,总经理",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-04-18 至今",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副董事长,非独立董事,总经理；本届任期 2025-04-18 至今。",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长,非独立董事,总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601000-wuhuijiang",
+   "name": "吴会江",
+   "role": "副董事长,董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长,董事",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-03-16 至今",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副董事长,董事；本届任期 2023-03-16 至今。",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长,董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601000-gaolei",
+   "name": "高磊",
+   "role": "副总经理,董事会秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总经理,董事会秘书",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2021-04-22 至今",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副总经理,董事会秘书；本届任期 2021-04-22 至今。",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总经理,董事会秘书；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601000-caodong",
+   "name": "曹栋",
+   "role": "财务总监",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "财务总监",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-02-28 至今",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：财务总监；本届任期 2023-02-28 至今。",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "财务总监；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601000-zhaohuai",
+   "name": "赵怀",
+   "role": "副总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总经理",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-04-18 至今",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副总经理；本届任期 2025-04-18 至今。",
+     "sources": [
+      "S-PERSON-601000-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总经理；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -898,6 +1282,79 @@
    "sources": [
     "S-MINE-601000-KUAICHA-P23"
    ]
+  },
+  {
+   "id": "r-person-601000-p-person-601000-chenlixin",
+   "from": "p-person-601000-chenlixin",
+   "to": "co-tsport",
+   "type": "employment",
+   "label": "陈立新·董事长,非独立董事",
+   "text": "陈立新任co-tsport董事长,非独立董事（公开披露/官方登记）。 任期口径：2024-12-11 至今。",
+   "date": "2024-12-11",
+   "sources": [
+    "S-PERSON-601000-QCC",
+    "S-PERSON-601000-WEB"
+   ]
+  },
+  {
+   "id": "r-person-601000-p-person-601000-lihaitao",
+   "from": "p-person-601000-lihaitao",
+   "to": "co-tsport",
+   "type": "employment",
+   "label": "李海涛·副董事长,非独立董事,总经理",
+   "text": "李海涛任co-tsport副董事长,非独立董事,总经理（公开披露/官方登记）。 任期口径：2025-04-18 至今。",
+   "date": "2025-04-18",
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601000-p-person-601000-wuhuijiang",
+   "from": "p-person-601000-wuhuijiang",
+   "to": "co-tsport",
+   "type": "employment",
+   "label": "吴会江·副董事长,董事",
+   "text": "吴会江任co-tsport副董事长,董事（公开披露/官方登记）。 任期口径：2023-03-16 至今。",
+   "date": "2023-03-16",
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601000-p-person-601000-gaolei",
+   "from": "p-person-601000-gaolei",
+   "to": "co-tsport",
+   "type": "employment",
+   "label": "高磊·副总经理,董事会秘书",
+   "text": "高磊任co-tsport副总经理,董事会秘书（公开披露/官方登记）。 任期口径：2021-04-22 至今。",
+   "date": "2021-04-22",
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601000-p-person-601000-caodong",
+   "from": "p-person-601000-caodong",
+   "to": "co-tsport",
+   "type": "employment",
+   "label": "曹栋·财务总监",
+   "text": "曹栋任co-tsport财务总监（公开披露/官方登记）。 任期口径：2023-02-28 至今。",
+   "date": "2023-02-28",
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601000-p-person-601000-zhaohuai",
+   "from": "p-person-601000-zhaohuai",
+   "to": "co-tsport",
+   "type": "employment",
+   "label": "赵怀·副总经理",
+   "text": "赵怀任co-tsport副总经理（公开披露/官方登记）。 任期口径：2025-04-18 至今。",
+   "date": "2025-04-18",
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ]
   }
  ],
  "sources": [
@@ -1034,9 +1491,96 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
+  },
+  {
+   "id": "S-PERSON-601000-QCC",
+   "title": "企查查主要人员/实控人/股东（工商登记，T+0）",
+   "url": "#source-PERSON-601000-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601000-WEB",
+   "title": "联网检索：公司公告/年报/权威媒体（任职交叉核验）",
+   "url": "#source-PERSON-601000-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601000-CNINFO",
+   "title": "巨潮资讯网：唐山港2025年年度报告（2026-03-27，PDF索引）",
+   "url": "#source-PERSON-601000-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
   }
  ],
- "findings": [],
+ "findings": [
+  {
+   "id": "f-person-601000-1",
+   "title": "唐山港集团股份有限公司 董监高名单与直接持股（企查查工商登记）",
+   "text": "企查查列示13名主要人员，本档建档6人：陈立新、李海涛、吴会江、高磊、曹栋、赵怀。6人直接持股字段均为空，记「未披露」而非0。",
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ],
+   "entity_ids": [
+    "p-person-601000-chenlixin",
+    "p-person-601000-lihaitao",
+    "p-person-601000-wuhuijiang",
+    "p-person-601000-gaolei",
+    "p-person-601000-caodong",
+    "p-person-601000-zhaohuai"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601000-2",
+   "title": "关键任职第二源交叉核验",
+   "text": "陈立新董事长任职经两源核验：企查查2024-12-11至今，与新浪财经《关于选举公司董事长》公告（2024-12-12）、东方财富F10、百度百科一致，标 high。巨潮已取得2025年年报PDF索引，正文董监高报酬表未在本轮解析。",
+   "sources": [
+    "S-PERSON-601000-QCC",
+    "S-PERSON-601000-WEB",
+    "S-PERSON-601000-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-601000-chenlixin",
+    "p-person-601000-lihaitao",
+    "p-person-601000-wuhuijiang",
+    "p-person-601000-gaolei",
+    "p-person-601000-caodong",
+    "p-person-601000-zhaohuai"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601000-3",
+   "title": "个人风险与薪酬维度缺口（candidate）",
+   "text": "爱企查体验金耗尽，个人风险/关联接口不可用：所有人员风险字段为「接口额度不足未取得（非无记录），candidate」，不得解读为无风险记录。moomoo 高管接口对 A 股码不可用；年报董监高报酬表未在本轮解析，薪酬维度为缺口，不编造。",
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ],
+   "entity_ids": [
+    "p-person-601000-chenlixin",
+    "p-person-601000-lihaitao",
+    "p-person-601000-wuhuijiang",
+    "p-person-601000-gaolei",
+    "p-person-601000-caodong",
+    "p-person-601000-zhaohuai"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-601000",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-601000-QCC"
+   ],
+   "entity_ids": [
+    "co-tsport"
+   ],
+   "confidence": "high"
+  }
+ ],
  "sections": [],
  "questions": [],
  "timeline": [

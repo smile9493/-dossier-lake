@@ -4,7 +4,7 @@
   "title": "闻泰科技 完整资本网络调查",
   "subtitle": "资本网络穿透调查（扩散圆心）",
   "root_id": "co-wentai",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "张学政14.38%控股(经闻天下科技集团)+昆明/合肥双城国资参与；半导体投资平台128.6亿+光学模组30亿+2026能源/半导体新布局。",
   "core_ids": [
    "co-wentai",
@@ -42,10 +42,67 @@
    "summary": "创始人/实控人14.38%(直持2.84%+经闻天下科技集团99%→11.66%)",
    "aliases": [],
    "sources": [
+    "S-PERSON-600745-AQC",
+    "S-PERSON-600745-MOOMOO",
+    "S-PERSON-600745-QCC",
+    "S-PERSON-600745-WEB",
     "S-WENTAI-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "实际控制人持股",
+     "value": "直接持股比例2.84%、总持股比例14.3834%（企查查服务端聚合终值，逐字引用，不自行相乘）",
+     "sources": [
+      "S-PERSON-600745-QCC"
+     ]
+    },
+    {
+     "label": "任职状态（口径冲突）",
+     "value": "企查查6人主要人员名单（董事长杨沐等）、moomoo 7人高管名单均未列张学政；aqc工商关联信息仍将其登记为闻泰科技法定代表人/股东/董事长、持股2.84%。媒体称2025年下半年由杨沐接任董事长、2026-06股东会实控人缺席（candidate，任职口径差）",
+     "sources": [
+      "S-PERSON-600745-QCC",
+      "S-PERSON-600745-AQC",
+      "S-PERSON-600745-MOOMOO",
+      "S-PERSON-600745-WEB"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联14家、对外投资257条（当前返回前100条）。直接对外投资含闻天下科技集团99%、上海中闻金泰90%、上海紫玖投资4.995005%、嘉兴亚琦投资5%、闻泰科技2.84%；间接含闻泰科技（无锡）14.38%、合肥中闻金泰半导体投资等",
+     "sources": [
+      "S-PERSON-600745-AQC"
+     ]
+    },
+    {
+     "label": "境外任职事项",
+     "value": "媒体2025-12报道荷兰法院裁定暂停其安世半导体执行长（CEO）职务（媒体口径，candidate；非中国境内法定登记，未逐字核对裁定原文）",
+     "sources": [
+      "S-PERSON-600745-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）",
+     "sources": [
+      "S-PERSON-600745-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "创始人、实际控制人（已不任上市公司董事长）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "实际控制人",
+     "text": "企查查认定张学政为实际控制人（直接2.84%、总14.3834%）；aqc工商登记仍为法定代表人/股东/董事长；但企查查与moomoo在任高管名单均未列其名，2025-07起董事长为杨沐，任职口径差标candidate。",
+     "sources": [
+      "S-PERSON-600745-QCC",
+      "S-PERSON-600745-AQC",
+      "S-PERSON-600745-MOOMOO",
+      "S-PERSON-600745-WEB"
+     ]
+    }
+   ]
   },
   {
    "id": "co-wentianxia",
@@ -238,6 +295,243 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-600745-yangmu",
+   "name": "杨沐",
+   "role": "董事长、非独立董事、法定代表人",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "董事长、非独立董事，2025-07-30至今（企查查）；aqc登记董事长/法定代表人；moomoo列Chairman/Director，起始2025-07-30（三源一致）",
+     "sources": [
+      "S-PERSON-600745-QCC",
+      "S-PERSON-600745-AQC",
+      "S-PERSON-600745-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查持股数为空、moomoo shares=null，两源一致：未披露直接持股",
+     "sources": [
+      "S-PERSON-600745-QCC",
+      "S-PERSON-600745-MOOMOO"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "1,634,400 CNY（moomoo高管数据，单源candidate；媒体2026-06称其2025年薪酬较低因2025下半年才任董事长，部分印证；cninfo确认2025年报2026-04-29披露）",
+     "sources": [
+      "S-PERSON-600745-MOOMOO",
+      "S-PERSON-600745-WEB",
+      "S-PERSON-600745-CNINFO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1990年生女，学士；曾任富国银行投资分析师、三胞集团高级国际财务经理；2019-05加入闻泰任投资部副总监；2025-01起任ASE Semiconductor战略高级总监（moomoo单源candidate）",
+     "sources": [
+      "S-PERSON-600745-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联23家，多为闻泰系子公司法定代表人（闻泰科技上海/深圳分公司、闻泰科技（无锡）、昆明闻泰、合肥中闻金泰半导体投资、合肥裕芯控股、珠海得尔塔影像、闻世芯半导体等）；对外投资无记录",
+     "sources": [
+      "S-PERSON-600745-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）",
+     "sources": [
+      "S-PERSON-600745-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-07-30",
+     "title": "当选董事长、非独立董事",
+     "text": "企查查本届任期、moomoo起始日均为2025-07-30，aqc工商登记为法定代表人/董事长，三源一致；此前2019-05加入闻泰任投资部副总监。",
+     "sources": [
+      "S-PERSON-600745-QCC",
+      "S-PERSON-600745-MOOMOO",
+      "S-PERSON-600745-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600745-QCC",
+    "S-PERSON-600745-AQC",
+    "S-PERSON-600745-MOOMOO",
+    "S-PERSON-600745-WEB",
+    "S-PERSON-600745-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、非独立董事、法定代表人；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600745-shenxinjia",
+   "name": "沈新佳",
+   "role": "职工代表董事、总裁、总法律顾问背景",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "职工代表董事、总裁，2025-07-14至今（企查查）；aqc登记董事；moomoo列President/Employee Director，起始2025-07-14（三源一致）",
+     "sources": [
+      "S-PERSON-600745-QCC",
+      "S-PERSON-600745-AQC",
+      "S-PERSON-600745-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查持股数为空、moomoo shares=null，两源一致：未披露直接持股",
+     "sources": [
+      "S-PERSON-600745-QCC",
+      "S-PERSON-600745-MOOMOO"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "3,139,000 CNY（moomoo高管数据，单源candidate；cninfo确认2025年报2026-04-29披露）",
+     "sources": [
+      "S-PERSON-600745-MOOMOO",
+      "S-PERSON-600745-CNINFO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1984年生女，华东政法大学法学学士、哥伦比亚大学法学硕士，中国执业律师；曾任博世中国投资法务、天合光能亚太高级法律顾问；2017-01起任onsemi亚太法务负责人、2022-10转入闻泰任总法律顾问、2025-02起任onsemi CEO办公室首席事务官（moomoo单源candidate）",
+     "sources": [
+      "S-PERSON-600745-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联1家（闻泰科技董事），对外投资无记录",
+     "sources": [
+      "S-PERSON-600745-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）",
+     "sources": [
+      "S-PERSON-600745-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-07-14",
+     "title": "任职工代表董事、总裁",
+     "text": "企查查本届任期与moomoo起始日一致（2025-07-14），aqc登记为董事，三源一致；媒体称其系安世半导体背景高管。",
+     "sources": [
+      "S-PERSON-600745-QCC",
+      "S-PERSON-600745-MOOMOO",
+      "S-PERSON-600745-AQC",
+      "S-PERSON-600745-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600745-QCC",
+    "S-PERSON-600745-AQC",
+    "S-PERSON-600745-MOOMOO",
+    "S-PERSON-600745-WEB",
+    "S-PERSON-600745-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "职工代表董事、总裁、总法律顾问背景；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600745-zhuangwei",
+   "name": "庄伟",
+   "role": "非独立董事",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "非独立董事，2025-07-30至今（企查查）；aqc登记董事；moomoo列Director，起始2025-07-30（三源一致）",
+     "sources": [
+      "S-PERSON-600745-QCC",
+      "S-PERSON-600745-AQC",
+      "S-PERSON-600745-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查持股数为空、moomoo shares=null，两源一致：未披露直接持股",
+     "sources": [
+      "S-PERSON-600745-QCC",
+      "S-PERSON-600745-MOOMOO"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "2,213,700 CNY（moomoo高管数据，单源candidate；cninfo确认2025年报2026-04-29披露）",
+     "sources": [
+      "S-PERSON-600745-MOOMOO",
+      "S-PERSON-600745-CNINFO"
+     ]
+    },
+    {
+     "label": "学历与年龄",
+     "value": "1980年生、学士（moomoo单源candidate）；媒体称其系2025年遴选的安世半导体背景董事之一（web，candidate）",
+     "sources": [
+      "S-PERSON-600745-MOOMOO",
+      "S-PERSON-600745-WEB"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联1家（闻泰科技董事），对外投资无记录",
+     "sources": [
+      "S-PERSON-600745-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）",
+     "sources": [
+      "S-PERSON-600745-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-07-30",
+     "title": "任非独立董事",
+     "text": "企查查本届任期与moomoo起始日一致（2025-07-30），aqc登记为董事，三源一致。",
+     "sources": [
+      "S-PERSON-600745-QCC",
+      "S-PERSON-600745-MOOMOO",
+      "S-PERSON-600745-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600745-QCC",
+    "S-PERSON-600745-AQC",
+    "S-PERSON-600745-MOOMOO",
+    "S-PERSON-600745-WEB",
+    "S-PERSON-600745-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -436,6 +730,54 @@
    "sources": [
     "S-WENTAI-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-600745-p-person-600745-yangmu",
+   "from": "p-person-600745-yangmu",
+   "to": "co-wentai",
+   "type": "employment",
+   "label": "杨沐·董事长、非独立董事、法定代表人",
+   "text": "杨沐任co-wentai董事长、非独立董事、法定代表人（公开披露/官方登记）。 任期口径：董事长、非独立董事，2025-07-30至今（企查查）；aqc登记董事长/法定代表人；moomoo列Chairman/Director，起始2025-07-30（三源一致）。",
+   "date": "2025-07-30",
+   "sources": [
+    "S-PERSON-600745-QCC",
+    "S-PERSON-600745-AQC",
+    "S-PERSON-600745-MOOMOO",
+    "S-PERSON-600745-WEB",
+    "S-PERSON-600745-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600745-p-person-600745-shenxinjia",
+   "from": "p-person-600745-shenxinjia",
+   "to": "co-wentai",
+   "type": "employment",
+   "label": "沈新佳·职工代表董事、总裁、总法律顾问背景",
+   "text": "沈新佳任co-wentai职工代表董事、总裁、总法律顾问背景（公开披露/官方登记）。 任期口径：职工代表董事、总裁，2025-07-14至今（企查查）；aqc登记董事；moomoo列President/Employee Director，起始2025-07-14（三源一致）。",
+   "date": "2025-07-14",
+   "sources": [
+    "S-PERSON-600745-QCC",
+    "S-PERSON-600745-AQC",
+    "S-PERSON-600745-MOOMOO",
+    "S-PERSON-600745-WEB",
+    "S-PERSON-600745-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600745-p-person-600745-zhuangwei",
+   "from": "p-person-600745-zhuangwei",
+   "to": "co-wentai",
+   "type": "employment",
+   "label": "庄伟·非独立董事",
+   "text": "庄伟任co-wentai非独立董事（公开披露/官方登记）。 任期口径：非独立董事，2025-07-30至今（企查查）；aqc登记董事；moomoo列Director，起始2025-07-30（三源一致）。",
+   "date": "2025-07-30",
+   "sources": [
+    "S-PERSON-600745-QCC",
+    "S-PERSON-600745-AQC",
+    "S-PERSON-600745-MOOMOO",
+    "S-PERSON-600745-WEB",
+    "S-PERSON-600745-CNINFO"
+   ]
   }
  ],
  "sources": [
@@ -445,6 +787,41 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-600745-QCC",
+   "title": "企查查 主要人员/实际控制人（闻泰科技，2026-12-05）",
+   "url": "#source-PERSON-600745-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600745-AQC",
+   "title": "爱企查 aqc 董监高名单/人员关联投资与风险（闻泰科技，2026-12-05）",
+   "url": "#source-PERSON-600745-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600745-MOOMOO",
+   "title": "moomoo 上市公司高管列表与履历（SH.600745，含薪酬/学历，2026-12-05）",
+   "url": "#source-PERSON-600745-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600745-CNINFO",
+   "title": "巨潮资讯 600745 年报公告清单（2026-12-05）",
+   "url": "#source-PERSON-600745-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600745-WEB",
+   "title": "权威媒体交叉核验（21世纪经济报道等，2026-12-05）",
+   "url": "#source-PERSON-600745-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -474,6 +851,64 @@
     "co-wt-delta",
     "co-wt-energy"
    ]
+  },
+  {
+   "id": "f-person-600745-1",
+   "title": "张学政仍为实控人但已退出在任董监高名单",
+   "text": "企查查认定实际控制人：直接2.84%、总14.3834%（服务端聚合终值逐字引用）；aqc工商登记仍为法定代表人/股东/董事长；但企查查6人与moomoo 7人在任名单均未列其名，2025-07起董事长为杨沐，任职口径差标candidate。",
+   "sources": [
+    "S-PERSON-600745-QCC",
+    "S-PERSON-600745-AQC",
+    "S-PERSON-600745-MOOMOO",
+    "S-PERSON-600745-WEB"
+   ],
+   "entity_ids": [
+    "person-zhang"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600745-2",
+   "title": "三名新增董事/高管任职三源一致、持股两源均无披露",
+   "text": "杨沐（董事长2025-07-30）、沈新佳（职工代表董事/总裁2025-07-14）、庄伟（非独立董事2025-07-30）任职经企查查、aqc、moomoo三源一致；持股两源均未披露；薪酬1,634,400/3,139,000/2,213,700 CNY均为moomoo单源candidate。",
+   "sources": [
+    "S-PERSON-600745-QCC",
+    "S-PERSON-600745-AQC",
+    "S-PERSON-600745-MOOMOO"
+   ],
+   "entity_ids": [
+    "p-person-600745-yangmu",
+    "p-person-600745-shenxinjia",
+    "p-person-600745-zhuangwei"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600745-3",
+   "title": "个人风险核查均无公开记录",
+   "text": "张学政、杨沐、沈新佳、庄伟失信/被执行/限高查询均无记录（aqc，2026-12-05）；企查查积分与aqc体验金中途耗尽，未做第三源风险复核。",
+   "sources": [
+    "S-PERSON-600745-AQC"
+   ],
+   "entity_ids": [
+    "person-zhang",
+    "p-person-600745-yangmu",
+    "p-person-600745-shenxinjia",
+    "p-person-600745-zhuangwei"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-600745",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-600745-QCC"
+   ],
+   "entity_ids": [
+    "co-wentai"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

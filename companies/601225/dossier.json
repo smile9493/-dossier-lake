@@ -4,7 +4,7 @@
   "title": "陕西煤业 完整资本网络调查（红利ETF成分）",
   "subtitle": "高股息防御画像 + 完整资本拓扑 + 多源交叉验证",
   "root_id": "co-sxcoal",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-05",
   "language": "zh",
   "summary": "煤炭龙头(601225),陕煤集团控股65.25%。资源稳态红利:2023-25归母212.4/223.6/167.6亿。网络:煤电(陕煤电力88.65%)+陕煤化财务公司38.33%+一级创投基金矩阵+上市持股彤程新材2.66%、天玛智控0.34%。股息3.48%,PE12.76,市值约2695亿。",
   "core_ids": [
@@ -181,6 +181,10 @@
    "importance": 3,
    "summary": "陕西煤业十大流通股东(自然人,2026-09-30持1.1612%),重量级个人大股东。",
    "sources": [
+    "S-PERSON-601225-AQC",
+    "S-PERSON-601225-HOLDERS",
+    "S-PERSON-601225-MOOMOO",
+    "S-PERSON-601225-QCC",
     "S002"
    ],
    "fields": [
@@ -189,6 +193,55 @@
      "value": "1.1612%(十大流通股东,个人大股东)",
      "sources": [
       "S002"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "1.1612%（十大流通股东，2026-09-30，档案 S002 原值）；爱企查工商登记记 1.16%（口径四舍五入，两源一致）",
+     "sources": [
+      "S-PERSON-601225-HOLDERS",
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "关联身份",
+     "value": "陕西煤业自然人股东（爱企查关联企业仅 1 条，关联角色=股东，持股比例 1.16%）",
+     "sources": [
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "对外投资",
+     "value": "爱企查提示 745 条（返回前 100 条），绝大多数为经陕西煤业间接持有的陕煤系子公司/参股平台（黄陵矿业/彬长矿业/陕煤电力/神渭管道/扬州启正股权等），比例均按 1.16% 口径展示——属穿透平台联动，非其个人独立投资",
+     "sources": [
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录（爱企查 executives 三维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "身份边界",
+     "value": "个人投资者/牛散，非公司董监高——企查查主要人员12人名单与moomoo高管名单均无唐亮",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO"
+     ]
+    }
+   ],
+   "role": "自然人大股东（十大流通股东）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "持股快照与核查",
+     "text": "截至2026-09-30持陕西煤业1.1612%（十大流通股东档案原值），爱企查工商公示同步记1.16%。非董监高，无公开职业履历可采；仅采公开登记/持股数据，未采任何非公开个人信息。",
+     "sources": [
+      "S-PERSON-601225-HOLDERS",
+      "S-PERSON-601225-AQC"
      ]
     }
    ]
@@ -305,7 +358,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股86.34%"
+     "text": "快查 持股86.34%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -325,7 +381,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -345,7 +404,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -365,7 +427,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股55.00%"
+     "text": "快查 持股55.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -385,7 +450,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -405,7 +473,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -425,7 +496,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -445,7 +519,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -465,7 +542,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -485,7 +565,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -505,7 +588,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -525,9 +611,317 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查 持股100.00%"
+     "text": "快查 持股100.00%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
+  },
+  {
+   "id": "p-person-601225-zhaofutang",
+   "name": "赵福堂",
+   "role": "董事长、法定代表人、党委书记",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、法定代表人、党委书记、非独立董事，战略(ESG)委员会主任委员、提名/审计委员会委员",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO",
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-08-30 至今（董事长）；党委书记 2023-12 起",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "不持股（企查查持股数/比例为空，moomoo shares=null，两源一致）",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "税前年薪",
+     "value": "未单独披露（moomoo annual_salary=null；陕煤为省属国企，薪酬口径与民企不同）",
+     "sources": [
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "2 家：陕西煤业（法定代表人/董事长）、陕西煤业化工集团（董事兼总经理、财务负责人）——上市公司与控股股东集团双重任职",
+     "sources": [
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录，无个人对外投资（爱企查四维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-601225-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-10-28 披露）",
+     "text": "1967年生，汉族，1990年参加工作，1995年入党，陕西省委党校研究生学历，高级会计师。2011-01至2018-09任陕煤化工集团总会计师；2016-12至2023-07任集团副总经理；2023-07至今任集团党委副书记、董事、总经理；2023-08至今任陕西煤业董事、董事长；2023-12至今任陕西煤业党委书记。",
+     "sources": [
+      "S-PERSON-601225-MOOMOO",
+      "S-PERSON-601225-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601225-QCC",
+    "S-PERSON-601225-AQC",
+    "S-PERSON-601225-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、法定代表人、党委书记；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601225-zhaowenge",
+   "name": "赵文革",
+   "role": "非独立董事、总经理、党委副书记",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非独立董事、总经理、党委副书记，薪酬与考核委员会委员、安环委主任委员、战略(ESG)委员会委员",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO",
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-08-16 至今（董事/总经理，2024-09 起任董事）",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "不持股（企查查持股数/比例为空，moomoo shares=null，两源一致）",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "税前年薪",
+     "value": "364,300 元（moomoo 高管数据，2026-10-28 披露）",
+     "sources": [
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "1 家：陕西煤业（董事兼总经理），爱企查未见其个人对外投资",
+     "sources": [
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录，无个人对外投资（爱企查四维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-601225-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-10-28 披露）",
+     "text": "1966年生，汉族，1986年参加工作，1988年入党，EMBA，正高级工程师。2011-09至2016-06任陕煤化工集团安全生产协调部部长；2016-06至2018-04任集团煤炭事业部经理兼陕西煤业副总经理；2018-04至2022-03任陕煤集团彬长矿业党委书记、执行董事；2023-08至2025-03任陕西省煤炭科学研究所党委委员、书记；2022-04至2024-08任陕西煤业副总经理；2023-12至今任党委副书记；2024-08至今任总经理、2024-09至今任董事。",
+     "sources": [
+      "S-PERSON-601225-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601225-QCC",
+    "S-PERSON-601225-AQC",
+    "S-PERSON-601225-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、总经理、党委副书记；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601225-lixiaoguang",
+   "name": "李晓光",
+   "role": "非独立董事、董事会秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非独立董事、董事会秘书、投资风险防控委员会主任委员",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO",
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-10-27 至今（董秘 2023-10 起、董事 2023-11 起）",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "不持股（企查查持股数/比例为空，moomoo shares=null，两源一致）",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "税前年薪",
+     "value": "345,500 元（moomoo 高管数据，2025-03-22 披露）",
+     "sources": [
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "1 家：陕西煤业（董事）；无个人对外投资记录",
+     "sources": [
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "跨上市公司任职",
+     "value": "曾任彤程新材(603650)董事（2021-05起）、金力永磁(300748)董事（2023-06至2025-10）；2025-09起任理想晶延半导体设备(上海)/浙江新昇半导体科技董事——与陕西煤业财务持股版图部分重叠",
+     "sources": [
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录（爱企查 executives 三维度，2026-12-05 查，均返回「未发现任何记录」；首次调用一次网络抖动失败，重试成功）",
+     "sources": [
+      "S-PERSON-601225-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2025-03-22 披露）",
+     "text": "1975年6月生，汉族，中共党员，陕西财经学院(现西安交通大学)会计学学士。2016-01至2018-12任陕西煤业证券部副经理；2018-12至今任证券部经理；2021-05起任彤程新材董事；2023-06至2025-10任金力永磁董事；2023-10至今任陕西煤业董事会秘书；2023-11至今任董事；2025-09起任理想晶延半导体/浙江新昇半导体董事。",
+     "sources": [
+      "S-PERSON-601225-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601225-QCC",
+    "S-PERSON-601225-AQC",
+    "S-PERSON-601225-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、董事会秘书；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601225-sunwu",
+   "name": "孙武",
+   "role": "总会计师（财务负责人）",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总会计师/财务负责人",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO",
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2019-08-05 至今",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "不持股（企查查持股数/比例为空，moomoo shares=null，两源一致）",
+     "sources": [
+      "S-PERSON-601225-QCC",
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "税前年薪",
+     "value": "345,500 元（moomoo 高管数据，2025-03-26 披露）",
+     "sources": [
+      "S-PERSON-601225-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "3 家：陕西煤业（财务负责人）、陕煤化工集团财务公司（董事，与档案 fin-sxcoal-finance 一致）、陕西尔林滩矿业（董事）",
+     "sources": [
+      "S-PERSON-601225-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录，无个人对外投资（爱企查四维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-601225-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2025-03-26 披露）",
+     "text": "1968年生。2005-09至2009-09任陕煤化工集团财务资产部业务主管；2009-09至2014-01任该部副经理；2014-01至2015-06任集团副总会计师；2015-06至2019-08任集团副总会计师兼陕煤化工集团总会计师；2019-08至今任陕西煤业总会计师；2023-11起任陕煤化财务公司董事；2024-09起任陕西尔林滩矿业董事。",
+     "sources": [
+      "S-PERSON-601225-MOOMOO",
+      "S-PERSON-601225-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601225-QCC",
+    "S-PERSON-601225-AQC",
+    "S-PERSON-601225-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "总会计师（财务负责人）；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -847,6 +1241,62 @@
    "sources": [
     "S-MINE-601225-KUAICHA-P23"
    ]
+  },
+  {
+   "id": "r-person-601225-p-person-601225-zhaofutang",
+   "from": "p-person-601225-zhaofutang",
+   "to": "co-sxcoal",
+   "type": "employment",
+   "label": "赵福堂·董事长、法定代表人、党委书记",
+   "text": "赵福堂任co-sxcoal董事长、法定代表人、党委书记（公开披露/官方登记）。 任期口径：2023-08-30 至今（董事长）；党委书记 2023-12 起。",
+   "date": "2023-08-30",
+   "sources": [
+    "S-PERSON-601225-QCC",
+    "S-PERSON-601225-AQC",
+    "S-PERSON-601225-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-601225-p-person-601225-zhaowenge",
+   "from": "p-person-601225-zhaowenge",
+   "to": "co-sxcoal",
+   "type": "employment",
+   "label": "赵文革·非独立董事、总经理、党委副书记",
+   "text": "赵文革任co-sxcoal非独立董事、总经理、党委副书记（公开披露/官方登记）。 任期口径：2024-08-16 至今（董事/总经理，2024-09 起任董事）。",
+   "date": "2024-08-16",
+   "sources": [
+    "S-PERSON-601225-QCC",
+    "S-PERSON-601225-AQC",
+    "S-PERSON-601225-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-601225-p-person-601225-lixiaoguang",
+   "from": "p-person-601225-lixiaoguang",
+   "to": "co-sxcoal",
+   "type": "employment",
+   "label": "李晓光·非独立董事、董事会秘书",
+   "text": "李晓光任co-sxcoal非独立董事、董事会秘书（公开披露/官方登记）。 任期口径：2023-10-27 至今（董秘 2023-10 起、董事 2023-11 起）。",
+   "date": "2023-10-27",
+   "sources": [
+    "S-PERSON-601225-QCC",
+    "S-PERSON-601225-AQC",
+    "S-PERSON-601225-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-601225-p-person-601225-sunwu",
+   "from": "p-person-601225-sunwu",
+   "to": "co-sxcoal",
+   "type": "employment",
+   "label": "孙武·总会计师（财务负责人）",
+   "text": "孙武任co-sxcoal总会计师（财务负责人）（公开披露/官方登记）。 任期口径：2019-08-05 至今。",
+   "date": "2019-08-05",
+   "sources": [
+    "S-PERSON-601225-QCC",
+    "S-PERSON-601225-AQC",
+    "S-PERSON-601225-MOOMOO"
+   ]
   }
  ],
  "sources": [
@@ -983,6 +1433,34 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
+  },
+  {
+   "id": "S-PERSON-601225-QCC",
+   "title": "企查查 主要人员（12人：姓名/职务/本届任期/持股）+ 实控人对照",
+   "url": "#source-PERSON-601225-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601225-AQC",
+   "title": "爱企查 aqc 董监高画像（关联企业 + 对外投资 + 失信/被执行/限高三维度风险，逐人核查）",
+   "url": "#source-PERSON-601225-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601225-MOOMOO",
+   "title": "moomoo 高管名单与履历（职务/任期/持股/税前年薪/学历/年龄 + brief_background）",
+   "url": "#source-PERSON-601225-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601225-HOLDERS",
+   "title": "档案原档十大流通股东（2026-09-30，唐亮1.1612%，见 dossier S002）",
+   "url": "#source-PERSON-601225-HOLDERS",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
   }
  ],
  "findings": [
@@ -1000,6 +1478,60 @@
     "co-torrent",
     "co-tmzk"
    ]
+  },
+  {
+   "id": "f-person-601225-1",
+   "title": "省属国企治理：董监高零持股、董事长兼控股股东集团总经理",
+   "text": "企查查12名主要人员与moomoo高管名单交叉：全体董监高直接持股均为空/moomoo shares=null（两源一致）——省属国企无高管持股安排。董事长赵福堂爱企查显示同时任控股股东陕煤化工集团董事兼总经理、财务负责人，构成上市公司与集团双重任职；总经理赵文革2023-12起任集团党委副书记。",
+   "sources": [
+    "S-PERSON-601225-QCC",
+    "S-PERSON-601225-AQC",
+    "S-PERSON-601225-MOOMOO"
+   ],
+   "entity_ids": [
+    "p-person-601225-zhaofutang",
+    "p-person-601225-zhaowenge"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601225-2",
+   "title": "个人大股东唐亮持股两源一致，风险全清",
+   "text": "唐亮持陕西煤业：档案十大流通股东1.1612%（2026-09-30）与爱企查工商登记1.16%一致（仅四舍五入口径差）。爱企查745条对外投资绝大多数为经陕煤系的间接穿透联动，非其个人独立投资；失信/被执行/限高三维度均无记录。",
+   "sources": [
+    "S-PERSON-601225-HOLDERS",
+    "S-PERSON-601225-AQC"
+   ],
+   "entity_ids": [
+    "person-tang"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601225-3",
+   "title": "财务条线人物与档案金融节点印证",
+   "text": "总会计师孙武爱企查显示2023-11起任陕煤化财务公司董事——与档案既有实体 fin-sxcoal-finance（陕西煤业持38.33%）交叉印证；其无个人对外投资、风险三维度全清。董秘李晓光跨任彤程新材/金力永磁/半导体公司董事，与档案上市持股版图部分重叠。",
+   "sources": [
+    "S-PERSON-601225-AQC",
+    "S-PERSON-601225-MOOMOO"
+   ],
+   "entity_ids": [
+    "p-person-601225-sunwu",
+    "p-person-601225-lixiaoguang"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy-601225",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-601225-QCC"
+   ],
+   "entity_ids": [
+    "co-sxcoal"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

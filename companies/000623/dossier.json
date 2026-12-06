@@ -4,7 +4,7 @@
   "title": "吉林敖东药业集团股份有限公司 资本网络调查",
   "subtitle": "券商影子股的深度折价：医药主业 + 广发证券16%权益法压舱",
   "root_id": "co-aodong",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-05",
   "language": "zh",
   "summary": "吉林敖东(000623.SZ)是A股典型「券商影子股」：主业为医药（中成药/鹿茸/保健品），但利润几乎全部来自参股广发证券16.01%（第二大股东，权益法核算）的投资收益。2026-11-20自身总市值仅198亿元，而其持有的广发16.01%股权对应市值约231亿元——持股市值已达自身市值的116.6%，即市场按『八五折买广发+白送全部医药资产』定价。控制权为敦化金诚实业(27.35%)领衔的管理层集体控股，李秀林任董事长。广发证券另反向持有吉林敖东3.6%，形成交叉持股。",
   "core_ids": [
@@ -191,13 +191,19 @@
    "importance": 3,
    "summary": "吉林敖东董事长，管理层核心。通过敦化金诚实业间接控制吉林敖东，穿透持股约5.73%，并直接持上市公司少量股份。",
    "sources": [
+    "S-PERSON-000623-AQC",
+    "S-PERSON-000623-MOOMOO",
+    "S-PERSON-000623-QCC",
     "S002"
    ],
    "fields": [
     {
      "label": "职务",
-     "value": "董事长",
+     "value": "董事长、非独立董事、法定代表人；兼广发证券非执行董事（2014-05至今）",
      "sources": [
+      "S-PERSON-000623-AQC",
+      "S-PERSON-000623-MOOMOO",
+      "S-PERSON-000623-QCC",
       "S002"
      ]
     },
@@ -206,6 +212,69 @@
      "value": "约5.73%（经金诚实业20.96%×27.35%）",
      "sources": [
       "S002"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2005-05-18 至今",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "3,656,172 股（0.3057%）——企查查与 moomoo 两源精确一致",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "税前年薪",
+     "value": "2,707,900 元（moomoo 高管数据，披露日 2026-07-18）",
+     "sources": [
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "实际控制人总持股比例",
+     "value": "5.7338%（企查查聚合终值，逐字引用；另有敦化市金源投资 7.9007%、4名金诚公司股东）",
+     "sources": [
+      "S-PERSON-000623-QCC"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "3 家：吉林敖东（法定代表人/董事长）、广发证券（董事）、敦化市金诚实业（股东 20.964441%）",
+     "sources": [
+      "S-PERSON-000623-AQC"
+     ]
+    },
+    {
+     "label": "对外投资",
+     "value": "直接持敦化市金诚实业 20.964441%（起 2018-04-23）；另有大量经金诚/敖东系间接投资（爱企查提示 1001 条、返回前 100 条，多与敖东系重叠）",
+     "sources": [
+      "S-PERSON-000623-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录（爱企查 executives 三维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-000623-AQC"
+     ]
+    }
+   ],
+   "role": "董事长、非独立董事、法定代表人；公司实际控制人",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-07-18 披露）",
+     "text": "1953年3月生，大学本科，研究员、高级经济师，中共党员。1970-02至1972-06吉林省敦化县大山公社知青；1972-06至1982-08延边敦化鹿场医生；1982-08至1987-12延边敖东制药厂厂长、工程师；1987-12至1993-02延边敦化鹿场场长；1993-02至2000-02延边敖东药业(集团)股份有限公司董事长兼总经理（1998-10更名吉林敖东药业集团股份有限公司）；2000-02至今吉林敖东董事长；2014-05至今兼广发证券非执行董事。",
+     "sources": [
+      "S-PERSON-000623-MOOMOO",
+      "S-PERSON-000623-AQC"
      ]
     }
    ]
@@ -378,6 +447,306 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-000623-guoshuqin",
+   "name": "郭淑芹",
+   "role": "副董事长、非独立董事、总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长、非独立董事、总经理、战略委员会主任委员",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2017-07-17 至今",
+     "sources": [
+      "S-PERSON-000623-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "2,026,789 股（0.1695%）——企查查与 moomoo 两源精确一致",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "税前年薪",
+     "value": "2,166,900 元（moomoo 高管数据，2026-07-18 披露）",
+     "sources": [
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "4 家：吉林敖东延边药业（法定代表人/董事长）、敦化市金诚实业（股东 18.078871%）、吉林敖东保益药业（董事，已注销）、吉林敖东（关联）",
+     "sources": [
+      "S-PERSON-000623-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录（爱企查三维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-000623-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-07-18 披露）",
+     "text": "1963年12月生，大专学历，正高级会计师、高级经济师，中共党员。1984年起历任延边敖东制药厂财务科会计、主管会计、副科长、科长；1994-1997延边敖东药业(集团)财务部长、董事；1997-2000董事、副总经理；2000-2002董事、常务副总经理；2002-01至2017-07任吉林敖东董事、吉林敖东延边药业董事长兼总经理；2017-07至今任吉林敖东副董事长兼总经理、延边药业董事长兼总经理。",
+     "sources": [
+      "S-PERSON-000623-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-000623-QCC",
+    "S-PERSON-000623-AQC",
+    "S-PERSON-000623-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长、非独立董事、总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-000623-zhangshuyuan",
+   "name": "张淑媛",
+   "role": "非独立董事、副总经理、财务总监（财务负责人）",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非独立董事、副总经理、财务总监/财务负责人、投资委员会委员、薪酬与考核委员会委员",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO",
+      "S-PERSON-000623-AQC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2007-06-17 至今（企查查）；moomoo 记 2007-06-18 起任（口径差 1 天，两源均指向 2007-06）",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "158,527 股（0.0133%）——企查查与 moomoo 两源精确一致",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "税前年薪",
+     "value": "265,900 元（moomoo 高管数据，2026-07-18 披露）",
+     "sources": [
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "2 家：敦化市金源投资有限责任公司（股东 4.289604%）、吉林敖东（财务负责人）",
+     "sources": [
+      "S-PERSON-000623-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录（爱企查三维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-000623-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-07-18 披露）",
+     "text": "1972年12月生，大学本科，高级会计师、高级经济师，中共党员。1992-1997敦化林业机械厂会计；1997-1999该厂审计科职员；1999-2004敦化热油炉制造厂主管会计；2004-2006吉林敖东延边药业会计、财务部副部长/部长；2007-06至2017-07任吉林敖东财务总监；2017-07至今任副总经理兼财务总监；2020-07至今兼任董事。",
+     "sources": [
+      "S-PERSON-000623-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-000623-QCC",
+    "S-PERSON-000623-AQC",
+    "S-PERSON-000623-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、副总经理、财务总监（财务负责人）；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-000623-wangzhenyu",
+   "name": "王振宇",
+   "role": "非独立董事、副总经理、董事会秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非独立董事、副总经理、董事会秘书、投资委员会委员、提名委员会委员",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2017-07-17 至今（董事 2020-07 起、副总 2022-01 起）",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "101,492 股（0.0085%）——企查查与 moomoo 两源精确一致",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "税前年薪",
+     "value": "218,400 元（moomoo 高管数据，2026-07-18 披露）",
+     "sources": [
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "4 家：中山香山小额贷款（董事/审计委员会成员）、敦化市金源投资（股东 2.093909%）、珠海广发信德敖东基金管理（董事，已注销）、吉林敖东（关联）",
+     "sources": [
+      "S-PERSON-000623-AQC"
+     ]
+    },
+    {
+     "label": "跨上市公司任职",
+     "value": "曾任广发证券(000776)监事（2024-05至2025-12）；延边公路2009-2010任董秘（后更名广发证券）",
+     "sources": [
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录（爱企查三维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-000623-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-07-18 披露）",
+     "text": "1981年12月生，硕士研究生，经济学/法学双学士，正高级经济师、企业法律顾问。2004-2009吉林敖东董办文秘、董秘助理、证券事务代表；2009-2010延边公路建设(现广发证券)董秘；2010-2017吉林敖东证券事务代表（2014-2017兼职工监事）；2017-07至今董秘；2020-07至今董事；2022-01至今副总经理；2013-05至今兼中山公用/香山小额贷款董事。",
+     "sources": [
+      "S-PERSON-000623-MOOMOO",
+      "S-PERSON-000623-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-000623-QCC",
+    "S-PERSON-000623-AQC",
+    "S-PERSON-000623-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、副总经理、董事会秘书；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-000623-zhaodalong",
+   "name": "赵大龙",
+   "role": "非独立董事、党委书记",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非独立董事、党委书记、战略委员会委员、审计委员会委员",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2020-07-17 至今（党委书记 2018-12 起）",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "72,555 股（0.0061%）——企查查与 moomoo 两源精确一致",
+     "sources": [
+      "S-PERSON-000623-QCC",
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "税前年薪",
+     "value": "218,400 元（moomoo 高管数据，2026-07-18 披露）",
+     "sources": [
+      "S-PERSON-000623-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "22 条：多为敖东系子公司监事（延边药业/大药房/世航/延吉/健康科技/洮南/力源/金海发等），兼通钢集团敦化塔东矿业董事、吉林敖东医药监事长、敦化市金源投资股东 0.27628%（起 2024-01-22）",
+     "sources": [
+      "S-PERSON-000623-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录（爱企查三维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-000623-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-07-18 披露）",
+     "text": "1974年9月生，硕士研究生，正高级经济师、高级政工师、会计师，中共党员。1999年起历任敖东财务/销售/企管多岗；2002-2005延边药业储运部部长；2006-2008力源制药副总经理；2008-2016通钢集团敦化塔东矿业副总经理；2016-2017总经理助理；2017-2018工会主席；2017-2020任吉林敖东监事；2018-12至今党委书记；2020-07至今董事。",
+     "sources": [
+      "S-PERSON-000623-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-000623-QCC",
+    "S-PERSON-000623-AQC",
+    "S-PERSON-000623-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、党委书记；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -548,11 +917,81 @@
    "label": "广发信德任敖东医药基金GP",
    "percent": null,
    "status": "current",
-   "nature": "capital",
    "sources": [
     "S-MINE-000623-KUAICHA"
    ],
    "date": "2026-12-03"
+  },
+  {
+   "id": "r-person-000623-person-li-xiulin",
+   "from": "person-li-xiulin",
+   "to": "co-aodong",
+   "type": "employment",
+   "label": "李秀林·董事长、非独立董事、法定代表人；公司实际控制人",
+   "text": "李秀林任co-aodong董事长、非独立董事、法定代表人；公司实际控制人（公开披露/官方登记）。 任期口径：2005-05-18 至今。",
+   "date": "2005-05-18",
+   "sources": [
+    "S-PERSON-000623-AQC",
+    "S-PERSON-000623-MOOMOO",
+    "S-PERSON-000623-QCC",
+    "S002"
+   ]
+  },
+  {
+   "id": "r-person-000623-p-person-000623-guoshuqin",
+   "from": "p-person-000623-guoshuqin",
+   "to": "co-aodong",
+   "type": "employment",
+   "label": "郭淑芹·副董事长、非独立董事、总经理",
+   "text": "郭淑芹任co-aodong副董事长、非独立董事、总经理（公开披露/官方登记）。 任期口径：2017-07-17 至今。",
+   "date": "2017-07-17",
+   "sources": [
+    "S-PERSON-000623-QCC",
+    "S-PERSON-000623-AQC",
+    "S-PERSON-000623-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-000623-p-person-000623-zhangshuyuan",
+   "from": "p-person-000623-zhangshuyuan",
+   "to": "co-aodong",
+   "type": "employment",
+   "label": "张淑媛·非独立董事、副总经理、财务总监（财务负责人）",
+   "text": "张淑媛任co-aodong非独立董事、副总经理、财务总监（财务负责人）（公开披露/官方登记）。 任期口径：2007-06-17 至今（企查查）；moomoo 记 2007-06-18 起任（口径差 1 天，两源均指向 2007-06）。",
+   "date": "2007-06-17",
+   "sources": [
+    "S-PERSON-000623-QCC",
+    "S-PERSON-000623-AQC",
+    "S-PERSON-000623-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-000623-p-person-000623-wangzhenyu",
+   "from": "p-person-000623-wangzhenyu",
+   "to": "co-aodong",
+   "type": "employment",
+   "label": "王振宇·非独立董事、副总经理、董事会秘书",
+   "text": "王振宇任co-aodong非独立董事、副总经理、董事会秘书（公开披露/官方登记）。 任期口径：2017-07-17 至今（董事 2020-07 起、副总 2022-01 起）。",
+   "date": "2017-07-17",
+   "sources": [
+    "S-PERSON-000623-QCC",
+    "S-PERSON-000623-AQC",
+    "S-PERSON-000623-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-000623-p-person-000623-zhaodalong",
+   "from": "p-person-000623-zhaodalong",
+   "to": "co-aodong",
+   "type": "employment",
+   "label": "赵大龙·非独立董事、党委书记",
+   "text": "赵大龙任co-aodong非独立董事、党委书记（公开披露/官方登记）。 任期口径：2020-07-17 至今（党委书记 2018-12 起）。",
+   "date": "2020-07-17",
+   "sources": [
+    "S-PERSON-000623-QCC",
+    "S-PERSON-000623-AQC",
+    "S-PERSON-000623-MOOMOO"
+   ]
   }
  ],
  "sources": [
@@ -682,6 +1121,27 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
+  },
+  {
+   "id": "S-PERSON-000623-QCC",
+   "title": "企查查 主要人员（11人：姓名/职务/本届任期/持股/持股比例）+ 实际控制人（李秀林5.7338%/金源投资7.9007%）",
+   "url": "#source-PERSON-000623-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-000623-AQC",
+   "title": "爱企查 aqc 董监高画像（关联企业 + 对外投资 + 失信/被执行/限高三维度风险，逐人核查）",
+   "url": "#source-PERSON-000623-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-000623-MOOMOO",
+   "title": "moomoo 高管名单与履历（职务/任期/持股/税前年薪/学历/年龄 + brief_background）",
+   "url": "#source-PERSON-000623-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
   }
  ],
  "findings": [
@@ -727,6 +1187,69 @@
     "person-li-xiulin",
     "co-gf-sec"
    ]
+  },
+  {
+   "id": "f-person-000623-1",
+   "title": "管理层集体控股闭环：金诚/金源持股平台绑定核心高管",
+   "text": "企查查实控人显示李秀林总持股5.7338%（另有金源投资7.9007%、4名金诚公司股东）；爱企查逐人穿透：李秀林持金诚实业20.964441%、郭淑芹持18.078871%、张淑媛持金源投资4.289604%、王振宇持金源投资2.093909%、赵大龙持金源投资0.27628%——5名核心董监高经金诚/金源两层平台利益绑定。且李秀林兼广发证券非执行董事、王振宇曾任广发证券监事，与敖东-广发交叉持股关系相互印证。",
+   "sources": [
+    "S-PERSON-000623-QCC",
+    "S-PERSON-000623-AQC",
+    "S-PERSON-000623-MOOMOO"
+   ],
+   "entity_ids": [
+    "person-li-xiulin",
+    "p-person-000623-guoshuqin",
+    "p-person-000623-zhangshuyuan",
+    "p-person-000623-wangzhenyu",
+    "p-person-000623-zhaodalong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-000623-2",
+   "title": "董监高薪酬与持股（企查查×moomoo 两源一致）",
+   "text": "董事长李秀林税前年薪2,707,900元、直接持股3,656,172股(0.3057%)；副董事长兼总经理郭淑芹2,166,900元、2,026,789股(0.1695%)；财务总监张淑媛265,900元、158,527股；副总王振宇/董事赵大龙各218,400元、分别持101,492/72,555股。持股数与比例企查查与moomoo逐值精确一致（两源校核通过，high）。",
+   "sources": [
+    "S-PERSON-000623-QCC",
+    "S-PERSON-000623-MOOMOO"
+   ],
+   "entity_ids": [
+    "person-li-xiulin",
+    "p-person-000623-guoshuqin",
+    "p-person-000623-zhangshuyuan",
+    "p-person-000623-wangzhenyu",
+    "p-person-000623-zhaodalong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-000623-3",
+   "title": "核心董监高个人风险维度全清",
+   "text": "5名核心董监高（李秀林/郭淑芹/张淑媛/王振宇/赵大龙）经爱企查逐人核查失信被执行人、被执行人、限制高消费三维度，均返回「未发现任何记录」（2026-12-05查，司法T+0/工商T+3时点）——公开维度无异常。注意「未发现」非绝对不存在。",
+   "sources": [
+    "S-PERSON-000623-AQC"
+   ],
+   "entity_ids": [
+    "person-li-xiulin",
+    "p-person-000623-guoshuqin",
+    "p-person-000623-zhangshuyuan",
+    "p-person-000623-wangzhenyu",
+    "p-person-000623-zhaodalong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy-000623",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-000623-QCC"
+   ],
+   "entity_ids": [
+    "co-aodong"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [

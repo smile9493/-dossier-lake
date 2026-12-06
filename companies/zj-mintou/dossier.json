@@ -4,7 +4,7 @@
   "title": "浙民投 完整资本网络调查",
   "subtitle": "资本网络穿透调查（扩散圆心·浙江民企联合体）",
   "root_id": "co-zj-mintou",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "正泰40%+8家浙江民企各10%联合设立的浙江最大民营投资平台；南存辉17.30%/仇建平8.56%/郑坚江8.5%穿透。",
   "core_ids": [
    "co-zj-mintou",
@@ -57,10 +57,70 @@
    "summary": "经正泰40%+直持12.49%合计17.30%",
    "aliases": [],
    "sources": [
+    "S-PERSON-ZJMINTOU-AQC",
+    "S-PERSON-ZJMINTOU-QCC",
+    "S-PERSON-ZJMINTOU-WEB",
     "S-ZJ-MINTOU-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "实际控制",
+     "value": "企查查：实际控制人，总持股比例 17.3005%、表决权比例 40%（服务端聚合终值，逐字引用，不自算）；正泰集团股份有限公司持浙民投 40.00%（股东表，两源对应）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-QCC"
+     ]
+    },
+    {
+     "label": "任职",
+     "value": "正泰集团股份有限公司董事长、创始人（正泰官网/全国工商联/百度百科多源一致）；非浙民投现任董监高（企查查/aqc 浙民投董监高名单未列）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-WEB",
+      "S-PERSON-ZJMINTOU-QCC",
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "aqc：关联19条，含正泰集团股份有限公司法定代表人/股东/董事长31.231789%、浙江正泰电器法定代表人/股东/董事长3.45%、正泰控股法定代表人/董事长、上海泰熠投资80%、温州辉泰投资99%、乐清泰舟企业管理82.379863%等",
+     "sources": [
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    },
+    {
+     "label": "对外投资",
+     "value": "aqc：对外投资1011条（返回前100），直接11条（含正泰集团31.231789%、正泰电器3.45%、正泰电气4.295071%等），间接含正泰系1000余家/多条（逐字引用聚合终值，不自算）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    },
+    {
+     "label": "履历",
+     "value": "1963年7月生，浙江乐清人，研究生学历；第十四届全国政协常委、中国民间商会副会长、浙江省工商联主席（正泰官网/全国工商联/百度百科，多源一致）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "实际控制人、发起股东方（正泰集团董事长；持浙民投表决权40%）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "浙民投实际控制人",
+     "text": "企查查认定总持股17.3005%/表决权40%，经正泰集团（持浙民投40%）实现控制；南存辉本人非浙民投董监高。",
+     "sources": [
+      "S-PERSON-ZJMINTOU-QCC",
+      "S-PERSON-ZJMINTOU-WEB"
+     ]
+    }
+   ]
   },
   {
    "id": "co-wf",
@@ -169,10 +229,63 @@
    "summary": "经巨星控股85.6%持8.56%",
    "aliases": [],
    "sources": [
+    "S-PERSON-ZJMINTOU-AQC",
+    "S-PERSON-ZJMINTOU-QCC",
+    "S-PERSON-ZJMINTOU-WEB",
     "S-ZJ-MINTOU-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "发起股东身份",
+     "value": "巨星控股集团官网：仇建平作为发起人股东参加浙民投创立大会及第一次股东大会；企查查：巨星控股集团有限公司持浙民投 10.00%（两源对应，high）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-WEB",
+      "S-PERSON-ZJMINTOU-QCC"
+     ]
+    },
+    {
+     "label": "任职",
+     "value": "巨星控股集团有限公司创始人、董事长；中策橡胶集团股份有限公司董事（百度百科/天眼查公开页，多源）；非浙民投现任董监高",
+     "sources": [
+      "S-PERSON-ZJMINTOU-WEB",
+      "S-PERSON-ZJMINTOU-QCC"
+     ]
+    },
+    {
+     "label": "履历",
+     "value": "1962年1月生，中国国籍无境外永久居留权，研究生学历、工学硕士；2008-06 至 2021-01 任杭州巨星科技股份有限公司董事长、总裁（新浪财经高管资料，单源candidate）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-WEB"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "aqc 双参数查询因体验金余额不足未返回明细（candidate，待额度恢复补核）；不臆断关联企业清单",
+     "sources": [
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "发起股东方（巨星控股集团创始人/董事长）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "浙民投发起股东方",
+     "text": "经巨星控股集团（持浙民投10%）作为发起人参与创立；本人非浙民投董监高。",
+     "sources": [
+      "S-PERSON-ZJMINTOU-WEB",
+      "S-PERSON-ZJMINTOU-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "person-zhengjj",
@@ -185,10 +298,167 @@
    "summary": "经奥克斯85%持8.5%",
    "aliases": [],
    "sources": [
+    "S-PERSON-ZJMINTOU-AQC",
+    "S-PERSON-ZJMINTOU-QCC",
+    "S-PERSON-ZJMINTOU-WEB",
     "S-ZJ-MINTOU-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "任职",
+     "value": "天眼查公开页：现任浙江民营企业联合投资股份有限公司董事、奥克斯空调股份有限公司董事；百度百科/奥克斯官网：奥克斯集团董事长（多源一致）；企查查：奥克斯集团有限公司持浙民投 10.00%",
+     "sources": [
+      "S-PERSON-ZJMINTOU-WEB",
+      "S-PERSON-ZJMINTOU-QCC"
+     ]
+    },
+    {
+     "label": "任职口径冲突",
+     "value": "企查查/aqc 浙民投现任董监高名单（8人：林贻明、顾巧明、吴剑波、周思远、孟勇、鈄小晶、郭粟、朱金玉）未列郑坚江；天眼查列其为董事——口径冲突，candidate",
+     "sources": [
+      "S-PERSON-ZJMINTOU-QCC",
+      "S-PERSON-ZJMINTOU-AQC",
+      "S-PERSON-ZJMINTOU-WEB"
+     ]
+    },
+    {
+     "label": "履历",
+     "value": "1961年生于浙江宁波，高级经济师，中欧国际工商学院CEO班结业，第十二、十三届全国人大代表；奥克斯集团创始人/董事长/总裁（百度百科/维基/奥克斯官网，多源一致）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-WEB"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "aqc 双参数查询因体验金余额不足未返回明细（candidate，待额度恢复补核）；不臆断关联企业清单",
+     "sources": [
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "发起股东方/董事（奥克斯集团董事长）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "浙民投发起股东方/董事（口径待核）",
+     "text": "经奥克斯集团（持浙民投10%）为发起股东；天眼查列现任董事，但企查查/aqc 董监高名单未列，标candidate。",
+     "sources": [
+      "S-PERSON-ZJMINTOU-WEB",
+      "S-PERSON-ZJMINTOU-QCC",
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-person-zj-mintou-linyiming",
+   "name": "林贻明",
+   "role": "董事长、执行公司事务的董事",
+   "fields": [
+    {
+     "label": "本届职务",
+     "value": "企查查：董事长、执行公司事务的董事；aqc：董事长、执行公司事务的董事（两源一致，high）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-QCC",
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    },
+    {
+     "label": "任职口径",
+     "value": "企查查/aqc 浙民投董监高名单8人中林贻明为董事长；未取得其详细履历与其他兼任（aqc 额度耗尽，candidate）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-QCC",
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "任浙民投董事长",
+     "text": "企查查与aqc董监高名单一致；详细履历未取得（aqc 额度耗尽）。",
+     "sources": [
+      "S-PERSON-ZJMINTOU-QCC",
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-ZJMINTOU-QCC",
+    "S-PERSON-ZJMINTOU-AQC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、执行公司事务的董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-zj-mintou-guqiaoming",
+   "name": "顾巧明",
+   "role": "总经理、董事",
+   "fields": [
+    {
+     "label": "本届职务",
+     "value": "企查查：总经理、董事；aqc：总经理、董事（两源一致，high）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-QCC",
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    },
+    {
+     "label": "任职口径",
+     "value": "企查查/aqc 浙民投董监高名单8人中顾巧明为总经理/董事；未取得其详细履历与其他兼任（aqc 额度耗尽，candidate）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-QCC",
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "任浙民投总经理、董事",
+     "text": "企查查与aqc董监高名单一致；详细履历未取得（aqc 额度耗尽）。",
+     "sources": [
+      "S-PERSON-ZJMINTOU-QCC",
+      "S-PERSON-ZJMINTOU-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-ZJMINTOU-QCC",
+    "S-PERSON-ZJMINTOU-AQC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "总经理、董事；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -373,6 +643,32 @@
    "sources": [
     "S-ZJ-MINTOU-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-zj-mintou-p-person-zj-mintou-linyiming",
+   "from": "p-person-zj-mintou-linyiming",
+   "to": "co-zj-mintou",
+   "type": "employment",
+   "label": "林贻明·董事长、执行公司事务的董事",
+   "text": "林贻明任co-zj-mintou董事长、执行公司事务的董事（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-PERSON-ZJMINTOU-QCC",
+    "S-PERSON-ZJMINTOU-AQC"
+   ]
+  },
+  {
+   "id": "r-person-zj-mintou-p-person-zj-mintou-guqiaoming",
+   "from": "p-person-zj-mintou-guqiaoming",
+   "to": "co-zj-mintou",
+   "type": "employment",
+   "label": "顾巧明·总经理、董事",
+   "text": "顾巧明任co-zj-mintou总经理、董事（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-PERSON-ZJMINTOU-QCC",
+    "S-PERSON-ZJMINTOU-AQC"
+   ]
   }
  ],
  "sources": [
@@ -382,6 +678,27 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-ZJMINTOU-QCC",
+   "title": "企查查 主要人员/股东/实际控制人（浙江民营企业联合投资，2026-12-05）",
+   "url": "#source-PERSON-ZJMINTOU-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-ZJMINTOU-AQC",
+   "title": "爱企查 aqc 董监高名单/人员关联企业（浙民投，2026-12-05；部分调用额度不足）",
+   "url": "#source-PERSON-ZJMINTOU-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-ZJMINTOU-WEB",
+   "title": "公开工商与权威报道（正泰官网/全国工商联/巨星集团官网/百度百科/新浪财经，2026-12-05）",
+   "url": "#source-PERSON-ZJMINTOU-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -399,6 +716,75 @@
     "co-ax",
     "co-jx"
    ]
+  },
+  {
+   "id": "f-person-zj-mintou-1",
+   "title": "南存辉为实际控制人",
+   "text": "企查查：南存辉总持股17.3005%、表决权40%（聚合终值逐字引用）；正泰集团持浙民投40%；其本人非浙民投董监高，通过正泰集团实现控制。",
+   "sources": [
+    "S-PERSON-ZJMINTOU-QCC"
+   ],
+   "entity_ids": [
+    "person-nancunhui-zm"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-zj-mintou-2",
+   "title": "8家民企各10%的发起股东结构",
+   "text": "企查查股东表：正泰集团40%，万丰奥特/杭州锦江/卧龙控股/奥克斯/圣奥/巨星控股各10%；仇建平（巨星控股）、郑坚江（奥克斯）为对应发起方代表自然人（两源对应，非委派关系明示）。",
+   "sources": [
+    "S-PERSON-ZJMINTOU-QCC",
+    "S-PERSON-ZJMINTOU-WEB"
+   ],
+   "entity_ids": [
+    "person-qiujp",
+    "person-zhengjj"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-zj-mintou-3",
+   "title": "现任董事长/总经理",
+   "text": "企查查与aqc董监高名单一致：林贻明任董事长、执行公司事务的董事，顾巧明任总经理/董事。",
+   "sources": [
+    "S-PERSON-ZJMINTOU-QCC",
+    "S-PERSON-ZJMINTOU-AQC"
+   ],
+   "entity_ids": [
+    "p-person-zj-mintou-linyiming",
+    "p-person-zj-mintou-guqiaoming"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-zj-mintou-4",
+   "title": "风险核查覆盖度与口径冲突",
+   "text": "aqc 体验金余额不足，5人失信/被执行/限高均未取得核查结果，全标candidate；郑坚江董事任职存在天眼查与企查查/aqc名单口径冲突，标candidate不臆断。",
+   "sources": [
+    "S-PERSON-ZJMINTOU-AQC",
+    "S-PERSON-ZJMINTOU-WEB"
+   ],
+   "entity_ids": [
+    "person-nancunhui-zm",
+    "person-qiujp",
+    "person-zhengjj",
+    "p-person-zj-mintou-linyiming",
+    "p-person-zj-mintou-guqiaoming"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-zj-mintou",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-ZJMINTOU-QCC"
+   ],
+   "entity_ids": [
+    "co-zj-mintou"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

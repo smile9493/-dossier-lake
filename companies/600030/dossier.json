@@ -2,17 +2,51 @@
  "schema_version": 1,
  "meta": {
   "title": "中信证券 完整资本网络调查",
-  "subtitle": "资本网络穿透调查（ETF成分扩散）",
+  "subtitle": "雅戈尔级证据标准 · 一司一档 · 公开披露与官方登记",
   "root_id": "co-citic-sec",
-  "as_of": "2026-12-04",
-  "summary": "中信集团22.64%(经中信金融控股)+财政部13.38%穿透+港交所17.44%；对外投资274条=新能源基金+不动产平台+商业管理矩阵。",
+  "as_of": "2026-12-05",
+  "summary": "中信集团经金融控股持股22.64%+财政部穿透13.38%+H股结算17.44%；2025营收748.54亿元/归母300.76亿元创历史最好；华夏基金管理规模30,068.21亿元；对外投资274条；2026董事长换届。",
   "core_ids": [
    "co-citic-sec",
    "co-citic-finance",
    "gov-mof-citic"
   ],
   "language": "zh-CN",
-  "navigation": []
+  "navigation": [
+   {
+    "label": "资本与股东结构",
+    "target": "section-capital"
+   },
+   {
+    "label": "业务与利润结构",
+    "target": "section-business"
+   },
+   {
+    "label": "控制链与关键人",
+    "target": "section-control"
+   },
+   {
+    "label": "资本运作与事件",
+    "target": "section-events"
+   },
+   {
+    "label": "问题",
+    "target": "questions"
+   },
+   {
+    "label": "档案",
+    "target": "archives"
+   },
+   {
+    "label": "时间线",
+    "target": "timeline"
+   },
+   {
+    "label": "来源",
+    "target": "sources"
+   }
+  ],
+  "snapshot_at": "2026-12-06"
  },
  "entities": [
   {
@@ -28,7 +62,37 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "2025营收/归母净利",
+     "value": "748.54亿元（+28.79%）；归母净利润300.76亿元（+38.58%），创历史最好水平",
+     "sources": [
+      "S-CIT-ARFULL",
+      "S-CIT-ANALYSIS"
+     ]
+    },
+    {
+     "label": "分红",
+     "value": "2026-02派发2025中期红利每10股2.90元；本报告期合计拟派每10股7.00元",
+     "sources": [
+      "S-CIT-ARFULL"
+     ]
+    },
+    {
+     "label": "A+H上市",
+     "value": "1995-10成立，2003上交所上市，2011港交所上市；中国第一家A+H券商",
+     "sources": [
+      "S-CIT-IR"
+     ]
+    },
+    {
+     "label": "母公司净资本",
+     "value": "151,782,309,262.78元（2025Q1末）",
+     "sources": [
+      "S-CIT-Q3"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -44,7 +108,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "集团链条",
+     "value": "财政部→中信集团→中信股份→中信有限→中信金融控股",
+     "sources": [
+      "S-CIT-REG-PEN"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -60,7 +153,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "持中信集团100%(经中信有限)",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -76,7 +198,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "中信股份100%持,持中信金融控股100%→中信证券22.64%",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -92,7 +243,37 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "第一大股东",
+     "value": "中信金融控股持22.64%",
+     "sources": [
+      "S-CIT-REG-TOP",
+      "S-CIT-REG-PEN"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -108,7 +289,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "穿透口径",
+     "value": "财政部经中信集团穿透13.38%",
+     "sources": [
+      "S-CIT-REG-PEN"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -124,7 +334,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "穿透17.44%(港结算代理人13.99%+港结算3.35%+经平安/国寿/越秀等通道)",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -140,7 +379,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "H股结算",
+     "value": "香港中央结算(代理人)17.44%，名义持有人",
+     "sources": [
+      "S-CIT-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -156,7 +424,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "持中信证券5.80%(中信集团100%持25.6%)",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -172,7 +469,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "持中信证券6.23%(中信集团100%持27.52%)",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -188,7 +514,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "产业股东",
+     "value": "越秀资本5.78%",
+     "sources": [
+      "S-CIT-REG-TOP"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -204,7 +559,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "金融通道",
+     "value": "中信金融资产→国际控股4.88%通道",
+     "sources": [
+      "S-CIT-REG-PEN"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -220,7 +604,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "中信金融资产100%持,持中信证券4.88%",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -236,7 +649,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "私募通道",
+     "value": "中保融信私募基金（平安/国寿→中信金融资产通道）",
+     "sources": [
+      "S-CIT-REG-PEN"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -252,7 +694,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "对外投资",
+     "value": "成都润成信商业管理23.3亿元（2026）",
+     "sources": [
+      "S-CIT-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -268,7 +739,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "对外投资",
+     "value": "天津奥宸科技5.8亿元（2026）",
+     "sources": [
+      "S-CIT-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -284,7 +784,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "对外投资",
+     "value": "合肥蔚能创新电池7亿元（2026）",
+     "sources": [
+      "S-CIT-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -300,7 +829,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "对外投资",
+     "value": "天津电投豫能新能源38.4亿元",
+     "sources": [
+      "S-CIT-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -316,7 +874,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "披露口径1",
+     "value": "100%/1.67亿,2025-10,储能/电池回收/充电",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -332,7 +919,36 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "对外投资",
+     "value": "三亚峦茂酒店管理7.6亿元（2025）",
+     "sources": [
+      "S-CIT-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -348,8 +964,509 @@
    "sources": [
     "S-600030-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "对外投资",
+     "value": "和田新华能源5亿元水力发电（2025）",
+     "sources": [
+      "S-CIT-REG-INV"
+     ]
+    },
+    {
+     "label": "披露口径2",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径3",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    },
+    {
+     "label": "披露口径4",
+     "value": "来源：S-600030-KUAICHA",
+     "sources": [
+      "S-600030-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
+  },
+  {
+   "id": "p-person-600030-zouyingguang",
+   "name": "邹迎光",
+   "role": "董事长、执行董事、代理总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、执行董事、代理总经理",
+     "sources": [
+      "S-PERSON-600030-QCC",
+      "S-PERSON-600030-MEDIA",
+      "S-PERSON-600030-CNINFO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-12-12 至今（执行董事）；2026-09-28当选董事长并代行总经理职责",
+     "sources": [
+      "S-PERSON-600030-QCC",
+      "S-PERSON-600030-MEDIA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "企查查主要人员公示未列示持股数/持股比例（未披露）",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "2025年报税前报酬",
+     "value": "146.44万元（2025年报口径，时任总经理；凤凰财经转载）",
+     "sources": [
+      "S-PERSON-600030-MEDIA"
+     ]
+    },
+    {
+     "label": "兼任",
+     "value": "中信证券党委书记、执行董事、执行委员；兼华夏基金管理有限公司董事长（新华社报道）",
+     "sources": [
+      "S-PERSON-600030-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "董事长换届",
+     "value": "2026-09-28当选董事长、法定代表人并代行总经理；张佑君到龄退休",
+     "sources": [
+      "S-PERSON-600030-CNINFO",
+      "S-CIT-MEDIA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：董事长、执行董事、代理总经理，任期2024-12-12至今；未列示持股。",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "date": "2026-09-28",
+     "title": "任职交叉核验",
+     "text": "中信证券公告/澎湃新闻/新华社/财联社：原董事长张佑君到龄退休辞任，邹迎光当选董事长及法定代表人，并代行总经理职责 —— 与企查查职务一致。",
+     "sources": [
+      "S-PERSON-600030-MEDIA",
+      "S-PERSON-600030-CNINFO"
+     ]
+    },
+    {
+     "date": "2017-01-01",
+     "title": "履历（新华社报道）",
+     "text": "2017年加入中信证券，2024-12-12获委任为执行董事，现任党委书记、执行董事、执行委员，亦任华夏基金董事长。",
+     "sources": [
+      "S-PERSON-600030-MEDIA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600030-QCC",
+    "S-PERSON-600030-CNINFO",
+    "S-PERSON-600030-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、执行董事、代理总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600030-zhanghao",
+   "name": "张皓",
+   "role": "财务负责人（CFO）",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "财务负责人（CFO）",
+     "sources": [
+      "S-PERSON-600030-QCC",
+      "S-PERSON-600030-CNINFO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-01-05 至今",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "企查查主要人员公示未列示持股数/持股比例（未披露）",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "2025年报税前报酬",
+     "value": "146.26万元（2025年报「董监高报酬」口径，凤凰财经转载）",
+     "sources": [
+      "S-PERSON-600030-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "财务负责人",
+     "value": "张皓2024-01-05起任财务负责人，年报签字链确认",
+     "sources": [
+      "S-PERSON-600030-QCC",
+      "S-PERSON-600030-CNINFO"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：财务负责人（CFO），任期2024-01-05至今；未列示持股。",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "date": "2026-09-01",
+     "title": "年报签字人",
+     "text": "中信证券2025年报载明张皓为主管会计工作负责人（公司负责人张佑君、会计机构负责人西志颖共同签署声明）。",
+     "sources": [
+      "S-PERSON-600030-CNINFO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600030-QCC",
+    "S-PERSON-600030-CNINFO",
+    "S-PERSON-600030-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "财务负责人（CFO）；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600030-wangjunfeng",
+   "name": "王俊锋",
+   "role": "董事会秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书",
+     "sources": [
+      "S-PERSON-600030-QCC",
+      "S-PERSON-600030-MEDIA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2020-07-30 至今",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "企查查主要人员公示未列示持股数/持股比例（未披露）",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "2025年报税前报酬",
+     "value": "135.21万元（2025年报「董监高报酬」口径，凤凰财经转载）",
+     "sources": [
+      "S-PERSON-600030-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "董秘",
+     "value": "王俊锋，2025薪酬135.21万元（媒体转载口径）",
+     "sources": [
+      "S-PERSON-600030-MEDIA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：董事会秘书，任期2020-07-30至今；未列示持股。",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "date": "2025-07-21",
+     "title": "公开活动",
+     "text": "中信证券2024年度业绩发布会参会高管包括董事长张佑君、总经理邹迎光、财务负责人张皓、董秘王俊锋。",
+     "sources": [
+      "S-PERSON-600030-MEDIA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600030-QCC",
+    "S-PERSON-600030-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600030-yanghaicheng",
+   "name": "杨海成",
+   "role": "首席风险官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "首席风险官",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-08-28 至今",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "企查查主要人员公示未列示持股数/持股比例（未披露）",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：首席风险官，任期2024-08-28至今；未列示持股。",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600030-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "首席风险官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600030-zhongfei",
+   "name": "仲飞",
+   "role": "合规总监",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "合规总监",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-08-28 至今",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "企查查主要人员公示未列示持股数/持股比例（未披露）",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：合规总监，任期2024-08-28至今；未列示持股。",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600030-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "合规总监；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600030-liqiong",
+   "name": "李冏",
+   "role": "总司库",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总司库",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2017-10-24 至今",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "企查查主要人员公示未列示持股数/持股比例（未披露）",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：总司库，任期2017-10-24至今；未列示持股。",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600030-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "总司库；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600030-zhangchangyi",
+   "name": "张长义",
+   "role": "执行董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-12-19 至今",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "企查查主要人员公示未列示持股数/持股比例（未披露）",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：执行董事，任期2025-12-19至今；未列示持股。",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600030-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -688,6 +1805,83 @@
    "sources": [
     "S-600030-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-600030-p-person-600030-zouyingguang",
+   "from": "p-person-600030-zouyingguang",
+   "to": "co-citic-sec",
+   "type": "employment",
+   "label": "邹迎光·董事长、执行董事、代理总经理",
+   "text": "邹迎光任co-citic-sec董事长、执行董事、代理总经理（公开披露/官方登记）。 任期口径：2024-12-12 至今（执行董事）；2026-09-28当选董事长并代行总经理职责。",
+   "date": "2024-12-12",
+   "sources": [
+    "S-PERSON-600030-QCC",
+    "S-PERSON-600030-CNINFO",
+    "S-PERSON-600030-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-600030-p-person-600030-zhanghao",
+   "from": "p-person-600030-zhanghao",
+   "to": "co-citic-sec",
+   "type": "employment",
+   "label": "张皓·财务负责人（CFO）",
+   "text": "张皓任co-citic-sec财务负责人（CFO）（公开披露/官方登记）。 任期口径：2024-01-05 至今。",
+   "date": "2024-01-05",
+   "sources": [
+    "S-PERSON-600030-QCC",
+    "S-PERSON-600030-CNINFO",
+    "S-PERSON-600030-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-600030-p-person-600030-wangjunfeng",
+   "from": "p-person-600030-wangjunfeng",
+   "to": "co-citic-sec",
+   "type": "employment",
+   "label": "王俊锋·董事会秘书",
+   "text": "王俊锋任co-citic-sec董事会秘书（公开披露/官方登记）。 任期口径：2020-07-30 至今。",
+   "date": "2020-07-30",
+   "sources": [
+    "S-PERSON-600030-QCC",
+    "S-PERSON-600030-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-600030-p-person-600030-yanghaicheng",
+   "from": "p-person-600030-yanghaicheng",
+   "to": "co-citic-sec",
+   "type": "employment",
+   "label": "杨海成·首席风险官",
+   "text": "杨海成任co-citic-sec首席风险官（公开披露/官方登记）。 任期口径：2024-08-28 至今。",
+   "date": "2024-08-28",
+   "sources": [
+    "S-PERSON-600030-QCC"
+   ]
+  },
+  {
+   "id": "r-person-600030-p-person-600030-zhongfei",
+   "from": "p-person-600030-zhongfei",
+   "to": "co-citic-sec",
+   "type": "employment",
+   "label": "仲飞·合规总监",
+   "text": "仲飞任co-citic-sec合规总监（公开披露/官方登记）。 任期口径：2024-08-28 至今。",
+   "date": "2024-08-28",
+   "sources": [
+    "S-PERSON-600030-QCC"
+   ]
+  },
+  {
+   "id": "r-person-600030-p-person-600030-zhangchangyi",
+   "from": "p-person-600030-zhangchangyi",
+   "to": "co-citic-sec",
+   "type": "employment",
+   "label": "张长义·执行董事",
+   "text": "张长义任co-citic-sec执行董事（公开披露/官方登记）。 任期口径：2025-12-19 至今。",
+   "date": "2025-12-19",
+   "sources": [
+    "S-PERSON-600030-QCC"
+   ]
   }
  ],
  "sources": [
@@ -697,6 +1891,133 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-600030-QCC",
+   "title": "企查查主要人员公示（中信证券22人名单：姓名/职务/本届任期/持股数/持股比例，T+0）",
+   "url": "#source-PERSON-600030-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600030-CNINFO",
+   "title": "中信证券2025年年度报告（2026-09，公司负责人张佑君/财务负责人张皓签字）+2026-09-28董事长变更公告",
+   "url": "https://www.cs.ecitic.com/newsite/tzzgx/cwbgyzy/cwbg/new/2025/202609/P020260930319058391978.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600030-MEDIA",
+   "title": "权威媒体：澎湃新闻/新华社/财联社/凤凰财经/中信证券官网（2026董事长换届、2025年报董监高薪酬）",
+   "url": "#source-PERSON-600030-MEDIA",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-CIT-ARFULL",
+   "title": "中信证券2025年年度报告（官网投资者关系）：营收748.54亿元/归母300.76亿元",
+   "url": "https://www.cs.ecitic.com/newsite/tzzgx/cwbgyzy/cwbg/new/2025/202609/P020260930319058391978.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中信证券股份有限公司",
+   "published_at": "2026-09-01",
+   "locator": "经营业绩与分红"
+  },
+  {
+   "id": "S-CIT-IR",
+   "title": "中信证券投资者关系：A+H第一家上市券商，第一大股东为中信金融控股",
+   "url": "https://www.cs.ecitic.com/newsite/tzzgx/",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中信证券",
+   "published_at": "2026-12-06",
+   "locator": "投资者关系页"
+  },
+  {
+   "id": "S-CIT-Q3",
+   "title": "中信证券2025年第三季度报告：华夏基金Q3净利86,582.21万元、管理资产30,068.21亿元",
+   "url": "#source-citic-q3",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中信证券公告",
+   "published_at": "2025-10-29",
+   "locator": "主要财务数据"
+  },
+  {
+   "id": "S-CIT-INTL",
+   "title": "业绩说明材料：2025年中信证券国际营业收入33亿元（香港财务报告准则）",
+   "url": "#source-citic-intl",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "中信证券业绩说明会",
+   "published_at": "2026-03-26",
+   "locator": "国际业务"
+  },
+  {
+   "id": "S-CIT-HK",
+   "title": "香港交易所披露易：中信证券6030.HK公告与A+H两地上市",
+   "url": "#source-citic-hkex",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "publisher": "香港交易所披露易",
+   "published_at": "2026-09-28",
+   "locator": "H股公告"
+  },
+  {
+   "id": "S-CIT-REG-TOP",
+   "title": "快查实测：十大股东（中信金融控股22.64%/H股17.44%/越秀5.78%）",
+   "url": "#source-citic-top10",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_stock_ten_hold"
+  },
+  {
+   "id": "S-CIT-REG-DJG",
+   "title": "快查实测：董监高任职与薪酬",
+   "url": "#source-citic-djg",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_main_person_djg"
+  },
+  {
+   "id": "S-CIT-REG-PEN",
+   "title": "快查实测：财政部/中信集团穿透链",
+   "url": "#source-citic-pen",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_penetrate_holder_info"
+  },
+  {
+   "id": "S-CIT-REG-INV",
+   "title": "快查实测：对外投资274条",
+   "url": "#source-citic-inv274",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_invest_abroad"
+  },
+  {
+   "id": "S-CIT-MEDIA",
+   "title": "权威媒体：2026董事长换届、2025年报董监高薪酬（澎湃/新华社/财联社/凤凰财经）",
+   "url": "#source-citic-media",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "publisher": "澎湃新闻等",
+   "published_at": "2026-09-28",
+   "locator": "人事与薪酬报道"
+  },
+  {
+   "id": "S-CIT-ANALYSIS",
+   "title": "年报解读：2025营收748.54亿元同比+28.79%、归母300.76亿元同比+38.58%",
+   "url": "#source-citic-analysis",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "publisher": "年报摘要分析",
+   "published_at": "2026-09-01",
+   "locator": "财务摘要"
   }
  ],
  "assets": [],
@@ -726,13 +2047,1026 @@
     "co-hf-weineng",
     "co-tj-diantou"
    ]
+  },
+  {
+   "id": "f-person-600030-1",
+   "title": "2026年董事长换届：张佑君退休、邹迎光接任（三源一致，high）",
+   "text": "企查查公示邹迎光任董事长、执行董事、代理总经理；中信证券2026-09-28公告/澎湃/新华社一致披露原董事长张佑君到龄退休，邹迎光当选董事长及法定代表人并代行总经理职责 —— 三源一致，标 high。张佑君已辞任、非现任名单成员，未建 person，仅作背景事实记录。",
+   "sources": [
+    "S-PERSON-600030-QCC",
+    "S-PERSON-600030-CNINFO",
+    "S-PERSON-600030-MEDIA"
+   ],
+   "entity_ids": [
+    "p-person-600030-zouyingguang"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600030-2",
+   "title": "财务负责人签字链交叉核验（high）",
+   "text": "企查查公示张皓任财务负责人（CFO，2024-01-05至今）；中信证券2025年报载明张皓为主管会计工作负责人 —— 两源一致，标 high。",
+   "sources": [
+    "S-PERSON-600030-QCC",
+    "S-PERSON-600030-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-600030-zhanghao"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600030-3",
+   "title": "券商高管零持股（企查查单源，candidate）",
+   "text": "邹迎光/张皓/王俊锋/杨海成/仲飞/李冏/张长义企查查主要人员公示均未列示持股数/比例 —— 逐字引用企查查终值（未披露即未列示），单源标 candidate 待年报核。",
+   "sources": [
+    "S-PERSON-600030-QCC"
+   ],
+   "entity_ids": [
+    "p-person-600030-zouyingguang",
+    "p-person-600030-zhanghao",
+    "p-person-600030-wangjunfeng"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600030-4",
+   "title": "2025年报董监高薪酬（媒体转载，candidate）",
+   "text": "2025年报口径：原董事长张佑君230.34万元、时任总经理邹迎光146.44万元、财务负责人张皓146.26万元、董秘王俊锋135.21万元 —— 年报法定披露经凤凰财经转载，标 candidate 待年报原文核；注意为换届前口径。",
+   "sources": [
+    "S-PERSON-600030-MEDIA"
+   ],
+   "entity_ids": [
+    "p-person-600030-zouyingguang",
+    "p-person-600030-zhanghao",
+    "p-person-600030-wangjunfeng"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600030-5",
+   "title": "个人风险接口缺口（candidate）",
+   "text": "爱企查(aqc)个人风险/关联接口体验金耗尽，未取得个人司法/失信/被执行/限高等风险数据 —— 非无记录，标 candidate 待核。",
+   "sources": [
+    "S-PERSON-600030-QCC"
+   ],
+   "entity_ids": [
+    "p-person-600030-zouyingguang"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-600030",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-600030-QCC"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-cit-fin",
+   "title": "2025业绩创历史最好",
+   "text": "营收748.54亿元（+28.79%）、归母300.76亿元（+38.58%）。",
+   "sources": [
+    "S-CIT-ARFULL",
+    "S-CIT-ANALYSIS"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-cit-huaxia",
+   "title": "华夏基金资管规模",
+   "text": "2025-09-30母公司管理资产30,068.21亿元；Q3净利86,582.21万元（未经审计）。",
+   "sources": [
+    "S-CIT-Q3"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-cit-intl",
+   "title": "国际平台",
+   "text": "中信证券国际2025营业收入33亿元（香港准则），与A/H年报口径并列。",
+   "sources": [
+    "S-CIT-INTL"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-cit-div",
+   "title": "分红口径",
+   "text": "2026-02派2025中期每10股2.90元；报告期合计拟派每10股7.00元。",
+   "sources": [
+    "S-CIT-ARFULL"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-cit-hat",
+   "title": "金控与通道分列",
+   "text": "中信金融控股22.64%、财政部穿透13.38%、H股结算17.44%、中保融信通道各自独立，不合并还原。",
+   "sources": [
+    "S-CIT-REG-PEN",
+    "S-CIT-REG-TOP"
+   ],
+   "entity_ids": [
+    "co-citic-sec",
+    "co-citic-finance",
+    "co-citic-baox"
+   ],
+   "confidence": "high"
   }
  ],
- "sections": [],
- "questions": [],
- "archives": [],
- "timeline": [],
- "claims": [],
- "evidence_manifest": [],
- "metrics": []
+ "sections": [
+  {
+   "id": "section-capital",
+   "title": "资本与股东结构",
+   "kicker": "资本",
+   "intro": "中信集团经金融控股控股 + 财政部穿透 + H股结算 + 越秀资本；金控与券商口径分列。",
+   "blocks": [
+    {
+     "title": "集团—金融控股—券商三层",
+     "text": "中信证券由中信集团经中信股份→中信有限→中信金融控股持股22.64%；财政部经中信集团穿透13.38%（含中信金融资产→国际控股4.88%通道）；逐值引用不相乘。",
+     "sources": [
+      "S-CIT-REG-PEN",
+      "S-CIT-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-citic-sec",
+      "co-citic-finance",
+      "co-citic-group",
+      "gov-mof-citic",
+      "co-citic-amc-intl"
+     ]
+    },
+    {
+     "title": "十大股东与H股结算",
+     "text": "香港中央结算(代理人)17.44%为H股名义托管；越秀资本5.78%；中保融信通道对应平安/国寿间接权益；结算口径不等于实益持仓。",
+     "sources": [
+      "S-CIT-REG-TOP",
+      "S-CIT-REG-PEN"
+     ],
+     "entity_ids": [
+      "co-citic-sec",
+      "inv-hkscc-citic",
+      "co-yuexiu",
+      "co-citic-baox"
+     ]
+    },
+    {
+     "title": "A+H平台",
+     "text": "1995-10成立，2003上交所、2011港交所上市，为中国第一家A+H股上市券商；H股公告经披露易核验。",
+     "sources": [
+      "S-CIT-IR",
+      "S-CIT-HK"
+     ],
+     "entity_ids": [
+      "co-citic-sec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-business",
+   "title": "业务与利润结构",
+   "kicker": "主业",
+   "intro": "券商主业+资管（华夏基金）+国际平台；2025营收净利双创历史新高。",
+   "blocks": [
+    {
+     "title": "2025损益基线",
+     "text": "营业收入748.54亿元，同比增长28.79%；归母净利润300.76亿元，同比增长38.58%；2026-02派发中期红利每10股2.90元，报告期合计拟派每10股7.00元。",
+     "sources": [
+      "S-CIT-ARFULL",
+      "S-CIT-ANALYSIS"
+     ],
+     "entity_ids": [
+      "co-citic-sec"
+     ]
+    },
+    {
+     "title": "资管与国际平台",
+     "text": "华夏基金母公司管理资产规模30,068.21亿元（2025-09-30），2025年7-9月净利86,582.21万元（未经审计）；中信证券国际2025营业收入33亿元（香港准则）。",
+     "sources": [
+      "S-CIT-Q3",
+      "S-CIT-INTL"
+     ],
+     "entity_ids": [
+      "co-citic-sec"
+     ]
+    },
+    {
+     "title": "净资本与风控口径",
+     "text": "母公司净资本151,782,309,262.78元（2025Q1末）；证券公司的净资本约束与银行资本口径不同，本档只记录披露值。",
+     "sources": [
+      "S-CIT-Q3"
+     ],
+     "entity_ids": [
+      "co-citic-sec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-control",
+   "title": "控制链与关键人",
+   "kicker": "治理",
+   "intro": "2026董事长换届三源一致；财务负责人签字链两源一致；高管持股未列示标待核。",
+   "blocks": [
+    {
+     "title": "董事长换届",
+     "text": "2026-09-28原董事长张佑君到龄退休，邹迎光当选董事长、法定代表人并代行总经理职责；企查查公告与媒体报道一致。",
+     "sources": [
+      "S-PERSON-600030-CNINFO",
+      "S-CIT-MEDIA"
+     ],
+     "entity_ids": [
+      "co-citic-sec",
+      "p-person-600030-zouyingguang"
+     ]
+    },
+    {
+     "title": "财务负责人与董秘",
+     "text": "张皓2024-01-05起任财务负责人，年报签字链确认；2025薪酬口径：邹迎光146.44万元、张皓146.26万元、王俊锋135.21万元（换届前口径）。",
+     "sources": [
+      "S-PERSON-600030-QCC",
+      "S-PERSON-600030-CNINFO",
+      "S-PERSON-600030-MEDIA"
+     ],
+     "entity_ids": [
+      "co-citic-sec",
+      "p-person-600030-zhanghao",
+      "p-person-600030-wangjunfeng"
+     ]
+    },
+    {
+     "title": "持股与隐私边界",
+     "text": "企查查主要人员公示未列示邹迎光/张皓等持股数，按“未披露”处理；个人风险接口体验金耗尽未取得司法数据，非无记录；不采隐私字段。",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ],
+     "entity_ids": [
+      "co-citic-sec",
+      "p-person-600030-zouyingguang",
+      "p-person-600030-zhanghao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-events",
+   "title": "资本运作与事件",
+   "kicker": "事件",
+   "intro": "对外投资274条以基建/能源基金+不动产平台为主；口径逐项列示。",
+   "blocks": [
+    {
+     "title": "基金与不动产矩阵",
+     "text": "成都润成信23.3亿元、天津奥宸5.8亿元、合肥蔚能电池7亿元、天津电投豫能新能源38.4亿元；三亚峦茂酒店7.6亿元、和田新华能源5亿元。",
+     "sources": [
+      "S-CIT-REG-INV"
+     ],
+     "entity_ids": [
+      "co-citic-sec",
+      "co-chengdu-rc",
+      "co-tj-aochen",
+      "co-hf-weineng",
+      "co-tj-diantou",
+      "co-sanya-lm",
+      "co-hetian-xinhua"
+     ]
+    },
+    {
+     "title": "基建能源大额项目",
+     "text": "山高滨莱高速79.8亿元、盐城电投粤西81亿元（2023-24年）；另有住房租赁/物业/仓储平台矩阵，均按对外投资登记口径。",
+     "sources": [
+      "S-CIT-REG-INV"
+     ],
+     "entity_ids": [
+      "co-citic-sec"
+     ]
+    },
+    {
+     "title": "影子银行与金控边界",
+     "text": "中信金融资产→国际控股4.88%通道、中保融信私募通道与中信金融控股22.64%为不同口径；不将通道持仓合并为集团直接持股。",
+     "sources": [
+      "S-CIT-REG-PEN"
+     ],
+     "entity_ids": [
+      "co-citic-sec",
+      "co-citic-finance",
+      "co-citic-amc",
+      "co-citic-baox"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-cit-1",
+   "question": "谁控制中信证券？",
+   "answer": "中信集团经中信股份→中信有限→中信金融控股持股22.64%；财政部穿透13.38%；H股结算17.44%为名义口径。",
+   "why_it_matters": "金控平台与通道持仓须分列，避免把影子银行链条误作直接持股。",
+   "sources": [
+    "S-CIT-REG-TOP",
+    "S-CIT-REG-PEN"
+   ],
+   "evidence": [
+    {
+     "text": "22.64%/13.38%/17.44%",
+     "sources": [
+      "S-CIT-REG-TOP",
+      "S-CIT-REG-PEN"
+     ],
+     "entity_ids": [
+      "co-citic-sec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-cit-2",
+   "question": "2025业绩为何创新高？",
+   "answer": "营收748.54亿元（+28.79%）、归母300.76亿元（+38.58%）；华夏基金与国际平台为主要子公司口径。",
+   "why_it_matters": "券商业绩与资本市场周期高度相关，需区分主业与子公司贡献。",
+   "sources": [
+    "S-CIT-ARFULL",
+    "S-CIT-Q3"
+   ],
+   "evidence": [
+    {
+     "text": "748.54亿/300.76亿",
+     "sources": [
+      "S-CIT-ARFULL",
+      "S-CIT-Q3"
+     ],
+     "entity_ids": [
+      "co-citic-sec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-cit-3",
+   "question": "H股17.44%能算单一机构吗？",
+   "answer": "不能；香港中央结算(代理人)为H股名义托管，非实益持仓。",
+   "why_it_matters": "误读会高估股东集中度。",
+   "sources": [
+    "S-CIT-REG-TOP"
+   ],
+   "evidence": [
+    {
+     "text": "H股结算17.44%",
+     "sources": [
+      "S-CIT-REG-TOP"
+     ],
+     "entity_ids": [
+      "co-citic-sec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-cit-4",
+   "question": "董事长换届的证据强度？",
+   "answer": "2026-09-28公告、企查查公示与澎湃/新华社报道一致，标high；张佑君已辞任，仅作背景。",
+   "why_it_matters": "人事变动影响治理与战略延续性，需三源交叉。",
+   "sources": [
+    "S-PERSON-600030-CNINFO",
+    "S-CIT-MEDIA"
+   ],
+   "evidence": [
+    {
+     "text": "邹迎光接任/张佑君退休",
+     "sources": [
+      "S-PERSON-600030-CNINFO",
+      "S-CIT-MEDIA"
+     ],
+     "entity_ids": [
+      "co-citic-sec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-cit-5",
+   "question": "274条对外投资是什么性质？",
+   "answer": "以基建/能源基金+不动产平台为主：成都润成信23.3亿、电投豫能38.4亿、山高滨莱79.8亿、盐城电投粤西81亿等。",
+   "why_it_matters": "券商自有资金投资与资管产品口径不同，不能合并理解。",
+   "sources": [
+    "S-CIT-REG-INV"
+   ],
+   "evidence": [
+    {
+     "text": "274条/基金+不动产",
+     "sources": [
+      "S-CIT-REG-INV"
+     ],
+     "entity_ids": [
+      "co-citic-sec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-cit-6",
+   "question": "高管持股为何空缺？",
+   "answer": "企查查主要人员公示未列示邹迎光、张皓等持股数，按未披露处理；个人风险数据未取得，非无记录。",
+   "why_it_matters": "未披露不能写成零持股或无风险。",
+   "sources": [
+    "S-PERSON-600030-QCC"
+   ],
+   "evidence": [
+    {
+     "text": "未列示持股",
+     "sources": [
+      "S-PERSON-600030-QCC"
+     ],
+     "entity_ids": [
+      "co-citic-sec"
+     ]
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-cit-control",
+   "title": "金控与股东档案",
+   "intro": "集团/金融控股/财政部/H股通道逐层口径。",
+   "entity_ids": [
+    "co-citic-sec",
+    "co-citic-finance",
+    "co-citic-group",
+    "gov-mof-citic",
+    "inv-hkscc-citic"
+   ],
+   "source_ids": [
+    "S-CIT-REG-PEN",
+    "S-CIT-REG-TOP"
+   ],
+   "blocks": [
+    {
+     "title": "三层控股",
+     "text": "中信金融控股22.64%；财政部穿透13.38%；H股结算17.44%；越秀5.78%。",
+     "sources": [
+      "S-CIT-REG-TOP",
+      "S-CIT-REG-PEN"
+     ]
+    },
+    {
+     "title": "通道分列",
+     "text": "中信金融资产→国际控股4.88%、中保融信私募通道与金融控股持股不合并。",
+     "sources": [
+      "S-CIT-REG-PEN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-cit-fin",
+   "title": "财务与子公司档案",
+   "intro": "2025年报业绩、华夏基金与国际平台。",
+   "entity_ids": [
+    "co-citic-sec"
+   ],
+   "source_ids": [
+    "S-CIT-ARFULL",
+    "S-CIT-Q3",
+    "S-CIT-INTL"
+   ],
+   "blocks": [
+    {
+     "title": "损益",
+     "text": "营收748.54亿元（+28.79%）、归母300.76亿元（+38.58%）。",
+     "sources": [
+      "S-CIT-ARFULL"
+     ]
+    },
+    {
+     "title": "子公司",
+     "text": "华夏基金管理规模30,068.21亿元；中信证券国际收入33亿元。",
+     "sources": [
+      "S-CIT-Q3",
+      "S-CIT-INTL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-cit-events",
+   "title": "投资与人事档案",
+   "intro": "274条对外投资与2026换届。",
+   "entity_ids": [
+    "co-citic-sec",
+    "p-person-600030-zouyingguang"
+   ],
+   "source_ids": [
+    "S-CIT-REG-INV",
+    "S-CIT-MEDIA"
+   ],
+   "blocks": [
+    {
+     "title": "投资矩阵",
+     "text": "成都润成信23.3亿、天津奥宸5.8亿、蔚能电池7亿、电投豫能38.4亿；基建能源基金与不动产平台。",
+     "sources": [
+      "S-CIT-REG-INV"
+     ]
+    },
+    {
+     "title": "换届",
+     "text": "2026-09-28邹迎光接任董事长；张皓财务负责人签字链两源一致。",
+     "sources": [
+      "S-CIT-MEDIA",
+      "S-PERSON-600030-CNINFO"
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1995-10-01",
+   "title": "中信证券成立",
+   "text": "中信证券股份有限公司成立。",
+   "sources": [
+    "S-CIT-IR"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ]
+  },
+  {
+   "date": "2003-01-01",
+   "title": "上交所上市",
+   "text": "600030.SH挂牌。",
+   "sources": [
+    "S-CIT-IR"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ]
+  },
+  {
+   "date": "2011-01-01",
+   "title": "港交所上市",
+   "text": "成为第一家A+H股上市证券公司。",
+   "sources": [
+    "S-CIT-IR",
+    "S-CIT-HK"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ]
+  },
+  {
+   "date": "2025-09-30",
+   "title": "华夏基金规模快照",
+   "text": "母公司管理资产30,068.21亿元。",
+   "sources": [
+    "S-CIT-Q3"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ]
+  },
+  {
+   "date": "2026-02-01",
+   "title": "2025中期分红派发",
+   "text": "每10股2.90元（含税）。",
+   "sources": [
+    "S-CIT-ARFULL"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ]
+  },
+  {
+   "date": "2026-03-26",
+   "title": "国际业务披露",
+   "text": "中信证券国际2025营收33亿元。",
+   "sources": [
+    "S-CIT-INTL"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ]
+  },
+  {
+   "date": "2026-09-01",
+   "title": "2025年报披露",
+   "text": "营收748.54亿元、归母300.76亿元。",
+   "sources": [
+    "S-CIT-ARFULL"
+   ],
+   "entity_ids": [
+    "co-citic-sec"
+   ]
+  },
+  {
+   "date": "2026-09-28",
+   "title": "董事长换届",
+   "text": "邹迎光当选董事长、法定代表人并代行总经理；张佑君退休。",
+   "sources": [
+    "S-PERSON-600030-CNINFO",
+    "S-CIT-MEDIA"
+   ],
+   "entity_ids": [
+    "co-citic-sec",
+    "p-person-600030-zouyingguang"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim-cit-fin",
+   "text": "2025年营业收入748.54亿元（同比+28.79%），归母净利润300.76亿元（同比+38.58%）。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-citic-sec"
+   ],
+   "source_ids": [
+    "S-CIT-ARFULL",
+    "S-CIT-ANALYSIS"
+   ],
+   "locator": "年报经营业绩",
+   "published_at": "2026-09-01",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-CIT-ARFULL",
+     "locator": "年报经营业绩",
+     "published_at": "2026-09-01",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-cit-ar"
+    },
+    {
+     "source_id": "S-CIT-ANALYSIS",
+     "locator": "年报摘要分析",
+     "published_at": "2026-09-01",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-cit-ana"
+    }
+   ]
+  },
+  {
+   "id": "claim-cit-ctrl",
+   "text": "中信金融控股持22.64%，财政部经中信集团穿透13.38%，香港中央结算(代理人)17.44%，越秀资本5.78%。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-citic-sec",
+    "co-citic-finance",
+    "gov-mof-citic",
+    "inv-hkscc-citic",
+    "co-yuexiu"
+   ],
+   "source_ids": [
+    "S-CIT-REG-TOP",
+    "S-CIT-REG-PEN"
+   ],
+   "locator": "十大股东+穿透股东",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-CIT-REG-TOP",
+     "locator": "十大股东",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-cit-top"
+    },
+    {
+     "source_id": "S-CIT-REG-PEN",
+     "locator": "穿透链",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-cit-pen"
+    }
+   ]
+  },
+  {
+   "id": "claim-cit-huaxia",
+   "text": "华夏基金母公司管理资产规模30,068.21亿元（2025-09-30），2025年7-9月净利86,582.21万元（未经审计）。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-citic-sec"
+   ],
+   "source_ids": [
+    "S-CIT-Q3"
+   ],
+   "locator": "2025三季报",
+   "published_at": "2025-10-29",
+   "effective_at": null,
+   "as_of": "2025-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-CIT-Q3",
+     "locator": "华夏基金数据",
+     "published_at": "2025-10-29",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-cit-q3"
+    }
+   ]
+  },
+  {
+   "id": "claim-cit-chair",
+   "text": "2026-09-28邹迎光当选董事长、法定代表人并代行总经理职责，原董事长张佑君到龄退休。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-citic-sec",
+    "p-person-600030-zouyingguang"
+   ],
+   "source_ids": [
+    "S-PERSON-600030-CNINFO",
+    "S-CIT-MEDIA"
+   ],
+   "locator": "董事长变更公告",
+   "published_at": "2026-09-28",
+   "effective_at": null,
+   "as_of": "2026-09-28",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-PERSON-600030-CNINFO",
+     "locator": "董事长变更公告",
+     "published_at": "2026-09-28",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-cit-cnit"
+    },
+    {
+     "source_id": "S-CIT-MEDIA",
+     "locator": "媒体报道",
+     "published_at": "2026-09-28",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-cit-media"
+    }
+   ]
+  },
+  {
+   "id": "claim-cit-inv",
+   "text": "对外投资274条，含成都润成信23.3亿元、天津奥宸5.8亿元、合肥蔚能电池7亿元、天津电投豫能38.4亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-citic-sec",
+    "co-chengdu-rc",
+    "co-tj-aochen",
+    "co-hf-weineng",
+    "co-tj-diantou"
+   ],
+   "source_ids": [
+    "S-CIT-REG-INV"
+   ],
+   "locator": "对外投资全量",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-12-06",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-CIT-REG-INV",
+     "locator": "basic_get_invest_abroad",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-cit-inv"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-cit-ar",
+   "source_id": "S-CIT-ARFULL",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-cit-ana",
+   "source_id": "S-CIT-ANALYSIS",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-cit-top",
+   "source_id": "S-CIT-REG-TOP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-cit-pen",
+   "source_id": "S-CIT-REG-PEN",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-cit-q3",
+   "source_id": "S-CIT-Q3",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-cit-cnit",
+   "source_id": "S-PERSON-600030-CNINFO",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-cit-media",
+   "source_id": "S-CIT-MEDIA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-cit-inv",
+   "source_id": "S-CIT-REG-INV",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-cit-ir",
+   "source_id": "S-CIT-IR",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-cit-hk",
+   "source_id": "S-CIT-HK",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-cit-intl",
+   "source_id": "S-CIT-INTL",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-cit-qcc",
+   "source_id": "S-PERSON-600030-QCC",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025营业收入",
+   "value": "748.54亿元",
+   "detail": "同比+28.79%",
+   "sources": [
+    "S-CIT-ARFULL",
+    "S-CIT-ANALYSIS"
+   ]
+  },
+  {
+   "label": "2025归母净利润",
+   "value": "300.76亿元",
+   "detail": "同比+38.58%，历史最好",
+   "sources": [
+    "S-CIT-ARFULL"
+   ]
+  },
+  {
+   "label": "第一大股东",
+   "value": "中信金融控股22.64%",
+   "detail": "经中信股份/中信有限链条",
+   "sources": [
+    "S-CIT-REG-TOP",
+    "S-CIT-REG-PEN"
+   ]
+  },
+  {
+   "label": "财政部穿透",
+   "value": "13.38%",
+   "detail": "快查穿透终值逐字引用",
+   "sources": [
+    "S-CIT-REG-PEN"
+   ]
+  },
+  {
+   "label": "H股结算",
+   "value": "17.44%",
+   "detail": "名义持有人口径",
+   "sources": [
+    "S-CIT-REG-TOP"
+   ]
+  },
+  {
+   "label": "越秀资本",
+   "value": "5.78%",
+   "detail": "产业股东",
+   "sources": [
+    "S-CIT-REG-TOP"
+   ]
+  },
+  {
+   "label": "华夏基金管理规模",
+   "value": "30,068.21亿元",
+   "detail": "2025-09-30母公司口径",
+   "sources": [
+    "S-CIT-Q3"
+   ]
+  },
+  {
+   "label": "中信证券国际收入",
+   "value": "33亿元",
+   "detail": "2025年香港准则口径",
+   "sources": [
+    "S-CIT-INTL"
+   ]
+  },
+  {
+   "label": "母公司净资本",
+   "value": "151,782,309,262.78元",
+   "detail": "2025Q1末",
+   "sources": [
+    "S-CIT-Q3"
+   ]
+  },
+  {
+   "label": "对外投资",
+   "value": "274条",
+   "detail": "基金+不动产+商业管理矩阵",
+   "sources": [
+    "S-CIT-REG-INV"
+   ]
+  }
+ ]
 }

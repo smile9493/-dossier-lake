@@ -4,7 +4,7 @@
   "title": "三安光电 完整资本网络调查",
   "subtitle": "资本网络穿透调查（扩散圆心）",
   "root_id": "co-sanan",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "林秀成家族(经三安集团59.68%→厦门三安电子22.84%)控股，长沙国资基金群约15%深度参与；四大半导体制造基地(泉州/湖南SiC/湖北Mini-LED)。",
   "core_ids": [
    "co-sanan",
@@ -74,10 +74,72 @@
    "summary": "创始人/实控人，经三安集团59.68%→厦门三安电子22.65%→三安光电",
    "aliases": [],
    "sources": [
+    "S-PERSON-600703-AQC",
+    "S-PERSON-600703-CNINFO",
+    "S-PERSON-600703-QCC",
+    "S-PERSON-600703-WEB",
     "S-SANAN-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "实际控制人持股",
+     "value": "总持股比例9.3057%（企查查服务端聚合终值，逐字引用，不自行相乘）；dossier既有记录：经福建三安集团→厦门三安电子22.84%控股链",
+     "sources": [
+      "S-PERSON-600703-QCC"
+     ]
+    },
+    {
+     "label": "未在董监高名单",
+     "value": "企查查13人主要人员名单、moomoo 13人高管名单均未列林秀成；aqc 9人名单亦未列；其身份为实际控制人/创始人而非在任董监高",
+     "sources": [
+      "S-PERSON-600703-QCC",
+      "S-PERSON-600703-AQC",
+      "S-PERSON-600703-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联3家且均已注销（福建省安溪县三安钢铁法定代表人、三安铁合金董事/总经理、广州九妹健康科技执行董事兼总经理）；对外投资无记录",
+     "sources": [
+      "S-PERSON-600703-AQC"
+     ]
+    },
+    {
+     "label": "重大公开披露事项",
+     "value": "公司2026-03-22公告：实际控制人林秀成被国家监察委员会留置并立案调查；2026-09-24披露进展公告。财新网2026-10-24报道其因职务侵占、挪用资金罪被批捕（媒体口径，以官方为准，candidate）",
+     "sources": [
+      "S-PERSON-600703-CNINFO",
+      "S-PERSON-600703-WEB"
+     ]
+    },
+    {
+     "label": "亲属关系（公开披露）",
+     "value": "公开报道指现任董事长林志强为其子、林科闯为其女婿（财新/观察者网等，仅采公开披露关系，标candidate）",
+     "sources": [
+      "S-PERSON-600703-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）；该口径不含监察留置/刑事事项，后者见『重大公开披露事项』",
+     "sources": [
+      "S-PERSON-600703-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "创始人、实际控制人（非在任董监高）",
+   "career": [
+    {
+     "date": "2026-03-22",
+     "title": "实际控制人被留置并立案调查",
+     "text": "三安光电公告称2026-03-21收到控股股东福建三安集团通知，实际控制人林秀成被国家监察委员会留置并立案调查；2026-09-24公司披露进展公告。此前其为三安光电创始人/实控人，经三安集团与厦门三安电子控制上市公司。",
+     "sources": [
+      "S-PERSON-600703-CNINFO",
+      "S-PERSON-600703-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "inv-cs-gaoxin",
@@ -302,6 +364,284 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-600703-linzhiqiang",
+   "name": "林志强",
+   "role": "董事长、非独立董事、法定代表人",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "董事长、非独立董事，2017-07-10至今（企查查）；aqc登记董事长/法定代表人；moomoo列Chairman/Director，起始2011-11-07（任职一致、起始日口径差，candidate）",
+     "sources": [
+      "S-PERSON-600703-QCC",
+      "S-PERSON-600703-AQC",
+      "S-PERSON-600703-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股（口径冲突）",
+     "value": "企查查：3,570,000股/0.0716%；moomoo：shares=1,000,000（两源数字冲突，candidate，不自行取舍）",
+     "sources": [
+      "S-PERSON-600703-QCC",
+      "S-PERSON-600703-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1974年生，学士、经济师，福建省A类高层次人才；历任公司副董事长/总经理、湖南三安矿业董事长、厦门国光工贸董事长等；现任福建三安集团董事、厦门德润成长投资执行董事（moomoo单源candidate）；公开报道指其为林秀成之子（web，candidate）",
+     "sources": [
+      "S-PERSON-600703-MOOMOO",
+      "S-PERSON-600703-WEB"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联40家、对外投资626条。直接对外投资含福建三安集团12.153863%、泉州国光工贸70%、厦门德润成长投资40.34568%、厦门中电三安股权投资基金59.984004%、宁波鸿景21.953897%",
+     "sources": [
+      "S-PERSON-600703-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）",
+     "sources": [
+      "S-PERSON-600703-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2017-07-10",
+     "title": "任董事长、非独立董事",
+     "text": "企查查本届任期自2017-07-10（moomoo起始2011-11-07，口径差标candidate）；aqc工商登记为法定代表人/董事长；公开报道指其为实控人林秀成之子。",
+     "sources": [
+      "S-PERSON-600703-QCC",
+      "S-PERSON-600703-AQC",
+      "S-PERSON-600703-MOOMOO",
+      "S-PERSON-600703-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600703-QCC",
+    "S-PERSON-600703-AQC",
+    "S-PERSON-600703-MOOMOO",
+    "S-PERSON-600703-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、非独立董事、法定代表人；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600703-linzhidong",
+   "name": "林志东",
+   "role": "董事、总经理",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "董事、总经理，2019-12-26至今（企查查）；aqc登记董事；moomoo列Director/General Manager，起始2019-12-26（三源一致）",
+     "sources": [
+      "S-PERSON-600703-QCC",
+      "S-PERSON-600703-AQC",
+      "S-PERSON-600703-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查持股数为空、moomoo shares=null，两源一致：未披露直接持股",
+     "sources": [
+      "S-PERSON-600703-QCC",
+      "S-PERSON-600703-MOOMOO"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "1,510,000 CNY（moomoo高管数据，单源candidate；cninfo已确认2025年报2026-04-24披露，未逐页核对报酬表）",
+     "sources": [
+      "S-PERSON-600703-MOOMOO",
+      "S-PERSON-600703-CNINFO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1982年生，硕士，福建省A类/长沙市C类高层次人才；历任公司总经理助理、厦门三安光电太阳能事业部总经理、厦门三安集成电路董事/副总；现任湖南三安半导体董事长、泉州三安半导体董事/经理、安意法半导体董事长（moomoo单源candidate）",
+     "sources": [
+      "S-PERSON-600703-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联20家（含厦门三安集成电路、安徽三安光电、湖南三安半导体、泉州三安半导体等法定代表人/董事）、对外投资1006条。直接对外投资含北京泓枫投资72%、德泰集成50%、厦门鑫瑞集元15%",
+     "sources": [
+      "S-PERSON-600703-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）",
+     "sources": [
+      "S-PERSON-600703-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2019-12-26",
+     "title": "任董事、总经理",
+     "text": "企查查本届任期与moomoo起始日一致（2019-12-26），aqc登记为董事，三源一致。",
+     "sources": [
+      "S-PERSON-600703-QCC",
+      "S-PERSON-600703-MOOMOO",
+      "S-PERSON-600703-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600703-QCC",
+    "S-PERSON-600703-AQC",
+    "S-PERSON-600703-MOOMOO",
+    "S-PERSON-600703-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事、总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600703-linkechuang",
+   "name": "林科闯",
+   "role": "原副董事长兼总经理（2026-11-21辞职）",
+   "fields": [
+    {
+     "label": "职务与离任",
+     "value": "aqc工商登记为董事、经理；公司公告及权威媒体称副董事长兼总经理；2026-11-21提交书面辞职申请、因个人身体原因离任（媒体/cninfo口径；企查查13人主要人员名单未列，口径冲突，candidate）",
+     "sources": [
+      "S-PERSON-600703-AQC",
+      "S-PERSON-600703-CNINFO",
+      "S-PERSON-600703-WEB",
+      "S-PERSON-600703-QCC"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查主要人员名单未收录、aqc仅登记董事/经理未披露持股比例；无公开持股数字可引用（未披露）",
+     "sources": [
+      "S-PERSON-600703-QCC",
+      "S-PERSON-600703-AQC"
+     ]
+    },
+    {
+     "label": "重大公开披露事项",
+     "value": "公司2026-04-08公告副董事长兼总经理被留置并立案调查；2026-10-07公告已解除留置、可正常履职（公告未隐去姓名，媒体指为林科闯）",
+     "sources": [
+      "S-PERSON-600703-CNINFO",
+      "S-PERSON-600703-WEB"
+     ]
+    },
+    {
+     "label": "亲属关系（公开披露）",
+     "value": "财新网2026-10-24报道指其为实际控制人林秀成女婿（仅采公开披露关系，candidate；aqc体验金耗尽未做个人维度复核）",
+     "sources": [
+      "S-PERSON-600703-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "aqc体验金于末段耗尽，未采到失信/被执行/限高查询明细；监察留置/解除事项以公司公告为准（candidate）",
+     "sources": [
+      "S-PERSON-600703-AQC",
+      "S-PERSON-600703-CNINFO"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-10-07",
+     "title": "解除留置、恢复履职",
+     "text": "三安光电公告称2026-10-05收到监察机关《解除留置通知书》，副董事长兼总经理已能正常履职；此前2026-04-08公司公告其被留置并立案调查；2026-11-21因个人身体原因辞职。",
+     "sources": [
+      "S-PERSON-600703-CNINFO",
+      "S-PERSON-600703-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600703-AQC",
+    "S-PERSON-600703-CNINFO",
+    "S-PERSON-600703-WEB",
+    "S-PERSON-600703-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "原副董事长兼总经理（2026-11-21辞职）；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600703-huangzhijun",
+   "name": "黄智俊",
+   "role": "财务总监",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "财务总监，2007-11-24至今（企查查）；moomoo列Chief Financial Officer，起始2007-11-24（两源一致）",
+     "sources": [
+      "S-PERSON-600703-QCC",
+      "S-PERSON-600703-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "1,032,660股/0.0207%（企查查）；moomoo shares=1,032,660（两源一致）",
+     "sources": [
+      "S-PERSON-600703-QCC",
+      "S-PERSON-600703-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1953年生，大学学历、经济师、中共党员；曾任职三明钢铁厂、福建三安钢铁财务总监，曾任公司董事，现任财务总监（moomoo单源candidate）",
+     "sources": [
+      "S-PERSON-600703-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "aqc以企业全称+黄智俊双锚定提示未找到匹配主体、无法锁定，未采到失信/被执行/限高记录（candidate，不据此断言无记录，2026-12-05）",
+     "sources": [
+      "S-PERSON-600703-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2007-11-24",
+     "title": "任财务总监",
+     "text": "企查查本届任期与moomoo起始日一致（2007-11-24），两源一致；此前曾任福建三安钢铁财务总监。",
+     "sources": [
+      "S-PERSON-600703-QCC",
+      "S-PERSON-600703-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600703-QCC",
+    "S-PERSON-600703-MOOMOO",
+    "S-PERSON-600703-AQC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "财务总监；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -542,6 +882,65 @@
    "sources": [
     "S-SANAN-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-600703-p-person-600703-linzhiqiang",
+   "from": "p-person-600703-linzhiqiang",
+   "to": "co-sanan",
+   "type": "employment",
+   "label": "林志强·董事长、非独立董事、法定代表人",
+   "text": "林志强任co-sanan董事长、非独立董事、法定代表人（公开披露/官方登记）。 任期口径：董事长、非独立董事，2017-07-10至今（企查查）；aqc登记董事长/法定代表人；moomoo列Chairman/Director，起始2011-11-07（任职一致、起始日口径差，candidate）。",
+   "date": "2017-07-10",
+   "sources": [
+    "S-PERSON-600703-QCC",
+    "S-PERSON-600703-AQC",
+    "S-PERSON-600703-MOOMOO",
+    "S-PERSON-600703-WEB"
+   ]
+  },
+  {
+   "id": "r-person-600703-p-person-600703-linzhidong",
+   "from": "p-person-600703-linzhidong",
+   "to": "co-sanan",
+   "type": "employment",
+   "label": "林志东·董事、总经理",
+   "text": "林志东任co-sanan董事、总经理（公开披露/官方登记）。 任期口径：董事、总经理，2019-12-26至今（企查查）；aqc登记董事；moomoo列Director/General Manager，起始2019-12-26（三源一致）。",
+   "date": "2019-12-26",
+   "sources": [
+    "S-PERSON-600703-QCC",
+    "S-PERSON-600703-AQC",
+    "S-PERSON-600703-MOOMOO",
+    "S-PERSON-600703-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600703-p-person-600703-linkechuang",
+   "from": "p-person-600703-linkechuang",
+   "to": "co-sanan",
+   "type": "employment",
+   "label": "林科闯·原副董事长兼总经理（2026-11-21辞职）",
+   "text": "林科闯任co-sanan原副董事长兼总经理（2026-11-21辞职）（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-PERSON-600703-AQC",
+    "S-PERSON-600703-CNINFO",
+    "S-PERSON-600703-WEB",
+    "S-PERSON-600703-QCC"
+   ]
+  },
+  {
+   "id": "r-person-600703-p-person-600703-huangzhijun",
+   "from": "p-person-600703-huangzhijun",
+   "to": "co-sanan",
+   "type": "employment",
+   "label": "黄智俊·财务总监",
+   "text": "黄智俊任co-sanan财务总监（公开披露/官方登记）。 任期口径：财务总监，2007-11-24至今（企查查）；moomoo列Chief Financial Officer，起始2007-11-24（两源一致）。",
+   "date": "2007-11-24",
+   "sources": [
+    "S-PERSON-600703-QCC",
+    "S-PERSON-600703-MOOMOO",
+    "S-PERSON-600703-AQC"
+   ]
   }
  ],
  "sources": [
@@ -551,6 +950,41 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-600703-QCC",
+   "title": "企查查 主要人员/实际控制人（三安光电，2026-12-05）",
+   "url": "#source-PERSON-600703-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600703-AQC",
+   "title": "爱企查 aqc 董监高名单/人员关联投资与风险（三安光电，2026-12-05）",
+   "url": "#source-PERSON-600703-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600703-MOOMOO",
+   "title": "moomoo 上市公司高管列表与履历（SH.600703，含薪酬/学历，2026-12-05）",
+   "url": "#source-PERSON-600703-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600703-CNINFO",
+   "title": "巨潮资讯 600703 年报及留置/解除留置/进展公告清单（2026-12-05）",
+   "url": "#source-PERSON-600703-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600703-WEB",
+   "title": "权威媒体交叉核验（财联社/财新/中国经营报/东方财富等，2026-12-05）",
+   "url": "#source-PERSON-600703-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -580,6 +1014,93 @@
     "co-sanan-hunan",
     "co-sanan-hubei"
    ]
+  },
+  {
+   "id": "f-person-600703-1",
+   "title": "实控人林秀成被留置并立案调查（公司公告）",
+   "text": "企查查认定林秀成为实际控制人、总持股9.3057%（服务端聚合终值逐字引用）。巨潮公告：2026-03-22实际控制人被国家监察委员会留置并立案调查、2026-09-24进展公告；财新2026-10-24报道因职务侵占、挪用资金罪被批捕（媒体口径candidate）。aqc工商维度失信/被执行/限高无记录，但不覆盖监察事项。",
+   "sources": [
+    "S-PERSON-600703-QCC",
+    "S-PERSON-600703-CNINFO",
+    "S-PERSON-600703-WEB",
+    "S-PERSON-600703-AQC"
+   ],
+   "entity_ids": [
+    "person-lin"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600703-2",
+   "title": "林志强任职三源一致，但持股数字两源冲突",
+   "text": "董事长/法定代表人任职经企查查、aqc、moomoo三源一致；持股企查查3,570,000股/0.0716%与moomoo shares=1,000,000冲突，标candidate不自行取舍。关联40家、对外投资626条（aqc）。",
+   "sources": [
+    "S-PERSON-600703-QCC",
+    "S-PERSON-600703-AQC",
+    "S-PERSON-600703-MOOMOO"
+   ],
+   "entity_ids": [
+    "p-person-600703-linzhiqiang"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600703-3",
+   "title": "林志东任职三源一致、持股两源一致",
+   "text": "董事/总经理2019-12-26起任职经企查查、aqc、moomoo三源一致；持股两源均无披露；薪酬1,510,000 CNY为moomoo单源candidate；关联20家、对外投资1006条（aqc）。",
+   "sources": [
+    "S-PERSON-600703-QCC",
+    "S-PERSON-600703-AQC",
+    "S-PERSON-600703-MOOMOO",
+    "S-PERSON-600703-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-600703-linzhidong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600703-4",
+   "title": "林科闯留置-解除-辞职链条，企查查名单与工商/媒体口径冲突",
+   "text": "巨潮公告2026-04-08副董事长兼总经理被留置、2026-10-07解除留置；媒体指为林科闯（林秀成女婿）并于2026-11-21辞职；aqc登记董事/经理但企查查13人名单未列，口径冲突标candidate。",
+   "sources": [
+    "S-PERSON-600703-CNINFO",
+    "S-PERSON-600703-WEB",
+    "S-PERSON-600703-AQC",
+    "S-PERSON-600703-QCC"
+   ],
+   "entity_ids": [
+    "p-person-600703-linkechuang"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600703-5",
+   "title": "风险核查：三人无记录，两人未锁定",
+   "text": "林秀成、林志强、林志东、林科闯的aqc工商失信/被执行/限高查询均无记录；黄智俊aqc双锚定未找到匹配主体、无法锁定，标candidate。",
+   "sources": [
+    "S-PERSON-600703-AQC"
+   ],
+   "entity_ids": [
+    "person-lin",
+    "p-person-600703-linzhiqiang",
+    "p-person-600703-linzhidong",
+    "p-person-600703-linkechuang",
+    "p-person-600703-huangzhijun"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-600703",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-600703-QCC"
+   ],
+   "entity_ids": [
+    "co-sanan"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

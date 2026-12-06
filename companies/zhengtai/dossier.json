@@ -4,7 +4,7 @@
   "title": "正泰集团 完整资本网络调查",
   "subtitle": "资本网络穿透调查（扩散圆心）",
   "root_id": "co-zhengtai",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "南存辉家族43.25%控股+管理层自然人约30%；股权基金矩阵(锡泰65亿+闻昊/正昊各20.5亿)+数智科技区域公司+参股浙商财险。",
   "core_ids": [
    "co-zhengtai",
@@ -42,10 +42,86 @@
    "summary": "创始人/实控人43.25%(直持31.23%+辉泰系)",
    "aliases": [],
    "sources": [
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-OFFICIAL",
+    "S-PERSON-ZHENGTAI-QCC",
     "S-ZHENGTAI-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、法定代表人（企查查主要人员 + 爱企查董监高名单两源一致）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "企查查/爱企查接口未返回本届董事任期起止；爱企查受益所有权形成日期1994-03-15（正泰集团成立日期）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "直接持股(口径差)",
+     "value": "candidate：企查查31.2321%（持股数468,476,831）；爱企查31.231789%。两库小数精度不同，方向一致，逐字保留原值",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "实际控制人/受益所有人",
+     "value": "企查查 get_actual_controller 逐字终值：直接持股31.2321%、总持股43.2513%；get_beneficial_owners 逐字终值：最终受益股份43.2513%，受益类型「25%以上股权、股份或合伙权益」「单独或联合进行实际控制」，表决权未披露",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查关联企业19条：正泰电器法定代表人/股东/董事长/执行公司事务的董事（3.45%）、正泰控股有限公司法定代表人/董事长、温州辉泰投资合伙企业(有限合伙)法定代表人/股东（99%）、上海泰熠投资管理80%、杭州摩极科技66.219839%、正泰电气股份有限公司4.295071%等；对外投资1011条（含直接/间接）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "公开履历",
+     "value": "1963年7月生，浙江乐清人，无党派，研究生学历；正泰集团创始人/董事长，全国政协常委、中国民间商会副会长、浙江省工商联主席、浙商总会会长",
+     "sources": [
+      "S-PERSON-ZHENGTAI-OFFICIAL"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录（爱企查查询，2026-12-05；三个维度均返回未发现任何记录）；未发现公开行政处罚/股权质押记录（本次未下钻明细）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、法定代表人、实际控制人、最终受益所有人",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "董事长、法定代表人、实际控制人",
+     "text": "现任正泰集团股份有限公司董事长、法定代表人；企查查实际控制人总持股43.2513%、受益所有人最终受益股份43.2513%（逐字引用聚合终值）。",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "date": "2025-05-09",
+     "title": "公开履历（人民日报/全国工商联官网/正泰官网）",
+     "text": "1963年7月出生于浙江省乐清市，研究生学历，无党派。1979年起创业，1991年中美合资正泰，1994-03-15正泰集团股份有限公司成立并任董事长。现任全国政协常委、中国民间商会副会长、中国电器工业协会会长、浙江省工商联主席、浙商总会会长。",
+     "sources": [
+      "S-PERSON-ZHENGTAI-OFFICIAL"
+     ]
+    }
+   ]
   },
   {
    "id": "co-huitai-mgmt",
@@ -90,10 +166,80 @@
    "summary": "联合创始人9.13%",
    "aliases": [],
    "sources": [
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-MEDIA",
+    "S-PERSON-ZHENGTAI-QCC",
     "S-ZHENGTAI-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "职务",
+     "value": "candidate（口径差）：企查查与爱企查董监高名单均记「董事兼总经理」，企查查受益所有人接口记「法定代表人、董事兼总经理」；新浪财经/东方财富F10记「董事、总裁」。董事身份两源一致，总经理/总裁称谓差异保留",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC",
+      "S-PERSON-ZHENGTAI-MEDIA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "企查查/爱企查接口未返回本届董事任期起止；未采到公开披露的任期区间",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "直接持股(口径差)",
+     "value": "candidate：企查查9.1328%（持股数136,991,640）；爱企查9.132776%。两库小数精度不同，逐字保留原值",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查关联企业59条：正泰控股有限公司董事/经理、乐清市瑞纳吉电器法定代表人/经理、浙江深泰能源投资法定代表人/执行董事兼总经理、上海正泰电器国际贸易法定代表人/执行董事、浙江正泰电器董事（0.83%）、正泰集团杭州分公司法定代表人、乐清泰众企业管理合伙（有限合伙）股东99%等；对外投资1010条",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "公开履历",
+     "value": "1965年生，浙江温州人，大专学历，高级经营师；曾任正泰集团公司副总经理、副总裁；现任正泰集团股份有限公司董事/总经理（媒体称总裁），兼任温州工商联副主席",
+     "sources": [
+      "S-PERSON-ZHENGTAI-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录（爱企查查询，2026-12-05；三个维度均返回未发现任何记录）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事兼总经理、法定代表人",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "董事兼总经理、法定代表人",
+     "text": "现任正泰集团股份有限公司董事兼总经理、法定代表人（企查查主要人员 + 爱企查董监高名单 + 受益所有人日常经营管理人员）。",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "date": "2023-08-21",
+     "title": "公开履历（新浪财经/东方财富F10）",
+     "text": "男，1965年出生，大专学历，高级经营师。曾担任正泰集团公司副总经理、副总裁等职务，现任正泰集团股份有限公司董事、总裁，浙江正泰电器股份有限公司董事，并担任温州工商联副主席。",
+     "sources": [
+      "S-PERSON-ZHENGTAI-MEDIA"
+     ]
+    }
+   ]
   },
   {
    "id": "person-wubingchi",
@@ -106,10 +252,70 @@
    "summary": "高管6.09%",
    "aliases": [],
    "sources": [
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-QCC",
     "S-ZHENGTAI-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（企查查主要人员 + 爱企查董监高名单两源一致）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "企查查/爱企查接口未返回本届董事任期起止；未采到公开披露的任期区间",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "直接持股(口径差)",
+     "value": "candidate：企查查6.0885%（持股数91,327,760）；爱企查6.088517%。两库小数精度不同，逐字保留原值",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查关联企业18条：浙江正泰电器股份有限公司股东/监事会主席（0.41%）、浙江正泰仪器仪表有限责任公司监事会主席、浙江正泰建筑电器有限公司董事、上海正泰氢能源发展有限公司监事、乐清安业企业管理合伙企业(有限合伙)股东62.283737%、长兴和泰置地监事等；对外投资1003条",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "兼任上市公司",
+     "value": "浙江正泰电器股份有限公司（601877.SH）股东兼监事会主席，持股0.41%（爱企查工商口径，非年报口径）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录（爱企查查询，2026-12-05；三个维度均返回未发现任何记录）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "董事、自然人股东",
+     "text": "现任正泰集团股份有限公司董事（企查查主要人员/爱企查董监高名单），同时为自然人股东，企查查股东表持股6.0885%、持股数91,327,760股。",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    }
+   ]
   },
   {
    "id": "person-liliming",
@@ -122,10 +328,66 @@
    "summary": "高管6.09%",
    "aliases": [],
    "sources": [
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-OFFICIAL",
+    "S-PERSON-ZHENGTAI-QCC",
     "S-ZHENGTAI-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "职务/身份(candidate)",
+     "value": "candidate：爱企查关联企业记为「正泰集团股份有限公司·股东、董事」，但企查查主要人员与爱企查最新董监高名单（8人）均未含其名；中国货币网债券文件检索片段见「林黎明、陈成剑不再担任公司董事」。按公开登记认定为自然人股东、历史/已离任董事",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC",
+      "S-PERSON-ZHENGTAI-OFFICIAL"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "本届董事任期未获确认（两源名单均未列）；历史董事任期起止未采到",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "直接持股(口径差)",
+     "value": "candidate：企查查6.0885%（持股数91,327,760）；爱企查6.088517%。两库小数精度不同，逐字保留原值",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查关联企业13条：正泰控股有限公司董事、德凯质量测试服务(浙江)有限公司副董事长、上海正泰智能科技有限公司法定代表人/执行董事、正泰集团研发中心(上海)有限公司法定代表人/董事长、舟山市乐垣投资合伙企业(有限合伙)股东9.7%、乐清市玉甑山庄股东100%等；对外投资1004条",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录（爱企查查询，2026-12-05；三个维度均返回未发现任何记录）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "自然人股东（历史董事，本届董事身份未获两源确认）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "自然人股东（历史董事）",
+     "text": "企查查股东表自然人股东，持股6.0885%（91,327,760股）；爱企查最新董监高名单未列其名，历史董事身份见中国货币网债券文件片段，标注candidate待核。",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC",
+      "S-PERSON-ZHENGTAI-OFFICIAL"
+     ]
+    }
+   ]
   },
   {
    "id": "person-huanglizhong",
@@ -138,10 +400,63 @@
    "summary": "自然人3.04%",
    "aliases": [],
    "sources": [
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-QCC",
     "S-ZHENGTAI-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "职务/身份",
+     "value": "自然人股东，未列入企查查主要人员与爱企查董监高名单（8人）；爱企查关联企业中其关联角色仅为「股东」",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "不适用（非董监高，无任期字段）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "直接持股(口径差)",
+     "value": "candidate：企查查3.0443%（持股数45,663,880）；爱企查3.044259%。两库小数精度不同，逐字保留原值",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查关联企业6条：乐清市瑞升担保有限公司股东/监事60%、温州三联房地产开发有限公司股东/监事30%、温州市国力房地产开发有限公司股东/董事50%、正泰集团公司(注销)股东2.9345%、乐清市正泰广告有限公司监事（多数已注销）；对外投资1005条",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录（爱企查查询，2026-12-05；三个维度均返回未发现任何记录）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "自然人股东（不在董监高名单）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "自然人股东",
+     "text": "企查查股东表自然人股东，持股3.0443%（45,663,880股）；爱企查关联企业仅记股东角色，未进入本届董监高名单。",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    }
+   ]
   },
   {
    "id": "co-zt-shuzhi",
@@ -286,6 +601,227 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-zhengtai-chenguoliang",
+   "name": "陈国良",
+   "role": "董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（企查查主要人员 + 爱企查董监高名单 + 中国货币网债券文件第八届董事会董事名单三源一致）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC",
+      "S-PERSON-ZHENGTAI-OFFICIAL"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "企查查/爱企查接口未返回本届董事任期起止；债券文件仅载「第八届董事会」届次，未给出起止日期",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC",
+      "S-PERSON-ZHENGTAI-OFFICIAL"
+     ]
+    },
+    {
+     "label": "直接持股(口径差)",
+     "value": "candidate：企查查0.7813%（持股数11,719,070）；爱企查0.781271%。两库小数精度不同，逐字保留原值",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查关联企业37条：正泰电气股份有限公司法定代表人/董事长/董事、浙江正泰电器股份有限公司总经理/董事、上海新华控制技术集团科技有限公司法定代表人/董事长、诺雅克控股有限公司法定代表人/执行董事兼总经理、浙江正泰仪器仪表有限责任公司董事长、正泰国际工程有限公司法定代表人/董事长、上海茸煌咨询管理合伙企业(有限合伙)股东99.995457%等；对外投资1005条",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "公开履历",
+     "value": "1963年生，大专学历，高级经营师；历任正泰集团公司低压电器事业部总经理、小型断路器公司总经理；现任正泰集团股份有限公司董事、正泰电气股份有限公司董事长、浙江正泰电器股份有限公司董事/总裁",
+     "sources": [
+      "S-PERSON-ZHENGTAI-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录（爱企查查询，2026-12-05；三个维度均返回未发现任何记录）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "董事",
+     "text": "现任正泰集团股份有限公司董事，企查查股东表持股0.7813%（11,719,070股）；爱企查关联企业含正泰电气董事长、正泰电器董事/总裁等要职。",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "date": "2025-06-03",
+     "title": "公开履历（OFweek/百度百科）",
+     "text": "男，1963年出生，大专学历，高级经营师。长期在正泰系公司任职，历任正泰集团公司低压电器事业部总经理、小型断路器公司总经理；现任正泰集团股份有限公司董事、正泰电气股份有限公司董事长/董事、浙江正泰电器股份有限公司董事/总裁。",
+     "sources": [
+      "S-PERSON-ZHENGTAI-MEDIA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-OFFICIAL",
+    "S-PERSON-ZHENGTAI-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-zhengtai-xuzhiwu",
+   "name": "徐志武",
+   "role": "董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（企查查主要人员 + 爱企查董监高名单 + 中国货币网债券文件第八届董事会董事名单三源一致）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC",
+      "S-PERSON-ZHENGTAI-OFFICIAL"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "企查查/爱企查接口未返回本届董事任期起止；债券文件仅载「第八届董事会」届次，未给出起止日期",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC",
+      "S-PERSON-ZHENGTAI-OFFICIAL"
+     ]
+    },
+    {
+     "label": "直接持股(口径差)",
+     "value": "candidate：企查查0.3797%（持股数5,695,370）；爱企查0.379691%。两库小数精度不同，逐字保留原值",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查关联企业28条：上海博斯尔构文化传媒有限公司法定代表人/股东/执行董事100%、正泰(温州)科技创新有限公司法定代表人/执行董事/经理、中国电器科学研究院股份有限公司董事、北京三联国际投资有限责任公司董事、上海云杉投资管理有限公司董事、上海泰熠投资管理有限公司董事、诺雅克控股有限公司监事、上海正泰电源系统有限公司监事等；对外投资1002条",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录（爱企查查询，2026-12-05；三个维度均返回未发现任何记录）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "董事",
+     "text": "现任正泰集团股份有限公司董事，企查查股东表持股0.3797%（5,695,370股）；爱企查另记其在中国电器科学研究院、北京三联国际投资等任董事。",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC",
+      "S-PERSON-ZHENGTAI-OFFICIAL"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-OFFICIAL"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-zhengtai-lixinliang",
+   "name": "李信亮",
+   "role": "财务负责人",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "财务负责人（企查查主要人员 + 爱企查董监高名单两源一致）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "企查查/爱企查接口未返回本届任职起止；未采到公开披露的任期区间",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查关联企业11条：上海正泰企业管理服务有限公司财务负责人、正泰启迪(上海)科技发展有限公司财务负责人、正泰集团财务有限公司董事、安徽合电正泰电气成套设备有限公司董事、陕西/辽宁正泰智能电气有限公司董事、上海正泰泰迪智电科技有限公司董事、正泰电气(海南)有限责任公司财务负责人等；对外投资1条（温州正楫企业管理咨询合伙企业(有限合伙)股东4.524834%）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "企查查主要人员持股比例栏为空；爱企查对外投资仅记温州正楫企业管理咨询合伙企业(有限合伙)4.524834%，未发现其直接持有正泰集团股份有限公司股权",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录（爱企查查询，2026-12-05；三个维度均返回未发现任何记录）",
+     "sources": [
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "财务负责人",
+     "text": "现任正泰集团股份有限公司财务负责人（企查查主要人员/爱企查董监高名单）；同时在正泰集团财务有限公司等多家正泰系企业任董事或财务负责人。",
+     "sources": [
+      "S-PERSON-ZHENGTAI-QCC",
+      "S-PERSON-ZHENGTAI-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-PERSON-ZHENGTAI-AQC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "财务负责人；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -540,6 +1076,121 @@
    "sources": [
     "S-ZHENGTAI-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-zhengtai-person-nancunhui",
+   "from": "person-nancunhui",
+   "to": "co-zhengtai",
+   "type": "employment",
+   "label": "南存辉·董事长、法定代表人、实际控制人、最终受益所有人",
+   "text": "南存辉任co-zhengtai董事长、法定代表人、实际控制人、最终受益所有人（公开披露/官方登记）。 任期口径：企查查/爱企查接口未返回本届董事任期起止；爱企查受益所有权形成日期1994-03-15（正泰集团成立日期）。",
+   "date": "1994-03-15",
+   "sources": [
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-OFFICIAL",
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-person-zhengtai-person-zhuxm",
+   "from": "person-zhuxm",
+   "to": "co-zhengtai",
+   "type": "employment",
+   "label": "朱信敏·董事兼总经理、法定代表人",
+   "text": "朱信敏任co-zhengtai董事兼总经理、法定代表人（公开披露/官方登记）。 任期口径：企查查/爱企查接口未返回本届董事任期起止；未采到公开披露的任期区间。",
+   "date": null,
+   "sources": [
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-MEDIA",
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-person-zhengtai-person-wubingchi",
+   "from": "person-wubingchi",
+   "to": "co-zhengtai",
+   "type": "employment",
+   "label": "吴炳池·董事",
+   "text": "吴炳池任co-zhengtai董事（公开披露/官方登记）。 任期口径：企查查/爱企查接口未返回本届董事任期起止；未采到公开披露的任期区间。",
+   "date": null,
+   "sources": [
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-person-zhengtai-person-liliming",
+   "from": "person-liliming",
+   "to": "co-zhengtai",
+   "type": "employment",
+   "label": "林黎明·自然人股东（历史董事，本届董事身份未获两源确认）",
+   "text": "林黎明任co-zhengtai自然人股东（历史董事，本届董事身份未获两源确认）（公开披露/官方登记）。 任期口径：本届董事任期未获确认（两源名单均未列）；历史董事任期起止未采到。",
+   "date": null,
+   "sources": [
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-OFFICIAL",
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-person-zhengtai-person-huanglizhong",
+   "from": "person-huanglizhong",
+   "to": "co-zhengtai",
+   "type": "employment",
+   "label": "黄李忠·自然人股东（不在董监高名单）",
+   "text": "黄李忠任co-zhengtai自然人股东（不在董监高名单）（公开披露/官方登记）。 任期口径：不适用（非董监高，无任期字段）。",
+   "date": null,
+   "sources": [
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-ZHENGTAI-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-person-zhengtai-p-person-zhengtai-chenguoliang",
+   "from": "p-person-zhengtai-chenguoliang",
+   "to": "co-zhengtai",
+   "type": "employment",
+   "label": "陈国良·董事",
+   "text": "陈国良任co-zhengtai董事（公开披露/官方登记）。 任期口径：企查查/爱企查接口未返回本届董事任期起止；债券文件仅载「第八届董事会」届次，未给出起止日期。",
+   "date": null,
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-OFFICIAL",
+    "S-PERSON-ZHENGTAI-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-zhengtai-p-person-zhengtai-xuzhiwu",
+   "from": "p-person-zhengtai-xuzhiwu",
+   "to": "co-zhengtai",
+   "type": "employment",
+   "label": "徐志武·董事",
+   "text": "徐志武任co-zhengtai董事（公开披露/官方登记）。 任期口径：企查查/爱企查接口未返回本届董事任期起止；债券文件仅载「第八届董事会」届次，未给出起止日期。",
+   "date": null,
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-OFFICIAL"
+   ]
+  },
+  {
+   "id": "r-person-zhengtai-p-person-zhengtai-lixinliang",
+   "from": "p-person-zhengtai-lixinliang",
+   "to": "co-zhengtai",
+   "type": "employment",
+   "label": "李信亮·财务负责人",
+   "text": "李信亮任co-zhengtai财务负责人（公开披露/官方登记）。 任期口径：企查查/爱企查接口未返回本届任职起止；未采到公开披露的任期区间。",
+   "date": null,
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-PERSON-ZHENGTAI-AQC"
+   ]
   }
  ],
  "sources": [
@@ -549,6 +1200,41 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-ZHENGTAI-QCC",
+   "title": "企查查主要人员/实际控制人/受益所有人/股东信息（正泰集团股份有限公司，2026-12-05 查询）",
+   "url": "#source-PERSON-ZHENGTAI-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-ZHENGTAI-AQC",
+   "title": "爱企查 aqc：董监高名单 + 个人关联企业/对外投资/失信/被执行/限高核查（正泰集团股份有限公司，2026-12-05 查询）",
+   "url": "#source-PERSON-ZHENGTAI-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-ZHENGTAI-OFFICIAL",
+   "title": "官方/权威公开履历：全国工商联官网、正泰集团官网、新华网、人民日报、中国货币网债券文件（101900481.IB）",
+   "url": "#source-PERSON-ZHENGTAI-OFFICIAL",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-ZHENGTAI-MEDIA",
+   "title": "财经媒体公开履历：新浪财经、东方财富F10、百度百科、OFweek（仅作履历佐证，不作持股口径裁决）",
+   "url": "#source-PERSON-ZHENGTAI-MEDIA",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-VERIFY-IPO",
+   "title": "S-VERIFY-IPO 交叉核验（档案既有引用，原件待补）",
+   "url": "#source-S-VERIFY-IPO",
+   "kind": "analysis",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -586,6 +1272,127 @@
     "S-VERIFY-IPO"
    ],
    "entity_ids": []
+  },
+  {
+   "id": "f-person-zhengtai-1",
+   "title": "正泰集团董监高8人名单两源一致",
+   "text": "企查查 get_key_personnel 与爱企查 aqc_get_latest_personnel 均返回同一8人名单：南存辉（董事长）、朱信敏（董事兼总经理）、陈国良（董事）、陆川（董事）、南尔（董事）、徐志武（董事）、吴炳池（董事）、李信亮（财务负责人）。两源一致，high。",
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-PERSON-ZHENGTAI-AQC"
+   ],
+   "entity_ids": [
+    "person-nancunhui",
+    "person-zhuxm",
+    "person-wubingchi"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-zhengtai-2",
+   "title": "南存辉实际控制人/受益所有人终值逐字引用",
+   "text": "企查查 get_actual_controller 返回：南存辉直接持股比例31.2321%、总持股比例43.2513%；get_beneficial_owners 返回：最终受益股份43.2513%，受益类型含「25%以上股权、股份或合伙权益」「单独或联合进行实际控制」，受益所有权形成日期1994-03-15。均为接口聚合终值逐字引用，未自行相乘还原穿透比例。",
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC"
+   ],
+   "entity_ids": [
+    "person-nancunhui"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-zhengtai-3",
+   "title": "直接持股比例两源小数精度口径差（candidate）",
+   "text": "同一持股事实两库精度不同：企查查按4位小数（南存辉31.2321%、朱信敏9.1328%、吴炳池/林黎明6.0885%、黄李忠3.0443%、陈国良0.7813%、徐志武0.3797%），爱企查按6位小数（31.231789%、9.132776%、6.088517%、3.044259%、0.781271%、0.379691%）。数值方向一致但非逐字相同，标candidate，以企查查股东表口径记录并保留爱企查原值，不自行四舍五入或换算。",
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-PERSON-ZHENGTAI-AQC"
+   ],
+   "entity_ids": [
+    "person-nancunhui",
+    "person-zhuxm",
+    "person-wubingchi",
+    "person-liliming",
+    "person-huanglizhong",
+    "p-person-zhengtai-chenguoliang",
+    "p-person-zhengtai-xuzhiwu"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-zhengtai-4",
+   "title": "8人个人风险维度公开核查均无记录",
+   "text": "对8人逐一调用爱企查 get_p_dishonest_enforcement_records / get_p_enforcement_records / get_p_consumption_restrictions，均返回「该主体下未发现任何记录」；即无失信被执行人、无被执行人、无限制高消费记录（查询日2026-12-05）。按O3口径表述为「未发现公开记录」，不作绝对化断言。",
+   "sources": [
+    "S-PERSON-ZHENGTAI-AQC"
+   ],
+   "entity_ids": [
+    "person-nancunhui",
+    "person-zhuxm",
+    "person-wubingchi",
+    "person-liliming",
+    "person-huanglizhong",
+    "p-person-zhengtai-chenguoliang",
+    "p-person-zhengtai-xuzhiwu",
+    "p-person-zhengtai-lixinliang"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-zhengtai-5",
+   "title": "林黎明历史董事身份与本届名单冲突（candidate）",
+   "text": "爱企查关联企业数据把林黎明记为「正泰集团股份有限公司·股东、董事」，但企查查主要人员与爱企查最新董监高名单（8人）均未含林黎明；中国货币网债券文件（101900481.IB）检索片段见「林黎明、陈成剑不再担任公司董事」。据此标candidate：林黎明为历史/已离任董事、现为自然人股东（6.0885%），本届董事身份未获两源确认。",
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-OFFICIAL"
+   ],
+   "entity_ids": [
+    "person-liliming"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-zhengtai-6",
+   "title": "关键人物公开履历两源交叉",
+   "text": "南存辉（1963年7月生，浙江乐清人，研究生学历，无党派；正泰集团董事长、全国政协常委、中国民间商会副会长、浙江省工商联主席）获全国工商联官网/正泰官网/人民日报/新华网一致佐证；朱信敏（1965年生，大专，高级经营师，曾任正泰集团副总经理/副总裁）获新浪财经/东方财富F10佐证；陈国良（1963年生，大专，高级经营师，正泰电气董事长、正泰电器董事/总裁）获百度百科/OFweek佐证。媒体仅作履历佐证，不裁决持股口径。",
+   "sources": [
+    "S-PERSON-ZHENGTAI-OFFICIAL",
+    "S-PERSON-ZHENGTAI-MEDIA"
+   ],
+   "entity_ids": [
+    "person-nancunhui",
+    "person-zhuxm",
+    "p-person-zhengtai-chenguoliang"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-zhengtai-7",
+   "title": "隐私边界声明",
+   "text": "本档案仅采工商登记（企查查/爱企查）与公开披露/官方履历（全国工商联官网、正泰官网、新华社/人民日报、财经媒体、债券文件）。未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪、社媒私人内容、非公开健康/财务信息；未采到任何证件号或手机号，无需脱敏。敏感判断（林黎明董事身份、持股比例口径差）均标candidate并留来源，不臆断。",
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC",
+    "S-PERSON-ZHENGTAI-AQC",
+    "S-PERSON-ZHENGTAI-OFFICIAL"
+   ],
+   "entity_ids": [
+    "person-nancunhui",
+    "person-liliming"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy-zhengtai",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-ZHENGTAI-QCC"
+   ],
+   "entity_ids": [
+    "co-zhengtai"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

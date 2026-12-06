@@ -4,15 +4,50 @@
   "title": "招商银行 完整资本网络调查",
   "subtitle": "资本网络穿透调查（ETF成分扩散）",
   "root_id": "co-cmb",
-  "as_of": "2026-12-04",
-  "summary": "招商局集团26.32%控股(国务院国资委31.85%穿透)+中远海运9.07%+港交所23.30%；四金融牌照子公司+招银金融资产150亿(2025新设)。",
+  "as_of": "2026-12-06",
+  "summary": "招商局集团26.32%控股（国资委经招商局90%穿透31.85%）+中远海运9.07%+港交所23.30%；零售银行龙头，2025营收3375.32亿元、归母净利1501.81亿元，零售AUM突破17万亿元；四金融牌照子公司+招银金融资产150亿元（2025-11新设）。",
   "core_ids": [
    "co-cmb",
    "co-zhaoshang-group",
+   "co-zs-finance",
    "gov-sasac"
   ],
   "language": "zh-CN",
-  "navigation": []
+  "navigation": [
+   {
+    "label": "资本与股东结构",
+    "target": "section-capital-600036"
+   },
+   {
+    "label": "业务与利润结构",
+    "target": "section-business-600036"
+   },
+   {
+    "label": "控制链与关键人",
+    "target": "section-control-600036"
+   },
+   {
+    "label": "资本运作与事件",
+    "target": "section-events-600036"
+   },
+   {
+    "label": "问题",
+    "target": "questions"
+   },
+   {
+    "label": "档案",
+    "target": "archives"
+   },
+   {
+    "label": "时间线",
+    "target": "timeline"
+   },
+   {
+    "label": "来源",
+    "target": "sources"
+   }
+  ],
+  "snapshot_at": "2026-12-06"
  },
  "entities": [
   {
@@ -28,7 +63,41 @@
    "sources": [
     "S-600036-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "2025营业收入",
+     "value": "3375.32亿元，同比+0.01%（业绩快报与年报一致）",
+     "sources": [
+      "S-600036-AR25",
+      "S-600036-FAST",
+      "S-600036-SINA"
+     ]
+    },
+    {
+     "label": "2025归母净利润",
+     "value": "1501.81亿元，同比+1.21%",
+     "sources": [
+      "S-600036-AR25",
+      "S-600036-WSCN"
+     ]
+    },
+    {
+     "label": "零售AUM",
+     "value": "突破17万亿元，近5年复合增速超13%",
+     "sources": [
+      "S-600036-AR25",
+      "S-600036-WSCN"
+     ]
+    },
+    {
+     "label": "利润与分红",
+     "value": "利润总额1789.93亿元；净利润1511.26亿元",
+     "sources": [
+      "S-600036-FAST",
+      "S-600036-SINA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -44,7 +113,24 @@
    "sources": [
     "S-600036-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "对招商银行持股",
+     "value": "合计26.32%（直接13.04%+招商局金控13.28%）",
+     "sources": [
+      "S-600036-PEN",
+      "S-600036-HOLD"
+     ]
+    },
+    {
+     "label": "穿透口径",
+     "value": "国务院国资委经招商局集团90%穿透 holdings31.85%",
+     "sources": [
+      "S-600036-PEN",
+      "S-600036-KUAICHA"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -76,7 +162,24 @@
    "sources": [
     "S-600036-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "对招商银行持股",
+     "value": "13.28%（含晏清4.99%、楚源3.74%）",
+     "sources": [
+      "S-600036-PEN",
+      "S-600036-HOLD"
+     ]
+    },
+    {
+     "label": "集团角色",
+     "value": "招商局金融控股平台，持有牌内涵盖银行/证券/保险",
+     "sources": [
+      "S-600036-GRP",
+      "S-600036-PEN"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -204,7 +307,23 @@
    "sources": [
     "S-600036-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "设立时间",
+     "value": "2025-11新设，注册资本150亿元",
+     "sources": [
+      "S-600036-INV",
+      "S-600036-AR25"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "招商银行100%持有，非银行金融资产投资平台",
+     "sources": [
+      "S-600036-INV"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -220,7 +339,23 @@
    "sources": [
     "S-600036-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "招商银行90%",
+     "sources": [
+      "S-600036-INV"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "55.6亿元，银行理财子公司",
+     "sources": [
+      "S-600036-INV",
+      "S-600036-AR25"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -236,7 +371,22 @@
    "sources": [
     "S-600036-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "招商银行100%",
+     "sources": [
+      "S-600036-INV"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "180亿元，金融租赁牌照",
+     "sources": [
+      "S-600036-INV"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -252,7 +402,22 @@
    "sources": [
     "S-600036-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "招商银行55%",
+     "sources": [
+      "S-600036-INV"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "13.1亿元，公募基金牌照",
+     "sources": [
+      "S-600036-INV"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -284,7 +449,22 @@
    "sources": [
     "S-600036-KUAICHA"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "招商银行50%",
+     "sources": [
+      "S-600036-INV"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "100亿元，消费金融牌照",
+     "sources": [
+      "S-600036-INV"
+     ]
+    }
+   ],
    "facts": []
   },
   {
@@ -334,6 +514,523 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-600036-miaojianmin",
+   "name": "缪建民",
+   "role": "董事长、非执行董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、非执行董事",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC",
+      "S-PERSON-600036-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2020-09-24 至今，至 2028-06-24（快查/公告口径）",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC",
+      "S-PERSON-600036-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "企查查持股数字段为空，未取得（不据此认定无持股）",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查 annual_salary 字段为空",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "中央财经大学经济学博士、中国人民银行金融研究所硕士，高级经济师；1965年1月生",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2020-09-24",
+     "title": "董事长、非执行董事（现任）",
+     "text": "公开履历：现任招商局集团有限公司董事长，兼招商局金融控股有限公司董事长；曾任香港中国保险（集团）常务董事/副总经理、中国人寿保险（集团）副董事长/总裁、中国人保集团（香港上市）董事长、中国人民财产保险董事长、招商局仁和人寿董事长。任职资助于2020-09-24获银保监会核准（公告口径）。",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、非执行董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600036-wangxiaoqing",
+   "name": "王小青",
+   "role": "执行董事、行长",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、行长（董事会/高管），招商银行党委书记",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC",
+      "S-PERSON-600036-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "口径冲突（candidate）：快查及行长任职资格核准公告为2026-07-28起至2028-06-24；企查查「本届任期」为2025-06-25至今。前者为行长任职资格生效日，后者疑为董事本届起始，未合并",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC",
+      "S-PERSON-600036-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "62,000股，持股比例0.0002%（企查查聚合终值，逐字引用）",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1742200.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "复旦大学政治经济学博士研究生学历，经济师；1971年10月生",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-07-28",
+     "title": "行长（现任，任职资格获批）",
+     "text": "公开履历：曾任中国人保资产管理风险管理部/组合管理部副总经理、总裁助理、副总裁兼财务负责人，招商基金总经理/董事长，招行行长助理兼深圳分行行长、副行长，招商局金融控股总经理；2026年4月出任招行党委书记，2026-07-28行长任职资格获核准。",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-WEB",
+    "S-PERSON-600036-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事、行长；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600036-zhongdesheng",
+   "name": "钟德胜",
+   "role": "执行董事、首席风险官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事，兼首席风险官",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-12-06 至今，至 2028-06-24",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "177,300股，持股比例0.0007%（企查查聚合终值，逐字引用）",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "2826000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "华中理工大学外国经济思想史硕士，高级经济师；1967年7月生",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-06-26",
+     "title": "执行董事、首席风险官（现任）",
+     "text": "公开履历：1993年加入招行，历任武汉分行行长助理/副行长、总行国际业务部总经理、贸易金融部总经理、离岸金融中心总经理、广州分行行长、公司金融总部总裁、行长助理；2023-10至2024-12任副行长，2024-12起兼首席风险官，兼招银金融租赁董事长。",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事、首席风险官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600036-pengjiawen",
+   "name": "彭家文",
+   "role": "副行长、董事会秘书、财务负责人",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副行长、董事会秘书、财务负责人（高管）",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-02-16 至今，至 2028-06-24",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "221,900股，持股比例0.0009%（企查查聚合终值，逐字引用）",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "2826000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "中南财经大学国民经济计划本科，高级经济师；1969年5月生",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-06-26",
+     "title": "副行长、财务负责人、董事会秘书（现任）",
+     "text": "公开履历：2001年加入招行，历任总行计划财务部总经理助理/副总经理、零售综合管理部总经理、零售金融总部副总裁、郑州分行行长、总行资产负债管理部总经理、行长助理；2023年11月起任副行长，兼财务负责人、董事会秘书。",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副行长、董事会秘书、财务负责人；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600036-wangying",
+   "name": "王颖",
+   "role": "副行长",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副行长（高管）；自2025-11-27起任招商基金管理有限公司董事长、法定代表人、董事",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-11-01 至今，至 2028-06-24",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "230,000股，持股比例0.0009%（企查查聚合终值，逐字引用）",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "2826000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "南京大学政治经济学硕士，经济师；1972年11月生",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-06-26",
+     "title": "副行长（现任）",
+     "text": "公开履历：1997年加入招行，历任北京分行行长助理/副行长、天津分行行长、深圳分行行长、行长助理；2023年11月起任副行长，2025-11-27起兼任招商基金董事长、法定代表人、董事。",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副行长；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600036-xumingjie",
+   "name": "徐明杰",
+   "role": "副行长、首席风险官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副行长（高管）；快查另记首席风险官，与钟德胜首席风险官口径并存，待公告口径复核（candidate）",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-06-04 至今，至 2028-06-24",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "200,000股，持股比例0.0008%（企查查聚合终值，逐字引用）",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "2812000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "西安交通大学工学学士、上海对外经贸大学经济学第二学士，ACCA；1968年9月生",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-02-03",
+     "title": "副行长（现任）",
+     "text": "公开履历：1995年加入招行，历任总行公司金融产品部总经理助理、投资银行部副总经理、授信执行部总经理、风险管理部总经理、行长助理；2024-01至2025-09兼北京分行行长，2025年6月起任副行长。",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副行长、首席风险官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600036-jiangchaoyang",
+   "name": "江朝阳",
+   "role": "非执行董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非执行董事（董事会）；招商局金融控股副总经理，兼招商局资本副董事长",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-10-24 至今，至 2028-06-24",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "144,300股，持股比例0.0006%（企查查聚合终值，逐字引用）",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "977500.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "上海交通大学管理科学硕士，高级经济师；1967年12月生",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600036-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-10-29",
+     "title": "非执行董事（现任）",
+     "text": "公开履历：曾任招行总行战略客户部总经理、零售网络银行部总经理、财富管理部总经理、金融科技办公室主任、首席信息官，招商局集团数字化中心主任；现任招商局金融控股副总经理，兼招商局资本投资副董事长。",
+     "sources": [
+      "S-PERSON-600036-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非执行董事；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -686,6 +1383,91 @@
    "sources": [
     "S-600036-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-600036-p-person-600036-miaojianmin",
+   "from": "p-person-600036-miaojianmin",
+   "to": "co-cmb",
+   "type": "employment",
+   "label": "缪建民·董事长、非执行董事",
+   "text": "缪建民任co-cmb董事长、非执行董事（公开披露/官方登记）。 任期口径：2020-09-24 至今，至 2028-06-24（快查/公告口径）。",
+   "date": "2020-09-24",
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-WEB"
+   ]
+  },
+  {
+   "id": "r-person-600036-p-person-600036-wangxiaoqing",
+   "from": "p-person-600036-wangxiaoqing",
+   "to": "co-cmb",
+   "type": "employment",
+   "label": "王小青·执行董事、行长",
+   "text": "王小青任co-cmb执行董事、行长（公开披露/官方登记）。 任期口径：口径冲突（candidate）：快查及行长任职资格核准公告为2026-07-28起至2028-06-24；企查查「本届任期」为2025-06-25至今。前者为行长任职资格生效日，后者疑为董事本届起始，未合并。",
+   "date": "2026-07-28",
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-WEB",
+    "S-PERSON-600036-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600036-p-person-600036-zhongdesheng",
+   "from": "p-person-600036-zhongdesheng",
+   "to": "co-cmb",
+   "type": "employment",
+   "label": "钟德胜·执行董事、首席风险官",
+   "text": "钟德胜任co-cmb执行董事、首席风险官（公开披露/官方登记）。 任期口径：2024-12-06 至今，至 2028-06-24。",
+   "date": "2024-12-06",
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600036-p-person-600036-pengjiawen",
+   "from": "p-person-600036-pengjiawen",
+   "to": "co-cmb",
+   "type": "employment",
+   "label": "彭家文·副行长、董事会秘书、财务负责人",
+   "text": "彭家文任co-cmb副行长、董事会秘书、财务负责人（公开披露/官方登记）。 任期口径：2023-02-16 至今，至 2028-06-24。",
+   "date": "2023-02-16",
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600036-p-person-600036-xumingjie",
+   "from": "p-person-600036-xumingjie",
+   "to": "co-cmb",
+   "type": "employment",
+   "label": "徐明杰·副行长、首席风险官",
+   "text": "徐明杰任co-cmb副行长、首席风险官（公开披露/官方登记）。 任期口径：2025-06-04 至今，至 2028-06-24。",
+   "date": "2025-06-04",
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600036-p-person-600036-jiangchaoyang",
+   "from": "p-person-600036-jiangchaoyang",
+   "to": "co-cmb",
+   "type": "employment",
+   "label": "江朝阳·非执行董事",
+   "text": "江朝阳任co-cmb非执行董事（公开披露/官方登记）。 任期口径：2025-10-24 至今，至 2028-06-24。",
+   "date": "2025-10-24",
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-CNINFO"
+   ]
   }
  ],
  "sources": [
@@ -695,6 +1477,149 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-600036-KUAICHA",
+   "title": "快查上市企业董监高信息（职务/任职起止/履历/薪酬，公告日期2025-06-26等）",
+   "url": "#source-PERSON-600036-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600036-QCC",
+   "title": "企查查主要人员（本届任期/职务/直接持股数及比例，T+0官方登记口径）",
+   "url": "#source-PERSON-600036-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600036-CNINFO",
+   "title": "巨潮资讯：招商银行年度报告/临时公告（董监高报酬与任职资格法定披露载体）",
+   "url": "#source-PERSON-600036-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600036-WEB",
+   "title": "权威媒体/公司公告：缪建民董事长任职资格核准（2020-09-24）、王小青行长任职资格核准（2026-07-28）",
+   "url": "#source-PERSON-600036-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-600036-AR25",
+   "title": "招商银行股份有限公司2025年年度报告",
+   "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20260330/63961460-7e8c-412b-abe4-80e98d08ddfb.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "src_type": "official",
+   "publisher": "招商银行官网/巨潮资讯",
+   "published_at": "2026-03-30",
+   "locator": "2025年度报告全文",
+   "excerpt": "2025营收3375.32亿元、归母净利1501.81亿元；零售AUM突破17万亿元，近5年复合增速超13%。"
+  },
+  {
+   "id": "S-600036-FAST",
+   "title": "招商银行2025年度业绩快报公告",
+   "url": "https://s3gw.cmbchina.com/lb5001-cmbweb-prd-1255000097/cmbir/20260123/721c99c0-1b86-47f7-ab46-e4b6aa68da0e.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "src_type": "official",
+   "publisher": "招商银行官网",
+   "published_at": "2026-01-23",
+   "locator": "业绩快报主要会计数据",
+   "excerpt": "营业收入3375.32亿元，同比增幅0.01%；利润总额1789.93亿元。"
+  },
+  {
+   "id": "S-600036-WSCN",
+   "title": "招商银行2025年报发布：营收利润双增收官，零售AUM突破17万亿",
+   "url": "https://wallstreetcn.com/articles/3768613",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "src_type": "media",
+   "publisher": "华尔街见闻",
+   "published_at": "2026-03-27",
+   "locator": "年报解读正文",
+   "excerpt": "2025年营收3375.32亿元同比+0.01%，归母净利1501.81亿元同比+1.21%。"
+  },
+  {
+   "id": "S-600036-SINA",
+   "title": "招商银行2025年度报告摘要",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600036&id=12032890",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "src_type": "official",
+   "publisher": "新浪财经公告镜像",
+   "published_at": "2026-03-28",
+   "locator": "主要会计数据",
+   "excerpt": "营业收入337,532百万元；营业利润179,252；利润总额178,993；净利润151,126。"
+  },
+  {
+   "id": "S-600036-CS",
+   "title": "加快转型应对市场挑战——招商银行2025年度业绩发布会",
+   "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/118312.html",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "src_type": "media",
+   "publisher": "中国证券报",
+   "published_at": "2026-03-30",
+   "locator": "业绩发布会报道",
+   "excerpt": "营收3375.32亿元，归母净利1501.81亿元，净利息收入与财富管理收入结构披露。"
+  },
+  {
+   "id": "S-600036-PEN",
+   "title": "同花顺快查 穿透股东/实际控制人/集团成员（招商银行）",
+   "url": "#source-600036-PEN",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "src_type": "registry",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_penetrate_holder_info / basic_get_actual_controller",
+   "excerpt": "招商局集团26.32%；国资委经招商局90%穿透31.85%；中远海运9.07%。"
+  },
+  {
+   "id": "S-600036-HOLD",
+   "title": "同花顺快查 十大股东（招商银行，2026-09-30）",
+   "url": "#source-600036-HOLD",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "src_type": "registry",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "listed_get_stock_ten_hold",
+   "excerpt": "招商局轮船13.04%、招商局金控13.28%、香港中央结算代理人18.07%、香港中央结算5.21%。"
+  },
+  {
+   "id": "S-600036-INV",
+   "title": "同花顺快查 对外投资（招商银行，25条）",
+   "url": "#source-600036-INV",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "src_type": "registry",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_invest_abroad",
+   "excerpt": "招银金融资产100%、招银理财90%、招银金租100%、招商基金55%、招商信诺50%、招联消金50%。"
+  },
+  {
+   "id": "S-600036-GRP",
+   "title": "同花顺快查 集团成员（招商局集团）",
+   "url": "#source-600036-GRP",
+   "kind": "registry",
+   "observed_at": "2026-12-06",
+   "src_type": "registry",
+   "publisher": "同花顺旗下快查企业数据引擎",
+   "locator": "basic_get_group_member",
+   "excerpt": "招商局集团成员口径，含招商轮船/招商蛇口等上市平台。"
+  },
+  {
+   "id": "S-600036-MKT",
+   "title": "本地行情库 8年序列+流动性+beta（600036.SH）",
+   "url": "#source-600036-MKT",
+   "kind": "analysis",
+   "observed_at": "2026-12-06",
+   "src_type": "analysis",
+   "publisher": "本地 DuckDB market.duckdb 实测",
+   "locator": "daily_bars / valuation_daily / index_bars(SH000300)",
+   "excerpt": "beta=0.3983，相关系数0.3599，n=697（2024-01-01至2026-11-20）。"
   }
  ],
  "assets": [],
@@ -724,13 +1649,1238 @@
     "co-cmb-licai",
     "co-cmb-lease"
    ]
+  },
+  {
+   "id": "f-person-600036-1",
+   "title": "董事长与行长任职双源印证，行长任期口径存差",
+   "text": "缪建民2020-09-24起任董事长获银保监会核准公告与快查/企查查一致（high）；王小青行长任职资格2026-07-28获核准并与快查一致，但企查查「本届任期」记为2025-06-25至今，二者口径不同，标candidate不合并。",
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-WEB"
+   ],
+   "entity_ids": [
+    "p-person-600036-miaojianmin",
+    "p-person-600036-wangxiaoqing"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600036-2",
+   "title": "七名高管直接持股逐字引用企查查聚合终值",
+   "text": "王小青62,000股/0.0002%、钟德胜177,300股/0.0007%、彭家文221,900股/0.0009%、王颖230,000股/0.0009%、徐明杰200,000股/0.0008%、江朝阳144,300股/0.0006%——均为企查查原值逐字引用，未自行穿透或换算；持股数为单一来源（快查held_ratio为空，无法交叉）。",
+   "sources": [
+    "S-PERSON-600036-QCC"
+   ],
+   "entity_ids": [
+    "p-person-600036-wangxiaoqing",
+    "p-person-600036-zhongdesheng",
+    "p-person-600036-pengjiawen",
+    "p-person-600036-wangying",
+    "p-person-600036-xumingjie",
+    "p-person-600036-jiangchaoyang"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600036-3",
+   "title": "个人风险维度缺口",
+   "text": "爱企查个人风险接口额度不足，七人风险维度均未取得（非无记录），标candidate；薪酬为快查转录年报口径，巨潮核到披露载体但未逐项开PDF核表，亦标candidate。",
+   "sources": [
+    "S-PERSON-600036-QCC",
+    "S-PERSON-600036-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-600036-miaojianmin",
+    "p-person-600036-wangxiaoqing",
+    "p-person-600036-zhongdesheng",
+    "p-person-600036-pengjiawen",
+    "p-person-600036-wangying",
+    "p-person-600036-xumingjie",
+    "p-person-600036-jiangchaoyang"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-600036",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-600036-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600036-1",
+   "title": "零售AUM突破17万亿，财富管理成为增长极",
+   "text": "2025年末管理零售客户总资产突破17万亿元，近5年复合增速超13%；年报与华尔街见闻一致。",
+   "sources": [
+    "S-600036-AR25",
+    "S-600036-WSCN"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600036-2",
+   "title": "业绩快报与年报主要会计数据逐值一致",
+   "text": "营收3375.32亿元、利润总额1789.93亿元、净利润1511.26亿元在快报与年报摘要中逐值一致，无口径差。",
+   "sources": [
+    "S-600036-FAST",
+    "S-600036-SINA"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600036-3",
+   "title": "港交所23.30%为结算通道而非控制",
+   "text": "香港中央结算代理人18.07%+香港中央结算5.21%为名义持有人，CCASS下层不公开。",
+   "sources": [
+    "S-600036-HOLD",
+    "S-600036-PEN"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600036-4",
+   "title": "招银金融资产150亿元AIC平台落地",
+   "text": "2025-11新设，100%持有，非银行金融资产投资牌照。",
+   "sources": [
+    "S-600036-INV",
+    "S-600036-AR25"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600036-5",
+   "title": "低利率环境下转型应对挑战",
+   "text": "业绩发布会明确以加快转型应对低利率挑战，净利息收入为压舱石、财富管理为增量。",
+   "sources": [
+    "S-600036-CS",
+    "S-600036-WSCN"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600036-6",
+   "title": "隐私边界与风险维度缺口",
+   "text": "个人维度仅采法定披露与官方登记；爱企查个人风险接口额度不足，未取得（非无记录），标candidate。",
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ],
+   "confidence": "high"
   }
  ],
- "sections": [],
- "questions": [],
- "archives": [],
- "timeline": [],
- "claims": [],
- "evidence_manifest": [],
- "metrics": []
+ "sections": [
+  {
+   "id": "section-capital-600036",
+   "title": "资本与股东结构",
+   "kicker": "CAPITAL",
+   "intro": "招商局系绝对控股+中远海运+港交所结算分层，口径逐值并列不自行相乘。",
+   "blocks": [
+    {
+     "title": "三层控制链与逐字终值",
+     "text": "招商局集团合计持有招商银行26.32%：直接13.04%（招商局轮船）+经招商局金融控股13.28%（含深圳市晏清投资4.99%、楚源投资3.74%）。国务院国资委持招商局集团90%，快查穿透口径逐字为31.85%。中远海运9.07%（中国远洋运输6.24%+中远广州2.76%）；香港交易所口径23.30%（港结算代理人18.07%+港结算5.21%）。各层比例不做相乘还原。",
+     "sources": [
+      "S-600036-PEN",
+      "S-600036-HOLD",
+      "S-600036-KUAICHA"
+     ],
+     "entity_ids": [
+      "co-cmb",
+      "co-zhaoshang-group",
+      "co-zs-finance"
+     ]
+    },
+    {
+     "title": "十大股东分层（2026-09-30）",
+     "text": "招商局轮船13.04%、招商局金融控股13.28%、香港中央结算代理人18.07%、香港中央结算5.21%，中远海运系合计9.07%。港交所两条结算渠道为名义持有人，不等同最终受益；十大股东与快查穿透终值按报告期并列。",
+     "sources": [
+      "S-600036-HOLD",
+      "S-600036-PEN"
+     ],
+     "entity_ids": [
+      "co-cmb",
+      "inv-hkscc-cmb",
+      "inv-hkex-cmb"
+     ]
+    },
+    {
+     "title": "A+H两地上市与流通盘",
+     "text": "招商银行为A+H上市银行，H股经香港中央结算（代理人）持有18.07%。陆股通与险资通过名义账户进入前十，属通道口径而非产业控制，控制权仍稳定在招商局系。",
+     "sources": [
+      "S-600036-HOLD",
+      "S-600036-AR25"
+     ],
+     "entity_ids": [
+      "co-cmb",
+      "inv-hkscc-cmb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-business-600036",
+   "title": "业务与利润结构",
+   "kicker": "BUSINESS",
+   "intro": "零售银行本质：财富管理与零售AUM为核心，净利息收入为压舱石。",
+   "blocks": [
+    {
+     "title": "2025营收与利润",
+     "text": "2025年营业收入3375.32亿元，同比+0.01%；归母净利润1501.81亿元，同比+1.21%；利润总额1789.93亿元，净利润1511.26亿元。年报与业绩快报、新浪公告镜像主要会计数据一致（337,532/179,252/178,993/151,126百万元）。",
+     "sources": [
+      "S-600036-AR25",
+      "S-600036-FAST",
+      "S-600036-SINA",
+      "S-600036-WSCN"
+     ],
+     "entity_ids": [
+      "co-cmb"
+     ]
+    },
+    {
+     "title": "零售AUM与收入结构",
+     "text": "管理零售客户总资产（AUM）突破17万亿元，近5年复合增速超13%。业绩发布会披露收入结构围绕净利息收入与财富管理/代销金融收入展开，低利率环境下加快转型应对挑战。",
+     "sources": [
+      "S-600036-AR25",
+      "S-600036-CS",
+      "S-600036-WSCN"
+     ],
+     "entity_ids": [
+      "co-cmb"
+     ]
+    },
+    {
+     "title": "8年估值与流动性序列（只记数据）",
+     "text": "年末收盘价/PE/PB/股息率来自本地DuckDB实测；近120交易日日均成交额与换手率见指标表。beta=0.3983、相关系数0.3599（n=697，对沪深300），仅为客观计算，不含配置含义。",
+     "sources": [
+      "S-600036-MKT"
+     ],
+     "entity_ids": [
+      "co-cmb"
+     ],
+     "table": {
+      "headers": [
+       "年份",
+       "年末价",
+       "PE",
+       "PB",
+       "股息率%",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "37.58",
+         "10.5",
+         "1.6853",
+         "2.5013"
+        ],
+        "sources": [
+         "S-600036-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "43.95",
+         "12.0",
+         "1.7899",
+         "2.7304"
+        ],
+        "sources": [
+         "S-600036-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "48.71",
+         "10.7",
+         "1.7427",
+         "2.5724"
+        ],
+        "sources": [
+         "S-600036-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "37.26",
+         "7.1",
+         "1.1759",
+         "4.0848"
+        ],
+        "sources": [
+         "S-600036-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "27.82",
+         "4.8",
+         "0.7868",
+         "6.2473"
+        ],
+        "sources": [
+         "S-600036-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "39.3",
+         "6.8",
+         "0.9891",
+         "5.0178"
+        ],
+        "sources": [
+         "S-600036-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "42.1",
+         "7.1",
+         "0.9742",
+         "4.7506"
+        ],
+        "sources": [
+         "S-600036-MKT"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "44.0",
+         "7.3",
+         "0.9388",
+         "4.5818"
+        ],
+        "sources": [
+         "S-600036-MKT"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "section-control-600036",
+   "title": "控制链与关键人",
+   "kicker": "PEOPLE",
+   "intro": "董监高均为法定披露；个人维度不采隐私字段，敏感判断标candidate。",
+   "blocks": [
+    {
+     "title": "董事长与行长双源印证",
+     "text": "缪建民自2020-09-24起任董事长（非执行董事），任期至2028-06-24，任职资格获监管核准公告与快查/企查查一致（high）。王小青任执行董事、行长，任职资格2026-07-28获核准，与快查一致；企查查『本届任期』记为2025-06-25至今，口径不同，标candidate不合并。",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ],
+     "entity_ids": [
+      "p-person-600036-miaojianmin",
+      "p-person-600036-wangxiaoqing"
+     ]
+    },
+    {
+     "title": "高管直接持股与薪酬逐字引用",
+     "text": "王小青62,000股/0.0002%、钟德胜177,300股/0.0007%、彭家文221,900股/0.0009%、王颖230,000股/0.0009%、徐明杰200,000股/0.0008%、江朝阳144,300股/0.0006%，均为企查查聚合终值逐字引用，不自行穿透或换算；薪酬为快查转录年报口径。",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ],
+     "entity_ids": [
+      "p-person-600036-wangxiaoqing",
+      "p-person-600036-pengjiawen"
+     ]
+    },
+    {
+     "title": "最终受益人与隐私边界",
+     "text": "无持股>25%自然人，快查按人事财务控制人视同口径认定；个人风险维度因额度不足未取得（非无记录），标candidate。仅采公开披露与官方登记，未采集证件号、住址、私人电话/邮箱、家庭成员等隐私信息。",
+     "sources": [
+      "S-600036-PEN",
+      "S-PERSON-600036-KUAICHA"
+     ],
+     "entity_ids": [
+      "co-cmb",
+      "p-person-600036-miaojianmin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-events-600036",
+   "title": "资本运作与事件",
+   "kicker": "EVENTS",
+   "intro": "金融牌照子公司扩张与H股结算通道为资本运作主线。",
+   "blocks": [
+    {
+     "title": "招银金融资产150亿元设立",
+     "text": "2025-11新设招银金融资产投资有限公司，注册资本150亿元，招商银行100%持有，属非银行金融资产投资（AIC）平台，拓展债转股与股权投资能力。",
+     "sources": [
+      "S-600036-INV",
+      "S-600036-AR25"
+     ],
+     "entity_ids": [
+      "co-cmb-asset",
+      "co-cmb"
+     ]
+    },
+    {
+     "title": "四金融牌照与参股",
+     "text": "招银理财90%（55.6亿元）、招银金租100%（180亿元）、招商基金55%（13.1亿元）、招商信诺人寿50%（28亿元）、招联消金50%（100亿元）；另参股国家融资担保基金3.03%、英诺赛科2.99%（功率半导体）、丹东荣发17.86%。",
+     "sources": [
+      "S-600036-INV",
+      "S-600036-AR25"
+     ],
+     "entity_ids": [
+      "co-cmb-licai",
+      "co-cmb-lease",
+      "co-cmb-fund",
+      "co-cmb-xinnuo",
+      "co-cmb-xuelian"
+     ]
+    },
+    {
+     "title": "年报披露与治理事件",
+     "text": "2026-01-23业绩快报、2026-03-28年报摘要、2026-03-30年报全文与业绩发布会构成2025年度披露链；2026-07-28行长任职资格获核准，2026-09-30十大股东报告期。",
+     "sources": [
+      "S-600036-FAST",
+      "S-600036-SINA",
+      "S-600036-AR25",
+      "S-600036-HOLD"
+     ],
+     "entity_ids": [
+      "co-cmb"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-600036-1",
+   "question": "谁最终控制招商银行？为什么说招商局系持股26.32%而国资委穿透31.85%？",
+   "answer": "国务院国资委经招商局集团（持股90%）控制招商银行。招商局集团直接13.04%+经招商局金融控股13.28%=26.32%；快查穿透口径逐字为31.85%。两条口径并列，不将各层比例相乘还原。",
+   "why_it_matters": "决定战略、分红政策与估值锚：央企控股零售银行的经营目标兼具股东回报与金融稳定约束，流通盘结构与民企截然不同。",
+   "sources": [
+    "S-600036-PEN",
+    "S-600036-HOLD",
+    "S-600036-KUAICHA"
+   ],
+   "evidence": [
+    {
+     "text": "国资委→招商局90%→招行26.32%；快查穿透终值31.85%逐字引用。",
+     "sources": [
+      "S-600036-PEN",
+      "S-600036-HOLD",
+      "S-600036-KUAICHA"
+     ],
+     "entity_ids": [
+      "gov-sasac",
+      "co-zhaoshang-group",
+      "co-cmb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600036-2",
+   "question": "招行2025年营收几乎零增长，利润为何仍正增长？",
+   "answer": "2025营收3375.32亿元同比+0.01%，归母净利1501.81亿元同比+1.21%；利润总额1789.93亿元。年报与业绩发布会指向净利息收入韧性与财富管理/代销收入结构优化，零售AUM突破17万亿元。",
+   "why_it_matters": "零售银行的利润韧性来自资产负债结构与中收占比，而非单纯规模扩张；这是判断盈利质量的关键。",
+   "sources": [
+    "S-600036-AR25",
+    "S-600036-FAST",
+    "S-600036-CS"
+   ],
+   "evidence": [
+    {
+     "text": "营收3375.32亿/+0.01%，归母净利1501.81亿/+1.21%，AUM>17万亿。",
+     "sources": [
+      "S-600036-AR25",
+      "S-600036-FAST",
+      "S-600036-CS"
+     ],
+     "entity_ids": [
+      "co-cmb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600036-3",
+   "question": "招银金融资产150亿元平台是什么？",
+   "answer": "2025-11新设的招银金融资产投资有限公司，注册资本150亿元，招商银行100%持有，为非银行金融资产投资（AIC）平台，拓展债转股与股权投资。",
+   "why_it_matters": "反映银行系资本运作边界从信贷向股权投资延伸，影响风险资产口径与中收结构。",
+   "sources": [
+    "S-600036-INV",
+    "S-600036-AR25"
+   ],
+   "evidence": [
+    {
+     "text": "招银金融资产投资100%，150亿元，2025-11新设。",
+     "sources": [
+      "S-600036-INV",
+      "S-600036-AR25"
+     ],
+     "entity_ids": [
+      "co-cmb-asset"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600036-4",
+   "question": "高管持股0.0002%–0.0009%能否视为无持股？",
+   "answer": "不能。王小青62,000股/0.0002%等为企查查聚合终值逐字引用，持股比例极低但若与薪酬、任期并列看，说明管理层与股东利益绑定程度有限；风险维度因额度不足未取得（非无记录），标candidate。",
+   "why_it_matters": "管理层持股与激励结构是治理有效性的观察窗口，但极低比例不应被误读为零或作为买卖依据。",
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC"
+   ],
+   "evidence": [
+    {
+     "text": "六名高管持股0.0002%–0.0009%，逐字引用企查查聚合终值。",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ],
+     "entity_ids": [
+      "p-person-600036-wangxiaoqing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600036-5",
+   "question": "港交所23.30%是否意味着外资控制？",
+   "answer": "不是。香港中央结算代理人18.07%与香港中央结算5.21%为H股与陆股通名义持有人，CCASS下层个人持仓不公开；最终受益人仍为国资委，控制权稳定在招商局系。",
+   "why_it_matters": "区分名义持有人与最终受益人，避免把结算通道误读为控制权变更。",
+   "sources": [
+    "S-600036-HOLD",
+    "S-600036-PEN"
+   ],
+   "evidence": [
+    {
+     "text": "港结算代理人18.07%+港结算5.21%=23.30%，为通道口径。",
+     "sources": [
+      "S-600036-HOLD",
+      "S-600036-PEN"
+     ],
+     "entity_ids": [
+      "inv-hkscc-cmb",
+      "inv-hkex-cmb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600036-6",
+   "question": "四张金融牌照如何协同？",
+   "answer": "招银理财90%、招银金租100%、招商基金55%、招联消金50%，叠加招银金融资产100%，形成理财/租赁/公募/消金/AIC全牌照；另参股国家融资担保基金3.03%、英诺赛科2.99%。",
+   "why_it_matters": "全牌照决定财富管理中收来源多元性，也决定跨业态风险传导路径。",
+   "sources": [
+    "S-600036-INV",
+    "S-600036-AR25"
+   ],
+   "evidence": [
+    {
+     "text": "四牌照+AIC+参股，逐项持股来自快查对外投资。",
+     "sources": [
+      "S-600036-INV",
+      "S-600036-AR25"
+     ],
+     "entity_ids": [
+      "co-cmb-licai",
+      "co-cmb-lease",
+      "co-cmb-fund",
+      "co-cmb-xuelian"
+     ]
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-600036-1",
+   "title": "招商局系控制链档案",
+   "intro": "从国资委到招商局集团、金融控股与上市银行的逐层终值，口径并列。",
+   "entity_ids": [
+    "gov-sasac",
+    "co-zhaoshang-group",
+    "co-zs-finance",
+    "co-cmb"
+   ],
+   "source_ids": [
+    "S-600036-PEN",
+    "S-600036-HOLD",
+    "S-600036-KUAICHA"
+   ],
+   "blocks": [
+    {
+     "title": "控制链",
+     "text": "国资委→招商局集团90%→招商银行26.32%（直接13.04%+金控13.28%）；快查穿透31.85%逐字引用，不相乘。",
+     "sources": [
+      "S-600036-PEN",
+      "S-600036-KUAICHA"
+     ]
+    },
+    {
+     "title": "十大股东",
+     "text": "招商局轮船13.04%、招商局金控13.28%、港结算代理人18.07%、港结算5.21%、中远海运系9.07%。",
+     "sources": [
+      "S-600036-HOLD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-600036-2",
+   "title": "零售银行财务与牌照档案",
+   "intro": "营收利润、零售AUM与四张金融牌照。",
+   "entity_ids": [
+    "co-cmb",
+    "co-cmb-asset",
+    "co-cmb-licai"
+   ],
+   "source_ids": [
+    "S-600036-AR25",
+    "S-600036-FAST",
+    "S-600036-INV"
+   ],
+   "blocks": [
+    {
+     "title": "2025财务",
+     "text": "营收3375.32亿元、归母净利1501.81亿元、利润总额1789.93亿元；零售AUM突破17万亿元。",
+     "sources": [
+      "S-600036-AR25",
+      "S-600036-FAST"
+     ]
+    },
+    {
+     "title": "牌照布局",
+     "text": "招银金融资产100%（150亿）、招银理财90%、招银金租100%、招商基金55%、招联消金50%。",
+     "sources": [
+      "S-600036-INV"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-600036-3",
+   "title": "关键人与披露事件档案",
+   "intro": "董监高法定披露与年度披露链。",
+   "entity_ids": [
+    "co-cmb",
+    "p-person-600036-miaojianmin"
+   ],
+   "source_ids": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC",
+    "S-600036-SINA"
+   ],
+   "blocks": [
+    {
+     "title": "任职",
+     "text": "缪建民2020-09-24起任董事长；王小青行长任职资格2026-07-28获核准，任期口径差异标candidate。",
+     "sources": [
+      "S-PERSON-600036-KUAICHA",
+      "S-PERSON-600036-QCC"
+     ]
+    },
+    {
+     "title": "披露链",
+     "text": "2026-01-23业绩快报→03-28年报摘要→03-30年报全文与业绩发布会。",
+     "sources": [
+      "S-600036-FAST",
+      "S-600036-SINA",
+      "S-600036-AR25"
+     ]
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1996-07-01",
+   "title": "招商银行A股上市",
+   "text": "在上海证券交易所主板上市，代码600036。",
+   "sources": [
+    "S-600036-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ]
+  },
+  {
+   "date": "2006-09-22",
+   "title": "招商银行H股上市",
+   "text": "在香港联交所上市，形成A+H两地上市格局。",
+   "sources": [
+    "S-600036-HOLD",
+    "S-600036-AR25"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ]
+  },
+  {
+   "date": "2020-09-24",
+   "title": "缪建民任董事长",
+   "text": "任职资格获监管核准，快查与公告一致。",
+   "sources": [
+    "S-PERSON-600036-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ]
+  },
+  {
+   "date": "2025-11-01",
+   "title": "招银金融资产投资设立",
+   "text": "注册资本150亿元，招商银行100%持有。",
+   "sources": [
+    "S-600036-INV"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ]
+  },
+  {
+   "date": "2026-01-23",
+   "title": "披露2025年度业绩快报",
+   "text": "营收3375.32亿元，利润总额1789.93亿元。",
+   "sources": [
+    "S-600036-FAST"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ]
+  },
+  {
+   "date": "2026-03-28",
+   "title": "披露2025年度报告摘要",
+   "text": "主要会计数据与快报一致。",
+   "sources": [
+    "S-600036-SINA"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ]
+  },
+  {
+   "date": "2026-03-30",
+   "title": "披露2025年度报告全文",
+   "text": "零售AUM突破17万亿元。",
+   "sources": [
+    "S-600036-AR25"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ]
+  },
+  {
+   "date": "2026-03-30",
+   "title": "召开2025年度业绩发布会",
+   "text": "提出加快转型应对低利率挑战。",
+   "sources": [
+    "S-600036-CS"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ]
+  },
+  {
+   "date": "2026-07-28",
+   "title": "王小青行长任职资格获核准",
+   "text": "与快查口径一致；企查查届期口径差异标candidate。",
+   "sources": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "十大股东报告期",
+   "text": "招商局系26.32%、港交所通道23.30%、中远海运9.07%。",
+   "sources": [
+    "S-600036-HOLD"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "title": "本档案证据补深",
+   "text": "按雅戈尔级证据标准补齐sources/fields/claims/archives等。",
+   "sources": [
+    "S-600036-KUAICHA",
+    "S-600036-MKT"
+   ],
+   "entity_ids": [
+    "co-cmb"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim-600036-1",
+   "text": "招商银行2025年营业收入3375.32亿元（同比+0.01%）、归母净利润1501.81亿元（同比+1.21%），零售AUM突破17万亿元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-cmb"
+   ],
+   "source_ids": [
+    "S-600036-AR25",
+    "S-600036-WSCN",
+    "S-600036-SINA"
+   ],
+   "locator": "年报主要会计数据/业绩快报",
+   "published_at": "2026-03-30",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600036-AR25",
+     "locator": "2025年度报告主要会计数据",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600036-00"
+    },
+    {
+     "source_id": "S-600036-WSCN",
+     "locator": "年报解读正文",
+     "published_at": "2026-03-27",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600036-02"
+    }
+   ]
+  },
+  {
+   "id": "claim-600036-2",
+   "text": "招商局集团合计持有招商银行26.32%，国务院国资委经招商局集团90%穿透口径31.85%；中远海运9.07%。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-cmb",
+    "co-zhaoshang-group",
+    "co-zs-finance"
+   ],
+   "source_ids": [
+    "S-600036-PEN",
+    "S-600036-HOLD",
+    "S-600036-KUAICHA"
+   ],
+   "locator": "穿透股东/十大股东",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600036-PEN",
+     "locator": "穿透终值",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600036-05"
+    },
+    {
+     "source_id": "S-600036-HOLD",
+     "locator": "十大股东报告期",
+     "published_at": "2026-09-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600036-06"
+    }
+   ]
+  },
+  {
+   "id": "claim-600036-3",
+   "text": "2025-11新设招银金融资产投资有限公司，注册资本150亿元，招商银行100%持有。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-cmb-asset",
+    "co-cmb"
+   ],
+   "source_ids": [
+    "S-600036-INV",
+    "S-600036-AR25"
+   ],
+   "locator": "对外投资/年报",
+   "published_at": "2026-03-30",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600036-INV",
+     "locator": "对外投资明细",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600036-07"
+    },
+    {
+     "source_id": "S-600036-AR25",
+     "locator": "年度报告",
+     "published_at": "2026-03-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600036-00"
+    }
+   ]
+  },
+  {
+   "id": "claim-600036-4",
+   "text": "董事长缪建民自2020-09-24任职、行长王小青任职资格2026-07-28获核准，高管持股为企查查聚合终值逐字引用。",
+   "kind": "fact",
+   "entity_ids": [
+    "p-person-600036-miaojianmin",
+    "p-person-600036-wangxiaoqing"
+   ],
+   "source_ids": [
+    "S-PERSON-600036-KUAICHA",
+    "S-PERSON-600036-QCC"
+   ],
+   "locator": "董监高法定披露",
+   "published_at": "2026-07-28",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-PERSON-600036-KUAICHA",
+     "locator": "董监高表",
+     "published_at": "2026-07-28",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600036-11"
+    },
+    {
+     "source_id": "S-PERSON-600036-QCC",
+     "locator": "主要人员",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600036-12"
+    }
+   ]
+  },
+  {
+   "id": "claim-600036-5",
+   "text": "8年序列、流动性与beta（0.3983，相关系数0.3599，n=697）为本地行情库实测计算结果。",
+   "kind": "analysis",
+   "entity_ids": [
+    "co-cmb"
+   ],
+   "source_ids": [
+    "S-600036-MKT"
+   ],
+   "locator": "daily_bars/valuation_daily/index_bars",
+   "published_at": "2026-12-06",
+   "effective_at": null,
+   "as_of": "2026-11-20",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600036-MKT",
+     "locator": "回归窗口",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600036-09"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-600036-00",
+   "source_id": "S-600036-AR25",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-01",
+   "source_id": "S-600036-FAST",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-02",
+   "source_id": "S-600036-WSCN",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-03",
+   "source_id": "S-600036-SINA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-04",
+   "source_id": "S-600036-CS",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-05",
+   "source_id": "S-600036-PEN",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-06",
+   "source_id": "S-600036-HOLD",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-07",
+   "source_id": "S-600036-INV",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-08",
+   "source_id": "S-600036-GRP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-09",
+   "source_id": "S-600036-MKT",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-10",
+   "source_id": "S-600036-KUAICHA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-11",
+   "source_id": "S-PERSON-600036-KUAICHA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600036-12",
+   "source_id": "S-PERSON-600036-QCC",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025营业收入",
+   "value": "3375.32亿元",
+   "detail": "2025年年报，同比+0.01%，与业绩快报一致",
+   "sources": [
+    "S-600036-AR25",
+    "S-600036-WSCN"
+   ]
+  },
+  {
+   "label": "2025归母净利润",
+   "value": "1501.81亿元",
+   "detail": "2025年年报，同比+1.21%",
+   "sources": [
+    "S-600036-AR25",
+    "S-600036-WSCN"
+   ]
+  },
+  {
+   "label": "控制人/大股东口径",
+   "value": "招商局集团26.32%",
+   "detail": "直接13.04%+招商局金控13.28%；国资委穿透31.85%（快查口径逐字）",
+   "sources": [
+    "S-600036-PEN",
+    "S-600036-HOLD"
+   ]
+  },
+  {
+   "label": "8年股价区间",
+   "value": "27.82–48.71元",
+   "detail": "年末收盘价，2019-2026，n=8；只记数据不预测",
+   "sources": [
+    "S-600036-MKT"
+   ]
+  },
+  {
+   "label": "最新年末PE(TTM)",
+   "value": "7.3",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-600036-MKT"
+   ]
+  },
+  {
+   "label": "最新年末PB",
+   "value": "0.9388",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-600036-MKT"
+   ]
+  },
+  {
+   "label": "最新年末股息率",
+   "value": "4.5818%",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-600036-MKT"
+   ]
+  },
+  {
+   "label": "日均成交额",
+   "value": "34.41亿元",
+   "detail": "近120个交易日，截至2026-11-20",
+   "sources": [
+    "S-600036-MKT"
+   ]
+  },
+  {
+   "label": "日均换手率",
+   "value": "0.419%",
+   "detail": "近120个交易日，截至2026-11-20",
+   "sources": [
+    "S-600036-MKT"
+   ]
+  },
+  {
+   "label": "流通市值",
+   "value": "9077.0亿元",
+   "detail": "近120交易日峰值口径，截至2026-11-20",
+   "sources": [
+    "S-600036-MKT"
+   ]
+  },
+  {
+   "label": "beta(对沪深300)",
+   "value": "0.3983",
+   "detail": "日收益回归，2024-01-01至2026-11-20 vs SH000300，n=697；相关系数0.3599",
+   "sources": [
+    "S-600036-MKT"
+   ]
+  },
+  {
+   "label": "相关系数",
+   "value": "0.3599",
+   "detail": "与沪深300日收益相关系数，同上窗口",
+   "sources": [
+    "S-600036-MKT"
+   ]
+  },
+  {
+   "label": "零售客户AUM",
+   "value": "17万亿元",
+   "detail": "2025年末管理零售客户总资产，突破17万亿",
+   "sources": [
+    "S-600036-AR25",
+    "S-600036-WSCN"
+   ]
+  },
+  {
+   "label": "四金融牌照",
+   "value": "理财/金租/基金/消金",
+   "detail": "招银理财90%、招银金租100%、招商基金55%、招联消金50%",
+   "sources": [
+    "S-600036-INV",
+    "S-600036-AR25"
+   ]
+  }
+ ]
 }

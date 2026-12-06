@@ -4,7 +4,7 @@
   "title": "三峡能源 完整资本网络调查",
   "subtitle": "资本网络穿透调查（ETF成分扩散）",
   "root_id": "co-tgn",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "三峡集团53.62%控股(国务院国资委56.27%穿透)+电建集团2.93%；全国新能源项目公司矩阵524条(风光储/海洋能/海水淡化)。",
   "core_ids": [
    "co-tgn",
@@ -302,6 +302,431 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-600905-zhuchengjun",
+   "name": "朱承军",
+   "role": "董事长,非独立董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长,非独立董事",
+     "sources": [
+      "S-PERSON-600905-QCC",
+      "S-PERSON-600905-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-07-18 至今",
+     "sources": [
+      "S-PERSON-600905-QCC",
+      "S-PERSON-600905-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "税前报酬(天眼查聚合，单源candidate)",
+     "value": "112.4万元（天眼查2026-01-16更新聚合值，未经年报正文复核，candidate）",
+     "sources": [
+      "S-PERSON-600905-WEB"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：董事长,非独立董事；本届任期 2024-07-18 至今。",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "任职交叉核验",
+     "text": "网易财经2024-07-18报道其经第二届董事会第25次会议选举为董事长，兼战略与可持续发展委员会主任委员；天眼查显示任期2024-07-18至2029-01-15，起始日与企查查一致。",
+     "sources": [
+      "S-PERSON-600905-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600905-QCC",
+    "S-PERSON-600905-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长,非独立董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600905-liuzi",
+   "name": "刘姿",
+   "role": "非独立董事,总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非独立董事,总经理",
+     "sources": [
+      "S-PERSON-600905-QCC",
+      "S-PERSON-600905-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-04-08 至今",
+     "sources": [
+      "S-PERSON-600905-QCC",
+      "S-PERSON-600905-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "123,300 股，持股比例 0.0004%",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：非独立董事,总经理；本届任期 2025-04-08 至今。",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "任职交叉核验",
+     "text": "新浪财经2025-04-09载董事会决议聘任刘姿为总经理，任期2025-04-08至2025-08-23；上交所披露文件显示2025-04-08第二届董事会第三十五次会议聘任，起始日与企查查一致。",
+     "sources": [
+      "S-PERSON-600905-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600905-QCC",
+    "S-PERSON-600905-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事,总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600905-wangzhongliang",
+   "name": "王忠亮",
+   "role": "副总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总经理",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-01-26 至今",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "103,400 股，持股比例 0.0004%",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副总经理；本届任期 2025-01-26 至今。",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600905-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600905-lvpengyuan",
+   "name": "吕鹏远",
+   "role": "副总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总经理",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2021-08-06 至今",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "123,300 股，持股比例 0.0004%",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副总经理；本届任期 2021-08-06 至今。",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600905-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600905-yangliying",
+   "name": "杨丽迎",
+   "role": "董事会秘书,总法律顾问,首席合规官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书,总法律顾问,首席合规官",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-04-28 至今",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "52,700 股，持股比例 0.0002%",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：董事会秘书,总法律顾问,首席合规官；本届任期 2025-04-28 至今。",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600905-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书,总法律顾问,首席合规官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600905-zhaozenghai",
+   "name": "赵增海",
+   "role": "非独立董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非独立董事",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2022-08-24 至今",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：非独立董事；本届任期 2022-08-24 至今。",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600905-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600905-yangqinghua",
+   "name": "杨庆华",
+   "role": "总会计师",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总会计师",
+     "sources": [
+      "S-PERSON-600905-QCC",
+      "S-PERSON-600905-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-12-09 至今",
+     "sources": [
+      "S-PERSON-600905-QCC",
+      "S-PERSON-600905-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "label": "薪酬",
+     "value": "未取得——年报董监高报酬表未在本轮解析，缺口",
+     "sources": [
+      "S-PERSON-600905-CNINFO"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：总会计师；本届任期 2024-12-09 至今。",
+     "sources": [
+      "S-PERSON-600905-QCC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "任职交叉核验",
+     "text": "搜狐转载2026年三季报显示公司负责人朱承军、主管会计工作负责人杨庆华；爱企查主要人员列其为财务负责人，与企查查总会计师职务相符。",
+     "sources": [
+      "S-PERSON-600905-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600905-QCC",
+    "S-PERSON-600905-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "总会计师；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -584,6 +1009,80 @@
    "sources": [
     "S-600905-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-600905-p-person-600905-zhuchengjun",
+   "from": "p-person-600905-zhuchengjun",
+   "to": "co-tgn",
+   "type": "employment",
+   "label": "朱承军·董事长,非独立董事",
+   "text": "朱承军任co-tgn董事长,非独立董事（公开披露/官方登记）。 任期口径：2024-07-18 至今。",
+   "date": "2024-07-18",
+   "sources": [
+    "S-PERSON-600905-QCC",
+    "S-PERSON-600905-WEB"
+   ]
+  },
+  {
+   "id": "r-person-600905-p-person-600905-liuzi",
+   "from": "p-person-600905-liuzi",
+   "to": "co-tgn",
+   "type": "employment",
+   "label": "刘姿·非独立董事,总经理",
+   "text": "刘姿任co-tgn非独立董事,总经理（公开披露/官方登记）。 任期口径：2025-04-08 至今。",
+   "date": "2025-04-08",
+   "sources": [
+    "S-PERSON-600905-QCC",
+    "S-PERSON-600905-WEB"
+   ]
+  },
+  {
+   "id": "r-person-600905-p-person-600905-wangzhongliang",
+   "from": "p-person-600905-wangzhongliang",
+   "to": "co-tgn",
+   "type": "employment",
+   "label": "王忠亮·副总经理",
+   "text": "王忠亮任co-tgn副总经理（公开披露/官方登记）。 任期口径：2025-01-26 至今。",
+   "date": "2025-01-26",
+   "sources": [
+    "S-PERSON-600905-QCC"
+   ]
+  },
+  {
+   "id": "r-person-600905-p-person-600905-lvpengyuan",
+   "from": "p-person-600905-lvpengyuan",
+   "to": "co-tgn",
+   "type": "employment",
+   "label": "吕鹏远·副总经理",
+   "text": "吕鹏远任co-tgn副总经理（公开披露/官方登记）。 任期口径：2021-08-06 至今。",
+   "date": "2021-08-06",
+   "sources": [
+    "S-PERSON-600905-QCC"
+   ]
+  },
+  {
+   "id": "r-person-600905-p-person-600905-yangliying",
+   "from": "p-person-600905-yangliying",
+   "to": "co-tgn",
+   "type": "employment",
+   "label": "杨丽迎·董事会秘书,总法律顾问,首席合规官",
+   "text": "杨丽迎任co-tgn董事会秘书,总法律顾问,首席合规官（公开披露/官方登记）。 任期口径：2025-04-28 至今。",
+   "date": "2025-04-28",
+   "sources": [
+    "S-PERSON-600905-QCC"
+   ]
+  },
+  {
+   "id": "r-person-600905-p-person-600905-zhaozenghai",
+   "from": "p-person-600905-zhaozenghai",
+   "to": "co-tgn",
+   "type": "employment",
+   "label": "赵增海·非独立董事",
+   "text": "赵增海任co-tgn非独立董事（公开披露/官方登记）。 任期口径：2022-08-24 至今。",
+   "date": "2022-08-24",
+   "sources": [
+    "S-PERSON-600905-QCC"
+   ]
   }
  ],
  "sources": [
@@ -593,6 +1092,27 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-600905-QCC",
+   "title": "企查查主要人员/实控人/股东（工商登记，T+0）",
+   "url": "#source-PERSON-600905-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600905-WEB",
+   "title": "联网检索：公司公告/年报/权威媒体（任职交叉核验）",
+   "url": "#source-PERSON-600905-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600905-CNINFO",
+   "title": "巨潮资讯网：三峡能源2025年年度报告（2026-04-29，PDF索引）",
+   "url": "#source-PERSON-600905-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -623,6 +1143,74 @@
     "co-tgn-rudong",
     "co-tgn-liaoning"
    ]
+  },
+  {
+   "id": "f-person-600905-1",
+   "title": "中国三峡新能源(集团)股份有限公司 董监高名单与直接持股（企查查工商登记）",
+   "text": "企查查列示14名主要人员，本档建档7人：朱承军、刘姿、王忠亮、吕鹏远、杨丽迎、赵增海、杨庆华。其中4人直接持股（刘姿123,300股/0.0004%、王忠亮103,400股/0.0004%、吕鹏远123,300股/0.0004%、杨丽迎52,700股/0.0002%），逐字引用企查查原值，未自算穿透比例。",
+   "sources": [
+    "S-PERSON-600905-QCC"
+   ],
+   "entity_ids": [
+    "p-person-600905-zhuchengjun",
+    "p-person-600905-liuzi",
+    "p-person-600905-wangzhongliang",
+    "p-person-600905-lvpengyuan",
+    "p-person-600905-yangliying",
+    "p-person-600905-zhaozenghai",
+    "p-person-600905-yangqinghua"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600905-2",
+   "title": "关键任职第二源交叉核验",
+   "text": "朱承军董事长起始日2024-07-18（企查查=天眼查/网易财经）、刘姿总经理聘任日2025-04-08（企查查=上交所公告/新浪财经）、杨庆华主管会计工作负责人（企查查=2026三季报/爱企查）两源一致，标 high。巨潮已取得2025年年报PDF索引，正文董监高报酬表未在本轮解析。",
+   "sources": [
+    "S-PERSON-600905-QCC",
+    "S-PERSON-600905-WEB",
+    "S-PERSON-600905-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-600905-zhuchengjun",
+    "p-person-600905-liuzi",
+    "p-person-600905-wangzhongliang",
+    "p-person-600905-lvpengyuan",
+    "p-person-600905-yangliying",
+    "p-person-600905-zhaozenghai",
+    "p-person-600905-yangqinghua"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600905-3",
+   "title": "个人风险与薪酬维度缺口（candidate）",
+   "text": "爱企查体验金耗尽，个人风险/关联接口不可用：所有人员风险字段为「接口额度不足未取得（非无记录），candidate」，不得解读为无风险记录。moomoo 高管接口对 A 股码不可用；年报董监高报酬表未在本轮解析，薪酬维度为缺口，不编造。",
+   "sources": [
+    "S-PERSON-600905-QCC"
+   ],
+   "entity_ids": [
+    "p-person-600905-zhuchengjun",
+    "p-person-600905-liuzi",
+    "p-person-600905-wangzhongliang",
+    "p-person-600905-lvpengyuan",
+    "p-person-600905-yangliying",
+    "p-person-600905-zhaozenghai",
+    "p-person-600905-yangqinghua"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-600905",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-600905-QCC"
+   ],
+   "entity_ids": [
+    "co-tgn"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

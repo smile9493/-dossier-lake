@@ -4,7 +4,7 @@
   "title": "兴业银行 完整资本网络调查",
   "subtitle": "资本网络穿透调查（ETF成分股·华宝银行ETF权重10.97%）",
   "root_id": "co-cib",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "snapshot_at": "2026-12-04",
   "summary": "无控股股东/无实控人；福建省财政厅+福建金投合并20.57%为第一大股东，人保8.27%+烟草9.71%+险资约14.4%多方制衡；六家金融子公司成七牌照集团，参股九江银行10.34%且2026-11终止认购定增。",
   "core_ids": [
@@ -478,6 +478,348 @@
    "fields": [],
    "facts": [],
    "short_name": "福建港口集团"
+  },
+  {
+   "id": "p-person-601166-lvjiajin",
+   "name": "吕家进",
+   "role": "董事长,非独立董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长,非独立董事",
+     "sources": [
+      "S-PERSON-601166-QCC",
+      "S-PERSON-601166-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2021-07-26 至今",
+     "sources": [
+      "S-PERSON-601166-QCC",
+      "S-PERSON-601166-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "出生/学历(公开简历，单源candidate)",
+     "value": "1968年9月生，博士研究生，正高级经济师，享受国务院政府特殊津贴（新浪财经F10，candidate）",
+     "sources": [
+      "S-PERSON-601166-WEB"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：董事长,非独立董事；本届任期 2021-07-26 至今。",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "任职交叉核验",
+     "text": "兴业银行公告（每日经济新闻/界面新闻转载）：银保监会核准其董事、董事长任职资格，自2021-07-26起就任，与企查查起始日完全一致。",
+     "sources": [
+      "S-PERSON-601166-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601166-QCC",
+    "S-PERSON-601166-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长,非独立董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601166-chenxinjian",
+   "name": "陈信健",
+   "role": "副董事长,非独立董事,行长,首席合规官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长,非独立董事,行长,首席合规官",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-10-11 至今",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "150,000 股，持股比例 0.0007%",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副董事长,非独立董事,行长,首席合规官；本届任期 2023-10-11 至今。",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长,非独立董事,行长,首席合规官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601166-sunxiongpeng",
+   "name": "孙雄鹏",
+   "role": "非独立董事,首席合规官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非独立董事,首席合规官",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-20 至今",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "100,000 股，持股比例 0.0005%",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：非独立董事,首席合规官；本届任期 2024-06-20 至今。",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事,首席合规官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601166-zhangmin",
+   "name": "张旻",
+   "role": "副行长",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副行长",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-02-14 至今",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "140,000 股，持股比例 0.0007%",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副行长；本届任期 2023-02-14 至今。",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副行长；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601166-laifurong",
+   "name": "赖富荣",
+   "role": "首席风险官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "首席风险官",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-12-06 至今",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "100,000 股，持股比例 0.0005%",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：首席风险官；本届任期 2024-12-06 至今。",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "首席风险官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601166-xiaweichun",
+   "name": "夏维淳",
+   "role": "董事会秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-03-28 至今",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：董事会秘书；本届任期 2024-03-28 至今。",
+     "sources": [
+      "S-PERSON-601166-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -851,6 +1193,67 @@
     "S-601166-2025H1",
     "S-601166-NEWS"
    ]
+  },
+  {
+   "id": "r-person-601166-p-person-601166-lvjiajin",
+   "from": "p-person-601166-lvjiajin",
+   "to": "co-cib",
+   "type": "employment",
+   "label": "吕家进·董事长,非独立董事",
+   "text": "吕家进任co-cib董事长,非独立董事（公开披露/官方登记）。 任期口径：2021-07-26 至今。",
+   "date": "2021-07-26",
+   "sources": [
+    "S-PERSON-601166-QCC",
+    "S-PERSON-601166-WEB"
+   ]
+  },
+  {
+   "id": "r-person-601166-p-person-601166-chenxinjian",
+   "from": "p-person-601166-chenxinjian",
+   "to": "co-cib",
+   "type": "employment",
+   "label": "陈信健·副董事长,非独立董事,行长,首席合规官",
+   "text": "陈信健任co-cib副董事长,非独立董事,行长,首席合规官（公开披露/官方登记）。 任期口径：2023-10-11 至今。",
+   "date": "2023-10-11",
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601166-p-person-601166-sunxiongpeng",
+   "from": "p-person-601166-sunxiongpeng",
+   "to": "co-cib",
+   "type": "employment",
+   "label": "孙雄鹏·非独立董事,首席合规官",
+   "text": "孙雄鹏任co-cib非独立董事,首席合规官（公开披露/官方登记）。 任期口径：2024-06-20 至今。",
+   "date": "2024-06-20",
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601166-p-person-601166-laifurong",
+   "from": "p-person-601166-laifurong",
+   "to": "co-cib",
+   "type": "employment",
+   "label": "赖富荣·首席风险官",
+   "text": "赖富荣任co-cib首席风险官（公开披露/官方登记）。 任期口径：2024-12-06 至今。",
+   "date": "2024-12-06",
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601166-p-person-601166-xiaweichun",
+   "from": "p-person-601166-xiaweichun",
+   "to": "co-cib",
+   "type": "employment",
+   "label": "夏维淳·董事会秘书",
+   "text": "夏维淳任co-cib董事会秘书（公开披露/官方登记）。 任期口径：2024-03-28 至今。",
+   "date": "2024-03-28",
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ]
   }
  ],
  "sources": [
@@ -931,6 +1334,27 @@
    "observed_at": "2026-12-04",
    "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
    "locator": ""
+  },
+  {
+   "id": "S-PERSON-601166-QCC",
+   "title": "企查查主要人员/实控人/股东（工商登记，T+0）",
+   "url": "#source-PERSON-601166-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601166-WEB",
+   "title": "联网检索：公司公告/年报/权威媒体（任职交叉核验）",
+   "url": "#source-PERSON-601166-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601166-CNINFO",
+   "title": "巨潮资讯网：兴业银行2025年年度报告（2026-03-26，PDF索引）",
+   "url": "#source-PERSON-601166-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -1010,6 +1434,71 @@
    "entity_ids": [
     "co-cib"
    ]
+  },
+  {
+   "id": "f-person-601166-1",
+   "title": "兴业银行股份有限公司 董监高名单与直接持股（企查查工商登记）",
+   "text": "企查查列示24名主要人员，本档建档6人：吕家进、陈信健、孙雄鹏、张旻、赖富荣、夏维淳。4人直接持股（陈信健150,000股/0.0007%、孙雄鹏100,000股/0.0005%、张旻140,000股/0.0007%、赖富荣100,000股/0.0005%），逐字引用企查查，未自算穿透。",
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ],
+   "entity_ids": [
+    "p-person-601166-lvjiajin",
+    "p-person-601166-chenxinjian",
+    "p-person-601166-sunxiongpeng",
+    "p-person-601166-zhangmin",
+    "p-person-601166-laifurong",
+    "p-person-601166-xiaweichun"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601166-2",
+   "title": "关键任职第二源交叉核验",
+   "text": "吕家进董事长就任日2021-07-26经企查查与兴业银行公告（银保监会任职资格核准，每日经济新闻/界面转载）两源一致，标 high。巨潮已取得2025年年报PDF索引，正文董监高报酬表未在本轮解析。",
+   "sources": [
+    "S-PERSON-601166-QCC",
+    "S-PERSON-601166-WEB",
+    "S-PERSON-601166-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-601166-lvjiajin",
+    "p-person-601166-chenxinjian",
+    "p-person-601166-sunxiongpeng",
+    "p-person-601166-zhangmin",
+    "p-person-601166-laifurong",
+    "p-person-601166-xiaweichun"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601166-3",
+   "title": "个人风险与薪酬维度缺口（candidate）",
+   "text": "爱企查体验金耗尽，个人风险/关联接口不可用：所有人员风险字段为「接口额度不足未取得（非无记录），candidate」，不得解读为无风险记录。moomoo 高管接口对 A 股码不可用；年报董监高报酬表未在本轮解析，薪酬维度为缺口，不编造。",
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ],
+   "entity_ids": [
+    "p-person-601166-lvjiajin",
+    "p-person-601166-chenxinjian",
+    "p-person-601166-sunxiongpeng",
+    "p-person-601166-zhangmin",
+    "p-person-601166-laifurong",
+    "p-person-601166-xiaweichun"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-601166",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-601166-QCC"
+   ],
+   "entity_ids": [
+    "co-cib"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

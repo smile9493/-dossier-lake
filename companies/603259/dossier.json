@@ -4,7 +4,7 @@
   "title": "药明康德 完整资本网络调查",
   "subtitle": "资本网络穿透调查（ETF成分扩散）",
   "root_id": "co-wuxi",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "李革经多层BVI/开曼主体(G&C I-VIII)穿透约5.98%+员工平台(韦熙4.06%/晓钟3.31%)；研发矩阵上海145亿+苏州10.5亿+天津8亿+生基CGT 6亿。",
   "core_ids": [
    "co-wuxi",
@@ -42,10 +42,85 @@
    "summary": "创始人/实控人,经多层BVI/开曼主体穿透约5.98%+4.37%+4.19%+3.07%",
    "aliases": [],
    "sources": [
-    "S-603259-KUAICHA"
+    "S-603259-KUAICHA",
+    "S-PERSON-603259-AQC",
+    "S-PERSON-603259-CNINFO",
+    "S-PERSON-603259-MOOMOO",
+    "S-PERSON-603259-QCC",
+    "S-PERSON-603259-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "董事长、执行董事、总裁（CEO），2017-03-01至今（企查查）；aqc工商登记为法定代表人/经理（personName须写『GE LI(李革)』，写『李革』未命中）；moomoo列Chairman/Director/President/CEO，起始2017-03-01（三源一致）",
+     "sources": [
+      "S-PERSON-603259-QCC",
+      "S-PERSON-603259-AQC",
+      "S-PERSON-603259-MOOMOO"
+     ]
+    },
+    {
+     "label": "实际控制人持股",
+     "value": "总持股比例0.3719%（企查查服务端聚合终值，逐字引用）；企查查同列共同实际控制人刘晓钟0.5155%、张朝晖0.4813%",
+     "sources": [
+      "S-PERSON-603259-QCC"
+     ]
+    },
+    {
+     "label": "直接持股与变动",
+     "value": "企查查主要人员表持股数为空、moomoo shares=null（未披露直接持股）；媒体2026-01报道实控人（李革、张朝晖、刘晓钟）控制的18家股东主体合计持股由543,364,675股(18.211%)降至483,689,532股，减持约2%（媒体口径，candidate，未逐字核对公告原文）",
+     "sources": [
+      "S-PERSON-603259-QCC",
+      "S-PERSON-603259-MOOMOO",
+      "S-PERSON-603259-WEB"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "39,980,000 CNY（moomoo高管数据，单源candidate；cninfo确认2025年报2026-03-23披露，未逐页核对报酬表）",
+     "sources": [
+      "S-PERSON-603259-MOOMOO",
+      "S-PERSON-603259-CNINFO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1967年1月生，博士，美国国籍并已取得中国外国人永久居留证；北京大学化学学士、哥伦比亚大学有机化学博士；1993-2000年Pharmacopeia Inc.创始科学家/研究总监；2000年起任公司（含前身）董事长/总裁/CEO；兼任药明生物(2269.HK)董事长/非执行董事（moomoo单源candidate；新浪财经高管页交叉印证1967年1月生、美国国籍、永居证、北大+哥大、Pharmacopeia履历）",
+     "sources": [
+      "S-PERSON-603259-MOOMOO",
+      "S-PERSON-603259-WEB"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联3家（药明康德法定代表人/经理、上海群云投资100%、常州合全贸易已注销）、对外投资73条（含上海厚玥投资84.05%、上海厚菱投资80.16%、上海厚尧投资72.57%，以及间接持有上海药明康德0.37%等大量体系内主体）",
+     "sources": [
+      "S-PERSON-603259-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）",
+     "sources": [
+      "S-PERSON-603259-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、执行董事、总裁（首席执行官）、共同实际控制人",
+   "career": [
+    {
+     "date": "2017-03-01",
+     "title": "董事长、总裁、CEO",
+     "text": "企查查本届任期与moomoo起始日一致（2017-03-01），aqc工商登记为法定代表人/经理，三源一致；1993-2000年任职Pharmacopeia，2000年起执掌公司，并兼任药明生物(2269.HK)董事长。",
+     "sources": [
+      "S-PERSON-603259-QCC",
+      "S-PERSON-603259-MOOMOO",
+      "S-PERSON-603259-AQC",
+      "S-PERSON-603259-WEB"
+     ]
+    }
+   ]
   },
   {
    "id": "co-gc-iv",
@@ -318,6 +393,226 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-603259-yangqing",
+   "name": "杨青",
+   "role": "执行董事、联席首席执行官",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "执行董事、联席首席执行官，2020-05-21至今（企查查）；moomoo列Director/Co-CEO，起始2020-05-15（任职一致、起始日口径差，candidate）",
+     "sources": [
+      "S-PERSON-603259-QCC",
+      "S-PERSON-603259-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "moomoo shares=213,554（单源）；企查查主要人员表持股数为空（candidate，两源不一致）",
+     "sources": [
+      "S-PERSON-603259-MOOMOO",
+      "S-PERSON-603259-QCC"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "14,797,500 CNY（moomoo高管数据，单源candidate；cninfo确认2025年报2026-03-23披露）",
+     "sources": [
+      "S-PERSON-603259-MOOMOO",
+      "S-PERSON-603259-CNINFO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1969年1月生，博士，美国国籍并已取得中国外国人永久居留证；历任美国SDG高级战略顾问（1997-1999）、IntraBiotics公司战略与发展高级总监（1999-2001）、辉瑞全球研发战略管理负责人及亚洲研发总裁（2001-2010）、阿斯利康亚洲创新药研发副总裁（2011-2014）；2014年起在公司任副总裁/COO/首席商务官/首席战略官/联席CEO（moomoo单源candidate）",
+     "sources": [
+      "S-PERSON-603259-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "aqc以企业全称+杨青双锚定提示未找到匹配主体、无法锁定，未采到失信/被执行/限高记录（candidate，不据此断言无记录，2026-12-05）",
+     "sources": [
+      "S-PERSON-603259-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2020-05-21",
+     "title": "任执行董事、联席CEO",
+     "text": "企查查本届任期自2020-05-21（moomoo起始2020-05-15，口径差标candidate）；此前在辉瑞、阿斯利康任研发管理职务，2014年加入公司。",
+     "sources": [
+      "S-PERSON-603259-QCC",
+      "S-PERSON-603259-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-603259-QCC",
+    "S-PERSON-603259-MOOMOO",
+    "S-PERSON-603259-AQC",
+    "S-PERSON-603259-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事、联席首席执行官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-603259-chenminzhang",
+   "name": "Minzhang Chen(陈民章)",
+   "role": "执行董事、联席首席执行官",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "执行董事、联席首席执行官，2021-08-02至今（企查查）；aqc登记董事（personName须写『Minzhang Chen(陈民章)』）；moomoo列Executive Director/Co-CEO，起始2021-08-02（三源一致）",
+     "sources": [
+      "S-PERSON-603259-QCC",
+      "S-PERSON-603259-AQC",
+      "S-PERSON-603259-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "146,180股/0.0048%（企查查）；moomoo shares=146,180（两源一致）",
+     "sources": [
+      "S-PERSON-603259-QCC",
+      "S-PERSON-603259-MOOMOO"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "18,000,000 CNY（moomoo高管数据，单源candidate；cninfo确认2025年报2026-03-23披露）",
+     "sources": [
+      "S-PERSON-603259-MOOMOO",
+      "S-PERSON-603259-CNINFO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1969年6月生，博士，美国国籍并已取得中国外国人永久居留证；北京大学化学学士、明尼苏达大学有机化学博士；曾任先灵葆雅研究院化学部首席研究科学家、Vertex制药技术运营总监；2008年起在公司（含前身）任合全药业董事/CEO、副总裁、联席CEO、执行董事（moomoo单源candidate）",
+     "sources": [
+      "S-PERSON-603259-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联4家，含常州合全医药科技董事长、常熟药明康德新药开发董事长、上海合全药业自贸试验区分公司法定代表人（已注销）、药明康德董事；对外投资无记录",
+     "sources": [
+      "S-PERSON-603259-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）",
+     "sources": [
+      "S-PERSON-603259-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2021-08-02",
+     "title": "任执行董事、联席CEO",
+     "text": "企查查本届任期与moomoo起始日一致（2021-08-02），aqc登记为董事，三源一致；此前2008年起在公司体系任职。",
+     "sources": [
+      "S-PERSON-603259-QCC",
+      "S-PERSON-603259-MOOMOO",
+      "S-PERSON-603259-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-603259-QCC",
+    "S-PERSON-603259-AQC",
+    "S-PERSON-603259-MOOMOO",
+    "S-PERSON-603259-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事、联席首席执行官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-603259-zhangzhaohui",
+   "name": "张朝晖",
+   "role": "执行董事、副总裁、中国区首席运营官、共同实际控制人",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "执行董事、副总裁，2017-03-01至今（企查查）；moomoo列Director/Vice President，起始2017-03-01（两源一致）",
+     "sources": [
+      "S-PERSON-603259-QCC",
+      "S-PERSON-603259-MOOMOO"
+     ]
+    },
+    {
+     "label": "实际控制人持股",
+     "value": "企查查认定共同实际控制人，总持股比例0.4813%（服务端聚合终值，逐字引用）",
+     "sources": [
+      "S-PERSON-603259-QCC"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查主要人员表持股数为空、moomoo shares=null，两源一致：未披露直接持股",
+     "sources": [
+      "S-PERSON-603259-QCC",
+      "S-PERSON-603259-MOOMOO"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "9,880,000 CNY（moomoo高管数据，单源candidate；cninfo确认2025年报2026-03-23披露）",
+     "sources": [
+      "S-PERSON-603259-MOOMOO",
+      "S-PERSON-603259-CNINFO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1969年10月生，硕士，中国国籍并持新加坡永久居留权；江南大学机电学士、中欧国际工商学院MBA；1991-1993无锡机床研究所工程师、1993-1995江苏银铃集团副总经理、1995-1998美国银铃集团副总裁、1998-2000无锡青叶企业投资咨询CEO；2000年起在公司（含前身）任运营与国内市场高级副总裁、中国区COO、执行董事（moomoo单源candidate）",
+     "sources": [
+      "S-PERSON-603259-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "aqc以企业全称+张朝晖双锚定提示未找到匹配主体、无法锁定，未采到失信/被执行/限高记录（candidate，不据此断言无记录，2026-12-05）",
+     "sources": [
+      "S-PERSON-603259-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2017-03-01",
+     "title": "任执行董事、副总裁",
+     "text": "企查查本届任期与moomoo起始日一致（2017-03-01），两源一致；企查查同时认定其为共同实际控制人（总持股0.4813%）。",
+     "sources": [
+      "S-PERSON-603259-QCC",
+      "S-PERSON-603259-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-603259-QCC",
+    "S-PERSON-603259-MOOMOO",
+    "S-PERSON-603259-AQC",
+    "S-PERSON-603259-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事、副总裁、中国区首席运营官、共同实际控制人；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -586,6 +881,51 @@
    "sources": [
     "S-603259-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-603259-p-person-603259-yangqing",
+   "from": "p-person-603259-yangqing",
+   "to": "co-wuxi",
+   "type": "employment",
+   "label": "杨青·执行董事、联席首席执行官",
+   "text": "杨青任co-wuxi执行董事、联席首席执行官（公开披露/官方登记）。 任期口径：执行董事、联席首席执行官，2020-05-21至今（企查查）；moomoo列Director/Co-CEO，起始2020-05-15（任职一致、起始日口径差，candidate）。",
+   "date": "2020-05-21",
+   "sources": [
+    "S-PERSON-603259-QCC",
+    "S-PERSON-603259-MOOMOO",
+    "S-PERSON-603259-AQC",
+    "S-PERSON-603259-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-603259-p-person-603259-chenminzhang",
+   "from": "p-person-603259-chenminzhang",
+   "to": "co-wuxi",
+   "type": "employment",
+   "label": "Minzhang Chen(陈民章)·执行董事、联席首席执行官",
+   "text": "Minzhang Chen(陈民章)任co-wuxi执行董事、联席首席执行官（公开披露/官方登记）。 任期口径：执行董事、联席首席执行官，2021-08-02至今（企查查）；aqc登记董事（personName须写『Minzhang Chen(陈民章)』）；moomoo列Executive Director/Co-CEO，起始2021-08-02（三源一致）。",
+   "date": "2021-08-02",
+   "sources": [
+    "S-PERSON-603259-QCC",
+    "S-PERSON-603259-AQC",
+    "S-PERSON-603259-MOOMOO",
+    "S-PERSON-603259-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-603259-p-person-603259-zhangzhaohui",
+   "from": "p-person-603259-zhangzhaohui",
+   "to": "co-wuxi",
+   "type": "employment",
+   "label": "张朝晖·执行董事、副总裁、中国区首席运营官、共同实际控制人",
+   "text": "张朝晖任co-wuxi执行董事、副总裁、中国区首席运营官、共同实际控制人（公开披露/官方登记）。 任期口径：执行董事、副总裁，2017-03-01至今（企查查）；moomoo列Director/Vice President，起始2017-03-01（两源一致）。",
+   "date": "2017-03-01",
+   "sources": [
+    "S-PERSON-603259-QCC",
+    "S-PERSON-603259-MOOMOO",
+    "S-PERSON-603259-AQC",
+    "S-PERSON-603259-CNINFO"
+   ]
   }
  ],
  "sources": [
@@ -595,6 +935,41 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-603259-QCC",
+   "title": "企查查 主要人员/实际控制人（无锡药明康德，2026-12-05）",
+   "url": "#source-PERSON-603259-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-603259-AQC",
+   "title": "爱企查 aqc 董监高名单/人员关联投资与风险（无锡药明康德，2026-12-05）",
+   "url": "#source-PERSON-603259-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-603259-MOOMOO",
+   "title": "moomoo 上市公司高管列表与履历（SH.603259，含薪酬/学历，2026-12-05）",
+   "url": "#source-PERSON-603259-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-603259-CNINFO",
+   "title": "巨潮资讯 603259 年报公告清单（2026-12-05）",
+   "url": "#source-PERSON-603259-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-603259-WEB",
+   "title": "公开报道/财经页面交叉核验（李革简历与实控人减持，2026-12-05）",
+   "url": "#source-PERSON-603259-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -624,6 +999,64 @@
     "co-wuxi-shengji",
     "co-wuxi-suzhou"
    ]
+  },
+  {
+   "id": "f-person-603259-1",
+   "title": "李革为董事长兼CEO、共同实控人，任职三源一致",
+   "text": "企查查认定共同实际控制人（总持股0.3719%，服务端聚合终值逐字引用），列董事长/执行董事/总裁本届任期2017-03-01至今；aqc登记法定代表人/经理；moomoo列Chairman/Director/President/CEO起始2017-03-01，三源一致。1967年1月生、美国国籍+永居、北大+哥大、Pharmacopeia履历经moomoo与公开报道交叉一致。",
+   "sources": [
+    "S-PERSON-603259-QCC",
+    "S-PERSON-603259-AQC",
+    "S-PERSON-603259-MOOMOO",
+    "S-PERSON-603259-WEB"
+   ],
+   "entity_ids": [
+    "person-ge-li"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-603259-2",
+   "title": "陈民章任职三源一致、持股两源一致；杨青/张朝晖单源或口径差",
+   "text": "陈民章执行董事/联席CEO 2021-08-02起任职三源一致、持股146,180股企查查与moomoo一致；杨青任职一致但起始日口径差（2020-05-21 vs 2020-05-15）、持股213,554仅moomoo单源；张朝晖为企查查认定共同实控人（0.4813%），任职两源一致。",
+   "sources": [
+    "S-PERSON-603259-QCC",
+    "S-PERSON-603259-AQC",
+    "S-PERSON-603259-MOOMOO"
+   ],
+   "entity_ids": [
+    "p-person-603259-chenminzhang",
+    "p-person-603259-yangqing",
+    "p-person-603259-zhangzhaohui"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-603259-3",
+   "title": "个人风险核查：两人无记录，两人未锁定",
+   "text": "李革、陈民章失信/被执行/限高无记录（aqc，2026-12-05）；杨青、张朝晖aqc双锚定未找到匹配主体、无法锁定，标candidate不据此断言无记录。",
+   "sources": [
+    "S-PERSON-603259-AQC"
+   ],
+   "entity_ids": [
+    "person-ge-li",
+    "p-person-603259-chenminzhang",
+    "p-person-603259-yangqing",
+    "p-person-603259-zhangzhaohui"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-603259",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-603259-QCC"
+   ],
+   "entity_ids": [
+    "co-wuxi"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

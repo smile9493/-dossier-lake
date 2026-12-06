@@ -4,7 +4,7 @@
   "title": "雅戈尔集团本级 完整资本网络调查",
   "subtitle": "资本网络穿透调查（扩散圆心）",
   "root_id": "co-youngor-group",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "李如成51%+李寒窮49%家族控股的雅戈尔系顶层；四级控制链(家族→集团→控股→上市公司)；核电跨界8.57%+银泰私有化74亿。",
   "core_ids": [
    "co-youngor-group",
@@ -42,14 +42,65 @@
    "summary": "创始人/实控人51%",
    "aliases": [],
    "sources": [
+    "S-PERSON-YOUNGOR-GROUP-AQC",
+    "S-PERSON-YOUNGOR-GROUP-QCC",
     "S-YOUNGOR-GROUP-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "集团职务与持股",
+     "value": "执行董事兼总经理，持股51%（企查查主要人员）；aqc：股东/执行董事/经理，关联企业73家",
+     "sources": [
+      "S-PERSON-YOUNGOR-GROUP-QCC",
+      "S-PERSON-YOUNGOR-GROUP-AQC"
+     ]
+    },
+    {
+     "label": "实际控制人",
+     "value": "李如成；直接持股51%，表决权51%（企查查服务端聚合终值，逐字引用）",
+     "sources": [
+      "S-PERSON-YOUNGOR-GROUP-QCC"
+     ]
+    },
+    {
+     "label": "集团出资起始",
+     "value": "持雅戈尔集团51%，起始2009-06-01（aqc 对外投资终值）",
+     "sources": [
+      "S-PERSON-YOUNGOR-GROUP-AQC"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联73家、对外投资1004条（前100条），含雅戈尔集团51%、雅戈尔时尚2.82%直接、宁波儒雅企业管理100%（2026-07-03）、宁波甬佳股权投资69.81%（2026-07-31）、上海雅弘基金51.01%、宁波雅戈尔控股51%间接",
+     "sources": [
+      "S-PERSON-YOUNGOR-GROUP-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）",
+     "sources": [
+      "S-PERSON-YOUNGOR-GROUP-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "执行董事兼总经理、实际控制人（持股51%）",
+   "career": [
+    {
+     "date": "2009-06-01",
+     "title": "持雅戈尔集团51%并任执行董事兼总经理",
+     "text": "企查查实控人：直接持股51%、表决权51%；aqc对外投资记载起始2009-06-01。",
+     "sources": [
+      "S-PERSON-YOUNGOR-GROUP-QCC",
+      "S-PERSON-YOUNGOR-GROUP-AQC"
+     ]
+    }
+   ]
   },
   {
    "id": "person-li-hanqiong",
-   "name": "李寒窮",
+   "name": "李寒穷",
    "short_name": "李寒窮",
    "type": "person",
    "status": "current",
@@ -58,10 +109,62 @@
    "summary": "女儿/总裁49%",
    "aliases": [],
    "sources": [
+    "S-PERSON-600177-MOOMOO",
+    "S-PERSON-YOUNGOR-GROUP-AQC",
+    "S-PERSON-YOUNGOR-GROUP-QCC",
     "S-YOUNGOR-GROUP-KUAICHA"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "集团职务与持股",
+     "value": "监事，持股49%（企查查主要人员）；aqc：股东/监事，持股49%（工商登记名「李寒窮」）",
+     "sources": [
+      "S-PERSON-YOUNGOR-GROUP-QCC",
+      "S-PERSON-YOUNGOR-GROUP-AQC"
+     ]
+    },
+    {
+     "label": "集团出资起始",
+     "value": "持雅戈尔集团49%，起始2021-08-06（aqc 对外投资终值）",
+     "sources": [
+      "S-PERSON-YOUNGOR-GROUP-AQC"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联1家（雅戈尔集团股东/监事）、对外投资1001条（前100条），含上海凯石投资49%、雅弘投资49%、宁波雅戈尔控股49%间接、宁波新华投资49%",
+     "sources": [
+      "S-PERSON-YOUNGOR-GROUP-AQC"
+     ]
+    },
+    {
+     "label": "上市公司兼任",
+     "value": "兼雅戈尔时尚股份有限公司董事长/总裁/法定代表人（见600177档案，moomoo高管资料）",
+     "sources": [
+      "S-PERSON-600177-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "失信/被执行/限高：无记录（aqc，2026-12-05）",
+     "sources": [
+      "S-PERSON-YOUNGOR-GROUP-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "监事、股东（工商登记名李寒窮，持股49%）",
+   "career": [
+    {
+     "date": "2021-08-06",
+     "title": "持雅戈尔集团49%并任监事",
+     "text": "企查查主要人员列监事/持股49%；aqc对外投资记载起始2021-08-06、关联角色股东/监事。",
+     "sources": [
+      "S-PERSON-YOUNGOR-GROUP-QCC",
+      "S-PERSON-YOUNGOR-GROUP-AQC"
+     ]
+    }
+   ]
   },
   {
    "id": "co-holding",
@@ -406,6 +509,35 @@
    "sources": [
     "S-YOUNGOR-GROUP-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-youngor-group-person-li-rucheng",
+   "from": "person-li-rucheng",
+   "to": "co-youngor-group",
+   "type": "employment",
+   "label": "李如成·执行董事兼总经理、实际控制人（持股51%）",
+   "text": "李如成任co-youngor-group执行董事兼总经理、实际控制人（持股51%）（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-PERSON-YOUNGOR-GROUP-AQC",
+    "S-PERSON-YOUNGOR-GROUP-QCC",
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-person-youngor-group-person-li-hanqiong",
+   "from": "person-li-hanqiong",
+   "to": "co-youngor-group",
+   "type": "employment",
+   "label": "李寒穷·监事、股东（工商登记名李寒窮，持股49%）",
+   "text": "李寒穷任co-youngor-group监事、股东（工商登记名李寒窮，持股49%）（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-PERSON-600177-MOOMOO",
+    "S-PERSON-YOUNGOR-GROUP-AQC",
+    "S-PERSON-YOUNGOR-GROUP-QCC",
+    "S-YOUNGOR-GROUP-KUAICHA"
+   ]
   }
  ],
  "sources": [
@@ -415,6 +547,34 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-YOUNGOR-GROUP-QCC",
+   "title": "企查查 主要人员/实控人（雅戈尔集团有限公司，2026-12-05）",
+   "url": "#source-PERSON-YOUNGOR-GROUP-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-YOUNGOR-GROUP-AQC",
+   "title": "爱企查 aqc 董监高名单/人员关联投资与风险（雅戈尔集团，2026-12-05）",
+   "url": "#source-PERSON-YOUNGOR-GROUP-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600177-MOOMOO",
+   "title": "moomoo 上市公司高管履历（SH.600177，2026-12-05）",
+   "url": "#source-PERSON-600177-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-VERIFY-NUCLEAR",
+   "title": "S-VERIFY-NUCLEAR 交叉核验（档案既有引用，原件待补）",
+   "url": "#source-S-VERIFY-NUCLEAR",
+   "kind": "analysis",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -466,6 +626,58 @@
    "entity_ids": [
     "co-cnnc-xs"
    ]
+  },
+  {
+   "id": "f-person-youngor-group-1",
+   "title": "集团本部仅两名自然人：李如成51%执行董事/总经理、李寒窮49%监事",
+   "text": "企查查与aqc董监高名单一致（2人）；企查查实控人李如成直接持股51%、表决权51%，为服务端聚合终值逐字引用，未自行相乘。",
+   "sources": [
+    "S-PERSON-YOUNGOR-GROUP-QCC",
+    "S-PERSON-YOUNGOR-GROUP-AQC"
+   ],
+   "entity_ids": [
+    "person-li-rucheng",
+    "person-li-hanqiong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-youngor-group-2",
+   "title": "二人间接投资网络以雅戈尔控股/凯石/雅弘为轴",
+   "text": "aqc：李如成对外投资1004条、李寒窮1001条，均含宁波雅戈尔控股51%/49%、上海凯石投资51%/49%、雅弘投资51%/49%；李如成另有宁波儒雅企业管理100%（2026-07-03）等新设主体。",
+   "sources": [
+    "S-PERSON-YOUNGOR-GROUP-AQC"
+   ],
+   "entity_ids": [
+    "person-li-rucheng",
+    "person-li-hanqiong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-youngor-group-3",
+   "title": "个人风险核查均无公开记录",
+   "text": "aqc 对二人失信/被执行/限高查询均未发现记录（2026-12-05）；不据此断言绝对无记录。",
+   "sources": [
+    "S-PERSON-YOUNGOR-GROUP-AQC"
+   ],
+   "entity_ids": [
+    "person-li-rucheng",
+    "person-li-hanqiong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy-youngor-group",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-YOUNGOR-GROUP-QCC"
+   ],
+   "entity_ids": [
+    "co-youngor-group"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

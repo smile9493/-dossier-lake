@@ -4,7 +4,7 @@
   "title": "农业银行 完整资本网络调查",
   "subtitle": "资本网络穿透调查（ETF成分扩散）",
   "root_id": "co-abc",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "汇金40.54%(国务院穿透)+财政部35.29%双国资+平安人寿1.67%；农银理财120亿+农银金融资产200亿+农银金租95亿+村镇银行矩阵+国家大基金三期6.25%。",
   "core_ids": [
    "co-abc",
@@ -414,6 +414,356 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-601288-gushu",
+   "name": "谷澍",
+   "role": "董事长,执行董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长,执行董事",
+     "sources": [
+      "S-PERSON-601288-QCC",
+      "S-PERSON-601288-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2021-01-28 至今",
+     "sources": [
+      "S-PERSON-601288-QCC",
+      "S-PERSON-601288-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "任期日期口径",
+     "value": "媒体报道为2020年末调任/2021年初就任，企查查登记2021-01-28；任职事实一致、具体日期单源，candidate",
+     "sources": [
+      "S-PERSON-601288-QCC",
+      "S-PERSON-601288-WEB"
+     ]
+    },
+    {
+     "label": "教育背景(公开简历，单源candidate)",
+     "value": "1990年8月毕业于上海交通大学工程力学系，工学学士（上海交大校友网，candidate）",
+     "sources": [
+      "S-PERSON-601288-WEB"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：董事长,执行董事；本届任期 2021-01-28 至今。",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "任职交叉核验",
+     "text": "新浪财经2025-11-17载其2020年末由工行调任农行董事长；华尔街见闻2020-12-25载将出任董事长。任职事实两源一致，具体就任日以企查查登记2021-01-28为准。",
+     "sources": [
+      "S-PERSON-601288-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601288-QCC",
+    "S-PERSON-601288-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长,执行董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601288-wangzhiheng",
+   "name": "王志恒",
+   "role": "副董事长,执行董事,行长,首席合规官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长,执行董事,行长,首席合规官",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-28 至今",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副董事长,执行董事,行长,首席合规官；本届任期 2024-06-28 至今。",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601288-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长,执行董事,行长,首席合规官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601288-linli",
+   "name": "林立",
+   "role": "执行董事,副行长",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事,副行长",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2021-03-31 至今",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：执行董事,副行长；本届任期 2021-03-31 至今。",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601288-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事,副行长；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601288-liuqing",
+   "name": "刘清",
+   "role": "董事会秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-03-28 至今",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：董事会秘书；本届任期 2024-03-28 至今。",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601288-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601288-wangwenjin",
+   "name": "王文进",
+   "role": "副行长",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副行长",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-01-23 至今",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副行长；本届任期 2025-01-23 至今。",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601288-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副行长；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601288-mengfanjun",
+   "name": "孟范君",
+   "role": "副行长",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副行长",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-03-04 至今",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副行长；本届任期 2025-03-04 至今。",
+     "sources": [
+      "S-PERSON-601288-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601288-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副行长；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -794,6 +1144,55 @@
    "sources": [
     "S-601288-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-601288-p-person-601288-gushu",
+   "from": "p-person-601288-gushu",
+   "to": "co-abc",
+   "type": "employment",
+   "label": "谷澍·董事长,执行董事",
+   "text": "谷澍任co-abc董事长,执行董事（公开披露/官方登记）。 任期口径：2021-01-28 至今。",
+   "date": "2021-01-28",
+   "sources": [
+    "S-PERSON-601288-QCC",
+    "S-PERSON-601288-WEB"
+   ]
+  },
+  {
+   "id": "r-person-601288-p-person-601288-wangzhiheng",
+   "from": "p-person-601288-wangzhiheng",
+   "to": "co-abc",
+   "type": "employment",
+   "label": "王志恒·副董事长,执行董事,行长,首席合规官",
+   "text": "王志恒任co-abc副董事长,执行董事,行长,首席合规官（公开披露/官方登记）。 任期口径：2024-06-28 至今。",
+   "date": "2024-06-28",
+   "sources": [
+    "S-PERSON-601288-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601288-p-person-601288-linli",
+   "from": "p-person-601288-linli",
+   "to": "co-abc",
+   "type": "employment",
+   "label": "林立·执行董事,副行长",
+   "text": "林立任co-abc执行董事,副行长（公开披露/官方登记）。 任期口径：2021-03-31 至今。",
+   "date": "2021-03-31",
+   "sources": [
+    "S-PERSON-601288-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601288-p-person-601288-liuqing",
+   "from": "p-person-601288-liuqing",
+   "to": "co-abc",
+   "type": "employment",
+   "label": "刘清·董事会秘书",
+   "text": "刘清任co-abc董事会秘书（公开披露/官方登记）。 任期口径：2024-03-28 至今。",
+   "date": "2024-03-28",
+   "sources": [
+    "S-PERSON-601288-QCC"
+   ]
   }
  ],
  "sources": [
@@ -803,6 +1202,27 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-601288-QCC",
+   "title": "企查查主要人员/实控人/股东（工商登记，T+0）",
+   "url": "#source-PERSON-601288-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601288-WEB",
+   "title": "联网检索：公司公告/年报/权威媒体（任职交叉核验）",
+   "url": "#source-PERSON-601288-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601288-CNINFO",
+   "title": "巨潮资讯网：农业银行2025年度报告（2026-03-30，PDF索引）",
+   "url": "#source-PERSON-601288-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -833,6 +1253,71 @@
     "co-abc-lease",
     "inv-dajijin-abc"
    ]
+  },
+  {
+   "id": "f-person-601288-1",
+   "title": "中国农业银行股份有限公司 董监高名单与直接持股（企查查工商登记）",
+   "text": "企查查列示18名主要人员，本档建档6人：谷澍、王志恒、林立、刘清、王文进、孟范君。6人直接持股字段均为空，记「未披露」而非0。",
+   "sources": [
+    "S-PERSON-601288-QCC"
+   ],
+   "entity_ids": [
+    "p-person-601288-gushu",
+    "p-person-601288-wangzhiheng",
+    "p-person-601288-linli",
+    "p-person-601288-liuqing",
+    "p-person-601288-wangwenjin",
+    "p-person-601288-mengfanjun"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601288-2",
+   "title": "关键任职第二源交叉核验",
+   "text": "谷澍任农行董事长两源一致（企查查2021-01-28至今；新浪财经/华尔街见闻载2020年末调任），标 high；具体就任日期存在口径差，单列 candidate。巨潮已取得2025年年报PDF索引，正文董监高报酬表未在本轮解析。",
+   "sources": [
+    "S-PERSON-601288-QCC",
+    "S-PERSON-601288-WEB",
+    "S-PERSON-601288-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-601288-gushu",
+    "p-person-601288-wangzhiheng",
+    "p-person-601288-linli",
+    "p-person-601288-liuqing",
+    "p-person-601288-wangwenjin",
+    "p-person-601288-mengfanjun"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601288-3",
+   "title": "个人风险与薪酬维度缺口（candidate）",
+   "text": "爱企查体验金耗尽，个人风险/关联接口不可用：所有人员风险字段为「接口额度不足未取得（非无记录），candidate」，不得解读为无风险记录。moomoo 高管接口对 A 股码不可用；年报董监高报酬表未在本轮解析，薪酬维度为缺口，不编造。",
+   "sources": [
+    "S-PERSON-601288-QCC"
+   ],
+   "entity_ids": [
+    "p-person-601288-gushu",
+    "p-person-601288-wangzhiheng",
+    "p-person-601288-linli",
+    "p-person-601288-liuqing",
+    "p-person-601288-wangwenjin",
+    "p-person-601288-mengfanjun"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-601288",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-601288-QCC"
+   ],
+   "entity_ids": [
+    "co-abc"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

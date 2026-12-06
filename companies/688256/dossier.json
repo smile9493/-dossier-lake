@@ -4,7 +4,7 @@
   "title": "寒武纪 完整资本网络调查",
   "subtitle": "资本网络穿透调查（国联安半导体ETF权重5.63%）",
   "root_id": "co-cambricon",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "snapshot_at": "2026-12-04",
   "summary": "陈天石以第一大股东28.32%+艾溪合伙GP支配7.26%合计35.58%表决权控盘，不靠AB股；中科院计算所经中科算源持15.56%参股不控股；全国十余家全资子公司+行歌科技(智驾)+三叶虫创投构筑生态，陆股通Q3减持至3.18%。",
   "core_ids": [
@@ -48,17 +48,79 @@
    "summary": "创始人/控股股东/实控人，直接28.32%+经艾溪合伙7.26%合计35.58%表决权",
    "aliases": [],
    "sources": [
-    "S-688256-MARKET",
+    "S-688256-2025H1",
     "S-688256-AR",
     "S-688256-H1",
-    "S-688256-2025H1",
-    "S-688256-Q3",
+    "S-688256-IPO",
     "S-688256-KY",
-    "S-688256-IPO"
+    "S-688256-MARKET",
+    "S-688256-Q3",
+    "S-PERSON-688256-AQC",
+    "S-PERSON-688256-MOOMOO",
+    "S-PERSON-688256-QCC"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "企查查：董事长/非独立董事/总经理，本届任期 2019-11-29 至今；aqc：董事长、经理；moomoo：Chairman/Director/General Manager，begin_date 2019-11-29；三源一致（high）",
+     "sources": [
+      "S-PERSON-688256-QCC",
+      "S-PERSON-688256-AQC",
+      "S-PERSON-688256-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股与实控",
+     "value": "企查查：直接持股 178,100,669 股 / 28.32%；实际控制人总持股 29.0317%（服务端聚合终值，逐字引用，不自算）；moomoo shares=178100669（两源一致）",
+     "sources": [
+      "S-PERSON-688256-QCC",
+      "S-PERSON-688256-MOOMOO"
+     ]
+    },
+    {
+     "label": "受益所有人",
+     "value": "企查查：唯一受益所有人，最终受益股份 29.0317%，受益类型含'25%以上股权/股份'及'单独或联合实际控制'，形成日期 2018-01-15（逐字引用聚合终值）",
+     "sources": [
+      "S-PERSON-688256-QCC"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联19家（寒武纪法定代表人/股东/董事长/经理28.32%、北京玄算企业管理80%、天津玄算一号43.672568%、天津玄算二号64.380717%、寒武纪行歌南京法定代表人等）；对外投资185条（返回前100），直接6条（含寒武纪28.32%、玄算系）",
+     "sources": [
+      "S-PERSON-688256-AQC"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1985年生，中国科学技术大学计算机软件与理论博士；2010-2019 中科院计算所助理研究员/副研究员/硕士导师/研究员/博导；2016 创立寒武纪，现任董事长/总经理/核心技术人员（moomoo高管背景，单源candidate）",
+     "sources": [
+      "S-PERSON-688256-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-688256-AQC"
+     ]
+    }
+   ],
    "facts": [],
-   "short_name": "陈天石"
+   "short_name": "陈天石",
+   "role": "董事长、非独立董事、总经理、法定代表人、实际控制人",
+   "career": [
+    {
+     "date": "2019-11-29",
+     "title": "任董事长、总经理",
+     "text": "企查查本届任期、moomoo 起始日均为 2019-11-29，aqc 列董事长/经理；1985年生，中科大博士，2016 创立寒武纪。",
+     "sources": [
+      "S-PERSON-688256-QCC",
+      "S-PERSON-688256-AQC",
+      "S-PERSON-688256-MOOMOO"
+     ]
+    }
+   ]
   },
   {
    "id": "co-aixi",
@@ -202,17 +264,69 @@
    "summary": "自然人股东1.18%（2026Q2新进）",
    "aliases": [],
    "sources": [
-    "S-688256-MARKET",
+    "S-688256-2025H1",
     "S-688256-AR",
     "S-688256-H1",
-    "S-688256-2025H1",
-    "S-688256-Q3",
+    "S-688256-IPO",
     "S-688256-KY",
-    "S-688256-IPO"
+    "S-688256-MARKET",
+    "S-688256-Q3",
+    "S-PERSON-688256-AQC",
+    "S-PERSON-688256-CNINFO",
+    "S-PERSON-688256-WEB"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "直接持股",
+     "value": "aqc：寒武纪股东，持股比例 1.18%；企查查关联查询亦显示张炜持股 1.18%（两源一致，high）",
+     "sources": [
+      "S-PERSON-688256-AQC",
+      "S-PERSON-688256-WEB"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "aqc：关联1家（仅寒武纪，角色股东，持股1.18%）",
+     "sources": [
+      "S-PERSON-688256-AQC"
+     ]
+    },
+    {
+     "label": "对外投资(穿透引用)",
+     "value": "aqc：对外投资146条（返回前100），直接1条（寒武纪1.18%），间接含寒武纪西安/智算北京/台州/上海硅算/上海寒武纪/南京艾溪等各1.18%、行歌南京0.67%、南京三叶虫0.58%等（逐字引用聚合终值，不自算）",
+     "sources": [
+      "S-PERSON-688256-AQC"
+     ]
+    },
+    {
+     "label": "履历(待核)",
+     "value": "公开财经站点列张炜履历：2012-2014 中科院计算所微处理器中心助理工程师、2014-2015 龙芯中科高级工程师、2015-2016 北京某单位（单源，存在同名风险，candidate，未确认为同一人）",
+     "sources": [
+      "S-PERSON-688256-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-688256-AQC"
+     ]
+    }
+   ],
    "facts": [],
-   "short_name": "张炜"
+   "short_name": "张炜",
+   "role": "自然人股东（直接持股1.18%；非现任董监高）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "自然人股东身份",
+     "text": "aqc 工商登记股东（1.18%）与企查查公开股东页一致；非现任董监高，未采非公开信息。",
+     "sources": [
+      "S-PERSON-688256-AQC",
+      "S-PERSON-688256-WEB"
+     ]
+    }
+   ]
   },
   {
    "id": "co-sh-subs",
@@ -323,6 +437,141 @@
    "fields": [],
    "facts": [],
    "short_name": "嘉道投资"
+  },
+  {
+   "id": "p-person-688256-yebaoyin",
+   "name": "叶淏尹",
+   "role": "非独立董事、副总经理、董事会秘书、财务负责人",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "企查查：非独立董事/副总经理/董事会秘书/财务负责人，本届任期 2019-11-29 至今；aqc：财务负责人/董事/其他人员；moomoo：Director/Secretary/Deputy GM/CFO，begin 2019-11-29；三源一致（high）",
+     "sources": [
+      "S-PERSON-688256-QCC",
+      "S-PERSON-688256-AQC",
+      "S-PERSON-688256-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股(口径冲突)",
+     "value": "企查查：58,694 股 / 0.0093%；moomoo：shares=46,774（两源数值不一致，candidate，value 保留双方原值不合并）",
+     "sources": [
+      "S-PERSON-688256-QCC",
+      "S-PERSON-688256-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联9条（寒武纪财务负责人/董事、北京玄算企业管理法定代表人/股东/董事/经理10%、天津玄算九号9.639829%、南京寒武纪涌铧监事等）；对外投资16条（直接3条+间接11条）",
+     "sources": [
+      "S-PERSON-688256-AQC"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1988年生，北京大学西方经济学硕士；2012-2016 中国高新投资集团投资经理/高级投资经理，2016-2019 国投创业投资管理投资副总裁，2019 加入寒武纪（moomoo高管背景，单源candidate）",
+     "sources": [
+      "S-PERSON-688256-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-688256-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2019-11-29",
+     "title": "任董事/副总/财务负责人/董秘",
+     "text": "企查查本届任期、moomoo 起始日均为 2019-11-29，aqc 三角色登记一致；持股两源数值口径差标 candidate。",
+     "sources": [
+      "S-PERSON-688256-QCC",
+      "S-PERSON-688256-AQC",
+      "S-PERSON-688256-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-688256-QCC",
+    "S-PERSON-688256-AQC",
+    "S-PERSON-688256-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、副总经理、董事会秘书、财务负责人；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-688256-liushaoli",
+   "name": "刘少礼",
+   "role": "非独立董事、副总经理、核心技术人员",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "企查查：非独立董事/副总经理，本届任期 2019-11-29 至今；aqc：董事；moomoo：Director/Deputy General Manager，begin_date 2019-12-01（起始日差2天，candidate）",
+     "sources": [
+      "S-PERSON-688256-QCC",
+      "S-PERSON-688256-AQC",
+      "S-PERSON-688256-MOOMOO"
+     ]
+    },
+    {
+     "label": "持股(口径冲突)",
+     "value": "企查查：35,760 股 / 0.0057%；moomoo：shares=23,840（两源数值不一致，candidate，保留双方原值）",
+     "sources": [
+      "S-PERSON-688256-QCC",
+      "S-PERSON-688256-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联3条（寒武纪董事、北京艾溪科技中心股东、天津行歌企业管理12.5%）；对外投资3条（含寒武纪行歌南京间接0.94%）",
+     "sources": [
+      "S-PERSON-688256-AQC"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1987年生，中科院计算所计算机系统结构博士；2014-2019 中科院计算所副研究员；2016 加入寒武纪创始团队，现任董事/副总/核心技术人员（moomoo高管背景，单源candidate）",
+     "sources": [
+      "S-PERSON-688256-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-688256-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2016-01-01",
+     "title": "加入寒武纪创始团队",
+     "text": "1987年生，中科院计算所博士，2016 加入寒武纪；2019-11-29 起任董事/副总（moomoo 起始日 2019-12-01，口径差 candidate）。",
+     "sources": [
+      "S-PERSON-688256-MOOMOO",
+      "S-PERSON-688256-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-688256-QCC",
+    "S-PERSON-688256-AQC",
+    "S-PERSON-688256-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、副总经理、核心技术人员；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -627,6 +876,34 @@
     "S-688256-IPO"
    ],
    "percent": 100.0
+  },
+  {
+   "id": "r-person-688256-p-person-688256-yebaoyin",
+   "from": "p-person-688256-yebaoyin",
+   "to": "co-cambricon",
+   "type": "employment",
+   "label": "叶淏尹·非独立董事、副总经理、董事会秘书、财务负责人",
+   "text": "叶淏尹任co-cambricon非独立董事、副总经理、董事会秘书、财务负责人（公开披露/官方登记）。 任期口径：企查查：非独立董事/副总经理/董事会秘书/财务负责人，本届任期 2019-11-29 至今；aqc：财务负责人/董事/其他人员；moomoo：Director/Secretary/Deputy GM/CFO，begin 2019-11-29；三源一致（high）。",
+   "date": "2019-11-29",
+   "sources": [
+    "S-PERSON-688256-QCC",
+    "S-PERSON-688256-AQC",
+    "S-PERSON-688256-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-688256-p-person-688256-liushaoli",
+   "from": "p-person-688256-liushaoli",
+   "to": "co-cambricon",
+   "type": "employment",
+   "label": "刘少礼·非独立董事、副总经理、核心技术人员",
+   "text": "刘少礼任co-cambricon非独立董事、副总经理、核心技术人员（公开披露/官方登记）。 任期口径：企查查：非独立董事/副总经理，本届任期 2019-11-29 至今；aqc：董事；moomoo：Director/Deputy General Manager，begin_date 2019-12-01（起始日差2天，candidate）。",
+   "date": "2019-11-29",
+   "sources": [
+    "S-PERSON-688256-QCC",
+    "S-PERSON-688256-AQC",
+    "S-PERSON-688256-MOOMOO"
+   ]
   }
  ],
  "sources": [
@@ -703,6 +980,41 @@
    "observed_at": "2026-12-04",
    "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
    "locator": ""
+  },
+  {
+   "id": "S-PERSON-688256-QCC",
+   "title": "企查查 主要人员/实际控制人/受益所有人（中科寒武纪，2026-12-05）",
+   "url": "#source-PERSON-688256-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-688256-AQC",
+   "title": "爱企查 aqc 董监高名单/人员关联企业对外投资（寒武纪，2026-12-05）",
+   "url": "#source-PERSON-688256-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-688256-MOOMOO",
+   "title": "moomoo 上市公司高管列表/履历/薪酬（SH.688256，2026-12-05）",
+   "url": "#source-PERSON-688256-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-688256-CNINFO",
+   "title": "巨潮资讯 688256 年报公告清单（2025年报2026-03-12披露，2026-12-05核）",
+   "url": "#source-PERSON-688256-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-688256-WEB",
+   "title": "公开财经资料（企查查公开页/新浪财经，2026-12-05）",
+   "url": "#source-PERSON-688256-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -791,6 +1103,73 @@
    "entity_ids": [
     "co-cambricon"
    ]
+  },
+  {
+   "id": "f-person-688256-1",
+   "title": "陈天石实际控制人地位三源一致",
+   "text": "企查查：陈天石直接持股 178,100,669 股/28.32%、实际控制人总持股 29.0317%、唯一受益所有人最终受益股份 29.0317%；moomoo shares=178100669。聚合终值逐字引用，不自算穿透比例。",
+   "sources": [
+    "S-PERSON-688256-QCC",
+    "S-PERSON-688256-MOOMOO"
+   ],
+   "entity_ids": [
+    "p-chentianshi"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-688256-2",
+   "title": "陈天石/张炜经玄算系平台持股",
+   "text": "aqc 聚合终值：陈天石持北京玄算80%、天津玄算一号43.672568%、二号64.380717%；张炜直接持寒武纪1.18%。逐字引用工商终值，不自算。",
+   "sources": [
+    "S-PERSON-688256-AQC"
+   ],
+   "entity_ids": [
+    "p-chentianshi",
+    "p-zhangwei"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-688256-3",
+   "title": "高管持股两源口径差",
+   "text": "叶淏尹企查查58,694股 vs moomoo46,774股、刘少礼企查查35,760股 vs moomoo23,840股，均标 candidate 并保留双方原值，不做取舍或重算。",
+   "sources": [
+    "S-PERSON-688256-QCC",
+    "S-PERSON-688256-MOOMOO"
+   ],
+   "entity_ids": [
+    "p-person-688256-yebaoyin",
+    "p-person-688256-liushaoli"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-688256-4",
+   "title": "风险核查覆盖度说明",
+   "text": "aqc 体验金余额不足，本档4人失信/被执行/限高均未取得核查结果，全部标 candidate，不据此断言无记录；待额度恢复后补核。",
+   "sources": [
+    "S-PERSON-688256-AQC"
+   ],
+   "entity_ids": [
+    "p-chentianshi",
+    "p-zhangwei",
+    "p-person-688256-yebaoyin",
+    "p-person-688256-liushaoli"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-688256",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-688256-QCC"
+   ],
+   "entity_ids": [
+    "co-cambricon"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

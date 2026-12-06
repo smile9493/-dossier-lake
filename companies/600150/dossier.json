@@ -4,16 +4,51 @@
   "title": "中国船舶 完整资本网络调查",
   "subtitle": "资本网络穿透调查（国泰军工ETF权重5.42%）",
   "root_id": "co-cs",
-  "as_of": "2026-12-04",
-  "snapshot_at": "2026-12-04",
-  "summary": "国资委—中国船舶集团—中船工业集团26.68%控股，五家一致行动人合计约47.93%；2025-09换股吸收合并中国重工(发行30.53亿股)成A股中船系唯一船舶总装平台，解决同业竞争；国风投/信达/国新宏盛/国调基金构成国家队财务持股群。",
+  "as_of": "2026-12-06",
+  "snapshot_at": "2026-12-06",
+  "summary": "国资委—中国船舶集团—中船工业集团26.68%控股，五家一致行动人合计约47.93%；2025-09换股吸收合并中国重工（发行30.53亿股）成A股中船系唯一船舶总装平台；2025营收1519.78亿元、归母净利78.48亿元（+86%）。",
   "core_ids": [
    "co-cs",
    "gov-sasac",
-   "co-csg"
+   "co-csg",
+   "co-csig",
+   "co-csri"
   ],
   "language": "zh-CN",
-  "navigation": []
+  "navigation": [
+   {
+    "label": "资本与股东结构",
+    "target": "section-capital-600150"
+   },
+   {
+    "label": "业务与利润结构",
+    "target": "section-business-600150"
+   },
+   {
+    "label": "控制链与关键人",
+    "target": "section-control-600150"
+   },
+   {
+    "label": "资本运作与事件",
+    "target": "section-events-600150"
+   },
+   {
+    "label": "问题",
+    "target": "questions"
+   },
+   {
+    "label": "档案",
+    "target": "archives"
+   },
+   {
+    "label": "时间线",
+    "target": "timeline"
+   },
+   {
+    "label": "来源",
+    "target": "sources"
+   }
+  ]
  },
  "entities": [
   {
@@ -33,7 +68,44 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "2025营业收入",
+     "value": "1519.78亿元，同比+13.97%（吸收合并追溯调整）",
+     "sources": [
+      "S-600150-AR25",
+      "S-600150-CLS",
+      "S-600150-CSIC"
+     ]
+    },
+    {
+     "label": "2025归母净利润",
+     "value": "78.48亿元，同比+86.00%",
+     "sources": [
+      "S-600150-AR25",
+      "S-600150-CLS",
+      "S-600150-CSIC"
+     ]
+    },
+    {
+     "label": "总股本",
+     "value": "75.26亿股（2025-09换股吸收合并中国重工后）",
+     "sources": [
+      "S-600150-AR25",
+      "S-600150-CLS",
+      "S-600150-CSIC"
+     ]
+    },
+    {
+     "label": "控股股东",
+     "value": "中国船舶工业集团有限公司26.68%",
+     "sources": [
+      "S-600150-AR25",
+      "S-600150-CLS",
+      "S-600150-CSIC"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "中国船舶"
   },
@@ -54,7 +126,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "最终控制人",
+     "value": "国务院国资委，经中国船舶集团有限公司",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    },
+    {
+     "label": "控制口径",
+     "value": "央企绝对控股，实控人近三年未变",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "国务院国资委"
   },
@@ -75,7 +164,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "角色",
+     "value": "中国船舶集团有限公司，国资委全资持有的集团总部",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-MERGE"
+     ]
+    },
+    {
+     "label": "控制",
+     "value": "经中船工业/中船重工两集团控制上市公司",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-MERGE"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "中国船舶集团"
   },
@@ -96,7 +202,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "26.68%，控股股东",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    },
+    {
+     "label": "一致行动",
+     "value": "与中船重工等五家合计约47.93%",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "中船工业集团"
   },
@@ -117,7 +240,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "14.01%（原中国重工控股股东换股转入）",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    },
+    {
+     "label": "一致行动",
+     "value": "中船系五家之一",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "中船重工集团"
   },
@@ -138,7 +278,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "3.48%（大连船舶投资控股）",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    },
+    {
+     "label": "一致行动",
+     "value": "中船系五家之一",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "大船投资"
   },
@@ -159,7 +316,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "2.89%（中船海洋与防务装备，中船防务）",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    },
+    {
+     "label": "一致行动",
+     "value": "中船系五家之一",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "中船防务"
   },
@@ -180,7 +354,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.87%（武汉武船投资控股）",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    },
+    {
+     "label": "一致行动",
+     "value": "中船系五家之一",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "武船投资"
   },
@@ -201,7 +392,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "3.18%（陆股通，2026-09-30稳定）",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-Q3"
+     ]
+    },
+    {
+     "label": "角色",
+     "value": "香港中央结算，名义持有人",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-Q3"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "港结算"
   },
@@ -222,7 +430,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "2.28%（中国国有资本风险投资基金）",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-DEEP"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "国家队财务性持股，无表决权特别安排",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-DEEP"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "国风投基金"
   },
@@ -243,7 +468,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "1.55%（中国信达资产管理）",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-DEEP"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "债转股/国家队财务持股",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-DEEP"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "中国信达"
   },
@@ -264,7 +506,22 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.87%（国新宏盛投资）",
+     "sources": [
+      "S-600150-NEWSQ3"
+     ]
+    },
+    {
+     "label": "事件",
+     "value": "2026-09-30新进前十",
+     "sources": [
+      "S-600150-NEWSQ3"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "国新宏盛"
   },
@@ -285,7 +542,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "持股",
+     "value": "0.65%（国调基金）",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-DEEP"
+     ]
+    },
+    {
+     "label": "性质",
+     "value": "国有资本运作平台财务持股",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-DEEP"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "国调基金"
   },
@@ -306,7 +580,24 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "角色",
+     "value": "中船财务公司，资金归集与金融服务协议",
+     "sources": [
+      "S-600150-AR",
+      "S-600150-DEEP"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "受同一控制的集团金融平台",
+     "sources": [
+      "S-600150-AR",
+      "S-600150-DEEP"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "中船财务/贸易"
   },
@@ -327,9 +618,446 @@
     "S-600150-AR",
     "S-600150-DEEP"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "角色",
+     "value": "集团内船厂网络：北海/渤海/广船/江南等",
+     "sources": [
+      "S-600150-AR",
+      "S-600150-DEEP"
+     ]
+    },
+    {
+     "label": "口径",
+     "value": "同一控制兄弟船厂，非上市公司直接持股",
+     "sources": [
+      "S-600150-AR",
+      "S-600150-DEEP"
+     ]
+    }
+   ],
    "facts": [],
    "short_name": "中船系船厂"
+  },
+  {
+   "id": "p-person-600150-huxianfu",
+   "name": "胡贤甫",
+   "role": "董事长、董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、董事（董事会）；中国船舶集团党组成员、副总经理",
+     "sources": [
+      "S-PERSON-600150-KUAICHA",
+      "S-PERSON-600150-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-06-03 至 2028-06-02（第九届董事会）",
+     "sources": [
+      "S-PERSON-600150-KUAICHA",
+      "S-PERSON-600150-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查 annual_salary 字段为空",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "上海财经大学工商管理硕士，高级工程师；1969年10月生",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-06-03",
+     "title": "董事长（现任）",
+     "text": "公开履历：曾任招商局工业集团财务部副总经理/总经理、友联船厂（蛇口）与招商局重工（深圳）副总经理兼财务总监、招商局工业集团财务总监/董事/总经理、中集集团非执行董事/副董事长、中国东方电气集团总会计师/党组成员；现任中国船舶集团党组成员、副总经理，中国海洋工程装备技术发展有限公司董事长，中国船舶工业股份有限公司董事长；2025-06-03第九届董事会第一次会议选举其为董事长。",
+     "sources": [
+      "S-PERSON-600150-KUAICHA",
+      "S-PERSON-600150-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600150-shiweidong",
+   "name": "施卫东",
+   "role": "总经理、董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总经理、董事（董事会/高管）",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2022-07-12 至 2028-06-02",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1279300.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600150-KUAICHA",
+      "S-PERSON-600150-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "复旦大学世界经济专业本科、中欧国际工商学院MBA，高级经济师；1967年6月生",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-06-19",
+     "title": "董事、总经理（现任）",
+     "text": "公开履历：曾任江南重工董事会办公室主任/董秘/副总经理，中国船舶董事会秘书，广船国际副总经理/董秘，中船防务副总经理/董秘，中船上海船舶工业公司副总经理；现任中国船舶工业股份有限公司董事、总经理。",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "总经理、董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600150-chengang",
+   "name": "陈刚",
+   "role": "董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（董事会）；上海外高桥造船党委书记、董事长",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-06-03 至 2028-06-02",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "574100.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600150-KUAICHA",
+      "S-PERSON-600150-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "上海交通大学船舶与海洋结构物设计制造博士，正高级工程师；1972年4月生",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-06-04",
+     "title": "董事（现任）",
+     "text": "公开履历：曾任上海外高桥造船生产运行部副总设计师、设计部副部长、海工部部长、市场营销部部长、设计研究院副院长、副总经理、总工程师、党委副书记、总经理；现任上海外高桥造船党委书记、董事长，中国船舶重工集团动力股份有限公司非独立董事，中国船舶工业股份有限公司董事。",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600150-handongwang",
+   "name": "韩东望",
+   "role": "董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事（董事会）；大连船舶重工党委书记、董事长，大连船舶投资控股董事长",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-06-03 至 2028-06-02",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "818400.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600150-KUAICHA",
+      "S-PERSON-600150-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "南京理工大学航空宇航推进理论与工程硕士，高级工程师；1979年6月生",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-06-04",
+     "title": "董事（现任）",
+     "text": "公开履历：曾任中国船舶工业集团规划发展部副处长/处长、中船投资发展有限公司副总经理、中国船舶集团投资有限公司总经理、中国船舶监事、大连船舶重工董事/总经理；现任大连船舶重工党委书记、董事长，大连船舶投资控股董事长，中国船舶董事。",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600150-guanhong",
+   "name": "管红",
+   "role": "董事会秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书（高管）",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-10-28 至 2028-06-02",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "526600.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600150-KUAICHA",
+      "S-PERSON-600150-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "北京大学工商管理硕士（MBA），研究员级高级工程师；1968年3月生",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-10-29",
+     "title": "董事会秘书（现任）",
+     "text": "公开履历：曾任中国船舶重工集团第七研究院发展计划处副处长、资产部一处副处长/处长/资本管理处处长、资产部专务，中国船舶重工股份有限公司董事会秘书；2019年3月取得上交所董事会秘书资格证书；现任中国船舶工业股份有限公司董事会秘书。",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600150-sunchangqing",
+   "name": "孙长庆",
+   "role": "总会计师、副总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总会计师、副总经理（高管）",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-08-06 至 2028-06-02",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查 annual_salary 字段为空",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "中国人民大学会计学专业（1998年毕业），高级会计师（研究员级）、注册税务师；1974年生",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-08-07",
+     "title": "总会计师、副总经理（现任）",
+     "text": "公开履历：曾任江南重工财务部副主任/部长，中船钢构工程副总会计师、财务管理部主任，中船嘉年华邮轮CFO，爱达邮轮CFO，中船邮轮科技副总会计师/总会计师；2026-08起任中国船舶总会计师、副总经理。",
+     "sources": [
+      "S-PERSON-600150-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600150-KUAICHA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "总会计师、副总经理；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -637,6 +1365,83 @@
     "S-600150-DEEP"
    ],
    "percent": 100.0
+  },
+  {
+   "id": "r-person-600150-p-person-600150-huxianfu",
+   "from": "p-person-600150-huxianfu",
+   "to": "co-cs",
+   "type": "employment",
+   "label": "胡贤甫·董事长、董事",
+   "text": "胡贤甫任co-cs董事长、董事（公开披露/官方登记）。 任期口径：2025-06-03 至 2028-06-02（第九届董事会）。",
+   "date": "2025-06-03",
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-WEB"
+   ]
+  },
+  {
+   "id": "r-person-600150-p-person-600150-shiweidong",
+   "from": "p-person-600150-shiweidong",
+   "to": "co-cs",
+   "type": "employment",
+   "label": "施卫东·总经理、董事",
+   "text": "施卫东任co-cs总经理、董事（公开披露/官方登记）。 任期口径：2022-07-12 至 2028-06-02。",
+   "date": "2022-07-12",
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600150-p-person-600150-chengang",
+   "from": "p-person-600150-chengang",
+   "to": "co-cs",
+   "type": "employment",
+   "label": "陈刚·董事",
+   "text": "陈刚任co-cs董事（公开披露/官方登记）。 任期口径：2025-06-03 至 2028-06-02。",
+   "date": "2025-06-03",
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600150-p-person-600150-handongwang",
+   "from": "p-person-600150-handongwang",
+   "to": "co-cs",
+   "type": "employment",
+   "label": "韩东望·董事",
+   "text": "韩东望任co-cs董事（公开披露/官方登记）。 任期口径：2025-06-03 至 2028-06-02。",
+   "date": "2025-06-03",
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600150-p-person-600150-guanhong",
+   "from": "p-person-600150-guanhong",
+   "to": "co-cs",
+   "type": "employment",
+   "label": "管红·董事会秘书",
+   "text": "管红任co-cs董事会秘书（公开披露/官方登记）。 任期口径：2025-10-28 至 2028-06-02。",
+   "date": "2025-10-28",
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600150-p-person-600150-sunchangqing",
+   "from": "p-person-600150-sunchangqing",
+   "to": "co-cs",
+   "type": "employment",
+   "label": "孙长庆·总会计师、副总经理",
+   "text": "孙长庆任co-cs总会计师、副总经理（公开披露/官方登记）。 任期口径：2026-08-06 至 2028-06-02。",
+   "date": "2026-08-06",
+   "sources": [
+    "S-PERSON-600150-KUAICHA"
+   ]
   }
  ],
  "sources": [
@@ -704,6 +1509,75 @@
    "observed_at": "2026-12-04",
    "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
    "locator": ""
+  },
+  {
+   "id": "S-PERSON-600150-KUAICHA",
+   "title": "快查上市企业董监高信息（职务/任职起止/履历/薪酬/持股，公告日期2025-06-04等）",
+   "url": "#source-PERSON-600150-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600150-CNINFO",
+   "title": "巨潮资讯：中国船舶2025年年度报告等公告（董监高报酬法定披露载体）",
+   "url": "#source-PERSON-600150-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600150-WEB",
+   "title": "权威媒体/公司公告：胡贤甫2025-06-03当选中国船舶董事长（财新/东方财富等）",
+   "url": "#source-PERSON-600150-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-600150-AR25",
+   "title": "中国船舶2025年年度报告（公告镜像）",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600150&id=12282275",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "src_type": "official",
+   "publisher": "新浪财经公告镜像",
+   "published_at": "2026-04-30",
+   "locator": "年报正文",
+   "excerpt": "换股吸收合并中国重工后资产规模、营业收入和经营业绩显著提升，手持订单规模全球领先。"
+  },
+  {
+   "id": "S-600150-CLS",
+   "title": "中国船舶2025年归母净利润78.48亿元，同比增长86%",
+   "url": "https://www.cls.cn/detail/2360103",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "src_type": "media",
+   "publisher": "财联社",
+   "published_at": "2026-04-30",
+   "locator": "业绩报道",
+   "excerpt": "2026Q1营收433.12亿元同比+54.90%，归母48.32亿元同比+251.64%；2025年完成A股史上规模最大吸收合并。"
+  },
+  {
+   "id": "S-600150-CSIC",
+   "title": "中国船舶股份前三季度归母净利润同比大幅增长",
+   "url": "https://www.csic.com.cn/n5/n21/c34303/content.html",
+   "kind": "official",
+   "observed_at": "2026-12-06",
+   "src_type": "official",
+   "publisher": "中国船舶集团官网",
+   "published_at": "2026-10-30",
+   "locator": "集团业绩报道",
+   "excerpt": "2025-09-16换股吸收合并中国重工；2026前三季营收同比+22.08%，利润总额同比+101.80%。"
+  },
+  {
+   "id": "S-600150-TJ",
+   "title": "中国船舶：前三季度归母净利润134.4亿元同比增长129.67%",
+   "url": "https://m.10jqka.com.cn/20261030/c681314659.shtml",
+   "kind": "media",
+   "observed_at": "2026-12-06",
+   "src_type": "media",
+   "publisher": "同花顺财经",
+   "published_at": "2026-10-30",
+   "locator": "三季报报道",
+   "excerpt": "2026年1-9月营收1311.18亿元，利润总额166.96亿元，归母净利润134.40亿元。"
   }
  ],
  "assets": [],
@@ -807,23 +1681,706 @@
    "entity_ids": [
     "co-cs"
    ]
+  },
+  {
+   "id": "f-person-600150-1",
+   "title": "董事长胡贤甫任职双源一致",
+   "text": "快查董监高表记胡贤甫2025-06-03起任董事长、任期至2028-06-02；权威媒体与公司公告载2025-06-03第九届董事会第一次会议选举其为董事长、接替盛纪纲。两源一致。",
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-WEB"
+   ],
+   "entity_ids": [
+    "p-person-600150-huxianfu"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600150-2",
+   "title": "薪酬与持股仅单源取得",
+   "text": "施卫东1279300元、陈刚574100元、韩东望818400元、管红526600元等薪酬为快查转录年报口径，巨潮核到2025年年报公告但未逐项开PDF；六人held_ratio均为空，直接持股未取得。均标candidate。",
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-600150-shiweidong",
+    "p-person-600150-chengang",
+    "p-person-600150-handongwang",
+    "p-person-600150-guanhong",
+    "p-person-600150-sunchangqing"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600150-3",
+   "title": "个人风险维度缺口",
+   "text": "爱企查个人风险接口额度不足，六人风险维度均未取得（非无记录），标candidate；企查查get_key_personnel本轮提示积分余额不足，名单改用快查。",
+   "sources": [
+    "S-PERSON-600150-KUAICHA"
+   ],
+   "entity_ids": [
+    "p-person-600150-huxianfu",
+    "p-person-600150-shiweidong",
+    "p-person-600150-chengang",
+    "p-person-600150-handongwang",
+    "p-person-600150-guanhong",
+    "p-person-600150-sunchangqing"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-600150",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-600150-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600150-1",
+   "title": "换股吸并完成，A股史上最大吸收合并",
+   "text": "1:0.1339发行30.53亿股，2025-09-16完成，中国重工终止上市，总股本75.26亿股。",
+   "sources": [
+    "S-600150-MERGE",
+    "S-600150-AR25"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600150-2",
+   "title": "重组后业绩大幅增长",
+   "text": "2025营收1519.78亿元/+13.97%，归母78.48亿元/+86%；2026Q1归母48.32亿元/+251.64%。",
+   "sources": [
+    "S-600150-CLS",
+    "S-600150-CSIC"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600150-3",
+   "title": "央企控制链经企查查逐值交叉",
+   "text": "中船工业26.68%、中船重工14.01%、大船3.48%、中船防务2.89%、武船0.87%，合计47.93%。",
+   "sources": [
+    "S-600150-QCC",
+    "S-600150-NEWSQ3"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600150-4",
+   "title": "筹码连续四季集中",
+   "text": "股东户数81.45万→55.50万户，人均持股9240→13560股；陆股通3.18%稳定。",
+   "sources": [
+    "S-600150-NEWSQ3",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600150-5",
+   "title": "中船系唯一总装平台",
+   "text": "吸收合并解决同业竞争；集团另有防务/海防/科技平台，分工明确。",
+   "sources": [
+    "S-600150-MERGE",
+    "S-600150-DEEP"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-deep-600150-6",
+   "title": "隐私边界与单源薪酬",
+   "text": "董监高仅采法定披露；薪酬单源、持股字段为空均标candidate。",
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-CNINFO"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ],
+   "confidence": "high"
   }
  ],
- "sections": [],
- "questions": [],
- "archives": [],
+ "sections": [
+  {
+   "id": "section-capital-600150",
+   "title": "资本与股东结构",
+   "kicker": "CAPITAL",
+   "intro": "央企绝对控股：中船系五家一致行动人47.93%，国家队财务持股群为辅。",
+   "blocks": [
+    {
+     "title": "控制链：国资委—中国船舶集团—两家中船集团",
+     "text": "控股股东中船工业集团持26.68%，第二大股东中船重工集团14.01%（原中国重工控股股东换股转入），加大船投资3.48%、中船防务2.89%、武船投资0.87%，五家一致行动人合计约47.93%。企查查工商库逐值精确一致：26.68/14.01/3.48/2.89/0.87，加总复核成立。实控人为国务院国资委，经中国船舶集团有限公司控制。",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3",
+      "S-600150-MERGE"
+     ],
+     "entity_ids": [
+      "co-cs",
+      "gov-sasac",
+      "co-csg",
+      "co-csig",
+      "co-csri"
+     ]
+    },
+    {
+     "title": "国家队财务持股群",
+     "text": "国风投2.28%、中国信达1.55%、国新宏盛0.87%（2026-09-30新进前十）、国调基金0.65%同时位列前十，均为财务性持股，无表决权特别安排，构成国有股东+国资基金双层稳定结构。陆股通3.18%稳定，公募279只合计2.95亿股环比+0.40pct。",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-DEEP",
+      "S-600150-Q3"
+     ],
+     "entity_ids": [
+      "co-cs",
+      "co-riskfund",
+      "co-cinda",
+      "co-guoxin-hs",
+      "co-reformfund"
+     ]
+    },
+    {
+     "title": "筹码集中与流通结构",
+     "text": "股东户数由2025-12的81.45万户降至2026-09的55.50万户（单季-9.59%），人均持股由9240股升至13560股。全流通无质押，控制权近三年未变；H股/陆股通为通道口径，不改变央企控制。",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-DEEP",
+      "S-600150-Q3"
+     ],
+     "entity_ids": [
+      "co-cs",
+      "co-hkscc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-business-600150",
+   "title": "业务与利润结构",
+   "kicker": "BUSINESS",
+   "intro": "造船本质：订单为先行指标，整合后手持订单规模全球领先。",
+   "blocks": [
+    {
+     "title": "2025业绩与整合效应",
+     "text": "2025年营业收入1519.78亿元同比+13.97%，归母净利润78.48亿元同比+86.00%，为重组后首份年报；换股吸收合并中国重工后资产规模、营业收入与经营业绩显著提升，手持订单规模全球领先，新接订单结构持续优化。2026Q1营收433.12亿元同比+54.90%、归母48.32亿元同比+251.64%。",
+     "sources": [
+      "S-600150-AR25",
+      "S-600150-CLS",
+      "S-600150-CSIC"
+     ],
+     "entity_ids": [
+      "co-cs"
+     ]
+    },
+    {
+     "title": "2026前三季度与订单结构",
+     "text": "2026年1-9月营业收入1311.18亿元，利润总额166.96亿元，归母净利润134.40亿元同比+129.67%；集团官网口径前三季营收同比+22.08%、利润总额同比+101.80%。整合消除同业竞争，从『双子星』变『一舰』。",
+     "sources": [
+      "S-600150-TJ",
+      "S-600150-CSIC",
+      "S-600150-MERGE"
+     ],
+     "entity_ids": [
+      "co-cs"
+     ]
+    },
+    {
+     "title": "8年估值与流动性序列（只记数据）",
+     "text": "年末收盘价/PE/PB/股息率来自本地DuckDB实测；近120交易日日均成交额与换手率见指标表。beta=0.8925、相关系数0.4797（n=683，对沪深300），仅为客观计算。",
+     "sources": [
+      "S-600150-MARKET"
+     ],
+     "entity_ids": [
+      "co-cs"
+     ],
+     "table": {
+      "headers": [
+       "年份",
+       "年末价",
+       "PE",
+       "PB",
+       "股息率%",
+       "来源"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "2019",
+         "21.76",
+         "108.7",
+         "1.9896",
+         "0.4917"
+        ],
+        "sources": [
+         "S-600150-MARKET"
+        ]
+       },
+       {
+        "cells": [
+         "2020",
+         "17.69",
+         "167.8",
+         "1.717",
+         "None"
+        ],
+        "sources": [
+         "S-600150-MARKET"
+        ]
+       },
+       {
+        "cells": [
+         "2021",
+         "24.79",
+         "200.3",
+         "2.3969",
+         "0.1412"
+        ],
+        "sources": [
+         "S-600150-MARKET"
+        ]
+       },
+       {
+        "cells": [
+         "2022",
+         "22.28",
+         "78.7",
+         "2.1042",
+         "0.1346"
+        ],
+        "sources": [
+         "S-600150-MARKET"
+        ]
+       },
+       {
+        "cells": [
+         "2023",
+         "29.44",
+         "103.7",
+         "2.7385",
+         "0.0679"
+        ],
+        "sources": [
+         "S-600150-MARKET"
+        ]
+       },
+       {
+        "cells": [
+         "2024",
+         "35.96",
+         "60.3",
+         "3.2461",
+         "0.5562"
+        ],
+        "sources": [
+         "S-600150-MARKET"
+        ]
+       },
+       {
+        "cells": [
+         "2025",
+         "33.26",
+         "34.8",
+         "1.7735",
+         "0.4467"
+        ],
+        "sources": [
+         "S-600150-MARKET"
+        ]
+       },
+       {
+        "cells": [
+         "2026",
+         "34.5",
+         "16.8",
+         "1.6888",
+         "2.4058"
+        ],
+        "sources": [
+         "S-600150-MARKET"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "section-control-600150",
+   "title": "控制链与关键人",
+   "kicker": "PEOPLE",
+   "intro": "央企治理：董监高6人法定代表人披露，口径差异逐项标注。",
+   "blocks": [
+    {
+     "title": "董事长任职双源一致",
+     "text": "胡贤甫2025-06-03起任董事长、任期至2028-06-02（第九届董事会）；快查董监高表与权威媒体/公司公告载第九届董事会第一次会议选举其为董事长、接替盛纪纲，两源一致。其为中船集团党组成员、副总经理。",
+     "sources": [
+      "S-PERSON-600150-KUAICHA",
+      "S-PERSON-600150-WEB"
+     ],
+     "entity_ids": [
+      "p-person-600150-huxianfu",
+      "co-csg"
+     ]
+    },
+    {
+     "title": "经理层与薪酬",
+     "text": "施卫东任总经理、董事（2022-07-12起），薪酬1279300元；陈刚（外高桥造船董事长）574100元；韩东望（大船重工董事长）818400元；管红董事会秘书526600元；孙长庆总会计师、副总经理（2026-08-06起）。六人held_ratio均为空，直接持股未取得（非无记录）。",
+     "sources": [
+      "S-PERSON-600150-KUAICHA",
+      "S-PERSON-600150-CNINFO"
+     ],
+     "entity_ids": [
+      "p-person-600150-shiweidong",
+      "p-person-600150-chengang",
+      "p-person-600150-handongwang"
+     ]
+    },
+    {
+     "title": "关联生态与隐私边界",
+     "text": "受同一控制的兄弟船厂（北海/渤海/广船/江南等）、配套（重工齿轮箱/华渝电气/火炬能源）、贸易（含香港/BVI平台）、中船财务公司构成庞大关联交易网。个人维度仅采公开披露与官方登记，未采集证件号、住址、私人电话/邮箱等隐私字段。",
+     "sources": [
+      "S-600150-AR",
+      "S-600150-DEEP",
+      "S-PERSON-600150-KUAICHA"
+     ],
+     "entity_ids": [
+      "co-cs-fin",
+      "co-cs-yards",
+      "p-person-600150-huxianfu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "section-events-600150",
+   "title": "资本运作与事件",
+   "kicker": "EVENTS",
+   "intro": "换股吸收合并中国重工是A股史上规模最大吸收合并，重塑中船系格局。",
+   "blocks": [
+    {
+     "title": "换股吸收合并中国重工",
+     "text": "换股比例1:0.1339，发行30.53亿股，2025-09-16完成换股上市，中国重工终止上市并纳入合并；总股本扩至75.26亿股，成A股中船系唯一船舶总装平台，解决同业竞争，实控人/最终控制人均不变。",
+     "sources": [
+      "S-600150-MERGE",
+      "S-600150-AR25",
+      "S-600150-CSIC"
+     ],
+     "entity_ids": [
+      "co-cs",
+      "co-csri",
+      "co-csg"
+     ]
+    },
+    {
+     "title": "集团平台分工",
+     "text": "中船系另有中船防务600685、中国海防600764、中船科技600072等平台；中国船舶是唯一总装整合平台。集团内船厂/配套/贸易/财务公司网络以同一控制为基础，关联交易协议化。",
+     "sources": [
+      "S-600150-AR",
+      "S-600150-DEEP",
+      "S-600150-MERGE"
+     ],
+     "entity_ids": [
+      "co-cs-yards",
+      "co-cs-fin",
+      "co-csdef"
+     ]
+    },
+    {
+     "title": "披露与工商事件",
+     "text": "2025-01-07国资委等原则同意吸收合并方案；2025-09-16换股完成；2026-04-30披露2025年报；2026-08-06孙长庆任总会计师；2026-08-26完成注册资本工商变更登记；2026-09-30国新宏盛新进前十、股东户数降至55.50万户；2026-10-30披露三季报。",
+     "sources": [
+      "S-600150-MERGE",
+      "S-600150-AR25",
+      "S-600150-NEWSQ3",
+      "S-600150-TJ"
+     ],
+     "entity_ids": [
+      "co-cs",
+      "co-guoxin-hs"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q-600150-1",
+   "question": "中国船舶与中国重工合并后控制关系是否变化？",
+   "answer": "未变。实控人为国务院国资委，经中国船舶集团有限公司控制；换股吸收合并中国重工后中船重工集团以14.01%成为第二大股东并纳入一致行动，五家合计约47.93%，央企绝对控制格局延续。",
+   "why_it_matters": "大型央企重组的控制权连续性判断，决定同业竞争解决与后续整合预期。",
+   "sources": [
+    "S-600150-MERGE",
+    "S-600150-QCC",
+    "S-600150-NEWSQ3"
+   ],
+   "evidence": [
+    {
+     "text": "实控人不变；五家一致行动人合计47.93%。",
+     "sources": [
+      "S-600150-MERGE",
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ],
+     "entity_ids": [
+      "co-cs",
+      "co-csg",
+      "co-csri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600150-2",
+   "question": "换股比例1:0.1339与30.53亿股如何对应？",
+   "answer": "中国船舶换股吸收合并中国重工，换股比例1:0.1339，向中国重工股东发行30.53亿股，2025-09-16完成换股上市，总股本扩至75.26亿股。",
+   "why_it_matters": "换股发行规模决定合并后股本摊薄与每股指标口径，不能混用合并前数据。",
+   "sources": [
+    "S-600150-MERGE",
+    "S-600150-AR25"
+   ],
+   "evidence": [
+    {
+     "text": "1:0.1339，发行30.53亿股，总股本75.26亿股。",
+     "sources": [
+      "S-600150-MERGE",
+      "S-600150-AR25"
+     ],
+     "entity_ids": [
+      "co-cs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600150-3",
+   "question": "国家队四家股东是战略投资者还是财务持股？",
+   "answer": "国风投2.28%、信达1.55%、国新宏盛0.87%、国调基金0.65%均为财务性持股，无表决权特别安排；与中船系产业控制形成互补。",
+   "why_it_matters": "区分产业控制与财务持股，避免把国家队财务投资误读为控制权安排。",
+   "sources": [
+    "S-600150-NEWSQ3",
+    "S-600150-DEEP"
+   ],
+   "evidence": [
+    {
+     "text": "四家前十，无表决权特别安排。",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-DEEP"
+     ],
+     "entity_ids": [
+      "co-riskfund",
+      "co-cinda",
+      "co-guoxin-hs",
+      "co-reformfund"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600150-4",
+   "question": "为什么中国船舶是唯一总装平台？",
+   "answer": "集团另有中船防务600685、中国海防600764、中船科技600072等平台，分别定位防务装备、电子与科技；吸收合并中国重工后，中国船舶成为A股中船系唯一船舶总装整合平台，解决同业竞争。",
+   "why_it_matters": "平台分工决定资产注入预期与估值锚，不能把所有中船系标的等同。",
+   "sources": [
+    "S-600150-MERGE",
+    "S-600150-DEEP",
+    "S-600150-AR"
+   ],
+   "evidence": [
+    {
+     "text": "唯一总装平台，其他上市公司为配套/防务/科技。",
+     "sources": [
+      "S-600150-MERGE",
+      "S-600150-DEEP",
+      "S-600150-AR"
+     ],
+     "entity_ids": [
+      "co-cs",
+      "co-csdef",
+      "co-cs-yards"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600150-5",
+   "question": "高管薪酬与持股能否交叉验证？",
+   "answer": "施卫东1279300元、陈刚574100元、韩东望818400元、管红526600元为快查转录年报口径，巨潮核到2025年报公告但未逐项开PDF；六人held_ratio均为空，直接持股未取得（非无记录），均标candidate。",
+   "why_it_matters": "单源薪酬不能当作已交叉核实事实；无持股字段不等于持股为零。",
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-CNINFO"
+   ],
+   "evidence": [
+    {
+     "text": "薪酬单源，持股字段为空。",
+     "sources": [
+      "S-PERSON-600150-KUAICHA",
+      "S-PERSON-600150-CNINFO"
+     ],
+     "entity_ids": [
+      "p-person-600150-shiweidong",
+      "p-person-600150-guanhong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q-600150-6",
+   "question": "中船财务公司与集团关联交易如何边界？",
+   "answer": "中船财务公司受同一控制，通过金融服务协议归集资金；兄弟船厂、配套、贸易公司构成关联交易网。均为同一控制下的协议化安排，档案按公告口径记录，不臆测未披露条款。",
+   "why_it_matters": "关联资金归集影响上市公司独立性判断，需要明确披露口径边界。",
+   "sources": [
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "evidence": [
+    {
+     "text": "金融服务协议与同一控制关联网。",
+     "sources": [
+      "S-600150-AR",
+      "S-600150-DEEP"
+     ],
+     "entity_ids": [
+      "co-cs-fin",
+      "co-cs-yards"
+     ]
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "id": "archive-600150-1",
+   "title": "中船系控制链档案",
+   "intro": "国资委—中国船舶集团—两家中船集团—上市公司的逐层终值与一致行动人。",
+   "entity_ids": [
+    "gov-sasac",
+    "co-csg",
+    "co-csig",
+    "co-csri",
+    "co-cs"
+   ],
+   "source_ids": [
+    "S-600150-QCC",
+    "S-600150-NEWSQ3",
+    "S-600150-MERGE"
+   ],
+   "blocks": [
+    {
+     "title": "控制链",
+     "text": "国资委→中国船舶集团→中船工业26.68%+中船重工14.01%+大船3.48%+中船防务2.89%+武船0.87%=47.93%。",
+     "sources": [
+      "S-600150-QCC",
+      "S-600150-NEWSQ3"
+     ]
+    },
+    {
+     "title": "国家队",
+     "text": "国风投2.28%、信达1.55%、国新宏盛0.87%、国调0.65%为财务性持股。",
+     "sources": [
+      "S-600150-NEWSQ3",
+      "S-600150-DEEP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-600150-2",
+   "title": "吸收合并与业绩档案",
+   "intro": "A股史上最大吸收合并与重组后业绩。",
+   "entity_ids": [
+    "co-cs",
+    "co-csri"
+   ],
+   "source_ids": [
+    "S-600150-MERGE",
+    "S-600150-AR25",
+    "S-600150-CLS",
+    "S-600150-TJ"
+   ],
+   "blocks": [
+    {
+     "title": "吸收合并",
+     "text": "2025-09-16换股完成，1:0.1339、发行30.53亿股、总股本75.26亿股，中国重工终止上市。",
+     "sources": [
+      "S-600150-MERGE",
+      "S-600150-AR25"
+     ]
+    },
+    {
+     "title": "业绩",
+     "text": "2025营收1519.78亿元/+13.97%，归母78.48亿元/+86%；2026前三季归母134.40亿元/+129.67%。",
+     "sources": [
+      "S-600150-CLS",
+      "S-600150-TJ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive-600150-3",
+   "title": "关键人与关联生态档案",
+   "intro": "董监高法定披露与中船系关联交易网。",
+   "entity_ids": [
+    "p-person-600150-huxianfu",
+    "co-cs-fin",
+    "co-cs-yards"
+   ],
+   "source_ids": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-WEB",
+    "S-600150-AR",
+    "S-600150-DEEP"
+   ],
+   "blocks": [
+    {
+     "title": "董监高",
+     "text": "胡贤甫2025-06-03当选董事长；施卫东等薪酬逐字引用，直接持股未取得（candidate）。",
+     "sources": [
+      "S-PERSON-600150-KUAICHA",
+      "S-PERSON-600150-WEB"
+     ]
+    },
+    {
+     "title": "关联生态",
+     "text": "兄弟船厂/配套/贸易/中船财务公司网络，以同一控制为基础。",
+     "sources": [
+      "S-600150-AR",
+      "S-600150-DEEP"
+     ]
+    }
+   ]
+  }
+ ],
  "timeline": [
   {
    "date": "1998-05-20",
    "title": "沪东重机上市",
-   "text": "",
+   "text": "公司前身沪东重机在上交所上市。",
    "sources": [
-    "S-600150-MARKET",
-    "S-600150-Q3",
-    "S-600150-NEWSQ3",
     "S-600150-MERGE",
-    "S-600150-AR",
-    "S-600150-DEEP"
+    "S-600150-AR"
    ],
    "entity_ids": [
     "co-cs"
@@ -832,13 +2389,9 @@
   {
    "date": "2007-01-01",
    "title": "重大资产重组更名中国船舶",
-   "text": "",
+   "text": "注入船舶制造资产，更名中国船舶。",
    "sources": [
-    "S-600150-MARKET",
-    "S-600150-Q3",
-    "S-600150-NEWSQ3",
     "S-600150-MERGE",
-    "S-600150-AR",
     "S-600150-DEEP"
    ],
    "entity_ids": [
@@ -847,15 +2400,11 @@
   },
   {
    "date": "2020-01-01",
-   "title": "注入江南造船/广船国际，营收跃升552.44亿",
-   "text": "",
+   "title": "注入江南造船/广船国际",
+   "text": "营收跃升552.44亿元。",
    "sources": [
-    "S-600150-MARKET",
-    "S-600150-Q3",
-    "S-600150-NEWSQ3",
-    "S-600150-MERGE",
-    "S-600150-AR",
-    "S-600150-DEEP"
+    "S-600150-DEEP",
+    "S-600150-AR"
    ],
    "entity_ids": [
     "co-cs"
@@ -863,32 +2412,57 @@
   },
   {
    "date": "2025-01-07",
-   "title": "国资委等原则同意换股吸收合并中国重工方案",
-   "text": "",
+   "title": "国资委等原则同意吸收合并方案",
+   "text": "换股吸收合并中国重工获原则同意。",
    "sources": [
-    "S-600150-MARKET",
-    "S-600150-Q3",
-    "S-600150-NEWSQ3",
-    "S-600150-MERGE",
-    "S-600150-AR",
-    "S-600150-DEEP"
+    "S-600150-MERGE"
    ],
    "entity_ids": [
-    "co-cs",
-    "co-csri"
+    "co-cs"
+   ]
+  },
+  {
+   "date": "2025-06-03",
+   "title": "胡贤甫当选董事长",
+   "text": "第九届董事会第一次会议选举。",
+   "sources": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-WEB"
+   ],
+   "entity_ids": [
+    "co-cs"
    ]
   },
   {
    "date": "2025-09-16",
-   "title": "换股完成，新增30.53亿股上市，中国重工终止上市",
-   "text": "总股本由44.72亿增至75.26亿股。",
+   "title": "换股完成，中国重工终止上市",
+   "text": "新增30.53亿股上市，总股本75.26亿股。",
    "sources": [
-    "S-600150-MARKET",
-    "S-600150-Q3",
-    "S-600150-NEWSQ3",
     "S-600150-MERGE",
-    "S-600150-AR",
-    "S-600150-DEEP"
+    "S-600150-AR25"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ]
+  },
+  {
+   "date": "2026-04-30",
+   "title": "披露2025年年度报告",
+   "text": "重组后首份年报，营收1519.78亿元。",
+   "sources": [
+    "S-600150-AR25",
+    "S-600150-CLS"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ]
+  },
+  {
+   "date": "2026-08-06",
+   "title": "孙长庆任总会计师、副总经理",
+   "text": "快查董监高口径。",
+   "sources": [
+    "S-PERSON-600150-KUAICHA"
    ],
    "entity_ids": [
     "co-cs"
@@ -897,14 +2471,10 @@
   {
    "date": "2026-08-26",
    "title": "完成注册资本工商变更登记",
-   "text": "",
+   "text": "换股后股本变更落地。",
    "sources": [
-    "S-600150-MARKET",
-    "S-600150-Q3",
-    "S-600150-NEWSQ3",
-    "S-600150-MERGE",
-    "S-600150-AR",
-    "S-600150-DEEP"
+    "S-600150-QCC",
+    "S-600150-AR25"
    ],
    "entity_ids": [
     "co-cs"
@@ -912,73 +2482,495 @@
   },
   {
    "date": "2026-09-30",
-   "title": "国新宏盛新进前十，股东户数降至55.50万户",
-   "text": "",
+   "title": "国新宏盛新进前十",
+   "text": "股东户数降至55.50万户。",
    "sources": [
-    "S-600150-MARKET",
-    "S-600150-Q3",
-    "S-600150-NEWSQ3",
-    "S-600150-MERGE",
-    "S-600150-AR",
-    "S-600150-DEEP"
+    "S-600150-NEWSQ3"
    ],
    "entity_ids": [
-    "co-guoxin-hs"
+    "co-cs"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "title": "披露2026年三季报",
+   "text": "归母净利134.40亿元同比+129.67%。",
+   "sources": [
+    "S-600150-TJ",
+    "S-600150-Q3"
+   ],
+   "entity_ids": [
+    "co-cs"
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "title": "本地行情窗口截止",
+   "text": "beta=0.8925，相关系数0.4797，n=683。",
+   "sources": [
+    "S-600150-MARKET"
+   ],
+   "entity_ids": [
+    "co-cs"
    ]
   }
  ],
- "claims": [],
- "evidence_manifest": [],
+ "claims": [
+  {
+   "id": "claim-600150-1",
+   "text": "中国船舶2025年营业收入1519.78亿元（同比+13.97%）、归母净利润78.48亿元（同比+86.00%），为换股吸收合并中国重工后首份年报。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-cs"
+   ],
+   "source_ids": [
+    "S-600150-AR25",
+    "S-600150-CLS",
+    "S-600150-CSIC"
+   ],
+   "locator": "年报主要会计数据/业绩报道",
+   "published_at": "2026-04-30",
+   "effective_at": null,
+   "as_of": "2025-12-31",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600150-AR25",
+     "locator": "2025年度报告",
+     "published_at": "2026-04-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600150-00"
+    },
+    {
+     "source_id": "S-600150-CLS",
+     "locator": "业绩报道",
+     "published_at": "2026-04-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600150-01"
+    }
+   ]
+  },
+  {
+   "id": "claim-600150-2",
+   "text": "中船工业集团26.68%、中船重工集团14.01%、大船投资3.48%、中船防务2.89%、武船控股0.87%，五家一致行动人合计约47.93%；实控人为国务院国资委。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-cs",
+    "co-csig",
+    "co-csri",
+    "co-csg"
+   ],
+   "source_ids": [
+    "S-600150-QCC",
+    "S-600150-NEWSQ3"
+   ],
+   "locator": "工商登记/主要股东",
+   "published_at": "2026-09-30",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600150-QCC",
+     "locator": "逐值交叉验证",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600150-09"
+    },
+    {
+     "source_id": "S-600150-NEWSQ3",
+     "locator": "主要股东",
+     "published_at": "2026-09-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600150-05"
+    }
+   ]
+  },
+  {
+   "id": "claim-600150-3",
+   "text": "2025-09-16完成换股吸收合并中国重工，换股比例1:0.1339、发行30.53亿股，总股本扩至75.26亿股，成唯一总装平台。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-cs",
+    "co-csri"
+   ],
+   "source_ids": [
+    "S-600150-MERGE",
+    "S-600150-AR25",
+    "S-600150-CSIC"
+   ],
+   "locator": "重组公告/年报",
+   "published_at": "2025-09-16",
+   "effective_at": null,
+   "as_of": "2025-09-16",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600150-MERGE",
+     "locator": "重组报道",
+     "published_at": "2025-07-08",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600150-06"
+    },
+    {
+     "source_id": "S-600150-AR25",
+     "locator": "年报整合说明",
+     "published_at": "2026-04-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600150-00"
+    }
+   ]
+  },
+  {
+   "id": "claim-600150-4",
+   "text": "胡贤甫2025-06-03当选董事长、任期至2028-06-02，快查董监高与权威媒体一致；高管薪酬为快查转录年报口径，六人直接持股未取得。",
+   "kind": "fact",
+   "entity_ids": [
+    "p-person-600150-huxianfu",
+    "p-person-600150-shiweidong"
+   ],
+   "source_ids": [
+    "S-PERSON-600150-KUAICHA",
+    "S-PERSON-600150-WEB",
+    "S-PERSON-600150-CNINFO"
+   ],
+   "locator": "董监高法定披露",
+   "published_at": "2025-06-03",
+   "effective_at": null,
+   "as_of": "2026-09-30",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-PERSON-600150-KUAICHA",
+     "locator": "董监高表",
+     "published_at": "2025-06-04",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600150-10"
+    },
+    {
+     "source_id": "S-PERSON-600150-WEB",
+     "locator": "当选报道",
+     "published_at": "2025-06-03",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600150-12"
+    }
+   ]
+  },
+  {
+   "id": "claim-600150-5",
+   "text": "2026年前三季度归母净利润134.40亿元同比+129.67%，营收1311.18亿元；beta=0.8925、相关系数0.4797（n=683）为本地行情库实测。",
+   "kind": "analysis",
+   "entity_ids": [
+    "co-cs"
+   ],
+   "source_ids": [
+    "S-600150-TJ",
+    "S-600150-CSIC",
+    "S-600150-MARKET"
+   ],
+   "locator": "三季报报道/回归窗口",
+   "published_at": "2026-10-30",
+   "effective_at": null,
+   "as_of": "2026-11-20",
+   "accessed_at": "2026-12-06",
+   "evidence": [
+    {
+     "source_id": "S-600150-TJ",
+     "locator": "三季报",
+     "published_at": "2026-10-30",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600150-03"
+    },
+    {
+     "source_id": "S-600150-MARKET",
+     "locator": "回归窗口",
+     "published_at": "2026-12-06",
+     "accessed_at": "2026-12-06",
+     "snapshot_id": "snap-600150-13"
+    }
+   ]
+  }
+ ],
+ "evidence_manifest": [
+  {
+   "id": "snap-600150-00",
+   "source_id": "S-600150-AR25",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-01",
+   "source_id": "S-600150-CLS",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-02",
+   "source_id": "S-600150-CSIC",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-03",
+   "source_id": "S-600150-TJ",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-04",
+   "source_id": "S-600150-Q3",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-05",
+   "source_id": "S-600150-NEWSQ3",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-06",
+   "source_id": "S-600150-MERGE",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-07",
+   "source_id": "S-600150-AR",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-08",
+   "source_id": "S-600150-DEEP",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-09",
+   "source_id": "S-600150-QCC",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-10",
+   "source_id": "S-PERSON-600150-KUAICHA",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-11",
+   "source_id": "S-PERSON-600150-CNINFO",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-12",
+   "source_id": "S-PERSON-600150-WEB",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  },
+  {
+   "id": "snap-600150-13",
+   "source_id": "S-600150-MARKET",
+   "representation": "extracted_text",
+   "status": "metadata_only",
+   "captured_at": "2026-12-06",
+   "path": null,
+   "sha256": null,
+   "bytes": null,
+   "access_note": "公开摘录仅元数据；原始出处见来源条目"
+  }
+ ],
  "metrics": [
   {
-   "label": "最终控制人",
-   "value": "国务院国资委",
-   "detail": "经中国船舶集团",
+   "label": "2025营业收入",
+   "value": "1519.78亿元",
+   "detail": "2025年年报，同比+13.97%，吸收合并追溯调整",
    "sources": [
-    "S-600150-MARKET",
-    "S-600150-Q3",
-    "S-600150-NEWSQ3",
-    "S-600150-MERGE",
-    "S-600150-AR",
-    "S-600150-DEEP"
+    "S-600150-AR25",
+    "S-600150-CLS"
    ]
   },
   {
-   "label": "控股股东",
-   "value": "中船工业集团26.68%",
-   "detail": "一致行动人合计约47.93%",
+   "label": "2025归母净利润",
+   "value": "78.48亿元",
+   "detail": "2025年年报，同比+86.00%，重组后首份年报",
    "sources": [
-    "S-600150-MARKET",
-    "S-600150-Q3",
-    "S-600150-NEWSQ3",
-    "S-600150-MERGE",
-    "S-600150-AR",
-    "S-600150-DEEP"
+    "S-600150-AR25",
+    "S-600150-CLS"
    ]
   },
   {
-   "label": "总股本",
-   "value": "75.26亿股",
-   "detail": "2025-09换股吸收合并中国重工后",
+   "label": "控制人/大股东口径",
+   "value": "中船系合计47.93%",
+   "detail": "中船工业26.68%+中船重工14.01%+大船3.48%+中船防务2.89%+武船0.87%",
    "sources": [
-    "S-600150-MARKET",
-    "S-600150-Q3",
-    "S-600150-NEWSQ3",
-    "S-600150-MERGE",
-    "S-600150-AR",
-    "S-600150-DEEP"
+    "S-600150-QCC",
+    "S-600150-NEWSQ3"
    ]
   },
   {
-   "label": "2025营收/归母净利",
-   "value": "1519.78亿/78.48亿(+86%)",
-   "detail": "吸收合并追溯调整",
+   "label": "8年股价区间",
+   "value": "17.69–35.96元",
+   "detail": "年末收盘价，2019-2026，n=8；只记数据不预测",
    "sources": [
-    "S-600150-MARKET",
-    "S-600150-Q3",
-    "S-600150-NEWSQ3",
+    "S-600150-MARKET"
+   ]
+  },
+  {
+   "label": "最新年末PE(TTM)",
+   "value": "16.8",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-600150-MARKET"
+   ]
+  },
+  {
+   "label": "最新年末PB",
+   "value": "1.6888",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-600150-MARKET"
+   ]
+  },
+  {
+   "label": "最新年末股息率",
+   "value": "2.4058%",
+   "detail": "2026年末，估值日频序列实测",
+   "sources": [
+    "S-600150-MARKET"
+   ]
+  },
+  {
+   "label": "日均成交额",
+   "value": "34.55亿元",
+   "detail": "近120个交易日，截至2026-11-20",
+   "sources": [
+    "S-600150-MARKET"
+   ]
+  },
+  {
+   "label": "日均换手率",
+   "value": "1.302%",
+   "detail": "近120个交易日，截至2026-11-20",
+   "sources": [
+    "S-600150-MARKET"
+   ]
+  },
+  {
+   "label": "流通市值",
+   "value": "3087.0亿元",
+   "detail": "近120交易日峰值口径，截至2026-11-20",
+   "sources": [
+    "S-600150-MARKET"
+   ]
+  },
+  {
+   "label": "beta(对沪深300)",
+   "value": "0.8925",
+   "detail": "日收益回归，2024-01-01至2026-11-20 vs SH000300，n=683；相关系数0.4797",
+   "sources": [
+    "S-600150-MARKET"
+   ]
+  },
+  {
+   "label": "相关系数",
+   "value": "0.4797",
+   "detail": "与沪深300日收益相关系数，同上窗口",
+   "sources": [
+    "S-600150-MARKET"
+   ]
+  },
+  {
+   "label": "2025换股发行股份",
+   "value": "30.53亿股",
+   "detail": "换股比例1:0.1339，2025-09-16完成换股上市",
+   "sources": [
     "S-600150-MERGE",
-    "S-600150-AR",
+    "S-600150-AR25"
+   ]
+  },
+  {
+   "label": "2026前三季度归母净利",
+   "value": "134.40亿元",
+   "detail": "同比+129.67%，营业收入1311.18亿元",
+   "sources": [
+    "S-600150-TJ",
+    "S-600150-CSIC"
+   ]
+  },
+  {
+   "label": "股东户数",
+   "value": "55.50万户",
+   "detail": "2026-09-30，较2025-12的81.45万户持续集中",
+   "sources": [
+    "S-600150-NEWSQ3",
     "S-600150-DEEP"
    ]
   }

@@ -4,7 +4,7 @@
   "title": "紫金矿业集团股份有限公司 资本网络调查",
   "subtitle": "关系拓扑调查",
   "root_id": "co-zijin",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-05",
   "language": "zh",
   "summary": "紫金矿业(601899.SH/02899.HK)是全球领先的金铜矿业公司，实际控制人为上杭县财政局（经闽西兴杭国资持22.88%），H股（香港中央结算）21.51%。与雅戈尔、吉林敖东『利润靠投资收益』完全不同，紫金是『经营驱动型』：营收从2019年1361亿增至2025年3491亿，归母净利从42.8亿增至517.8亿（约12倍），靠的是金/铜/锂矿产量扩张叠加2025-2026大宗商品超级周期（2026H1伦金均价同比+53%、伦铜+38.5%、碳酸锂+132%）。公司以『逆周期并购』著称，上市后累计并购金额超600亿元，在全球拿下卡莫阿、巨龙、塞尔维亚Timok、武里蒂卡、阿根廷3Q锂盐湖等世界级矿山，2026年上半年跻身全球前三。",
   "core_ids": [
@@ -541,7 +541,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -561,7 +564,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -581,7 +587,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -601,7 +610,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -621,7 +633,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -641,7 +656,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -661,7 +679,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -681,7 +702,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -701,7 +725,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -721,7 +748,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -741,7 +771,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -761,7 +794,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -781,7 +817,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -801,7 +840,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股51%"
+     "text": "快查对外投资 持股51%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -821,7 +863,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股50%"
+     "text": "快查对外投资 持股50%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -841,7 +886,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股33%"
+     "text": "快查对外投资 持股33%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -861,7 +909,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -881,7 +932,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股100%"
+     "text": "快查对外投资 持股100%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -901,7 +955,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股44%"
+     "text": "快查对外投资 持股44%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -921,7 +978,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股29%"
+     "text": "快查对外投资 持股29%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -941,7 +1001,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股49%"
+     "text": "快查对外投资 持股49%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -961,7 +1024,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股49%"
+     "text": "快查对外投资 持股49%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
   },
@@ -981,9 +1047,387 @@
    "fields": [],
    "facts": [
     {
-     "text": "快查对外投资 持股1%"
+     "text": "快查对外投资 持股1%",
+     "sources": [
+      "S001"
+     ]
     }
    ]
+  },
+  {
+   "id": "p-person-601899-zoulc",
+   "name": "邹来昌",
+   "role": "董事长、董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "第九届董事会董事长、董事（快查 position_name 记为董事、董事长）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA",
+      "S-PERSON-601899-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-12-31 至 2028-12-30（快查 employ_date/employ_ed）；2025-12-31 董事会选举为董事长（公开披露）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA",
+      "S-PERSON-601899-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（快查 held_ratio 字段未公示）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "9490000.0人民币元（快查董监高口径）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "1968 年 8 月生，福建林业学院林产化工专业、厦门大学工商管理硕士，教授级高级工程师。1996 年 3 月加入紫金矿业；2003-05 至 2006-08 任总工程师，2006-08 至 2009-11 任董事、高级副总裁，2009-11 至 2013-10 任董事、常务副总裁，2013-10 至 2019-12 任董事、副总裁，2019-12 至 2022-12 任董事、总裁，2022-12 起任副董事长、总裁；2025-12-31 起任董事长。",
+     "sources": [
+      "S-PERSON-601899-KUAICHA",
+      "S-PERSON-601899-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601899-KUAICHA",
+    "S-PERSON-601899-WEB",
+    "S-PERSON-601899-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601899-linhongfu",
+   "name": "林泓富",
+   "role": "副董事长、总裁、董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长、总裁、董事（快查 position_name 记为董事、总裁、副董事长）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA",
+      "S-PERSON-601899-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-12-31 至 2028-12-30（快查 employ_date/employ_ed）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（快查 held_ratio 字段未公示）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "7200000.0人民币元（快查董监高口径）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "1974 年 4 月生，清华大学工商管理硕士（EMBA）、中南大学博士，教授级高级工程师。1997 年 8 月加入公司，历任黄金冶炼厂厂长、紫金山金矿副矿长、巴彦淖尔紫金有色金属公司总经理/董事长；2006-08 至 2013-10 任副总裁，2013-10 至 2019-12 任执行董事、副总裁，2019-12 至 2025-12 任执行董事、常务副总裁；2022-06 至 2025-10 兼任福建龙净环保股份有限公司（SH600388）董事长，2025-05 起兼任紫金黄金国际有限公司（HK2259）非执行董事兼董事长。",
+     "sources": [
+      "S-PERSON-601899-KUAICHA",
+      "S-PERSON-601899-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601899-KUAICHA",
+    "S-PERSON-601899-WEB",
+    "S-PERSON-601899-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长、总裁、董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601899-wujianhui",
+   "name": "吴健辉",
+   "role": "董事、常务副总裁、总工程师",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、常务副总裁、总工程师；兼藏格矿业董事、董事长",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-03-31 至 2028-12-30（快查 employ_date/employ_ed）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（快查 held_ratio 字段未公示）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "6610000.0人民币元（快查董监高口径）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "1974 年 11 月生，南方冶金学院选矿工程专业、中国地质大学地质工程硕士、对外经济贸易大学工商管理硕士、中南大学博士，教授级高级工程师。1997 年 8 月加入紫金矿业，历任紫金山金矿选矿厂副厂长、紫金铜业有限公司总经理、冶炼加工管理部总经理/常务副总经理、巨龙铜业总经理、西藏紫金实业有限公司总经理、紫金矿业副总裁。",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601899-KUAICHA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事、常务副总裁、总工程师；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601899-wuhonghui",
+   "name": "吴红辉",
+   "role": "董事、副总裁、财务总监",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事、副总裁、财务总监",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2019-12-30 至 2028-12-30（快查 employ_date/employ_ed）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（快查 held_ratio 字段未公示）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "5670000.0人民币元（快查董监高口径）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "1976 年 8 月生，工商管理硕士，注册会计师、税务师、高级会计师。2007 年 8 月加入紫金矿业，历任巴彦淖尔紫金有色金属有限公司计划财务部副经理/经理、总经理助理、财务总监、计划财务部总经理，2019-12 至 2025-12 任紫金矿业财务总监。",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601899-KUAICHA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事、副总裁、财务总监；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601899-xiexionghui",
+   "name": "谢雄辉",
+   "role": "职工董事、副总裁",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总裁、职工董事；兼紫金龙净环保新能源股份有限公司（600388.SH）董事长",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2016-12-30 至 2028-12-30（快查 employ_date/employ_ed；快查简历记执行董事/副总裁自 2019-12 起）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（快查 held_ratio 字段未公示）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "6590000.0人民币元（快查董监高口径）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "1974 年 10 月生，安徽理工大学地质矿产勘查专业学士、昆明理工大学能源与环保专业博士，教授级高级工程师；具律师、注册安全工程师、一级建造师、企业法律顾问、注册咨询（投资）工程师资格。2001 年加入紫金矿业，历任地质技术员、矿山企业副总经理/总经理、区域公司总经理/董事长、事业部总经理；2016-12 至 2019-12 任副总裁，2019-12 起任执行董事、副总裁；2025-11 起兼任紫金龙净环保新能源股份有限公司董事长。",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601899-KUAICHA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "职工董事、副总裁；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601899-lijian",
+   "name": "李建",
+   "role": "董事（股东方代表）",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事；快查简历载现任闽西兴杭国有资产投资经营有限公司董事长兼总经理",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-12-31 至 2028-12-30（快查 employ_date/employ_ed）；简历记 2013-10 起兼任紫金矿业董事",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（快查 held_ratio 字段未公示；未自算经闽西兴杭的间接持股）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "50000.0人民币元（快查董监高口径）",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "1976 年 6 月生，金融学本科；龙岩市第五、六届人大代表、福建省十三届政协委员。现任闽西兴杭国有资产投资经营有限公司董事长兼总经理，2013 年 10 月起兼任紫金矿业董事；兼任上杭县兴诚担保有限公司董事长、福建上杭农村商业银行股份有限公司董事。",
+     "sources": [
+      "S-PERSON-601899-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601899-KUAICHA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事（股东方代表）；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -1503,6 +1947,82 @@
    "sources": [
     "S-MINE-601899-KUAICHA-ALL"
    ]
+  },
+  {
+   "id": "r-person-601899-p-person-601899-zoulc",
+   "from": "p-person-601899-zoulc",
+   "to": "co-zijin",
+   "type": "employment",
+   "label": "邹来昌·董事长、董事",
+   "text": "邹来昌任co-zijin董事长、董事（公开披露/官方登记）。 任期口径：2025-12-31 至 2028-12-30（快查 employ_date/employ_ed）；2025-12-31 董事会选举为董事长（公开披露）。",
+   "date": "2025-12-31",
+   "sources": [
+    "S-PERSON-601899-KUAICHA",
+    "S-PERSON-601899-WEB",
+    "S-PERSON-601899-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-601899-p-person-601899-linhongfu",
+   "from": "p-person-601899-linhongfu",
+   "to": "co-zijin",
+   "type": "employment",
+   "label": "林泓富·副董事长、总裁、董事",
+   "text": "林泓富任co-zijin副董事长、总裁、董事（公开披露/官方登记）。 任期口径：2025-12-31 至 2028-12-30（快查 employ_date/employ_ed）。",
+   "date": "2025-12-31",
+   "sources": [
+    "S-PERSON-601899-KUAICHA",
+    "S-PERSON-601899-WEB",
+    "S-PERSON-601899-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-601899-p-person-601899-wujianhui",
+   "from": "p-person-601899-wujianhui",
+   "to": "co-zijin",
+   "type": "employment",
+   "label": "吴健辉·董事、常务副总裁、总工程师",
+   "text": "吴健辉任co-zijin董事、常务副总裁、总工程师（公开披露/官方登记）。 任期口径：2025-03-31 至 2028-12-30（快查 employ_date/employ_ed）。",
+   "date": "2025-03-31",
+   "sources": [
+    "S-PERSON-601899-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-person-601899-p-person-601899-wuhonghui",
+   "from": "p-person-601899-wuhonghui",
+   "to": "co-zijin",
+   "type": "employment",
+   "label": "吴红辉·董事、副总裁、财务总监",
+   "text": "吴红辉任co-zijin董事、副总裁、财务总监（公开披露/官方登记）。 任期口径：2019-12-30 至 2028-12-30（快查 employ_date/employ_ed）。",
+   "date": "2019-12-30",
+   "sources": [
+    "S-PERSON-601899-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-person-601899-p-person-601899-xiexionghui",
+   "from": "p-person-601899-xiexionghui",
+   "to": "co-zijin",
+   "type": "employment",
+   "label": "谢雄辉·职工董事、副总裁",
+   "text": "谢雄辉任co-zijin职工董事、副总裁（公开披露/官方登记）。 任期口径：2016-12-30 至 2028-12-30（快查 employ_date/employ_ed；快查简历记执行董事/副总裁自 2019-12 起）。",
+   "date": "2016-12-30",
+   "sources": [
+    "S-PERSON-601899-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-person-601899-p-person-601899-lijian",
+   "from": "p-person-601899-lijian",
+   "to": "co-zijin",
+   "type": "employment",
+   "label": "李建·董事（股东方代表）",
+   "text": "李建任co-zijin董事（股东方代表）（公开披露/官方登记）。 任期口径：2025-12-31 至 2028-12-30（快查 employ_date/employ_ed）；简历记 2013-10 起兼任紫金矿业董事。",
+   "date": "2025-12-31",
+   "sources": [
+    "S-PERSON-601899-KUAICHA"
+   ]
   }
  ],
  "sources": [
@@ -1608,6 +2128,27 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
+  },
+  {
+   "id": "S-PERSON-601899-KUAICHA",
+   "title": "快查（同花顺旗下）上市企业董监高信息·紫金矿业（601899）",
+   "url": "#source-PERSON-601899-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601899-CNINFO",
+   "title": "巨潮资讯·紫金矿业 2025 年年度报告（2026-03-20 披露）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-03-21/1225550242.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601899-WEB",
+   "title": "公开披露/媒体：钜亨网董事会选举公告报道、网易/福建运盛青年基金会人物资料",
+   "url": "#source-PERSON-601899-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "findings": [
@@ -1668,6 +2209,80 @@
     "co-longjing",
     "inv-minxi"
    ]
+  },
+  {
+   "id": "f-person-601899-1",
+   "title": "董事会换届与董事长/总裁任职两源一致",
+   "text": "2025-12-31 董事会选举邹来昌为董事长、林泓富为副董事长/总裁，与快查登记的 2025-12-31 起任及 2025-12-31 至 2028-12-30 任期一致，标 high。",
+   "sources": [
+    "S-PERSON-601899-KUAICHA",
+    "S-PERSON-601899-WEB"
+   ],
+   "entity_ids": [
+    "p-person-601899-zoulc",
+    "p-person-601899-linhongfu"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601899-2",
+   "title": "本届董事会任期终点一致",
+   "text": "快查对多名董事/高管给出统一终点 2028-12-30，与第九届董事会换届周期口径相符；具体个人任期终点为单源登记，标 candidate。",
+   "sources": [
+    "S-PERSON-601899-KUAICHA",
+    "S-PERSON-601899-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-601899-wujianhui",
+    "p-person-601899-wuhonghui",
+    "p-person-601899-xiexionghui",
+    "p-person-601899-lijian"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-601899-3",
+   "title": "薪酬与持股口径",
+   "text": "薪酬逐字引用快查 annual_salary 原值（邹来昌 9490000.0人民币元、林泓富 7200000.0人民币元等），未自行换算；held_ratio 未公示即写未披露，未自算经闽西兴杭的间接持股。",
+   "sources": [
+    "S-PERSON-601899-KUAICHA",
+    "S-PERSON-601899-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-601899-zoulc",
+    "p-person-601899-linhongfu",
+    "p-person-601899-lijian"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-601899-4",
+   "title": "个人风险维度缺口",
+   "text": "爱企查 aqc 个人风险接口额度不足未取得，非无记录；未对任何个人作司法/失信/限高判断，标 candidate。",
+   "sources": [
+    "S-PERSON-601899-KUAICHA"
+   ],
+   "entity_ids": [
+    "p-person-601899-zoulc",
+    "p-person-601899-linhongfu",
+    "p-person-601899-wujianhui",
+    "p-person-601899-wuhonghui",
+    "p-person-601899-xiexionghui",
+    "p-person-601899-lijian"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-601899",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-601899-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-zijin"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [

@@ -4,7 +4,7 @@
   "title": "中远海控 完整资本网络调查（红利ETF成分）",
   "subtitle": "高股息防御画像 + 完整资本拓扑 + 多源交叉验证",
   "root_id": "co-cosco",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-05",
   "language": "zh",
   "summary": "全球集装箱航运龙头(A+H:601919/01919)。中国远洋海运集团控股43.56%(国资委)。强周期红利:归母净利2024年491亿→2025年308.7亿。2018收购东方海外国际(00316)约75%;并战略持股上港集团15.55%、广州港3.24%、盐田港4.39%。股息率4.84%,PE7.95,市值约2739亿。",
   "core_ids": [
@@ -382,6 +382,10 @@
    "importance": 2,
    "summary": "中远海控十大流通股东(自然人,2026-09-30持0.3006%),知名个人投资者(牛散)。",
    "sources": [
+    "S-PERSON-601919-AQC-FAIL",
+    "S-PERSON-601919-HOLDERS",
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-QCC-FAIL",
     "S002"
    ],
    "fields": [
@@ -390,6 +394,47 @@
      "value": "0.3006%(十大流通股东)",
      "sources": [
       "S002"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "0.3006%（十大流通股东，2026-09-30，档案 S002 原值）；本地档案库关系块记「个人股东0.30%(牛散)」——两源口径一致",
+     "sources": [
+      "S-PERSON-601919-HOLDERS"
+     ]
+    },
+    {
+     "label": "关联身份",
+     "value": "仅见对中远海控的投资关系（本地档案库 relationship 块），未见董监高任职",
+     "sources": [
+      "S-PERSON-601919-HOLDERS",
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "身份边界",
+     "value": "个人投资者/牛散，非公司董监高——moomoo 高管名单14人无刘少鸾；企查查/爱企查本次额度耗尽未取得工商核验",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "企查查积分不足、爱企查体验金余额不足，三维度（失信/被执行/限高）本档未取得数据——标 candidate 待核，不臆断为无记录",
+     "sources": [
+      "S-PERSON-601919-QCC-FAIL",
+      "S-PERSON-601919-AQC-FAIL"
+     ]
+    }
+   ],
+   "role": "自然人大股东（十大流通股东，牛散）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "持股快照与核查",
+     "text": "截至2026-09-30持中远海控0.3006%（档案原十大流通股东），本地库关系块记0.30%牛散。非董监高，无公开职业履历可采；仅采公开登记/持股数据，未采任何非公开个人信息。风险维度因商业库额度耗尽未取得，标 candidate。",
+     "sources": [
+      "S-PERSON-601919-HOLDERS"
      ]
     }
    ]
@@ -541,6 +586,327 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-601919-wanmin",
+   "name": "万敏",
+   "role": "董事长、执行董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、执行董事、战略发展委员会委员；2026-07-01起任第八届董事会董事长（moomoo高管名单 × 智通财经董事会换届公告两源一致）",
+     "sources": [
+      "S-PERSON-601919-MOOMOO",
+      "S-PERSON-601919-NEWS"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2021-12-29 至今（moomoo begin_date）；2023-11-16起第七届董事长、2026-07-01起第八届董事长",
+     "sources": [
+      "S-PERSON-601919-MOOMOO",
+      "S-PERSON-601919-NEWS"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "不持股（moomoo shares=null；企查查本次积分不足未返回）",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "中远海运集团（董事长/党委书记）、中远海控（董事长/执行董事）、中远海运集装箱（执行董事）、东方海外国际00316.HK（董事局主席/执行董事，档案 co-oocl）、中国旅游集团（前董事长）；中远海运集装箱总经理/党委副书记等旧职",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查体验金余额不足，个人风险维度未取得——标 candidate 待核，不臆断为无记录",
+     "sources": [
+      "S-PERSON-601919-AQC-FAIL"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-07-02 披露）",
+     "text": "1969年1月生，上海海运学院(现上海海事大学)运输管理工程学士、上海交通大学MBA，工程师。历任中远集装箱运输总经理/党委副书记、中国远洋运输(集团)副总经理/党组成员、中远海运集装箱董事/总经理/党委副书记、中远海控董事长/非执行董事、中国旅游集团董事长；2021-10起任中远海运集团董事长/党委书记，现兼东方海外国际董事局主席。30余年企业管理经验，深耕航运与旅游。",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-NEWS",
+    "S-PERSON-601919-AQC-FAIL"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、执行董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601919-zhangfeng",
+   "name": "张峰",
+   "role": "副董事长、执行董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长、执行董事、战略发展委员会主席（moomoo × 智通财经换届公告两源一致）",
+     "sources": [
+      "S-PERSON-601919-MOOMOO",
+      "S-PERSON-601919-NEWS"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-05-28 至今（moomoo begin_date）；2026-07-01起第八届董事会副董事长",
+     "sources": [
+      "S-PERSON-601919-MOOMOO",
+      "S-PERSON-601919-NEWS"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "不持股（moomoo shares=null）",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "中远海运集团（副总经理/党组成员）、东方海外国际00316.HK（执行董事/CEO，档案 co-oocl）；历任中远集装箱美洲区副总经理/总经理、中远海运北美/东南亚公司总裁",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查体验金余额不足，个人风险维度未取得——标 candidate 待核，不臆断为无记录",
+     "sources": [
+      "S-PERSON-601919-AQC-FAIL"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-07-02 披露）",
+     "text": "1973年生，1995年参加工作，北京外国语学院(现北京外国语大学)法语系，高级经济师。历任中远集装箱全球销售部副经理/经理、美洲营销部副经理/经理、中远(洛杉矶)代理总裁助理、中远海运美洲执行副总裁、中远集装箱美洲区副总经理/常务副总/总经理、中远海运北美董事/总裁、中远集装箱董事/总经理、中远海控执行董事/副总经理。现为中远海运集团副总经理/党组成员、东方海外国际执行董事/CEO。",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-NEWS",
+    "S-PERSON-601919-AQC-FAIL"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长、执行董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601919-taoweidong",
+   "name": "陶卫东",
+   "role": "执行董事、总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、总经理、授权代表、风险控制委员会主席（moomoo × 智通财经换届公告两源一致）",
+     "sources": [
+      "S-PERSON-601919-MOOMOO",
+      "S-PERSON-601919-NEWS"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-11-16 至今（moomoo begin_date）；2026-07-01起第八届董事会执行董事",
+     "sources": [
+      "S-PERSON-601919-MOOMOO",
+      "S-PERSON-601919-NEWS"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "不持股（moomoo shares=null；同期董事朱涛持56,700股，陶卫东本人为null）",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "中远海运集团（职工董事）、中远海运集装箱（董事长/党委书记，全资子公司）、东方海外国际00316.HK（执行董事）、东方海外货柜航运(OOCL)董事局主席/CEO、中远海控(香港)董事长、Faulkner Global董事；2022-10至2023-06曾任上港集团600018董事（档案 co-sipg）",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查体验金余额不足，个人风险维度未取得——标 candidate 待核，不臆断为无记录",
+     "sources": [
+      "S-PERSON-601919-AQC-FAIL"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-12-03 披露）",
+     "text": "1970年生，上海海运学院水运管理专业、上海海事大学MBA，高级工程师。历任中远芬兰拼箱部/代理部经理、深圳中远国际货运助理总经理/副总经理、中远集装箱美洲贸易区副总经理、华南中远国际货运副总、上海中远国际货运总经理、中远海运国际货运总经理、中远海运集装箱副总经理、中远海运集团运营管理部总经理；2022-10至2023-06任上港集团董事。近30年航运物流管理经验。",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-NEWS",
+    "S-PERSON-601919-AQC-FAIL"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事、总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601919-panzhigang",
+   "name": "潘志刚",
+   "role": "总会计师（财务负责人）",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总会计师/财务负责人；兼任中远海运集团总会计师/党组成员",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-04-03 至今（moomoo begin_date）；巨潮公告 2025-04-16「关于副董事长辞任、提名执行董事候选人及聘任高级管理人员的公告」同批聘任",
+     "sources": [
+      "S-PERSON-601919-MOOMOO",
+      "S-PERSON-601919-CNINFO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "不持股（moomoo shares=null）",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "中远海运集团（总会计师/党组成员）、中远海控（总会计师）、东方海外货柜航运OOCL（董事/执委/CFO）、东方海外国际00316.HK（CFO）、中远海运集团多家子公司董事长",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查体验金余额不足，个人风险维度未取得——标 candidate 待核，不臆断为无记录",
+     "sources": [
+      "S-PERSON-601919-AQC-FAIL"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-07-02 披露）",
+     "text": "1974年生，大连海事大学工商管理硕士。历任中远集装箱会计核算部财务经理、中远法国副总经理、中远集装箱财务部副经理/经理、上海远洋运输财务总监/党委委员、中远海控财务部总经理、中远海运集装箱财务部总经理、中远海运东南亚副总裁/党委委员、中远海运国际(新加坡)CFO/首席风险官。现兼OOCL董事/CFO、东方海外国际CFO。",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-CNINFO",
+    "S-PERSON-601919-AQC-FAIL"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "总会计师（财务负责人）；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601919-xiaojunguang",
+   "name": "肖俊光",
+   "role": "董事会秘书、公司秘书、首席合规官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书、公司秘书、首席合规官",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2022-08-08 至今（moomoo begin_date）",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "不持股（moomoo shares=null）",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "中远海运集装箱（董秘/首席合规官）、东方海外国际00316.HK（公司秘书/集团法律顾问/合规总监/合规委员会主席）、OOCL董事/执委、中国上市公司协会副监事长、瑞典船东互保协会董事、中国海商法协会常务理事、天津上市公司协会副会长",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查体验金余额不足，个人风险维度未取得——标 candidate 待核，不臆断为无记录",
+     "sources": [
+      "S-PERSON-601919-AQC-FAIL"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-07-02 披露）",
+     "text": "1971年生，1994年加入中远集团，首都经济贸易大学金融学学士、澳大利亚麦考瑞大学应用金融硕士，香港公司治理公会/特许公司治理公会会士。历任中远美洲财务部总经理、中国远洋投资者关系部副总经理、中远海控证券事务代表、中国远洋海运集团公关部副总经理。兼中国上市公司协会副监事长、瑞典船东互保协会董事等职。",
+     "sources": [
+      "S-PERSON-601919-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-AQC-FAIL"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书、公司秘书、首席合规官；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -851,6 +1217,75 @@
     "S-MINE-601919-KUAICHA"
    ],
    "date": "2026-12-03"
+  },
+  {
+   "id": "r-person-601919-p-person-601919-wanmin",
+   "from": "p-person-601919-wanmin",
+   "to": "co-cosco",
+   "type": "employment",
+   "label": "万敏·董事长、执行董事",
+   "text": "万敏任co-cosco董事长、执行董事（公开披露/官方登记）。 任期口径：2021-12-29 至今（moomoo begin_date）；2023-11-16起第七届董事长、2026-07-01起第八届董事长。",
+   "date": "2021-12-29",
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-NEWS",
+    "S-PERSON-601919-AQC-FAIL"
+   ]
+  },
+  {
+   "id": "r-person-601919-p-person-601919-zhangfeng",
+   "from": "p-person-601919-zhangfeng",
+   "to": "co-cosco",
+   "type": "employment",
+   "label": "张峰·副董事长、执行董事",
+   "text": "张峰任co-cosco副董事长、执行董事（公开披露/官方登记）。 任期口径：2025-05-28 至今（moomoo begin_date）；2026-07-01起第八届董事会副董事长。",
+   "date": "2025-05-28",
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-NEWS",
+    "S-PERSON-601919-AQC-FAIL"
+   ]
+  },
+  {
+   "id": "r-person-601919-p-person-601919-taoweidong",
+   "from": "p-person-601919-taoweidong",
+   "to": "co-cosco",
+   "type": "employment",
+   "label": "陶卫东·执行董事、总经理",
+   "text": "陶卫东任co-cosco执行董事、总经理（公开披露/官方登记）。 任期口径：2023-11-16 至今（moomoo begin_date）；2026-07-01起第八届董事会执行董事。",
+   "date": "2023-11-16",
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-NEWS",
+    "S-PERSON-601919-AQC-FAIL"
+   ]
+  },
+  {
+   "id": "r-person-601919-p-person-601919-panzhigang",
+   "from": "p-person-601919-panzhigang",
+   "to": "co-cosco",
+   "type": "employment",
+   "label": "潘志刚·总会计师（财务负责人）",
+   "text": "潘志刚任co-cosco总会计师（财务负责人）（公开披露/官方登记）。 任期口径：2025-04-03 至今（moomoo begin_date）；巨潮公告 2025-04-16「关于副董事长辞任、提名执行董事候选人及聘任高级管理人员的公告」同批聘任。",
+   "date": "2025-04-03",
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-CNINFO",
+    "S-PERSON-601919-AQC-FAIL"
+   ]
+  },
+  {
+   "id": "r-person-601919-p-person-601919-xiaojunguang",
+   "from": "p-person-601919-xiaojunguang",
+   "to": "co-cosco",
+   "type": "employment",
+   "label": "肖俊光·董事会秘书、公司秘书、首席合规官",
+   "text": "肖俊光任co-cosco董事会秘书、公司秘书、首席合规官（公开披露/官方登记）。 任期口径：2022-08-08 至今（moomoo begin_date）。",
+   "date": "2022-08-08",
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-AQC-FAIL"
+   ]
   }
  ],
  "sources": [
@@ -980,6 +1415,48 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
+  },
+  {
+   "id": "S-PERSON-601919-MOOMOO",
+   "title": "moomoo 高管名单（14人：职务/任期/持股/年薪/学历/年龄 + brief_background）——本档主源",
+   "url": "#source-PERSON-601919-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601919-NEWS",
+   "title": "智通财经（moomoo news_search）中远海控第八届董事会委任公告（2026-07-01生效：万敏董事长、张峰副董事长等）",
+   "url": "https://news.futunn.com/post/75390060",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601919-CNINFO",
+   "title": "巨潮资讯 cninfo 公告检索（601919.SH「聘任」12条，含2025-04-16副董事长辞任暨聘任高管公告）",
+   "url": "https://static.cninfo.com.cn/finalpage/2025-04-17/1223110045.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601919-HOLDERS",
+   "title": "档案原十大流通股东（2026-09-30，刘少鸾0.3006%）+ 本地档案库关系/entity 块（个人股东0.30%牛散）",
+   "url": "#source-PERSON-601919-HOLDERS",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601919-QCC-FAIL",
+   "title": "企查查主要人员接口调用失败（积分余额不足 300008/402，不可重试）——仅记录失败，不作数据源",
+   "url": "#source-PERSON-601919-QCC-FAIL",
+   "kind": "analysis",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601919-AQC-FAIL",
+   "title": "爱企查 aqc 体验金余额不足（40201）——公司名单与个人维度均调用失败，仅记录失败，不作数据源",
+   "url": "#source-PERSON-601919-AQC-FAIL",
+   "kind": "analysis",
+   "observed_at": "2026-12-05"
   }
  ],
  "findings": [
@@ -1018,6 +1495,68 @@
     "co-sipg",
     "inv-cosco-group"
    ]
+  },
+  {
+   "id": "f-person-601919-1",
+   "title": "2026-07-01 第八届董事会换届：万敏任董事长、张峰任副董事长（两源一致）",
+   "text": "moomoo高管名单与智通财经董事会委任公告交叉：万敏（董事长/执行董事）、张峰（副董事长/执行董事）、陶卫东/朱涛/徐飞攀（执行董事）、吴珩（非执行董事）、马时亨/沈抖/奚治月/范骏华（独立非执行董事）自2026-07-01就任第八届董事会；万敏任董事长、张峰任副董事长，战略/风控/审计/薪酬/提名五委员会组成同步披露。两源一致标high。",
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-NEWS"
+   ],
+   "entity_ids": [
+    "p-person-601919-wanmin",
+    "p-person-601919-zhangfeng",
+    "p-person-601919-taoweidong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601919-2",
+   "title": "核心管理层与东方海外国际(00316)深度绑定",
+   "text": "moomoo履历逐人显示：万敏兼东方海外国际董事局主席、张峰兼执行董事/CEO、陶卫东兼执行董事及OOCL董事局主席/CEO、潘志刚兼东方海外国际CFO/OOCL董事、肖俊光兼公司秘书/集团法律顾问——与档案既有实体 co-oocl（2018要约收购后间接持约75%）交叉印证，海外上市平台由母公司核心高管直接掌控。",
+   "sources": [
+    "S-PERSON-601919-MOOMOO"
+   ],
+   "entity_ids": [
+    "p-person-601919-wanmin",
+    "p-person-601919-zhangfeng",
+    "p-person-601919-taoweidong",
+    "p-person-601919-panzhigang",
+    "p-person-601919-xiaojunguang"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601919-3",
+   "title": "数据可得性边界（candidate 说明）",
+   "text": "企查查主要人员接口积分不足（300008/402，不可重试）、爱企查 aqc 体验金余额不足（40201），本档董监高个人维度仅能依 moomoo 高管名单/履历 + 智通财经公告 + 巨潮公告 + 本地档案库，风险维度（失信/被执行/限高）与工商关联均未取得，全部标 candidate 待核、不臆断为无记录。持股数为 moomoo 单源，未强做两源。",
+   "sources": [
+    "S-PERSON-601919-MOOMOO",
+    "S-PERSON-601919-QCC-FAIL",
+    "S-PERSON-601919-AQC-FAIL"
+   ],
+   "entity_ids": [
+    "person-liu",
+    "p-person-601919-wanmin",
+    "p-person-601919-zhangfeng",
+    "p-person-601919-taoweidong",
+    "p-person-601919-panzhigang",
+    "p-person-601919-xiaojunguang"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy-601919",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-601919-MOOMOO"
+   ],
+   "entity_ids": [
+    "co-cosco"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

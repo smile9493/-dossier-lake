@@ -4,7 +4,7 @@
   "title": "汇川技术 完整资本网络调查",
   "subtitle": "资本网络穿透调查（ETF成分扩散）",
   "root_id": "co-inovance",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "港结算14.76%+创始团队自然人分散持股(刘国伟2.87%/李俊田2.80%等)无控股股东；区域子公司矩阵(苏州/北京/西安/济南)+汇创睿昇基金42.80%。",
   "core_ids": [
    "co-inovance",
@@ -74,10 +74,54 @@
    "summary": "持2.87%",
    "aliases": [],
    "sources": [
-    "S-300124-KUAICHA"
+    "S-300124-KUAICHA",
+    "S-PERSON-300124-AQC",
+    "S-PERSON-300124-LOCAL",
+    "S-PERSON-300124-MOOMOO",
+    "S-PERSON-300124-QCC",
+    "S-PERSON-300124-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "持股",
+     "value": "持汇川技术2.87%（本地档案既有十大股东事实，源自快查）；新浪财经主要股东页列79,916,441股（不同时点口径，candidate）",
+     "sources": [
+      "S-PERSON-300124-LOCAL",
+      "S-PERSON-300124-WEB"
+     ]
+    },
+    {
+     "label": "任职状态",
+     "value": "企查查现任15人、aqc现任9人、moomoo现任14人主要人员名单均未见刘国伟——公开渠道未返回其现/近任董监高职务",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-AQC",
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc体验金余额不足，个人维度接口调用失败（2026-12-05，candidate，不据此断言无记录）",
+     "sources": [
+      "S-PERSON-300124-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "自然人股东（创始团队，未见于现任董监高名单）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "自然人股东身份核查",
+     "text": "本地档案与新浪财经股东页均列其为汇川技术主要自然人股东；企查查/aqc/moomoo三份现任董监高名单均未收录，故不虚构任职。",
+     "sources": [
+      "S-PERSON-300124-LOCAL",
+      "S-PERSON-300124-WEB",
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-AQC"
+     ]
+    }
+   ]
   },
   {
    "id": "person-li-jt",
@@ -90,10 +134,78 @@
    "summary": "持2.80%",
    "aliases": [],
    "sources": [
-    "S-300124-KUAICHA"
+    "S-300124-KUAICHA",
+    "S-PERSON-300124-AQC",
+    "S-PERSON-300124-CNINFO",
+    "S-PERSON-300124-LOCAL",
+    "S-PERSON-300124-MOOMOO",
+    "S-PERSON-300124-QCC"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "非独立董事，本届任期2024-05-17至今（企查查）；aqc登记『董事』；moomoo：Director，起始2011-06-17（起始日口径差，candidate）",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-AQC",
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "75,919,995股/2.8%（企查查）；moomoo shares=75919995（股数一致）；本地档案记2.80%",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-MOOMOO",
+      "S-PERSON-300124-LOCAL"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "年度报酬3,019,491 CNY（moomoo，单源candidate；巨潮已确认年度公告存在但未逐页核报酬表）",
+     "sources": [
+      "S-PERSON-300124-MOOMOO",
+      "S-PERSON-300124-CNINFO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1975年10月生，中国国籍，无境外永久居留权，西安交通大学硕士；曾任华为电气技术有限公司、艾默生网络能源有限公司；现任公司董事、联合动力董事长（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "巨潮2025-07-08公告『关于部分董事、高级管理人员及原监事股份减持计划完成』，未逐人核对明细，不能直接归属本人（candidate）；个人失信/被执行/限高：未采到（aqc额度不足，candidate）",
+     "sources": [
+      "S-PERSON-300124-CNINFO",
+      "S-PERSON-300124-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "非独立董事（联合动力董事长）",
+   "career": [
+    {
+     "date": "2024-05-17",
+     "title": "任非独立董事至今",
+     "text": "企查查本届任期自2024-05-17；moomoo起始2011-06-17、aqc登记董事，按换届口径差标candidate。",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-MOOMOO",
+      "S-PERSON-300124-AQC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "公开履历",
+     "text": "西安交大硕士，华为电气/艾默生背景，现任联合动力董事长（moomoo单源）。",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    }
+   ]
   },
   {
    "id": "person-zhao-jr",
@@ -106,10 +218,53 @@
    "summary": "持2.39%",
    "aliases": [],
    "sources": [
-    "S-300124-KUAICHA"
+    "S-300124-KUAICHA",
+    "S-PERSON-300124-AQC",
+    "S-PERSON-300124-LOCAL",
+    "S-PERSON-300124-MOOMOO",
+    "S-PERSON-300124-QCC",
+    "S-PERSON-300124-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "持股",
+     "value": "持汇川技术2.39%（本地档案既有事实，源自快查）；新浪财经主要股东页列64,864,948股（不同时点口径，candidate）",
+     "sources": [
+      "S-PERSON-300124-LOCAL",
+      "S-PERSON-300124-WEB"
+     ]
+    },
+    {
+     "label": "任职状态",
+     "value": "企查查现任主要人员中有独立董事『赵晋琳』（2021-05-24至今），与『赵锦荣』为不同姓名；aqc/moomoo名单亦无赵锦荣——不据此建立同一人关系",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-AQC",
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300124-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "自然人股东（创始团队，未见于现任董监高名单）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "自然人股东身份核查",
+     "text": "本地档案与新浪财经股东页列为主要自然人股东；三份现任董监高名单均未收录，未虚构任职。",
+     "sources": [
+      "S-PERSON-300124-LOCAL",
+      "S-PERSON-300124-WEB",
+      "S-PERSON-300124-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "person-tang-zx",
@@ -122,10 +277,53 @@
    "summary": "持2.20%",
    "aliases": [],
    "sources": [
-    "S-300124-KUAICHA"
+    "S-300124-KUAICHA",
+    "S-PERSON-300124-AQC",
+    "S-PERSON-300124-LOCAL",
+    "S-PERSON-300124-MOOMOO",
+    "S-PERSON-300124-QCC",
+    "S-PERSON-300124-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "持股",
+     "value": "持汇川技术2.20%（本地档案既有事实，源自快查）；新浪财经主要股东页列59,591,990股（不同时点口径，candidate）",
+     "sources": [
+      "S-PERSON-300124-LOCAL",
+      "S-PERSON-300124-WEB"
+     ]
+    },
+    {
+     "label": "任职状态",
+     "value": "企查查15人、aqc 9人、moomoo 14人现任主要人员名单均未见唐柱学——公开渠道未返回其现/近任董监高职务",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-AQC",
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300124-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "自然人股东（创始团队，未见于现任董监高名单）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "自然人股东身份核查",
+     "text": "本地档案与新浪财经股东页列为主要自然人股东；三份现任董监高名单均未收录。",
+     "sources": [
+      "S-PERSON-300124-LOCAL",
+      "S-PERSON-300124-WEB",
+      "S-PERSON-300124-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "person-liu-yx",
@@ -138,10 +336,69 @@
    "summary": "持1.94%",
    "aliases": [],
    "sources": [
-    "S-300124-KUAICHA"
+    "S-300124-KUAICHA",
+    "S-PERSON-300124-AQC",
+    "S-PERSON-300124-CNINFO",
+    "S-PERSON-300124-LOCAL",
+    "S-PERSON-300124-MOOMOO",
+    "S-PERSON-300124-QCC"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "财务总监，本届任期2008-05-18至今（企查查）；aqc未列财务负责人（其名单仅9名董事）；moomoo：Chief Financial Officer，起始2008-05-18（两源一致）",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-AQC",
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "52,627,869股/1.94%（企查查）；moomoo shares=52627869（股数一致）；本地档案记1.94%",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-MOOMOO",
+      "S-PERSON-300124-LOCAL"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1970年11月生，中国国籍，无境外永久居留权，中南财经政法大学硕士；曾任中国建设银行邵阳分行、中国财务会计咨询公司；现任公司财务总监（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "巨潮2025-07-08『部分董事、高级管理人员及原监事股份减持计划完成』未逐人核对（candidate）；个人失信/被执行/限高未采到（aqc额度不足，candidate）",
+     "sources": [
+      "S-PERSON-300124-CNINFO",
+      "S-PERSON-300124-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "财务总监",
+   "career": [
+    {
+     "date": "2008-05-18",
+     "title": "任财务总监至今",
+     "text": "企查查本届任期与moomoo起始日一致。",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "公开履历",
+     "text": "中南财经政法大学硕士，建行邵阳分行/中国财务会计咨询公司背景（moomoo单源）。",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    }
+   ]
   },
   {
    "id": "person-li-f",
@@ -154,10 +411,54 @@
    "summary": "持1.53%",
    "aliases": [],
    "sources": [
-    "S-300124-KUAICHA"
+    "S-300124-KUAICHA",
+    "S-PERSON-300124-AQC",
+    "S-PERSON-300124-LOCAL",
+    "S-PERSON-300124-MOOMOO",
+    "S-PERSON-300124-QCC",
+    "S-PERSON-300124-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "持股",
+     "value": "持汇川技术1.53%（本地档案既有事实，源自快查）；新浪财经主要股东页列41,385,074股（不同时点口径，candidate）",
+     "sources": [
+      "S-PERSON-300124-LOCAL",
+      "S-PERSON-300124-WEB"
+     ]
+    },
+    {
+     "label": "任职状态",
+     "value": "企查查/aqc/moomoo三份现任主要人员名单均未见李芬；爱企查公开人物页显示其为张陶伟等人员的商业合作伙伴（媒体/商业数据库口径，candidate）",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-AQC",
+      "S-PERSON-300124-MOOMOO",
+      "S-PERSON-300124-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300124-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "自然人股东（创始团队，未见于现任董监高名单）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "自然人股东身份核查",
+     "text": "本地档案与新浪财经股东页列为主要自然人股东；三份现任董监高名单均未收录。",
+     "sources": [
+      "S-PERSON-300124-LOCAL",
+      "S-PERSON-300124-WEB",
+      "S-PERSON-300124-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "person-yang-cl",
@@ -170,10 +471,77 @@
    "summary": "持1.52%(兼多区域子公司法人)",
    "aliases": [],
    "sources": [
-    "S-300124-KUAICHA"
+    "S-300124-KUAICHA",
+    "S-PERSON-300124-AQC",
+    "S-PERSON-300124-CNINFO",
+    "S-PERSON-300124-LOCAL",
+    "S-PERSON-300124-MOOMOO",
+    "S-PERSON-300124-QCC"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "非独立董事/副总裁，本届任期2017-11-16至今（企查查）；aqc登记『董事』；moomoo：Director/Vice President，起始2017-11-16（三源一致）",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-AQC",
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "41,322,386股/1.52%（企查查）；moomoo shares=41322386（股数一致）；本地档案记1.52%",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-MOOMOO",
+      "S-PERSON-300124-LOCAL"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "年度报酬2,351,502 CNY（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1972年4月生，中国国籍，无境外永久居留权，北方工业大学本科；曾任东北机械厂、佳能珠海、华为电气、艾默生网络能源；现任公司董事、副总裁，分管供应链（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "巨潮2025-07-08董高减持计划完成公告未逐人核对（candidate）；个人失信/被执行/限高未采到（aqc额度不足，candidate）",
+     "sources": [
+      "S-PERSON-300124-CNINFO",
+      "S-PERSON-300124-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "非独立董事、副总裁（分管供应链）",
+   "career": [
+    {
+     "date": "2017-11-16",
+     "title": "任董事、副总裁至今",
+     "text": "企查查本届任期与moomoo起始日一致，aqc登记董事。",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-MOOMOO",
+      "S-PERSON-300124-AQC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "公开履历",
+     "text": "北方工业大学本科，东北机械厂/佳能珠海/华为电气/艾默生背景，分管供应链（moomoo单源）。",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    }
+   ]
   },
   {
    "id": "person-liu-yc",
@@ -186,10 +554,76 @@
    "summary": "持1.42%",
    "aliases": [],
    "sources": [
-    "S-300124-KUAICHA"
+    "S-300124-KUAICHA",
+    "S-PERSON-300124-AQC",
+    "S-PERSON-300124-CNINFO",
+    "S-PERSON-300124-LOCAL",
+    "S-PERSON-300124-MOOMOO",
+    "S-PERSON-300124-QCC"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "非独立董事，本届任期2024-05-17至今（企查查）；aqc登记『董事』；moomoo：Director，起始2014-08-22（起始日口径差，candidate）",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-AQC",
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "38,579,234股/1.42%（企查查）；moomoo shares=38579234（股数一致）；本地档案记1.42%",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-MOOMOO",
+      "S-PERSON-300124-LOCAL"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "年度报酬3,046,466 CNY（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1974年5月生，中国国籍，无境外永久居留权，同济大学硕士；曾任华为电气技术有限公司、艾默生网络能源有限公司；现任公司董事、研发管理部负责人（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300124-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "非独立董事（研发管理）",
+   "career": [
+    {
+     "date": "2024-05-17",
+     "title": "任非独立董事至今",
+     "text": "企查查本届任期自2024-05-17；moomoo起始2014-08-22，按换届口径差标candidate。",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-MOOMOO",
+      "S-PERSON-300124-AQC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "公开履历",
+     "text": "同济大学硕士，华为电气/艾默生背景，负责研发管理（moomoo单源）。",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    }
+   ]
   },
   {
    "id": "co-inv-suzhou",
@@ -350,6 +784,89 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-300124-zhuxingming",
+   "name": "朱兴明",
+   "role": "董事长、非独立董事、总裁、实际控制人",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "董事长/非独立董事/总裁，本届任期2008-05-18至今（企查查）；aqc登记『董事长，总经理』；moomoo：Chairman/Director/President，起始2008-05-18（三源一致，职务称谓『总裁/总经理』口径差）",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-AQC",
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "34,990,275股/1.29%（企查查）；moomoo shares=34990275（股数一致）",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "实际控制人/受益所有人",
+     "value": "企查查实际控制人：朱兴明，总持股比例3.7329%（未返回直接持股）；受益所有人2名：朱兴明、朱瀚玥，各最终受益股份3.7329%、受益类型『单独或联合进行实际控制』，朱兴明受益所有权形成日期2006-04-12（聚合终值逐字引用）",
+     "sources": [
+      "S-PERSON-300124-QCC"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "年度报酬4,231,351 CNY（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1967年3月生，中国国籍，无境外永久居留权，东北重型机械学院硕士；曾任深圳华能控制系统有限公司、华为电气技术有限公司、艾默生网络能源有限公司；现任公司董事长兼总裁、法人股东深圳市汇川投资有限公司执行董事（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300124-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc额度不足（2026-12-05，candidate）；未发现其个人被公开披露的失信记录（不等于无记录）",
+     "sources": [
+      "S-PERSON-300124-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2008-05-18",
+     "title": "任董事长、总裁至今",
+     "text": "企查查本届任期与moomoo起始日一致，aqc登记董事长/总经理。",
+     "sources": [
+      "S-PERSON-300124-QCC",
+      "S-PERSON-300124-MOOMOO",
+      "S-PERSON-300124-AQC"
+     ]
+    },
+    {
+     "date": "2006-04-12",
+     "title": "受益所有权形成",
+     "text": "企查查受益所有人记录：朱兴明受益所有权形成日期2006-04-12，最终受益股份3.7329%；朱瀚玥同为受益所有人，各3.7329%。",
+     "sources": [
+      "S-PERSON-300124-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-300124-QCC",
+    "S-PERSON-300124-AQC",
+    "S-PERSON-300124-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 5,
+   "aliases": [],
+   "summary": "董事长、总裁、实际控制人；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -646,6 +1163,20 @@
    "sources": [
     "S-300124-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-300124-p-person-300124-zhuxingming",
+   "from": "p-person-300124-zhuxingming",
+   "to": "co-inovance",
+   "type": "employment",
+   "label": "朱兴明·董事长、非独立董事、总裁、实际控制人",
+   "text": "朱兴明任co-inovance董事长、非独立董事、总裁、实际控制人（公开披露/官方登记）。 任期口径：董事长/非独立董事/总裁，本届任期2008-05-18至今（企查查）；aqc登记『董事长，总经理』；moomoo：Chairman/Director/President，起始2008-05-18（三源一致，职务称谓『总裁/总经理』口径差）。",
+   "date": "2008-05-18",
+   "sources": [
+    "S-PERSON-300124-QCC",
+    "S-PERSON-300124-AQC",
+    "S-PERSON-300124-MOOMOO"
+   ]
   }
  ],
  "sources": [
@@ -655,6 +1186,48 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-300124-QCC",
+   "title": "企查查主要人员/实际控制人/受益所有人（深圳市汇川技术股份有限公司，2026-12-05）",
+   "url": "#source-PERSON-300124-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300124-AQC",
+   "title": "爱企查 aqc 董监高名单（汇川技术，2026-12-05；个人维度接口因额度不足未取到）",
+   "url": "#source-PERSON-300124-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300124-MOOMOO",
+   "title": "moomoo 上市公司高管列表、履历与薪酬（SZ.300124，2026-12-05）",
+   "url": "#source-PERSON-300124-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300124-CNINFO",
+   "title": "巨潮资讯 300124 董监高减持公告清单（2025-07-08等，2026-12-05访问）",
+   "url": "#source-PERSON-300124-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300124-LOCAL",
+   "title": "本地档案既有股东/穿透事实（300124 原 dossier，源自快查）",
+   "url": "#source-PERSON-300124-LOCAL",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300124-WEB",
+   "title": "公开数据：新浪财经主要股东页/爱企查公开人物页（2026-12-05访问）",
+   "url": "#source-PERSON-300124-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -685,6 +1258,88 @@
     "co-inv-beijing",
     "co-inv-chuangxin"
    ]
+  },
+  {
+   "id": "f-person-300124-1",
+   "title": "创始团队自然人分散持股、朱兴明为实控人",
+   "text": "企查查：朱兴明总持股比例3.7329%，受益所有人朱兴明与朱瀚玥各3.7329%（聚合终值逐字引用）；本地档案：刘国伟2.87%、李俊田2.80%、赵锦荣2.39%、唐柱学2.20%、刘迎新1.94%、李芬1.53%、杨春禄1.52%、刘宇川1.42%，无控股股东。",
+   "sources": [
+    "S-PERSON-300124-QCC",
+    "S-PERSON-300124-LOCAL"
+   ],
+   "entity_ids": [
+    "p-person-300124-zhuxingming",
+    "person-liu-gw",
+    "person-li-jt"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-300124-2",
+   "title": "在任董监高持股与股数三源核对",
+   "text": "李俊田75,919,995股、杨春禄41,322,386股、刘迎新52,627,869股、刘宇川38,579,234股、朱兴明34,990,275股：企查查与moomoo股数逐一一致；起始日口径差（李俊田2011-06-17 vs 2024-05-17、刘宇川2014-08-22 vs 2024-05-17）标candidate。",
+   "sources": [
+    "S-PERSON-300124-QCC",
+    "S-PERSON-300124-MOOMOO",
+    "S-PERSON-300124-AQC"
+   ],
+   "entity_ids": [
+    "person-li-jt",
+    "person-yang-cl",
+    "person-liu-yx",
+    "person-liu-yc",
+    "p-person-300124-zhuxingming"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-300124-3",
+   "title": "薪酬为moomoo单源",
+   "text": "朱兴明4,231,351元、刘宇川3,046,466元、李俊田3,019,491元、杨春禄2,351,502元为moomoo高管数据；cninfo已确认年报公告存在但未逐页核报酬表，标candidate。",
+   "sources": [
+    "S-PERSON-300124-MOOMOO",
+    "S-PERSON-300124-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-300124-zhuxingming",
+    "person-liu-yc",
+    "person-li-jt",
+    "person-yang-cl"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-300124-4",
+   "title": "个人风险维度采集缺口",
+   "text": "aqc公司董监高名单取到，但9名人员的关联企业/对外投资/失信/被执行/限高接口因体验金余额不足全部调用失败；巨潮2025-07-08董高减持公告未完成逐人明细核对，均标candidate，不据此断言无记录。",
+   "sources": [
+    "S-PERSON-300124-AQC",
+    "S-PERSON-300124-CNINFO"
+   ],
+   "entity_ids": [
+    "person-liu-gw",
+    "person-li-jt",
+    "person-zhao-jr",
+    "person-tang-zx",
+    "person-liu-yx",
+    "person-li-f",
+    "person-yang-cl",
+    "person-liu-yc",
+    "p-person-300124-zhuxingming"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-300124",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-300124-QCC"
+   ],
+   "entity_ids": [
+    "co-inovance"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

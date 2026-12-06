@@ -4,7 +4,7 @@
   "title": "贵州茅台 完整资本网络调查",
   "subtitle": "资本网络穿透调查（独立圆心）",
   "root_id": "co-moutai",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-05",
   "summary": "贵州省国资体系控股的酱香白酒龙头，实控链：贵州省财政厅(金控100%→集团90%)+国资委90%，集团56.73%；对外投资以销售/财务/新产业为主，2025-26加速数科与生物科技布局。",
   "core_ids": [
    "co-moutai",
@@ -31,7 +31,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "A股白酒第一股"
+     "text": "A股白酒第一股",
+     "sources": [
+      "S-NEW-KUAICHA"
+     ]
     }
    ]
   },
@@ -51,7 +54,10 @@
    "fields": [],
    "facts": [
     {
-     "text": "持股份 56.73%"
+     "text": "持股份 56.73%",
+     "sources": [
+      "S-NEW-KUAICHA"
+     ]
     }
    ]
   },
@@ -310,6 +316,426 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-600519-chenhua",
+   "name": "陈华",
+   "role": "董事长、董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、董事（董事会）",
+     "sources": [
+      "S-PERSON-600519-KUAICHA",
+      "S-PERSON-600519-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-11-28 至 2029-06-11（快查公告口径）",
+     "sources": [
+      "S-PERSON-600519-KUAICHA",
+      "S-PERSON-600519-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查 annual_salary 字段为空",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1972年3月生",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-11-28",
+     "title": "董事长、董事（现任）",
+     "text": "公开履历：曾任贵州盘江煤电集团副董事长/总经理/党委书记/董事长、贵州省能源局局长/党组书记；现任中国贵州茅台酒厂（集团）有限责任公司党委书记、董事长、董事，贵州茅台酒股份有限公司党委书记、董事长、董事。",
+     "sources": [
+      "S-PERSON-600519-KUAICHA",
+      "S-PERSON-600519-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600519-wangli",
+   "name": "王莉",
+   "role": "代总经理、董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "代总经理、董事（董事会/高管）",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-08-19 至 2029-06-11",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "472300.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600519-KUAICHA",
+      "S-PERSON-600519-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士；1972年10月生",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-12",
+     "title": "代总经理、董事（现任）",
+     "text": "公开履历：曾任茅台集团副总经理、总工程师，股份公司副总经理、总工程师；现任茅台集团党委副书记、副董事长、董事、总经理，股份公司党委副书记、董事、代行总经理职责。",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "代总经理、董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600519-yusiming",
+   "name": "余思明",
+   "role": "董事会秘书（代行）、财务总监",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书（代行职责）、财务总监（高管）",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-04-14 至 2029-06-11",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查 annual_salary 字段为空",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科、经济学学士，正高级会计师、注册会计师；1976年10月生",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-12",
+     "title": "财务总监、代行董事会秘书职责（现任）",
+     "text": "公开履历：曾任茅台集团财务处副处长、审计处副处长/处长、审计监督部主任，股份公司审计部副主任/主任；现任股份公司党委委员、财务总监、代行董事会秘书职责，茅台集团财务有限公司党支部书记、董事长。",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600519-KUAICHA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书（代行）、财务总监；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600519-weifang",
+   "name": "韦芳",
+   "role": "职工董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "职工董事（董事会），兼工会副主席、群团工作部部长",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-10-18 至 2029-06-11",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "898000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600519-KUAICHA",
+      "S-PERSON-600519-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1972年11月生",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-12",
+     "title": "职工董事（现任）",
+     "text": "公开履历：曾任股份公司制曲一车间/七车间党支部副书记、副主任，茅台集团工会副主席；现任股份公司职工董事、工会副主席、群团工作部部长、机关党委副书记。",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "职工董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600519-wangxin",
+   "name": "王鑫",
+   "role": "独立董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立董事（董事会）；兼任香港大学经管学院副院长/会计学教授、首程控股独立非执行董事、爱芯元智半导体独立董事",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-12-06 至 2029-06-11",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "200000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600519-KUAICHA",
+      "S-PERSON-600519-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "会计学博士；1977年7月生",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-12",
+     "title": "独立董事（现任）",
+     "text": "公开履历：会计学博士，曾在香港中文大学任教；现任香港大学经管学院副院长、会计学教授，兼任首程控股有限公司独立非执行董事、爱芯元智半导体股份有限公司独立非执行董事、贵州茅台独立董事。",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "独立董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600519-zhongzhengqiang",
+   "name": "钟正强",
+   "role": "副总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总经理、党委委员（高管）",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2015-07-13 至 2029-06-11",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1138100.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600519-KUAICHA",
+      "S-PERSON-600519-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "本科；1971年12月生",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-12",
+     "title": "副总经理（现任）",
+     "text": "公开履历：曾任股份公司制酒十三车间主任兼支部副书记、总经理助理兼生产管理部主任；现任股份公司党委委员、副总经理。",
+     "sources": [
+      "S-PERSON-600519-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总经理；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -578,6 +1004,83 @@
    "sources": [
     "S-NEW-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-600519-p-person-600519-chenhua",
+   "from": "p-person-600519-chenhua",
+   "to": "co-moutai",
+   "type": "employment",
+   "label": "陈华·董事长、董事",
+   "text": "陈华任co-moutai董事长、董事（公开披露/官方登记）。 任期口径：2025-11-28 至 2029-06-11（快查公告口径）。",
+   "date": "2025-11-28",
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-WEB"
+   ]
+  },
+  {
+   "id": "r-person-600519-p-person-600519-wangli",
+   "from": "p-person-600519-wangli",
+   "to": "co-moutai",
+   "type": "employment",
+   "label": "王莉·代总经理、董事",
+   "text": "王莉任co-moutai代总经理、董事（公开披露/官方登记）。 任期口径：2023-08-19 至 2029-06-11。",
+   "date": "2023-08-19",
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600519-p-person-600519-yusiming",
+   "from": "p-person-600519-yusiming",
+   "to": "co-moutai",
+   "type": "employment",
+   "label": "余思明·董事会秘书（代行）、财务总监",
+   "text": "余思明任co-moutai董事会秘书（代行）、财务总监（公开披露/官方登记）。 任期口径：2026-04-14 至 2029-06-11。",
+   "date": "2026-04-14",
+   "sources": [
+    "S-PERSON-600519-KUAICHA"
+   ]
+  },
+  {
+   "id": "r-person-600519-p-person-600519-weifang",
+   "from": "p-person-600519-weifang",
+   "to": "co-moutai",
+   "type": "employment",
+   "label": "韦芳·职工董事",
+   "text": "韦芳任co-moutai职工董事（公开披露/官方登记）。 任期口径：2024-10-18 至 2029-06-11。",
+   "date": "2024-10-18",
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600519-p-person-600519-wangxin",
+   "from": "p-person-600519-wangxin",
+   "to": "co-moutai",
+   "type": "employment",
+   "label": "王鑫·独立董事",
+   "text": "王鑫任co-moutai独立董事（公开披露/官方登记）。 任期口径：2023-12-06 至 2029-06-11。",
+   "date": "2023-12-06",
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600519-p-person-600519-zhongzhengqiang",
+   "from": "p-person-600519-zhongzhengqiang",
+   "to": "co-moutai",
+   "type": "employment",
+   "label": "钟正强·副总经理",
+   "text": "钟正强任co-moutai副总经理（公开披露/官方登记）。 任期口径：2015-07-13 至 2029-06-11。",
+   "date": "2015-07-13",
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-CNINFO"
+   ]
   }
  ],
  "sources": [
@@ -587,6 +1090,27 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
+  },
+  {
+   "id": "S-PERSON-600519-KUAICHA",
+   "title": "快查上市企业董监高信息（姓名/职务/任职起止/学历/履历/薪酬/持股，公告日期2026-06-12）",
+   "url": "#source-PERSON-600519-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600519-CNINFO",
+   "title": "巨潮资讯：贵州茅台2025年年度报告等定期报告公告清单（董监高报酬/持股法定披露载体）",
+   "url": "#source-PERSON-600519-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600519-WEB",
+   "title": "权威媒体/公司公告：茅台集团及股份公司董事长变更（2025-10至11月）",
+   "url": "#source-PERSON-600519-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -618,6 +1142,64 @@
     "inv-mt-zhaohua"
    ],
    "id": "f-mt-new"
+  },
+  {
+   "id": "f-person-600519-1",
+   "title": "董事长陈华任职获双源印证",
+   "text": "陈华2025-11-28起任股份公司董事长、董事（快查董监高表）；公司董事会2025-11提名其为董事候选人、2025-11-28临时股东大会资料载明其任股份公司党委书记/董事长，权威媒体报道其为茅台集团董事长。两源一致。",
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-WEB"
+   ],
+   "entity_ids": [
+    "p-person-600519-chenhua"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600519-2",
+   "title": "董事会/高管薪酬由年报口径转录",
+   "text": "王莉472300元、韦芳898000元、王鑫200000元、钟正强1138100元等薪酬来自快查董监高表（其公告日期2026-06-12），巨潮已核到2025年年度报告等法定披露载体存在；未逐项打开PDF核表，标候选待逐项复核。",
+   "sources": [
+    "S-PERSON-600519-KUAICHA",
+    "S-PERSON-600519-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-600519-wangli",
+    "p-person-600519-weifang",
+    "p-person-600519-wangxin",
+    "p-person-600519-zhongzhengqiang"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600519-3",
+   "title": "个人风险维度与持股维度缺口",
+   "text": "爱企查个人风险接口额度不足，六人风险维度均未取得（非无记录）；快查held_ratio字段均为空，直接持股未取得。以上均标candidate，不作无风险/不持股结论。",
+   "sources": [
+    "S-PERSON-600519-KUAICHA"
+   ],
+   "entity_ids": [
+    "p-person-600519-chenhua",
+    "p-person-600519-wangli",
+    "p-person-600519-yusiming",
+    "p-person-600519-weifang",
+    "p-person-600519-wangxin",
+    "p-person-600519-zhongzhengqiang"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-600519",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-600519-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-moutai"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

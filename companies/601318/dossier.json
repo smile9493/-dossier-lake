@@ -4,7 +4,7 @@
   "title": "中国平安 完整资本网络调查(网格金融ETF成分)",
   "subtitle": "全牌照",
   "root_id": "co-pingan",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-05",
   "language": "zh",
   "summary": "中国平安(601318.SH/2318.HK)是A股最完整的综合金融控股集团,却'无控股股东、无实际控制人'(H股35.95%+深投控5.32%+汇金/正大,管理层马明哲主导)。全牌照:寿/产/养/健四家保险+平安银行49.56%(唯一A股上市子银行)+信托/证券/资管/租赁+平安科技+众安在线8.9%。保险周期属性:归母净利2019年1494亿→2022年838亿谷底→2025年1348亿修复,PB 2023年破净0.83、现0.96。是本地网格'金融ETF(510230)/上证50(510050)'成分。",
   "core_ids": [
@@ -125,14 +125,63 @@
    "importance": 3,
    "summary": "中国平安创始人、董事长兼CEO,集团灵魂人物。平安为无实控人治理结构,管理层主导经营。",
    "sources": [
+    "S-PERSON-601318-AQC",
+    "S-PERSON-601318-MOOMOO",
     "S002"
    ],
    "fields": [
     {
      "label": "职务",
-     "value": "董事长兼CEO",
+     "value": "董事长、执行董事、战略与投资决策委员会主任委员；2020-06卸任CEO后聚焦战略、人才、企业文化与重大决策",
      "sources": [
+      "S-PERSON-601318-MOOMOO",
       "S002"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2006-05-26 至今（moomoo begin_date；实际自1988年公司创立起长期掌舵）",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "3,404,028 股（moomoo shares；企查查本次因积分不足未返回，属单源数据）",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "税前年薪",
+     "value": "未披露（moomoo annual_salary=null）",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "4 家：中国平安（法定代表人/董事长）、平安投资控股（已注销，法定代表人/董事长/总经理）、深圳平安人寿保险公司（法定代表人）、平安银行有限责任公司（董事，已注销主体）",
+     "sources": [
+      "S-PERSON-601318-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录，无个人对外投资（爱企查四维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-601318-AQC"
+     ]
+    }
+   ],
+   "role": "创始人、董事长、执行董事（2020-06卸任CEO）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2025-03-29 披露）",
+     "text": "1955年12月生，中南财经政法大学（原中南财经大学）货币银行学博士。创立中国平安前任招商局蛇口工业区社会保险公司副经理；自公司成立起主持全面经营管理，历任总经理、董事、董事长兼CEO；2020-06卸任CEO，现主要负责战略、人才、企业文化及重大事项决策，发挥核心领导作用。",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
      ]
     }
    ]
@@ -800,6 +849,244 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-601318-xieyonglin",
+   "name": "谢永林",
+   "role": "执行董事、总经理、联席CEO",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、总经理、联席CEO（爱企查登记：总经理、董事）",
+     "sources": [
+      "S-PERSON-601318-MOOMOO",
+      "S-PERSON-601318-AQC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2018-12-14 至今",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "1,781,526 股（moomoo shares）",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "3 家：平安银行（法定代表人/董事长，与档案 co-pab 一致）、中国平安（总经理/董事）、平安资产管理（董事）",
+     "sources": [
+      "S-PERSON-601318-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录，无个人对外投资（爱企查四维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-601318-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-03-11 披露）",
+     "text": "1969年生，南京大学理学硕士、管理学博士。2005-06至2006-03任集团发展改革中心副主任；2006-03至2013-11历任平安银行运营总监、人力资源总监、副行长；2013-11至2016-09历任董事长特别助理、平安证券总经理兼CEO、董事长；2016-09至2019-12任集团副总经理；早年还任平安产险/寿险分支机构副总、寿险营销部总经理。现兼平安银行、平安资产管理非执行董事。",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601318-MOOMOO",
+    "S-PERSON-601318-AQC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事、总经理、联席CEO；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601318-fuxin",
+   "name": "付欣",
+   "role": "执行董事、副总经理、首席财务官（财务负责人）",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、副总经理、首席财务官CFO（财务负责人）",
+     "sources": [
+      "S-PERSON-601318-MOOMOO",
+      "S-PERSON-601318-AQC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-08-31 至今",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "137,206 股（moomoo shares）",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "4 家：中国平安、平安人寿（与档案 co-palife 一致）、平安资产管理、平安银行，均任董事",
+     "sources": [
+      "S-PERSON-601318-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信、无被执行、无限高记录，无个人对外投资（爱企查四维度，2026-12-05 查，均返回「未发现任何记录」）",
+     "sources": [
+      "S-PERSON-601318-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2026-04-01 披露）",
+     "text": "1980年生，上海交通大学工商管理硕士。2017-10至2023-01任集团企划部总经理；2020-03至2022-03任副首席财务官；2022-03至2023-09任首席运营官；现兼平安人寿、平安银行、平安资管、平安健康、金融壹账通等非执行董事。加入前曾任罗兰贝格金融服务行业合伙人、普华永道执行董事。",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601318-MOOMOO",
+    "S-PERSON-601318-AQC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事、副总经理、首席财务官（财务负责人）；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601318-guoxiaotao",
+   "name": "郭晓涛",
+   "role": "执行董事、副总经理、联席CEO",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事、副总经理、联席CEO",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-09-27 至今",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "170,506 股（moomoo shares）",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查 executives 双参数锚定未匹配（返回「检索未找到匹配的主体」），未取得独立风险维度数据——标 candidate 待核，不臆断为无记录；moomoo 仅提供任职/持股/履历",
+     "sources": [
+      "S-PERSON-601318-MOOMOO",
+      "S-PERSON-601318-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2025-03-22 披露）",
+     "text": "1972年生，西安交通大学信息与控制工程学士、澳大利亚新南威尔士大学工商管理硕士。2022-08至2023-09历任集团副首席人力资源官、首席人力资源官；此前任平安产险董事长特别助理、常务副总；加入前任波士顿咨询合伙人/董事总经理、韦莱韬悦资本市场业务全球联席CEO。",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601318-MOOMOO",
+    "S-PERSON-601318-AQC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事、副总经理、联席CEO；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601318-shengruisheng",
+   "name": "盛瑞生",
+   "role": "董事会秘书、授权代表、联席公司秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书、授权代表、联席公司秘书；兼集团品牌总监、发言人",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2017-03-22 至今（董秘）；品牌总监/发言人 2017-04 起",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "673,593 股（moomoo shares）",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查 executives 双参数锚定未匹配（返回「检索未找到匹配的主体」），未取得独立风险维度数据——标 candidate 待核，不臆断为无记录；moomoo 仅提供任职/持股/履历",
+     "sources": [
+      "S-PERSON-601318-MOOMOO",
+      "S-PERSON-601318-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "履历（moomoo 高管背景，2025-06-21 披露）",
+     "text": "1969年生，1997年加入中国平安，南京大学文学学士、香港中文大学工商管理硕士。2002-08至2014-01历任品牌推广部助理总经理、副总经理、总经理；2017-04起任集团品牌总监兼公司发言人；2017-03起任董事会秘书、授权代表、联席公司秘书。",
+     "sources": [
+      "S-PERSON-601318-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601318-MOOMOO",
+    "S-PERSON-601318-AQC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书、授权代表、联席公司秘书；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -1268,6 +1555,58 @@
     "S-MINE-601318-KUAICHA"
    ],
    "date": "2026-12-03"
+  },
+  {
+   "id": "r-person-601318-p-person-601318-xieyonglin",
+   "from": "p-person-601318-xieyonglin",
+   "to": "co-pingan",
+   "type": "employment",
+   "label": "谢永林·执行董事、总经理、联席CEO",
+   "text": "谢永林任co-pingan执行董事、总经理、联席CEO（公开披露/官方登记）。 任期口径：2018-12-14 至今。",
+   "date": "2018-12-14",
+   "sources": [
+    "S-PERSON-601318-MOOMOO",
+    "S-PERSON-601318-AQC"
+   ]
+  },
+  {
+   "id": "r-person-601318-p-person-601318-fuxin",
+   "from": "p-person-601318-fuxin",
+   "to": "co-pingan",
+   "type": "employment",
+   "label": "付欣·执行董事、副总经理、首席财务官（财务负责人）",
+   "text": "付欣任co-pingan执行董事、副总经理、首席财务官（财务负责人）（公开披露/官方登记）。 任期口径：2023-08-31 至今。",
+   "date": "2023-08-31",
+   "sources": [
+    "S-PERSON-601318-MOOMOO",
+    "S-PERSON-601318-AQC"
+   ]
+  },
+  {
+   "id": "r-person-601318-p-person-601318-guoxiaotao",
+   "from": "p-person-601318-guoxiaotao",
+   "to": "co-pingan",
+   "type": "employment",
+   "label": "郭晓涛·执行董事、副总经理、联席CEO",
+   "text": "郭晓涛任co-pingan执行董事、副总经理、联席CEO（公开披露/官方登记）。 任期口径：2023-09-27 至今。",
+   "date": "2023-09-27",
+   "sources": [
+    "S-PERSON-601318-MOOMOO",
+    "S-PERSON-601318-AQC"
+   ]
+  },
+  {
+   "id": "r-person-601318-p-person-601318-shengruisheng",
+   "from": "p-person-601318-shengruisheng",
+   "to": "co-pingan",
+   "type": "employment",
+   "label": "盛瑞生·董事会秘书、授权代表、联席公司秘书",
+   "text": "盛瑞生任co-pingan董事会秘书、授权代表、联席公司秘书（公开披露/官方登记）。 任期口径：2017-03-22 至今（董秘）；品牌总监/发言人 2017-04 起。",
+   "date": "2017-03-22",
+   "sources": [
+    "S-PERSON-601318-MOOMOO",
+    "S-PERSON-601318-AQC"
+   ]
   }
  ],
  "sources": [
@@ -1404,6 +1743,20 @@
    "url": "https://qcc.com",
    "kind": "registry",
    "observed_at": "2026-12-03"
+  },
+  {
+   "id": "S-PERSON-601318-MOOMOO",
+   "title": "moomoo 高管名单（22人：职务/任期/持股/年薪/学历/年龄 + brief_background）——本档主源",
+   "url": "#source-PERSON-601318-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601318-AQC",
+   "title": "爱企查 aqc 董监高画像（19人名单 + 逐人关联企业/对外投资/失信/被执行/限高，部分人未锚定）",
+   "url": "#source-PERSON-601318-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
   }
  ],
  "findings": [
@@ -1497,6 +1850,63 @@
     "inv-hkscc",
     "inv-szic"
    ]
+  },
+  {
+   "id": "f-person-601318-1",
+   "title": "核心高管普遍持股 + 联席CEO制，与「无实控人」结构呼应",
+   "text": "moomoo 高管名单显示马明哲持3,404,028股、谢永林1,781,526股、盛瑞生673,593股、付欣137,206股、郭晓涛170,506股（单源 moomoo，企查查本次积分不足未返回无法两源校核，标单源）。谢永林与郭晓涛同为联席CEO、马明哲2020卸任CEO掌战略——管理层以持股+集体领导维持经营主导，与档案「无控股股东、无实际控制人、股权分散」治理判断一致。",
+   "sources": [
+    "S-PERSON-601318-MOOMOO"
+   ],
+   "entity_ids": [
+    "person-ma",
+    "p-person-601318-xieyonglin",
+    "p-person-601318-guoxiaotao",
+    "p-person-601318-fuxin",
+    "p-person-601318-shengruisheng"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601318-2",
+   "title": "高管跨子公司密集兼任，印证全牌照版图",
+   "text": "爱企查逐人关联：谢永林兼平安银行法定代表人/董事长、平安资管董事；付欣兼平安人寿/平安资管/平安银行董事——与档案既有实体 co-pab（平安银行49.56%）、co-palife（平安人寿99.54%）交叉印证。4人（马明哲/谢永林/付欣）个人对外投资均为空、风险三维度全清。",
+   "sources": [
+    "S-PERSON-601318-AQC"
+   ],
+   "entity_ids": [
+    "p-person-601318-xieyonglin",
+    "p-person-601318-fuxin",
+    "person-ma"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601318-3",
+   "title": "数据可得性边界（candidate 说明）",
+   "text": "企查查主要人员接口本次返回积分不足（402/credit_balance_insufficient，不可重试），故本档名单以 aqc 19人 + moomoo 22人为准；郭晓涛、盛瑞生两人 aq c 双参数锚定未匹配，未取得独立风险维度数据，其风险字段标 candidate 待核（不臆断无记录）；马明哲等持股数为 moomoo 单源，未强做两源。",
+   "sources": [
+    "S-PERSON-601318-MOOMOO",
+    "S-PERSON-601318-AQC"
+   ],
+   "entity_ids": [
+    "person-ma",
+    "p-person-601318-guoxiaotao",
+    "p-person-601318-shengruisheng"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy-601318",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-601318-MOOMOO"
+   ],
+   "entity_ids": [
+    "co-pingan"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [

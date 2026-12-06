@@ -4,7 +4,7 @@
   "title": "交通银行 完整资本网络调查",
   "subtitle": "资本网络穿透调查（华宝银行ETF权重5.95%）",
   "root_id": "co-bocom",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "snapshot_at": "2026-12-04",
   "summary": "2025-06 1200亿定增后财政部持股35.02%成控股股东(仍无实际控制人)，汇丰银行16%为第二大股东，社保13.06%；烟草系约3.53%以中国烟草为统一表决出口与财政部同侧；陆股通Q3增5.45亿股，关联方授信占资本净额12.96%。",
   "core_ids": [
@@ -367,6 +367,356 @@
    "fields": [],
    "facts": [],
    "short_name": "交银租赁"
+  },
+  {
+   "id": "p-person-601328-rendeqi",
+   "name": "任德奇",
+   "role": "董事长,执行董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长,执行董事",
+     "sources": [
+      "S-PERSON-601328-QCC",
+      "S-PERSON-601328-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2018-08-06 至今",
+     "sources": [
+      "S-PERSON-601328-QCC",
+      "S-PERSON-601328-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "任期日期口径",
+     "value": "交行官网：董事长2020年1月起、执行董事2018年8月起；企查查合并记为2018-08-06至今。两源日期冲突，candidate",
+     "sources": [
+      "S-PERSON-601328-QCC",
+      "S-PERSON-601328-WEB"
+     ]
+    },
+    {
+     "label": "出生/学历(公开简历，单源candidate)",
+     "value": "1963年生，高级经济师，1988年清华大学毕业（新浪F10/交行官网，candidate）",
+     "sources": [
+      "S-PERSON-601328-WEB"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：董事长,执行董事；本届任期 2018-08-06 至今。",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "任职交叉核验",
+     "text": "交通银行官网董事会页面载2020年1月起任董事长、2018年8月起任执行董事；新浪F10/百度百科一致。企查查将本届任期合并记为2018-08-06至今，与官网董事长起始日存在口径差。",
+     "sources": [
+      "S-PERSON-601328-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601328-QCC",
+    "S-PERSON-601328-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长,执行董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601328-zhangbaojiang",
+   "name": "张宝江",
+   "role": "副董事长,执行董事,行长",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长,执行董事,行长",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-26 至今",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：副董事长,执行董事,行长；本届任期 2024-06-26 至今。",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长,执行董事,行长；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601328-yinjiuyong",
+   "name": "殷久勇",
+   "role": "执行董事,副行长",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "执行董事,副行长",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2019-09-19 至今",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（企查查持股数字段为空）",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：执行董事,副行长；本届任期 2019-09-19 至今。",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "执行董事,副行长；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601328-linhua",
+   "name": "林骅",
+   "role": "业务总监",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "业务总监",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-06-01 至今",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "202,100 股，持股比例 0.0002%",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：业务总监；本届任期 2023-06-01 至今。",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "业务总监；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601328-hezhaobin",
+   "name": "何兆斌",
+   "role": "董事会秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-06-06 至今",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "96,700 股，持股比例 0.0001%",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：董事会秘书；本届任期 2023-06-06 至今。",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-601328-liujianjun",
+   "name": "刘建军",
+   "role": "首席风险官,首席合规官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "首席风险官,首席合规官",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-06-01 至今",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "220,000 股，持股比例 0.0002%",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查工商登记：首席风险官,首席合规官；本届任期 2023-06-01 至今。",
+     "sources": [
+      "S-PERSON-601328-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "首席风险官,首席合规官；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -689,6 +1039,79 @@
     "S-601328-RATING",
     "S-601328-NEWS"
    ]
+  },
+  {
+   "id": "r-person-601328-p-person-601328-rendeqi",
+   "from": "p-person-601328-rendeqi",
+   "to": "co-bocom",
+   "type": "employment",
+   "label": "任德奇·董事长,执行董事",
+   "text": "任德奇任co-bocom董事长,执行董事（公开披露/官方登记）。 任期口径：2018-08-06 至今。",
+   "date": "2018-08-06",
+   "sources": [
+    "S-PERSON-601328-QCC",
+    "S-PERSON-601328-WEB"
+   ]
+  },
+  {
+   "id": "r-person-601328-p-person-601328-zhangbaojiang",
+   "from": "p-person-601328-zhangbaojiang",
+   "to": "co-bocom",
+   "type": "employment",
+   "label": "张宝江·副董事长,执行董事,行长",
+   "text": "张宝江任co-bocom副董事长,执行董事,行长（公开披露/官方登记）。 任期口径：2024-06-26 至今。",
+   "date": "2024-06-26",
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601328-p-person-601328-yinjiuyong",
+   "from": "p-person-601328-yinjiuyong",
+   "to": "co-bocom",
+   "type": "employment",
+   "label": "殷久勇·执行董事,副行长",
+   "text": "殷久勇任co-bocom执行董事,副行长（公开披露/官方登记）。 任期口径：2019-09-19 至今。",
+   "date": "2019-09-19",
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601328-p-person-601328-linhua",
+   "from": "p-person-601328-linhua",
+   "to": "co-bocom",
+   "type": "employment",
+   "label": "林骅·业务总监",
+   "text": "林骅任co-bocom业务总监（公开披露/官方登记）。 任期口径：2023-06-01 至今。",
+   "date": "2023-06-01",
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601328-p-person-601328-hezhaobin",
+   "from": "p-person-601328-hezhaobin",
+   "to": "co-bocom",
+   "type": "employment",
+   "label": "何兆斌·董事会秘书",
+   "text": "何兆斌任co-bocom董事会秘书（公开披露/官方登记）。 任期口径：2023-06-06 至今。",
+   "date": "2023-06-06",
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ]
+  },
+  {
+   "id": "r-person-601328-p-person-601328-liujianjun",
+   "from": "p-person-601328-liujianjun",
+   "to": "co-bocom",
+   "type": "employment",
+   "label": "刘建军·首席风险官,首席合规官",
+   "text": "刘建军任co-bocom首席风险官,首席合规官（公开披露/官方登记）。 任期口径：2023-06-01 至今。",
+   "date": "2023-06-01",
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ]
   }
  ],
  "sources": [
@@ -765,6 +1188,27 @@
    "observed_at": "2026-12-04",
    "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
    "locator": ""
+  },
+  {
+   "id": "S-PERSON-601328-QCC",
+   "title": "企查查主要人员/实控人/股东（工商登记，T+0）",
+   "url": "#source-PERSON-601328-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601328-WEB",
+   "title": "联网检索：公司公告/年报/权威媒体（任职交叉核验）",
+   "url": "#source-PERSON-601328-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-601328-CNINFO",
+   "title": "巨潮资讯网：交通银行2025年度报告（2026-03-27，PDF索引）",
+   "url": "#source-PERSON-601328-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -874,6 +1318,71 @@
    "entity_ids": [
     "co-bocom"
    ]
+  },
+  {
+   "id": "f-person-601328-1",
+   "title": "交通银行股份有限公司 董监高名单与直接持股（企查查工商登记）",
+   "text": "企查查列示26名主要人员，本档建档6人：任德奇、张宝江、殷久勇、林骅、何兆斌、刘建军。3人直接持股（林骅202,100股/0.0002%、何兆斌96,700股/0.0001%、刘建军220,000股/0.0002%），逐字引用企查查，未自算穿透。",
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ],
+   "entity_ids": [
+    "p-person-601328-rendeqi",
+    "p-person-601328-zhangbaojiang",
+    "p-person-601328-yinjiuyong",
+    "p-person-601328-linhua",
+    "p-person-601328-hezhaobin",
+    "p-person-601328-liujianjun"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601328-2",
+   "title": "关键任职第二源交叉核验",
+   "text": "任德奇任董事长/执行董事两源一致（企查查、交行官网/新浪F10），标 high；但企查查合并任期2018-08-06至今与官网董事长2020年1月起存在日期冲突，单列 candidate。巨潮已取得2025年年报PDF索引，正文董监高报酬表未在本轮解析。",
+   "sources": [
+    "S-PERSON-601328-QCC",
+    "S-PERSON-601328-WEB",
+    "S-PERSON-601328-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-601328-rendeqi",
+    "p-person-601328-zhangbaojiang",
+    "p-person-601328-yinjiuyong",
+    "p-person-601328-linhua",
+    "p-person-601328-hezhaobin",
+    "p-person-601328-liujianjun"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-601328-3",
+   "title": "个人风险与薪酬维度缺口（candidate）",
+   "text": "爱企查体验金耗尽，个人风险/关联接口不可用：所有人员风险字段为「接口额度不足未取得（非无记录），candidate」，不得解读为无风险记录。moomoo 高管接口对 A 股码不可用；年报董监高报酬表未在本轮解析，薪酬维度为缺口，不编造。",
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ],
+   "entity_ids": [
+    "p-person-601328-rendeqi",
+    "p-person-601328-zhangbaojiang",
+    "p-person-601328-yinjiuyong",
+    "p-person-601328-linhua",
+    "p-person-601328-hezhaobin",
+    "p-person-601328-liujianjun"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-601328",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-601328-QCC"
+   ],
+   "entity_ids": [
+    "co-bocom"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

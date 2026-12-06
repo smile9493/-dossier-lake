@@ -4,7 +4,7 @@
   "title": "长江电力 完整资本网络调查",
   "subtitle": "资本网络穿透调查（广发电力ETF权重10.02%）",
   "root_id": "co-cypd",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "snapshot_at": "2026-12-04",
   "summary": "国资委—三峡集团(100%)—长江电力(约53.2%)央企绝对控股；参股国投电力17.39%/湖北能源30.42%/川投能源9.94%等构成电力资本网，2026前三季投资净收益39.67亿元占利润总额12.4%，是集团85%净利润来源。",
   "core_ids": [
@@ -455,6 +455,427 @@
    "fields": [],
    "facts": [],
    "short_name": "青海能源投资"
+  },
+  {
+   "id": "p-person-600900-liuweiping",
+   "name": "刘伟平",
+   "role": "董事长、董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、董事；中国长江三峡集团有限公司董事长、党组书记",
+     "sources": [
+      "S-PERSON-600900-KUAICHA",
+      "S-PERSON-600900-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-06-20 至 2029-06-23",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查 annual_salary 字段为空",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "工学学士，教授级正高级工程师；1964年11月生",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-20",
+     "title": "董事长（现任）",
+     "text": "公开履历：历任水利部水库移民开发局局长、水利水电规划设计总院院长/党委书记、中水北方与中水东北勘测设计研究公司董事长、水利部建设与管理司司长、水利部总工程师、水利部副部长/党组成员；2024-04-15任三峡集团董事长/党组书记，2024-06-20起兼任长江电力董事长。",
+     "sources": [
+      "S-PERSON-600900-KUAICHA",
+      "S-PERSON-600900-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600900-herenxin",
+   "name": "何红心",
+   "role": "副董事长、董事、党委书记",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长、董事、党委书记；中国长江三峡集团总经理助理",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-04-25 至 2029-06-23",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "888400.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600900-KUAICHA",
+      "S-PERSON-600900-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "工商管理硕士，正高级会计师；1969年10月生",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-25",
+     "title": "副董事长、党委书记（现任）",
+     "text": "公开履历：历任三峡集团资本运营部副主任、中国电力新能源发展执行董事/CEO、三峡新能源副总经理、三峡集团资产财务部主任/副总会计师、资金金融管理中心主任、长江三峡投资管理党委书记/董事长、三峡集团副总会计师兼湖北能源董事长/党委书记；现任三峡集团总经理助理，长江电力副董事长、党委书记。",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长、董事、党委书记；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600900-liuhailbo",
+   "name": "刘海波",
+   "role": "总经理、董事、党委副书记",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总经理、董事、党委副书记（董事会/高管）",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-04-09 至 2029-06-23",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1437400.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600900-KUAICHA",
+      "S-PERSON-600900-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "工学学士，正高级工程师；1971年10月生",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-25",
+     "title": "总经理、董事（现任）",
+     "text": "公开履历：历任三峡电厂运行部副主任、公司生产计划部/生产技术部副经理、梯级调度通信中心副主任、白鹤滩电厂筹建处副主任/副厂长/厂长/党委书记、公司副总经理兼白鹤滩电厂厂长、副总经理兼三峡电厂厂长；现任长江电力董事、总经理、党委副书记。",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "总经理、董事、党委副书记；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600900-xuening",
+   "name": "薛宁",
+   "role": "董事会秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事会秘书（高管）；中国长电国际（香港）总裁兼安第斯办、外事办主任",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2022-01-27 至 2029-06-23",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1197600.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600900-KUAICHA",
+      "S-PERSON-600900-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "管理学硕士、工商管理硕士，高级工程师；1973年10月生",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-25",
+     "title": "董事会秘书（现任）",
+     "text": "公开履历：历任长江电力董事会办公室主任、安第斯项目办公室副主任（主持工作）/主任；现任长江电力董事会秘书，中国长电国际（香港）有限公司总裁兼长江电力安第斯办、外事办主任。",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600900-zhangchuanhong",
+   "name": "张传红",
+   "role": "财务总监",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "党委委员、财务总监（高管）；兼北京银行董事、国银金融租赁董事",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-01-08 至 2029-06-23",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1030300.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600900-KUAICHA",
+      "S-PERSON-600900-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "厦门大学会计学本科，经济学学士，高级会计师；1970年6月生",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-25",
+     "title": "财务总监（现任）",
+     "text": "公开履历：历任三峡集团资产财务部预算与成本管理处处长/副主任、三峡建工集团总会计师、三峡集团财务与资产管理部副主任、财务共享中心主任；2024-12起任北京银行董事，2025-01起任长江电力党委委员、财务总监，兼国银金融租赁董事。",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "财务总监；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600900-duankailin",
+   "name": "段开林",
+   "role": "副总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总经理、党委委员兼三峡电厂厂长、党委副书记",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2025-08-28 至 2029-06-23",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1360400.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600900-KUAICHA",
+      "S-PERSON-600900-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "工学硕士，正高级工程师；1973年9月生",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-06-25",
+     "title": "副总经理（现任）",
+     "text": "公开履历：历任三峡电厂机械水工维修部副主任、葛洲坝电厂副总工程师/厂长助理、检修厂总工程师、向家坝电厂厂长/党委书记；现任长江电力副总经理、党委委员兼三峡电厂厂长、党委副书记。",
+     "sources": [
+      "S-PERSON-600900-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总经理；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -898,6 +1319,84 @@
     "S-600900-QH"
    ],
    "percent": 33.0
+  },
+  {
+   "id": "r-person-600900-p-person-600900-liuweiping",
+   "from": "p-person-600900-liuweiping",
+   "to": "co-cypd",
+   "type": "employment",
+   "label": "刘伟平·董事长、董事",
+   "text": "刘伟平任co-cypd董事长、董事（公开披露/官方登记）。 任期口径：2024-06-20 至 2029-06-23。",
+   "date": "2024-06-20",
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-WEB"
+   ]
+  },
+  {
+   "id": "r-person-600900-p-person-600900-herenxin",
+   "from": "p-person-600900-herenxin",
+   "to": "co-cypd",
+   "type": "employment",
+   "label": "何红心·副董事长、董事、党委书记",
+   "text": "何红心任co-cypd副董事长、董事、党委书记（公开披露/官方登记）。 任期口径：2025-04-25 至 2029-06-23。",
+   "date": "2025-04-25",
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600900-p-person-600900-liuhailbo",
+   "from": "p-person-600900-liuhailbo",
+   "to": "co-cypd",
+   "type": "employment",
+   "label": "刘海波·总经理、董事、党委副书记",
+   "text": "刘海波任co-cypd总经理、董事、党委副书记（公开披露/官方登记）。 任期口径：2025-04-09 至 2029-06-23。",
+   "date": "2025-04-09",
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600900-p-person-600900-xuening",
+   "from": "p-person-600900-xuening",
+   "to": "co-cypd",
+   "type": "employment",
+   "label": "薛宁·董事会秘书",
+   "text": "薛宁任co-cypd董事会秘书（公开披露/官方登记）。 任期口径：2022-01-27 至 2029-06-23。",
+   "date": "2022-01-27",
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600900-p-person-600900-zhangchuanhong",
+   "from": "p-person-600900-zhangchuanhong",
+   "to": "co-cypd",
+   "type": "employment",
+   "label": "张传红·财务总监",
+   "text": "张传红任co-cypd财务总监（公开披露/官方登记）。 任期口径：2025-01-08 至 2029-06-23。",
+   "date": "2025-01-08",
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600900-p-person-600900-duankailin",
+   "from": "p-person-600900-duankailin",
+   "to": "co-cypd",
+   "type": "employment",
+   "label": "段开林·副总经理",
+   "text": "段开林任co-cypd副总经理（公开披露/官方登记）。 任期口径：2025-08-28 至 2029-06-23。",
+   "date": "2025-08-28",
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-CNINFO"
+   ]
   }
  ],
  "sources": [
@@ -974,6 +1473,27 @@
    "observed_at": "2026-12-04",
    "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
    "locator": ""
+  },
+  {
+   "id": "S-PERSON-600900-KUAICHA",
+   "title": "快查上市企业董监高信息（职务/任职起止/履历/薪酬/持股，公告日期2026-06-25等）",
+   "url": "#source-PERSON-600900-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600900-CNINFO",
+   "title": "巨潮资讯：长江电力2025年年度报告等公告（董监高报酬法定披露载体）",
+   "url": "#source-PERSON-600900-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600900-WEB",
+   "title": "权威媒体/公司公告：刘伟平2024-04-15任三峡集团董事长（经济观察报/第一财经等）",
+   "url": "#source-PERSON-600900-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -1063,6 +1583,65 @@
    "entity_ids": [
     "co-cypd"
    ]
+  },
+  {
+   "id": "f-person-600900-1",
+   "title": "董事长刘伟平三峡集团任职双源印证",
+   "text": "快查记刘伟平2024-06-20起兼任长江电力董事长；权威媒体与三峡集团公告载2024-04-15其任三峡集团董事长/党组书记（原水利部副部长）。两条来源对其集团职务一致，长江电力董事长起始日以快查公告口径为准。",
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-WEB"
+   ],
+   "entity_ids": [
+    "p-person-600900-liuweiping"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600900-2",
+   "title": "薪酬单源转录、持股未取得",
+   "text": "何红心888400元、刘海波1437400元、薛宁1197600元、张传红1030300元、段开林1360400元等薪酬为快查转录年报口径，巨潮核到2025年年报公告但未逐项开PDF；六人held_ratio均为空，直接持股未取得。均标candidate。",
+   "sources": [
+    "S-PERSON-600900-KUAICHA",
+    "S-PERSON-600900-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-600900-herenxin",
+    "p-person-600900-liuhailbo",
+    "p-person-600900-xuening",
+    "p-person-600900-zhangchuanhong",
+    "p-person-600900-duankailin"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600900-3",
+   "title": "个人风险维度缺口",
+   "text": "爱企查个人风险接口额度不足，六人风险维度均未取得（非无记录），标candidate；企查查get_key_personnel本轮积分余额不足，名单改用快查。",
+   "sources": [
+    "S-PERSON-600900-KUAICHA"
+   ],
+   "entity_ids": [
+    "p-person-600900-liuweiping",
+    "p-person-600900-herenxin",
+    "p-person-600900-liuhailbo",
+    "p-person-600900-xuening",
+    "p-person-600900-zhangchuanhong",
+    "p-person-600900-duankailin"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-600900",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-600900-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-cypd"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

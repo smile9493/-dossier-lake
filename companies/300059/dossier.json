@@ -4,7 +4,7 @@
   "title": "东方财富 完整资本网络调查",
   "subtitle": "资本网络穿透调查（ETF成分扩散）",
   "root_id": "co-em",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "其实19.23%创始人控股+管理层自然人约3.9%；东财基金99.99%公募牌照+云锋元创8.51%(马云系)+奇思妙想数字80%。",
   "core_ids": [
    "co-em",
@@ -41,10 +41,81 @@
    "summary": "创始人/董事长19.23%",
    "aliases": [],
    "sources": [
-    "S-300059-KUAICHA"
+    "S-300059-KUAICHA",
+    "S-PERSON-300059-AQC",
+    "S-PERSON-300059-MOOMOO",
+    "S-PERSON-300059-QCC"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "董事长/非独立董事，本届任期2007-12-10至今（企查查）；aqc登记为董事长、法定代表人；moomoo list为Chairman/Director，起始2007-12-10——三源一致",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-AQC",
+      "S-PERSON-300059-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "3,042,162,258股/19.23%（企查查主要人员表）；moomoo shares=3042162258（股数一致）；aqc关联企业表亦记东方财富19.23%",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-MOOMOO",
+      "S-PERSON-300059-AQC"
+     ]
+    },
+    {
+     "label": "实控人/受益所有人",
+     "value": "企查查实际控制人：其实，直接持股19.23%、总持股比例19.23%；受益所有人：其实，最终受益股份19.23%、表决权未返回、受益所有权形成日期2019-05-28（聚合终值逐字引用，不自行重算）",
+     "sources": [
+      "S-PERSON-300059-QCC"
+     ]
+    },
+    {
+     "label": "关联企业与对外投资",
+     "value": "aqc：关联企业21家、对外投资累计590条（当前返回前100条）；含上海天天基金销售有限公司法定代表人/董事长、上海思树怀源科技有限公司法定代表人/股东/执行董事99%、上海优优教育科技有限公司法定代表人/股东/董事100%、上海境庐科技有限公司法定代表人/股东/执行董事99%、道铭（龙泉）青瓷文化创意发展有限公司股东8.300133%、上海东方国际影视文化传播有限公司股东/监事90%；间接对外投资含东方财富证券股份有限公司19.22%、东财基金管理有限公司等",
+     "sources": [
+      "S-PERSON-300059-AQC"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1970年10月生，中国国籍，上海交通大学材料工程系本科、复旦大学新闻学博士；第十四届全国人大代表；2005年创办本公司（moomoo高管履历，单源candidate）",
+     "sources": [
+      "S-PERSON-300059-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信被执行人/被执行人/限制高消费：未发现公开记录（aqc，2026-12-05，逐项查询均返回『未发现任何记录』）；未采身份证号/住址/私人联系方式",
+     "sources": [
+      "S-PERSON-300059-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "创始人、董事长、法定代表人、实际控制人",
+   "career": [
+    {
+     "date": "2007-12-10",
+     "title": "任董事长至今",
+     "text": "企查查本届任期2007-12-10至今，aqc登记董事长/法定代表人，moomoo列Chairman/Director且起始日同为2007-12-10。",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-AQC",
+      "S-PERSON-300059-MOOMOO"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "公开履历",
+     "text": "1970年10月生，上海交大材料工程本科、复旦新闻学博士，第十四届全国人大代表，2005年创办东方财富；另任上海市民建市委副主委、全国工商联常委、上海市工商联副会长、中国证券投资基金业协会副会长等社会职务（moomoo单源，candidate）。",
+     "sources": [
+      "S-PERSON-300059-MOOMOO"
+     ]
+    }
+   ]
   },
   {
    "id": "person-lulili",
@@ -57,10 +128,57 @@
    "summary": "持1.01%",
    "aliases": [],
    "sources": [
-    "S-300059-KUAICHA"
+    "S-300059-KUAICHA",
+    "S-PERSON-300059-AQC",
+    "S-PERSON-300059-CNINFO",
+    "S-PERSON-300059-LOCAL",
+    "S-PERSON-300059-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "持股",
+     "value": "持东方财富1.01%（本地档案既有十大股东事实，源自快查；东方财富网股东研究页亦列159,876,206股/1.01%，两源一致）",
+     "sources": [
+      "S-PERSON-300059-LOCAL",
+      "S-PERSON-300059-WEB"
+     ]
+    },
+    {
+     "label": "持股变动",
+     "value": "2025-09-30披露询价转让计划书（与沈友根拟转让合计2.378亿股/约1.5%）；2025-10-17巨潮披露询价转让结果报告书暨持股5%以上股东权益变动触及1%整数倍提示性公告；中证网报道转让资金主要用于投资科技创业类企业",
+     "sources": [
+      "S-PERSON-300059-CNINFO",
+      "S-PERSON-300059-WEB"
+     ]
+    },
+    {
+     "label": "关联关系",
+     "value": "公开报道称陆丽丽为实际控制人其实的配偶、沈友根为其实父亲（中证网/界面新闻，2025-10；属媒体报道而非法定披露，candidate）",
+     "sources": [
+      "S-PERSON-300059-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc体验金余额不足，个人维度接口调用失败（2026-12-05，candidate，不据此断言无记录）",
+     "sources": [
+      "S-PERSON-300059-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "自然人股东（实控人配偶，非董监高）",
+   "career": [
+    {
+     "date": "2025-10-17",
+     "title": "询价转让减持",
+     "text": "巨潮公告『股东询价转让结果报告书暨持股5%以上股东权益变动触及1%整数倍的提示性公告』（2025-10-17，1224719309.PDF）确认转让完成；2025年三季报亦载陆丽丽于2025-10-17通过询价转让减持。",
+     "sources": [
+      "S-PERSON-300059-CNINFO",
+      "S-PERSON-300059-WEB"
+     ]
+    }
+   ]
   },
   {
    "id": "person-bao",
@@ -73,10 +191,57 @@
    "summary": "持0.97%",
    "aliases": [],
    "sources": [
-    "S-300059-KUAICHA"
+    "S-300059-KUAICHA",
+    "S-PERSON-300059-AQC",
+    "S-PERSON-300059-LOCAL",
+    "S-PERSON-300059-QCC",
+    "S-PERSON-300059-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "持股",
+     "value": "持东方财富0.97%（本地档案既有十大股东事实，源自快查）；2025年报披露持股152,779,727股（公开年报PDF检索结果，与0.97%口径一致）",
+     "sources": [
+      "S-PERSON-300059-LOCAL",
+      "S-PERSON-300059-WEB"
+     ]
+    },
+    {
+     "label": "本届职务与任期",
+     "value": "原监事会主席，任期2007-12-10至2025-12-15离任（2025年报董监高表，公开披露）；企查查2025-12-15后主要人员名单已无此人",
+     "sources": [
+      "S-PERSON-300059-WEB",
+      "S-PERSON-300059-QCC"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1976年9月生，中国国籍，大专学历；曾任上海益邦投资咨询有限公司副总经理；历任本公司第一届监事会主席至2025-12-15（新浪财经公司高管页/年报，candidate，单源媒体口径）",
+     "sources": [
+      "S-PERSON-300059-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc个人接口额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300059-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "原监事会主席（2025-12-15离任）、自然人股东",
+   "career": [
+    {
+     "date": "2025-12-15",
+     "title": "监事会主席离任",
+     "text": "2025年报显示鲍一青任监事、监事会主席，2007-12-10至2025-12-15离任，期末持股152,779,727股；企查查现任主要人员表已不含此人。",
+     "sources": [
+      "S-PERSON-300059-WEB",
+      "S-PERSON-300059-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "person-shijia",
@@ -89,10 +254,56 @@
    "summary": "持0.89%(兼哈富网络法人)",
    "aliases": [],
    "sources": [
-    "S-300059-KUAICHA"
+    "S-300059-KUAICHA",
+    "S-PERSON-300059-AQC",
+    "S-PERSON-300059-LOCAL",
+    "S-PERSON-300059-QCC",
+    "S-PERSON-300059-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "持股",
+     "value": "持东方财富0.89%（本地档案既有事实，源自快查）；东方财富网股东查询页显示2026-09-30持股1.41亿股、占比字段显示0.00（比例口径冲突，candidate，以原档案0.89%为准并保留差异）",
+     "sources": [
+      "S-PERSON-300059-LOCAL",
+      "S-PERSON-300059-WEB"
+     ]
+    },
+    {
+     "label": "历任职务",
+     "value": "曾任副董事长；2021-04-26与董事长其实、董事陆威同时提交辞职报告（财联社/21世纪经济报道，媒体报道candidate）；现任企查查2025-12-15主要人员名单已无此人",
+     "sources": [
+      "S-PERSON-300059-WEB",
+      "S-PERSON-300059-QCC"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1977年6月生，中国国籍，无永久境外居留权，复旦大学计算机及应用专业本科；曾任上海美宁计算机软件有限公司高级软件工程师、项目经理、产品经理（新浪财经公司高管页，单源candidate）",
+     "sources": [
+      "S-PERSON-300059-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc个人接口额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300059-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "原副董事长、自然人股东",
+   "career": [
+    {
+     "date": "2021-04-26",
+     "title": "辞任副董事长",
+     "text": "财联社报道：董事会收到副董事长史佳等书面辞职报告；21世纪经济报道引述董事长其实回应『我没辞』，区分了史佳辞职与其实留任（两则媒体互证）。",
+     "sources": [
+      "S-PERSON-300059-WEB"
+     ]
+    }
+   ]
   },
   {
    "id": "inv-hkscc-em",
@@ -317,6 +528,191 @@
    ],
    "fields": [],
    "facts": []
+  },
+  {
+   "id": "p-person-300059-huangjianhai",
+   "name": "黄建海",
+   "role": "副董事长、非独立董事、总经理",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "副董事长/非独立董事/总经理，本届任期2025-12-15至今（企查查）；aqc登记『总经理，副董事长』；moomoo：Vice Chairwoman/Director/General Manager，起始2021-05-17（起始日口径差，candidate）",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-AQC",
+      "S-PERSON-300059-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "781,300股/0.0049%（企查查）；moomoo shares=781300（两源一致）",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1973年12月生，中国国籍，上海交通大学本科、哈佛商学院MBA、中国注册会计师；曾任普华永道中天、美林（亚太）、雷曼兄弟亚洲、绿城资产管理集团、绿城建筑科技集团；历任本公司副总经理、财务总监、董事会秘书，现任副董事长兼总经理（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300059-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc个人接口额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300059-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-12-15",
+     "title": "任副董事长、总经理",
+     "text": "企查查本届任期自2025-12-15，aqc登记一致；moomoo起始2021-05-17可能为上一届任职起点，按换届口径差标candidate。",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-AQC",
+      "S-PERSON-300059-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-300059-QCC",
+    "S-PERSON-300059-AQC",
+    "S-PERSON-300059-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长、非独立董事、总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-300059-chenglei",
+   "name": "程磊",
+   "role": "非独立董事、副总经理、研发中心负责人",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "非独立董事/副总经理，本届任期2007-12-16至今（企查查）；aqc登记『董事，副总经理』；moomoo：Director/Deputy General Manager，起始2007-12-16（三源一致）",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-AQC",
+      "S-PERSON-300059-MOOMOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "17,276,906股/0.1092%（企查查）；moomoo shares=17276906（两源一致）",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-MOOMOO"
+     ]
+    },
+    {
+     "label": "学历与履历",
+     "value": "1977年2月生，中国国籍，复旦大学计算机软件本科、软件工程硕士；曾任上海美宁计算机网络技术有限公司开发工程师/项目经理、全球外汇网络副总经理兼CTO；现任董事、副总经理、研发中心负责人（moomoo，单源candidate）",
+     "sources": [
+      "S-PERSON-300059-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc个人接口额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300059-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2007-12-16",
+     "title": "任董事、副总经理至今",
+     "text": "企查查、moomoo起始日一致，aqc登记为董事/副总经理。",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-AQC",
+      "S-PERSON-300059-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-300059-QCC",
+    "S-PERSON-300059-AQC",
+    "S-PERSON-300059-MOOMOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、副总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-300059-caiwei",
+   "name": "蔡玮",
+   "role": "职工代表董事、审计委员会委员",
+   "fields": [
+    {
+     "label": "本届职务与任期",
+     "value": "职工代表董事，本届任期2025-12-15至今（企查查）；aqc登记『董事』；moomoo：Employee Director，起始2025-12-15（三源一致）",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-AQC",
+      "S-PERSON-300059-MOOMOO"
+     ]
+    },
+    {
+     "label": "薪酬",
+     "value": "年度报酬100,000 CNY（moomoo高管数据，单源candidate；cninfo已确认年度公告存在但未逐页核报酬表）",
+     "sources": [
+      "S-PERSON-300059-MOOMOO",
+      "S-PERSON-300059-CNINFO"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查持股数/比例为空，moomoo shares=null——两源均未返回持股",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-MOOMOO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "个人失信/被执行/限高：未采到——aqc个人接口额度不足（2026-12-05，candidate）",
+     "sources": [
+      "S-PERSON-300059-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2025-12-15",
+     "title": "任职工代表董事",
+     "text": "企查查本届任期与moomoo起始日一致；aqc董监高名单收录。",
+     "sources": [
+      "S-PERSON-300059-QCC",
+      "S-PERSON-300059-AQC",
+      "S-PERSON-300059-MOOMOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-300059-QCC",
+    "S-PERSON-300059-AQC",
+    "S-PERSON-300059-MOOMOO",
+    "S-PERSON-300059-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 3,
+   "aliases": [],
+   "summary": "职工代表董事、审计委员会委员；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -599,6 +995,49 @@
    "sources": [
     "S-300059-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-300059-p-person-300059-huangjianhai",
+   "from": "p-person-300059-huangjianhai",
+   "to": "co-em",
+   "type": "employment",
+   "label": "黄建海·副董事长、非独立董事、总经理",
+   "text": "黄建海任co-em副董事长、非独立董事、总经理（公开披露/官方登记）。 任期口径：副董事长/非独立董事/总经理，本届任期2025-12-15至今（企查查）；aqc登记『总经理，副董事长』；moomoo：Vice Chairwoman/Director/General Manager，起始2021-05-17（起始日口径差，candidate）。",
+   "date": "2025-12-15",
+   "sources": [
+    "S-PERSON-300059-QCC",
+    "S-PERSON-300059-AQC",
+    "S-PERSON-300059-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-300059-p-person-300059-chenglei",
+   "from": "p-person-300059-chenglei",
+   "to": "co-em",
+   "type": "employment",
+   "label": "程磊·非独立董事、副总经理、研发中心负责人",
+   "text": "程磊任co-em非独立董事、副总经理、研发中心负责人（公开披露/官方登记）。 任期口径：非独立董事/副总经理，本届任期2007-12-16至今（企查查）；aqc登记『董事，副总经理』；moomoo：Director/Deputy General Manager，起始2007-12-16（三源一致）。",
+   "date": "2007-12-16",
+   "sources": [
+    "S-PERSON-300059-QCC",
+    "S-PERSON-300059-AQC",
+    "S-PERSON-300059-MOOMOO"
+   ]
+  },
+  {
+   "id": "r-person-300059-p-person-300059-caiwei",
+   "from": "p-person-300059-caiwei",
+   "to": "co-em",
+   "type": "employment",
+   "label": "蔡玮·职工代表董事、审计委员会委员",
+   "text": "蔡玮任co-em职工代表董事、审计委员会委员（公开披露/官方登记）。 任期口径：职工代表董事，本届任期2025-12-15至今（企查查）；aqc登记『董事』；moomoo：Employee Director，起始2025-12-15（三源一致）。",
+   "date": "2025-12-15",
+   "sources": [
+    "S-PERSON-300059-QCC",
+    "S-PERSON-300059-AQC",
+    "S-PERSON-300059-MOOMOO",
+    "S-PERSON-300059-CNINFO"
+   ]
   }
  ],
  "sources": [
@@ -608,6 +1047,48 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-300059-QCC",
+   "title": "企查查主要人员/实际控制人/受益所有人（东方财富信息股份有限公司，2026-12-05）",
+   "url": "#source-PERSON-300059-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300059-AQC",
+   "title": "爱企查 aqc 董监高名单 + 其实关联企业/对外投资/个人风险（东方财富，2026-12-05）",
+   "url": "#source-PERSON-300059-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300059-MOOMOO",
+   "title": "moomoo 上市公司高管列表与履历（SZ.300059，2026-12-05）",
+   "url": "#source-PERSON-300059-MOOMOO",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300059-CNINFO",
+   "title": "巨潮资讯 300059 询价转让公告清单（2025-07/10，2026-12-05访问）",
+   "url": "#source-PERSON-300059-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300059-LOCAL",
+   "title": "本地档案既有股东/穿透事实（300059 原 dossier，源自快查）",
+   "url": "#source-PERSON-300059-LOCAL",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-300059-WEB",
+   "title": "公开报道：中证网/界面新闻/新浪财经/东方财富网股东数据（2025-10至2026-12）",
+   "url": "#source-PERSON-300059-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -637,6 +1118,80 @@
     "co-em-yunfeng",
     "co-em-qsmx"
    ]
+  },
+  {
+   "id": "f-person-300059-1",
+   "title": "其实为实控人且三源交叉一致",
+   "text": "企查查：董事长、直接19.23%、总持股19.23%、最终受益股份19.23%；moomoo shares=3042162258且起始2007-12-10；aqc关联企业21家/对外投资590条并登记法定代表人——任职、持股、任期三源一致，风险维度未发现失信/被执行/限高记录。",
+   "sources": [
+    "S-PERSON-300059-QCC",
+    "S-PERSON-300059-MOOMOO",
+    "S-PERSON-300059-AQC"
+   ],
+   "entity_ids": [
+    "person-qishi"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-300059-2",
+   "title": "董监高名单三源核对与新增关键高管",
+   "text": "企查查8人、aqc 8人、moomoo 9人；新增黄建海（副董事长/总经理，781,300股）、程磊（董事/副总经理，17,276,906股，moomoo与企查查股数一致）、蔡玮（职工代表董事，薪酬10万元单源candidate）。黄建海起始日2021-05-17（moomoo）与2025-12-15（企查查）口径差，标candidate。",
+   "sources": [
+    "S-PERSON-300059-QCC",
+    "S-PERSON-300059-AQC",
+    "S-PERSON-300059-MOOMOO"
+   ],
+   "entity_ids": [
+    "p-person-300059-huangjianhai",
+    "p-person-300059-chenglei",
+    "p-person-300059-caiwei"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-300059-3",
+   "title": "股东陆丽丽2025年10月询价转让减持",
+   "text": "巨潮2025-10-17结果报告书 + 2025年三季报 + 中证网/界面报道：陆丽丽（公开报道为其实配偶）与沈友根询价转让约1.5%股份，陆丽丽2025-10-17减持属官方披露+媒体互证；持股比例1.01%为本地档案与东方财富网两源一致。配偶关系仅为媒体报道，标candidate。",
+   "sources": [
+    "S-PERSON-300059-CNINFO",
+    "S-PERSON-300059-WEB",
+    "S-PERSON-300059-LOCAL"
+   ],
+   "entity_ids": [
+    "person-lulili"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-300059-4",
+   "title": "风险核查覆盖与缺口",
+   "text": "aqc仅完成其实一人失信/被执行/限高三项查询（均无记录）；其余6人因aqc体验金余额不足未能完成个人风险查询，标candidate，不据此断言无记录。",
+   "sources": [
+    "S-PERSON-300059-AQC"
+   ],
+   "entity_ids": [
+    "person-qishi",
+    "person-lulili",
+    "person-bao",
+    "person-shijia",
+    "p-person-300059-huangjianhai",
+    "p-person-300059-chenglei",
+    "p-person-300059-caiwei"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-300059",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-300059-QCC"
+   ],
+   "entity_ids": [
+    "co-em"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

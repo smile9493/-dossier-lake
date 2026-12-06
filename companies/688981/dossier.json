@@ -4,7 +4,7 @@
   "title": "中芯国际 完整资本网络调查",
   "subtitle": "资本网络穿透调查（国联安半导体ETF权重7.86%）",
   "root_id": "co-smics",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "snapshot_at": "2026-12-04",
   "summary": "无控股股东无实控人的红筹公众公司：大唐系13.50%为第一大实质股东、大基金体系约9.36%为第二极；2026-06以406亿元收购中芯北方49%完成科创板史上最大重组，大基金一期触5%成第三大股东，新增股份2027-06-23解禁。",
   "core_ids": [
@@ -279,6 +279,386 @@
    "fields": [],
    "facts": [],
    "short_name": "中芯北方"
+  },
+  {
+   "id": "p-person-688981-liuxunfeng",
+   "name": "刘训峰",
+   "role": "董事长、执行董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、执行董事；第十四届全国政协委员（东方财富 F10、新浪财经高管页、同花顺一致）",
+     "sources": [
+      "S-PERSON-688981-WEB",
+      "S-PERSON-688981-CNINFO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "执行董事自 2023-05-11 起、董事长自 2023-07-17 起（新浪财经高管页任职表）",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得（企查查积分不足、快查无该主体记录；moomoo 高管接口对 A 股码不可用），非无持股",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "未取得（快查无该主体记录、moomoo 高管接口不可用），非无报酬",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "现任中芯国际集成电路制造有限公司董事长、执行董事，并担任本公司若干子公司董事或董事长；2025 年年度报告由公司负责人刘训峰签署财务报告声明。",
+     "sources": [
+      "S-PERSON-688981-WEB",
+      "S-PERSON-688981-CNINFO"
+     ]
+    },
+    {
+     "date": "2023-07-17",
+     "title": "任职起始",
+     "text": "新浪财经高管任职表记 2023-07-17 起任董事长、2023-05-11 起任执行董事；与东方财富 F10 现任职务一致。",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-688981-CNINFO",
+    "S-PERSON-688981-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、执行董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-688981-zhaohaijun",
+   "name": "赵海军",
+   "role": "联合首席执行官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "联合首席执行官（Co-CEO）；新浪财经高管页与行业媒体报道一致",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "自 2017-10-16 起任联合首席执行官（新浪财经高管任职表）",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得（快查无该主体记录、企查查积分不足），非无持股",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "未取得（快查无该主体记录、moomoo 高管接口不可用），非无报酬",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "现任中芯国际联合首席执行官。2010 年至 2016 年期间历任本公司首席运营官兼执行副总裁、中芯北方总经理；亦担任本公司若干子公司和参股公司董事。2017-10-16 与梁孟松同时获委任为联合首席执行官。",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-688981-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "联合首席执行官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-688981-liangmengsong",
+   "name": "梁孟松",
+   "role": "联合首席执行官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "联合首席执行官；2021-11-11 辞任执行董事后仍任联席首席执行官（新浪财经、百度百科、观察者网一致）",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "自 2017-10-16 起任联合首席执行官；执行董事任期为 2017-10-16 至 2021-11-11（已辞任）",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得（快查无该主体记录、企查查积分不足），非无持股",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "未取得（公开报道提及早年邀约年薪 20 万美元，未经当期年报复核，不写入报告期薪酬），candidate",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "1952 年 7 月出生，中国台湾籍，博士。2017-10-16 获委任为中芯国际联合首席执行官；早年曾任美国 AMD 公司职务，1992 年任台积电工程师、资深研发处长。2021-11-11 辞任执行董事，仍担任联合首席执行官。",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-688981-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "联合首席执行官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-688981-wujunfeng",
+   "name": "吴俊峰",
+   "role": "资深副总裁、主管会计工作负责人",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "资深副总裁、主管会计工作负责人（新浪财经高管页、2025 年年度报告财务报告声明签署人）",
+     "sources": [
+      "S-PERSON-688981-WEB",
+      "S-PERSON-688981-CNINFO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "未取得逐日任职起止（快查无该主体记录、企查查积分不足），candidate",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得（快查无该主体记录、企查查积分不足），非无持股",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "未取得（快查无该主体记录、moomoo 高管接口不可用），非无报酬",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "现任中芯国际资深副总裁、主管会计工作负责人；曾任中国广核集团有限公司党委常委、总会计师、董事会秘书，中广核财务有限责任公司董事长，新希望集团有限公司领导小组成员。",
+     "sources": [
+      "S-PERSON-688981-WEB",
+      "S-PERSON-688981-CNINFO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-688981-WEB",
+    "S-PERSON-688981-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "资深副总裁、主管会计工作负责人；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-688981-wuhanming",
+   "name": "吴汉明",
+   "role": "独立非执行董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立非执行董事（新浪财经高管任职表、同花顺 688981 公司资料一致）",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "自 2026-06-26 起（新浪财经高管任职表）；同花顺公告日期 2026-06-27",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得（快查无该主体记录、企查查积分不足），非无持股",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "2.700万美元（同花顺 688981 公司资料薪酬栏原值，未换算）；candidate，未经年报董监高报酬表复核",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "1952 年出生，中国国籍，中国工程院院士，博士；现任中芯国际独立非执行董事。",
+     "sources": [
+      "S-PERSON-688981-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-688981-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "独立非执行董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-688981-liuchenjian",
+   "name": "刘晨健",
+   "role": "会计机构负责人（会计主管人员）",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "会计机构负责人（会计主管人员）；2025 年年度报告财务报告声明签署人",
+     "sources": [
+      "S-PERSON-688981-CNINFO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "未取得逐日任职起止，candidate",
+     "sources": [
+      "S-PERSON-688981-CNINFO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未披露（年报该处仅列签署人身份，不载持股）",
+     "sources": [
+      "S-PERSON-688981-CNINFO"
+     ]
+    },
+    {
+     "label": "报告期薪酬",
+     "value": "未取得（快查无该主体记录、moomoo 高管接口不可用），非无报酬",
+     "sources": [
+      "S-PERSON-688981-CNINFO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-688981-CNINFO"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "中芯国际 2025 年年度报告载明：公司负责人刘训峰、主管会计工作负责人吴俊峰及会计机构负责人（会计主管人员）刘晨健声明保证财务报告真实、准确、完整。",
+     "sources": [
+      "S-PERSON-688981-CNINFO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-688981-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "会计机构负责人（会计主管人员）；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -563,6 +943,80 @@
    ],
    "percent": 49.0,
    "detail": "对价406.01亿元，发行价74.20元/股，新增5.47亿股A股"
+  },
+  {
+   "id": "r-person-688981-p-person-688981-liuxunfeng",
+   "from": "p-person-688981-liuxunfeng",
+   "to": "co-smics",
+   "type": "employment",
+   "label": "刘训峰·董事长、执行董事",
+   "text": "刘训峰任co-smics董事长、执行董事（公开披露/官方登记）。 任期口径：执行董事自 2023-05-11 起、董事长自 2023-07-17 起（新浪财经高管页任职表）。",
+   "date": "2023-05-11",
+   "sources": [
+    "S-PERSON-688981-CNINFO",
+    "S-PERSON-688981-WEB"
+   ]
+  },
+  {
+   "id": "r-person-688981-p-person-688981-zhaohaijun",
+   "from": "p-person-688981-zhaohaijun",
+   "to": "co-smics",
+   "type": "employment",
+   "label": "赵海军·联合首席执行官",
+   "text": "赵海军任co-smics联合首席执行官（公开披露/官方登记）。 任期口径：自 2017-10-16 起任联合首席执行官（新浪财经高管任职表）。",
+   "date": "2017-10-16",
+   "sources": [
+    "S-PERSON-688981-WEB"
+   ]
+  },
+  {
+   "id": "r-person-688981-p-person-688981-liangmengsong",
+   "from": "p-person-688981-liangmengsong",
+   "to": "co-smics",
+   "type": "employment",
+   "label": "梁孟松·联合首席执行官",
+   "text": "梁孟松任co-smics联合首席执行官（公开披露/官方登记）。 任期口径：自 2017-10-16 起任联合首席执行官；执行董事任期为 2017-10-16 至 2021-11-11（已辞任）。",
+   "date": "2017-10-16",
+   "sources": [
+    "S-PERSON-688981-WEB"
+   ]
+  },
+  {
+   "id": "r-person-688981-p-person-688981-wujunfeng",
+   "from": "p-person-688981-wujunfeng",
+   "to": "co-smics",
+   "type": "employment",
+   "label": "吴俊峰·资深副总裁、主管会计工作负责人",
+   "text": "吴俊峰任co-smics资深副总裁、主管会计工作负责人（公开披露/官方登记）。 任期口径：未取得逐日任职起止（快查无该主体记录、企查查积分不足），candidate。",
+   "date": null,
+   "sources": [
+    "S-PERSON-688981-WEB",
+    "S-PERSON-688981-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-688981-p-person-688981-wuhanming",
+   "from": "p-person-688981-wuhanming",
+   "to": "co-smics",
+   "type": "employment",
+   "label": "吴汉明·独立非执行董事",
+   "text": "吴汉明任co-smics独立非执行董事（公开披露/官方登记）。 任期口径：自 2026-06-26 起（新浪财经高管任职表）；同花顺公告日期 2026-06-27。",
+   "date": "2026-06-26",
+   "sources": [
+    "S-PERSON-688981-WEB"
+   ]
+  },
+  {
+   "id": "r-person-688981-p-person-688981-liuchenjian",
+   "from": "p-person-688981-liuchenjian",
+   "to": "co-smics",
+   "type": "employment",
+   "label": "刘晨健·会计机构负责人（会计主管人员）",
+   "text": "刘晨健任co-smics会计机构负责人（会计主管人员）（公开披露/官方登记）。 任期口径：未取得逐日任职起止，candidate。",
+   "date": null,
+   "sources": [
+    "S-PERSON-688981-CNINFO"
+   ]
   }
  ],
  "sources": [
@@ -639,6 +1093,20 @@
    "observed_at": "2026-12-04",
    "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
    "locator": ""
+  },
+  {
+   "id": "S-PERSON-688981-CNINFO",
+   "title": "巨潮资讯·中芯国际 2025 年年度报告（2026-03-26 披露，公司负责人/会计负责人声明）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225037057.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-688981-WEB",
+   "title": "公开披露：新浪财经 688981 公司高管页、东方财富 F10、同花顺公司资料、百度百科/行业媒体",
+   "url": "#source-PERSON-688981-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -744,6 +1212,78 @@
    "entity_ids": [
     "co-smics"
    ]
+  },
+  {
+   "id": "f-person-688981-1",
+   "title": "董事长与联合CEO任职两源一致",
+   "text": "刘训峰董事长/执行董事职务经 2025 年年度报告签署人与新浪财经/东方财富交叉一致；赵海军、梁孟松联合首席执行官经新浪财经任职表与行业媒体一致，标 high。",
+   "sources": [
+    "S-PERSON-688981-CNINFO",
+    "S-PERSON-688981-WEB"
+   ],
+   "entity_ids": [
+    "p-person-688981-liuxunfeng",
+    "p-person-688981-zhaohaijun",
+    "p-person-688981-liangmengsong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-688981-2",
+   "title": "主管会计工作负责人与会计机构负责人两源一致",
+   "text": "吴俊峰（资深副总裁/主管会计工作负责人）由新浪财经高管页与 2025 年年度报告声明交叉一致，标 high；刘晨健仅见年报一处，标 candidate。",
+   "sources": [
+    "S-PERSON-688981-CNINFO",
+    "S-PERSON-688981-WEB"
+   ],
+   "entity_ids": [
+    "p-person-688981-wujunfeng",
+    "p-person-688981-liuchenjian"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-688981-3",
+   "title": "薪酬与持股口径缺口",
+   "text": "快查无该上市主体登记（status_code 2000）、企查查积分不足、moomoo 高管接口对 A 股码不可用，未取得逐人持股与报告期薪酬；吴汉明 2.700万美元为同花顺薪酬栏原值，未经年报复核，标 candidate。",
+   "sources": [
+    "S-PERSON-688981-WEB",
+    "S-PERSON-688981-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-688981-liuxunfeng",
+    "p-person-688981-wuhanming"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-688981-4",
+   "title": "个人风险维度缺口",
+   "text": "爱企查 aqc 个人风险接口额度不足未取得，非无记录；未对任何个人作司法/失信/限高判断，标 candidate。",
+   "sources": [
+    "S-PERSON-688981-WEB"
+   ],
+   "entity_ids": [
+    "p-person-688981-liuxunfeng",
+    "p-person-688981-zhaohaijun",
+    "p-person-688981-liangmengsong",
+    "p-person-688981-wujunfeng",
+    "p-person-688981-wuhanming",
+    "p-person-688981-liuchenjian"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-688981",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-688981-CNINFO"
+   ],
+   "entity_ids": [
+    "co-smics"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

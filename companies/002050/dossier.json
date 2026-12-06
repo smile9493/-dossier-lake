@@ -4,7 +4,7 @@
   "title": "三花智控 完整资本网络调查",
   "subtitle": "资本网络穿透调查（华夏新能源车ETF权重6.20%）",
   "root_id": "co-sanhua",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "snapshot_at": "2026-12-04",
   "summary": "张道才/张亚波/张少波父子三人一致行动，经三花控股22.54%+三花绿能15.79%+张亚波0.70%合计控制约39%；2025-06 H股上市募资91.77亿港元引入GIC/Schroders等长钱，A股侧机器人ETF为边际定价力量；低杠杆高现金支撑2-4亿回购。",
   "core_ids": [
@@ -49,18 +49,84 @@
    "summary": "创始人，三花控股董事局主席，张亚波/张少波之父",
    "aliases": [],
    "sources": [
-    "S-002050-MARKET",
-    "S-002050-H1",
     "S-002050-AR",
-    "S-002050-H",
-    "S-002050-GREEN",
     "S-002050-BUY",
     "S-002050-BUY2",
-    "S-002050-IPO"
+    "S-002050-GREEN",
+    "S-002050-H",
+    "S-002050-H1",
+    "S-002050-IPO",
+    "S-002050-MARKET",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-H1",
+    "S-PERSON-002050-QCC"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "职务/名单状态",
+     "value": "企查查主要人员15人名单中无张道才；企查查受益所有人记载其任职类型为空。档案既有摘要记为『创始人，三花控股董事局主席，张亚波/张少波之父』——上市公司层面职务单源待核（candidate）。来源：企查查 get_key_personnel/get_beneficial_owners（2026-12-05）；档案既有（2026-12-04）。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-H1"
+     ]
+    },
+    {
+     "label": "实控人聚合终值",
+     "value": "企查查 get_actual_controller：张道才 直接持股比例=（空），总持股比例 5.0309%；get_beneficial_owners：最终受益股份 5.0309%，受益类型『单独或联合进行实际控制』，受益所有权形成日期未披露。两接口逐字一致，未自行相乘还原。",
+     "sources": [
+      "S-PERSON-002050-QCC"
+     ]
+    },
+    {
+     "label": "关联企业（爱企查）",
+     "value": "get_p_related_companies 返回2条，均为注销：北京三花通达空调部件有限公司（法定代表人/董事长，注册资本300万元，成立2001-09-25）、浙江三花制冷配件有限公司（法定代表人/董事长，注册资本460万美元，成立1993-08-20）。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "对外投资",
+     "value": "爱企查 get_p_external_investments：该主体下未发现任何记录（2026-12-05）。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录——爱企查 get_p_dishonest_enforcement_records、get_p_enforcement_records、get_p_consumption_restrictions 三通道均返回『该主体下未发现任何记录』（2026-12-05）。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "公开披露的亲属关系",
+     "value": "张亚波、张少波之父，父子三人一致行动人（档案既有披露，来源为2026年中期报告/2025年年度报告，本次未再独立复核姓名写法）。",
+     "sources": [
+      "S-PERSON-002050-H1"
+     ]
+    }
+   ],
    "facts": [],
-   "short_name": "张道才"
+   "short_name": "张道才",
+   "role": "创始人、实际控制人之一（档案既有口径记为三花控股董事局主席，本次未获双源复核，candidate）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "实际控制人/受益所有人登记",
+     "text": "企查查实控人聚合终值总持股 5.0309%，受益所有人最终受益股份 5.0309%，受益类型『单独或联合进行实际控制』；受益所有权形成日期未披露。",
+     "sources": [
+      "S-PERSON-002050-QCC"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "title": "历史关联企业（均已注销）",
+     "text": "爱企查关联企业2条均为注销：北京三花通达空调部件有限公司、浙江三花制冷配件有限公司，均任法定代表人/董事长。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    }
+   ]
   },
   {
    "id": "p-zhangyb",
@@ -72,18 +138,96 @@
    "summary": "实控人之一，董事长兼CEO；实益持三花控股11.78%",
    "aliases": [],
    "sources": [
-    "S-002050-MARKET",
-    "S-002050-H1",
     "S-002050-AR",
-    "S-002050-H",
-    "S-002050-GREEN",
     "S-002050-BUY",
     "S-002050-BUY2",
-    "S-002050-IPO"
+    "S-002050-GREEN",
+    "S-002050-H",
+    "S-002050-H1",
+    "S-002050-IPO",
+    "S-002050-MARKET",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-CNINFO",
+    "S-PERSON-002050-MOO",
+    "S-PERSON-002050-QCC"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "职务与本届任期",
+     "value": "企查查主要人员：董事长,非独立董事,首席执行官（CEO），本届任期2004-12-10至今；moomoo高管接口：Chairman, Director, CEO, 提名委员会委员, 战略管理与ESG委员会主席，begin_date 2001-12-12。两源职务一致；任职起始日口径冲突（candidate）：企查查2004-12-10 / moomoo接口2001-12-12 / moomoo履历正文『2009-10任董事、2012-12起任董事长兼CEO』。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "29,268,200股、0.7%——企查查主要人员（29,268,200 / 0.7%）、企查查股东信息（0.7000% / 29,268,200）、moomoo高管接口（shares 29268200）三源一致。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "label": "实控人聚合终值",
+     "value": "企查查 get_actual_controller：直接持股比例 0.7%，总持股比例 8.5541%；get_beneficial_owners：最终受益股份 8.5541%，受益所有权形成日期 2012-12-26。逐字引用，未自行相乘还原。",
+     "sources": [
+      "S-PERSON-002050-QCC"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查 get_p_related_companies 39条、get_p_external_investments 792条（当前返回前100条）。直接对外投资含：三花控股集团 11.780822%（开始2016-08-25）、新昌华清 22%、新昌华新 38.837106%、杭州智诚 80%、杭州智深 20%、新昌竹石 30%、杭州福膜 5.466383%、芜湖艾尔达 4.545114%、天津兰德天元 2.971385%、深圳市中欧基石 1.923077%、三花智能控制 0.7%（开始2024-11-29）、浙江三花精驱未来 4.5%。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录——爱企查 get_p_dishonest_enforcement_records、get_p_enforcement_records、get_p_consumption_restrictions 三通道均返回『该主体下未发现任何记录』（2026-12-05）。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "公开履历（教育/任职）",
+     "value": "moomoo高管履历：1974年生，中欧国际工商学院MBA，1996-07毕业于上海交通大学；2007-05至2009-09任三花控股副总裁，2007-05起任三花控股董事、副董事长；2016-03起任新昌华新实业董事长；2017-02起任杭州三花研究院董事长；2009-09至2012-12任公司总经理，2009-10任公司董事，2012-12起任公司董事长兼CEO。",
+     "sources": [
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "label": "薪酬/年报线索",
+     "value": "moomoo高管接口 annual_salary 为 null（未披露）；巨潮检索『年度报告』命中2025年年度报告（2026-03-23）与2026年半年度报告（2026-08-26）。本次未解析年报董监高报酬表，薪酬未采到。",
+     "sources": [
+      "S-PERSON-002050-MOO",
+      "S-PERSON-002050-CNINFO"
+     ]
+    }
+   ],
    "facts": [],
-   "short_name": "张亚波"
+   "short_name": "张亚波",
+   "role": "董事长、非独立董事、首席执行官（CEO）、法定代表人；实际控制人之一",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "董事长兼CEO（名单与接口交叉）",
+     "text": "企查查：董事长、非独立董事、CEO，本届任期2004-12-10至今；moomoo：Chairman/Director/CEO，start 2001-12-12，持股29,268,200股。起始日口径差见字段说明。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "date": "2012-12-01",
+     "title": "任公司董事长兼CEO（moomoo履历）",
+     "text": "2009-09至2012-12任公司总经理，2009-10任董事；2012-12起任董事长兼CEO。企查查受益所有人形成日期2012-12-26与该时点接近。",
+     "sources": [
+      "S-PERSON-002050-MOO",
+      "S-PERSON-002050-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "p-zhangsb",
@@ -95,18 +239,88 @@
    "summary": "实控人之一，非执行董事；实益持三花控股10.04%",
    "aliases": [],
    "sources": [
-    "S-002050-MARKET",
-    "S-002050-H1",
     "S-002050-AR",
-    "S-002050-H",
-    "S-002050-GREEN",
     "S-002050-BUY",
     "S-002050-BUY2",
-    "S-002050-IPO"
+    "S-002050-GREEN",
+    "S-002050-H",
+    "S-002050-H1",
+    "S-002050-IPO",
+    "S-002050-MARKET",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-MOO",
+    "S-PERSON-002050-QCC"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "职务与本届任期",
+     "value": "企查查主要人员：非独立董事，本届任期2015-05-18至今；moomoo接口：Director，begin_date 2015-05-18，战略管理与ESG委员会委员；moomoo履历正文『since May 2015, Non-executive Director』。三源时点一致。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "label": "持股",
+     "value": "企查查主要人员及股东信息中张少波直接持股数/比例为空，moomoo shares=null——上市公司层面直接持股未披露。爱企查登记其直接持三花控股 10.041096%、新昌华清 21%、浙江华腾 45.454545%。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO",
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "实控人聚合终值",
+     "value": "企查查 get_actual_controller：总持股比例 6.924%；get_beneficial_owners：最终受益股份 6.924%，受益所有权形成日期 2015-06-19。两接口逐字一致。",
+     "sources": [
+      "S-PERSON-002050-QCC"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查 get_p_related_companies 59条、get_p_external_investments 871条（当前返回前100条）。直接对外投资含：三花控股 10.041096%、新昌华清 21%（开始2017-03-10）、浙江华腾 45.454545%（开始2021-12-22）、杭州智深 80%、杭州智诚 20%、新昌竹石 30%、新昌三花弘道二号 30%、华云数据 2.052758%、杭州本松 2.739217%。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录——爱企查 get_p_dishonest_enforcement_records、get_p_enforcement_records、get_p_consumption_restrictions 三通道均返回『该主体下未发现任何记录』（2026-12-05）。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "公开履历（moomoo）",
+     "value": "1979年生，中欧国际工商学院硕士；2001-01加入公司，曾任三花控股财务部副经理、浙江三花智成房地产开发有限公司执行董事/总经理、三花绿能总经理；现任三花控股董事、三花绿能董事长、浙江华腾实业董事长；2015-05起任公司非执行董事。",
+     "sources": [
+      "S-PERSON-002050-MOO"
+     ]
+    }
+   ],
    "facts": [],
-   "short_name": "张少波"
+   "short_name": "张少波",
+   "role": "非执行董事/非独立董事；实际控制人之一",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "非独立董事（双源一致）",
+     "text": "企查查本届任期2015-05-18至今；moomoo begin_date 2015-05-18、Director、战略管理与ESG委员会委员。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "date": "2015-05-01",
+     "title": "任公司非执行董事（moomoo履历）",
+     "text": "三花控股董事、三花绿能董事长、浙江华腾实业董事长；受益所有权形成日期2015-06-19。",
+     "sources": [
+      "S-PERSON-002050-MOO",
+      "S-PERSON-002050-QCC"
+     ]
+    }
+   ]
   },
   {
    "id": "p-yuqing",
@@ -118,18 +332,73 @@
    "summary": "张道才配偶，持新昌华清6%",
    "aliases": [],
    "sources": [
-    "S-002050-MARKET",
-    "S-002050-H1",
     "S-002050-AR",
-    "S-002050-H",
-    "S-002050-GREEN",
     "S-002050-BUY",
     "S-002050-BUY2",
-    "S-002050-IPO"
+    "S-002050-GREEN",
+    "S-002050-H",
+    "S-002050-H1",
+    "S-002050-IPO",
+    "S-002050-MARKET",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-H1",
+    "S-PERSON-002050-MOO",
+    "S-PERSON-002050-QCC"
    ],
-   "fields": [],
+   "fields": [
+    {
+     "label": "身份/关联（candidate）",
+     "value": "档案既有披露（2026年中期报告口径）记为张道才配偶。本次以『俞青娟』和『俞青妩』两种写法在爱企查 executives 通道按公司全称+姓名双锚定，均返回『检索未找到匹配的主体，当前无法锁定目标主体』。姓名写法存在口径差，标 candidate，不臆断、不补写证件号或家庭信息。",
+     "sources": [
+      "S-PERSON-002050-H1",
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "持股（单源）",
+     "value": "持新昌华清投资有限公司 6%（档案既有披露，来源2026年中期报告）；本次企查查股东信息/爱企查均未独立复核到该自然人持股，故为单源，标 candidate。",
+     "sources": [
+      "S-PERSON-002050-H1"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "未能出具结论：爱企查 get_p_related_companies、get_p_external_investments、get_p_dishonest_enforcement_records、get_p_enforcement_records、get_p_consumption_restrictions 五通道均返回『检索未找到匹配的主体』（2026-12-05），主体未锁定。本次未采到失信/被执行/限高记录，不等于不存在。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "董监高名单状态",
+     "value": "企查查主要人员15人名单、爱企查董监高13人名单、moomoo高管19人名单中均无『俞青娟』或『俞青妩』——非上市公司在册董监高。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-AQC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "label": "姓名写法口径",
+     "value": "俞青娟（档案既有写法；任务描述写作『俞青妩』，两种写法本次均无法在工商库锁定）",
+     "sources": [
+      "S-PERSON-002050-H1"
+     ]
+    }
+   ],
    "facts": [],
-   "short_name": "俞青娟"
+   "short_name": "俞青娟",
+   "role": "张道才配偶、新昌华清投资有限公司股东（6%）——公开披露口径，单源待核",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "股东/配偶身份（公开披露，单源）",
+     "text": "档案既有披露记为张道才配偶、持新昌华清6%；本次两种姓名写法在爱企查均无法锁定主体，企查查/moomoo高管名单亦无此人，未能双源复核。",
+     "sources": [
+      "S-PERSON-002050-H1",
+      "S-PERSON-002050-AQC"
+     ]
+    }
+   ]
   },
   {
    "id": "co-sh-hold",
@@ -429,6 +698,230 @@
    "fields": [],
    "facts": [],
    "short_name": "海外制造平台"
+  },
+  {
+   "id": "p-person-002050-chenyuzhong",
+   "name": "陈雨忠",
+   "role": "非独立董事、总工程师；战略管理与ESG委员会委员",
+   "fields": [
+    {
+     "label": "职务与本届任期（起始日 candidate）",
+     "value": "企查查：非独立董事,总工程师，本届任期2004-12-10至今；moomoo接口：Director, Chief Engineer, 战略管理与ESG委员会委员，begin_date 2011-11-29；moomoo履历正文『2011-11起任执行董事、2012-12起任总工程师』。职务两源一致，起始日口径冲突（2004-12-10 vs 2011-11-29），标 candidate。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "416,750股、0.0099%（企查查主要人员）；moomoo接口 shares=416750，股数两源一致，比例单源。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查 get_p_related_companies 11条、get_p_external_investments 520条（前100条）。直接对外投资：三花控股集团 1.917808%（开始2012-03-02）、浙江华清投资管理 2%（注销）。关联企业另含浙江三花商用制冷（董事/经理）、浙江三花板换科技（法定代表人/董事长）、浙江三花商用制冷部件贸易（法定代表人/董事长）。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录——爱企查 get_p_dishonest_enforcement_records、get_p_enforcement_records、get_p_consumption_restrictions 三通道均返回『该主体下未发现任何记录』（2026-12-05）。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "公开履历（moomoo）",
+     "value": "1966年生，硕士、高级工程师；2001-12加入公司，曾任公司前身 Sanhua Fuji Koki 总工程师、三花控股总工程师办公室主任；现为三花控股董事、浙江三花制冷集团总经理并在多家子公司任董事；2011-11起任公司执行董事，2012-12起任总工程师。",
+     "sources": [
+      "S-PERSON-002050-MOO"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "非独立董事/总工程师（双源职务一致）",
+     "text": "企查查本届任期2004-12-10至今；moomoo begin_date 2011-11-29、Director、Chief Engineer。持股416,750股两源一致。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "date": "2012-12-01",
+     "title": "任总工程师（moomoo履历）",
+     "text": "2011-11起任执行董事，2012-12起任总工程师；三花控股董事、浙江三花制冷集团总经理。",
+     "sources": [
+      "S-PERSON-002050-MOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-002050-QCC",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-MOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、总工程师；战略管理与ESG委员会委员；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-002050-wangdayong",
+   "name": "王大勇",
+   "role": "非独立董事、总裁；战略管理与ESG委员会委员",
+   "fields": [
+    {
+     "label": "职务与本届任期（起始日 candidate）",
+     "value": "企查查：非独立董事,总裁，本届任期2012-12-13至今；moomoo接口：Director, President, 战略管理与ESG委员会委员，begin_date 2012-12-06；moomoo履历正文『since December 2012』。职务一致，起始日相差7天（candidate，口径差）。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "264,462股、0.0063%（企查查主要人员）；moomoo接口 shares=264462，股数两源一致，比例单源。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查 get_p_related_companies 26条、get_p_external_investments 548条（前100条）。直接对外投资：三花控股集团 2.60274%（开始2016-08-25）、杭州田凡 13.5%、绍兴金珏 17.475728%、新昌华甬 1.234568%、浙江华清投资管理 4%。关联企业另含浙江先机智能科技（法定代表人/董事长）、常州兰柯四通阀（法定代表人/董事长）、芜湖三花自控元器件（法定代表人/董事长）、宁波佳尔灵（董事）。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录——爱企查 get_p_dishonest_enforcement_records、get_p_enforcement_records、get_p_consumption_restrictions 三通道均返回『该主体下未发现任何记录』（2026-12-05）。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "公开履历（moomoo）",
+     "value": "1969年生，EMBA、高级经济师、工程师；1992-12加入三花控股，历任计划科科长、总经理秘书、制造部部长、制冷阀事业部部长、总经理助理、总裁助理、副总裁、董事；2001-12加入公司并历任监事、董事；2012-12起任公司执行董事/总裁。",
+     "sources": [
+      "S-PERSON-002050-MOO"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "非独立董事/总裁（双源职务一致）",
+     "text": "企查查本届任期2012-12-13至今；moomoo begin_date 2012-12-06、Director、President。持股264,462股两源一致。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "date": "2012-12-01",
+     "title": "任公司执行董事/总裁（moomoo履历）",
+     "text": "1992-12加入三花控股、2001-12加入公司；2012-12起任执行董事/总裁，同期档案记载其参与减持。",
+     "sources": [
+      "S-PERSON-002050-MOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-002050-QCC",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-MOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、总裁；战略管理与ESG委员会委员；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-002050-yuyingkui",
+   "name": "俞蓥奎",
+   "role": "副总裁（爱企查另记为财务负责人，职务口径冲突 candidate）",
+   "fields": [
+    {
+     "label": "职务与本届任期（candidate）",
+     "value": "企查查：副总裁，本届任期2016-01-01至今；moomoo接口：Vice President，begin_date 2016-12-31，履历正文『since January 2016任副总裁、since October 2011任财务总监』；爱企查董监高名单/关联企业接口记为『财务负责人』。三源口径冲突：企查查+moomoo=副总裁（与2016-01一致），爱企查=财务负责人（与moomoo所述2011-10起财务总监相符，但疑为历史职务）。标 candidate，不臆断现任财务负责人。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO",
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "272,942股、0.0065%（企查查主要人员）；moomoo接口 shares=272942，股数两源一致，比例单源。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO"
+     ]
+    },
+    {
+     "label": "关联企业/对外投资",
+     "value": "爱企查 get_p_related_companies 24条、get_p_external_investments 284条（前100条）。直接对外投资：浙江华腾实业 12.113433%、新昌华甬 1.54321%。关联企业另含浙江三花汽车零部件（监事）、杭州三花微通道换热器（监事）、三花亚威科电器设备芜湖（监事）、浙江先机智能科技（董事）、绍兴市上虞三立铜业（法定代表人/董事）。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "无失信/被执行/限高记录——爱企查 get_p_dishonest_enforcement_records、get_p_enforcement_records、get_p_consumption_restrictions 三通道均返回『该主体下未发现任何记录』（2026-12-05）。",
+     "sources": [
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "label": "公开履历（moomoo）",
+     "value": "1974年生，学士、注册会计师；上海财经大学会计学专业、杭州电子科技大学经济学学士；2001-04至2003-12任浙江三花集团/浙江三花制冷集团财务部高级会计；2003-12至2007-11任沈阳都瑞轮毂副总经理；2007-11加入公司，历任财务部部长；2011-10起任财务总监，2016-01起任副总裁。",
+     "sources": [
+      "S-PERSON-002050-MOO"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "副总裁（企查查+moomoo一致；爱企查口径冲突）",
+     "text": "企查查本届任期2016-01-01至今；moomoo Vice President / since January 2016；爱企查记为财务负责人，口径差见字段说明。持股272,942股两源一致。",
+     "sources": [
+      "S-PERSON-002050-QCC",
+      "S-PERSON-002050-MOO",
+      "S-PERSON-002050-AQC"
+     ]
+    },
+    {
+     "date": "2011-10-01",
+     "title": "任财务总监（moomoo履历）",
+     "text": "2007-11加入公司任财务部部长；2011-10起任财务总监，2016-01起任副总裁。",
+     "sources": [
+      "S-PERSON-002050-MOO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-002050-QCC",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-MOO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总裁（爱企查另记为财务负责人，职务口径冲突 candidate）；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -997,6 +1490,138 @@
     "S-002050-IPO"
    ],
    "percent": 100.0
+  },
+  {
+   "id": "r-person-002050-p-zhangdc",
+   "from": "p-zhangdc",
+   "to": "co-sanhua",
+   "type": "employment",
+   "label": "张道才·创始人、实际控制人之一（档案既有口径记为三花控股董事局主席，本次未获双源复核，candidate）",
+   "text": "张道才任co-sanhua创始人、实际控制人之一（档案既有口径记为三花控股董事局主席，本次未获双源复核，candidate）（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-002050-AR",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-GREEN",
+    "S-002050-H",
+    "S-002050-H1",
+    "S-002050-IPO",
+    "S-002050-MARKET",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-H1",
+    "S-PERSON-002050-QCC"
+   ]
+  },
+  {
+   "id": "r-person-002050-p-zhangyb",
+   "from": "p-zhangyb",
+   "to": "co-sanhua",
+   "type": "employment",
+   "label": "张亚波·董事长、非独立董事、首席执行官（CEO）、法定代表人；实际控制人之一",
+   "text": "张亚波任co-sanhua董事长、非独立董事、首席执行官（CEO）、法定代表人；实际控制人之一（公开披露/官方登记）。 任期口径：企查查主要人员：董事长,非独立董事,首席执行官（CEO），本届任期2004-12-10至今；moomoo高管接口：Chairman, Director, CEO, 提名委员会委员, 战略管理与ESG委员会主席，begin_date 2001-12-12。两源职务一致；任职起始日口径冲突（candidate）：企查查2004-12-10 / moomoo接口2001-12-12 / moomoo履历正文『2009-10任董事、2012-12起任董事长兼CEO』。。",
+   "date": "2004-12-10",
+   "sources": [
+    "S-002050-AR",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-GREEN",
+    "S-002050-H",
+    "S-002050-H1",
+    "S-002050-IPO",
+    "S-002050-MARKET",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-CNINFO",
+    "S-PERSON-002050-MOO",
+    "S-PERSON-002050-QCC"
+   ]
+  },
+  {
+   "id": "r-person-002050-p-zhangsb",
+   "from": "p-zhangsb",
+   "to": "co-sanhua",
+   "type": "employment",
+   "label": "张少波·非执行董事/非独立董事；实际控制人之一",
+   "text": "张少波任co-sanhua非执行董事/非独立董事；实际控制人之一（公开披露/官方登记）。 任期口径：企查查主要人员：非独立董事，本届任期2015-05-18至今；moomoo接口：Director，begin_date 2015-05-18，战略管理与ESG委员会委员；moomoo履历正文『since May 2015, Non-executive Director』。三源时点一致。。",
+   "date": "2015-05-18",
+   "sources": [
+    "S-002050-AR",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-GREEN",
+    "S-002050-H",
+    "S-002050-H1",
+    "S-002050-IPO",
+    "S-002050-MARKET",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-MOO",
+    "S-PERSON-002050-QCC"
+   ]
+  },
+  {
+   "id": "r-person-002050-p-yuqing",
+   "from": "p-yuqing",
+   "to": "co-sanhua",
+   "type": "employment",
+   "label": "俞青娟·张道才配偶、新昌华清投资有限公司股东（6%）——公开披露口径，单源待核",
+   "text": "俞青娟任co-sanhua张道才配偶、新昌华清投资有限公司股东（6%）——公开披露口径，单源待核（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-002050-AR",
+    "S-002050-BUY",
+    "S-002050-BUY2",
+    "S-002050-GREEN",
+    "S-002050-H",
+    "S-002050-H1",
+    "S-002050-IPO",
+    "S-002050-MARKET",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-H1",
+    "S-PERSON-002050-MOO",
+    "S-PERSON-002050-QCC"
+   ]
+  },
+  {
+   "id": "r-person-002050-p-person-002050-chenyuzhong",
+   "from": "p-person-002050-chenyuzhong",
+   "to": "co-sanhua",
+   "type": "employment",
+   "label": "陈雨忠·非独立董事、总工程师；战略管理与ESG委员会委员",
+   "text": "陈雨忠任co-sanhua非独立董事、总工程师；战略管理与ESG委员会委员（公开披露/官方登记）。 任期口径：企查查：非独立董事,总工程师，本届任期2004-12-10至今；moomoo接口：Director, Chief Engineer, 战略管理与ESG委员会委员，begin_date 2011-11-29；moomoo履历正文『2011-11起任执行董事、2012-12起任总工程师』。职务两源一致，起始日口径冲突（2004-12-10 vs 2011-11-29），标 candidate。。",
+   "date": "2004-12-10",
+   "sources": [
+    "S-PERSON-002050-QCC",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-MOO"
+   ]
+  },
+  {
+   "id": "r-person-002050-p-person-002050-wangdayong",
+   "from": "p-person-002050-wangdayong",
+   "to": "co-sanhua",
+   "type": "employment",
+   "label": "王大勇·非独立董事、总裁；战略管理与ESG委员会委员",
+   "text": "王大勇任co-sanhua非独立董事、总裁；战略管理与ESG委员会委员（公开披露/官方登记）。 任期口径：企查查：非独立董事,总裁，本届任期2012-12-13至今；moomoo接口：Director, President, 战略管理与ESG委员会委员，begin_date 2012-12-06；moomoo履历正文『since December 2012』。职务一致，起始日相差7天（candidate，口径差）。。",
+   "date": "2012-12-13",
+   "sources": [
+    "S-PERSON-002050-QCC",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-MOO"
+   ]
+  },
+  {
+   "id": "r-person-002050-p-person-002050-yuyingkui",
+   "from": "p-person-002050-yuyingkui",
+   "to": "co-sanhua",
+   "type": "employment",
+   "label": "俞蓥奎·副总裁（爱企查另记为财务负责人，职务口径冲突 candidate）",
+   "text": "俞蓥奎任co-sanhua副总裁（爱企查另记为财务负责人，职务口径冲突 candidate）（公开披露/官方登记）。 任期口径：企查查：副总裁，本届任期2016-01-01至今；moomoo接口：Vice President，begin_date 2016-12-31，履历正文『since January 2016任副总裁、since October 2011任财务总监』；爱企查董监高名单/关联企业接口记为『财务负责人』。三源口径冲突：企查查+moomoo=副总裁（与2016-01一致），爱企查=财务负责人（与moomoo所述2011-10起财务总监相符，但疑为历史职务）。标 candidate，不臆断现任财务负责人。。",
+   "date": "2016-01-01",
+   "sources": [
+    "S-PERSON-002050-QCC",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-MOO"
+   ]
   }
  ],
  "sources": [
@@ -1082,6 +1707,41 @@
    "observed_at": "2026-12-04",
    "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
    "locator": ""
+  },
+  {
+   "id": "S-PERSON-002050-QCC",
+   "title": "企查查主要人员/实际控制人/受益所有人/股东信息（get_key_personnel、get_actual_controller、get_beneficial_owners、get_shareholder_info，T+0工商登记口径）",
+   "url": "#source-PERSON-002050-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-002050-AQC",
+   "title": "爱企查董监高名单与个人维度（aqc_get_latest_personnel；executives 通道 get_p_related_companies / get_p_external_investments / get_p_dishonest_enforcement_records / get_p_enforcement_records / get_p_consumption_restrictions）",
+   "url": "#source-PERSON-002050-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-002050-MOO",
+   "title": "moomoo 高管名单与履历接口（quote_company_executives / quote_company_executive_background，symbol=SZ.002050）",
+   "url": "#source-PERSON-002050-MOO",
+   "kind": "analysis",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-002050-CNINFO",
+   "title": "巨潮资讯公告检索（code=002050.SZ，keyword=年度报告，返回20条含2025年年度报告2026-03-23、2026年半年度报告2026-08-26）",
+   "url": "#source-PERSON-002050-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-002050-H1",
+   "title": "三花智控2026年中期报告（港交所·家族穿透结构）——沿用档案既有来源 S-002050-H1，用于俞青娟身份/持股线索",
+   "url": "https://file.finance.qq.com/finance/hk/pdf/20260923/HKEX-EPS_20260923_12342794_0.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -1195,6 +1855,143 @@
    "entity_ids": [
     "co-sanhua"
    ]
+  },
+  {
+   "id": "f-person-002050-1",
+   "title": "张氏三人实控人/受益所有人聚合终值双接口一致",
+   "text": "企查查 get_actual_controller 与 get_beneficial_owners 逐字一致：张亚波 直接持股比例 0.7% / 总持股比例 8.5541% / 最终受益股份 8.5541%（形成日期2012-12-26）；张少波 总持股比例 6.924% / 最终受益股份 6.924%（2015-06-19）；张道才 总持股比例 5.0309% / 最终受益股份 5.0309%（日期未披露）。均未自行相乘还原穿透比例。",
+   "sources": [
+    "S-PERSON-002050-QCC"
+   ],
+   "entity_ids": [
+    "p-zhangdc",
+    "p-zhangyb",
+    "p-zhangsb"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-002050-2",
+   "title": "上市公司董监高直接持股：企查查与moomoo股数逐值一致",
+   "text": "张亚波 29,268,200股（企查查主要人员+企查查股东0.7000%+moomoo shares=29268200，三源一致）；陈雨忠 416,750股、王大勇 264,462股、俞蓥奎 272,942股、倪晓明 243,862股均企查查与moomoo股数一致（比例百分比仅企查查单源）。张少波在两源均无直接持股记录。",
+   "sources": [
+    "S-PERSON-002050-QCC",
+    "S-PERSON-002050-MOO"
+   ],
+   "entity_ids": [
+    "p-zhangyb",
+    "p-zhangsb",
+    "p-person-002050-chenyuzhong",
+    "p-person-002050-wangdayong",
+    "p-person-002050-yuyingkui"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-002050-3",
+   "title": "任职起始日口径差（candidate）",
+   "text": "张亚波：企查查2004-12-10 / moomoo接口2001-12-12 / moomoo履历2009-10任董事、2012-12起董事长兼CEO；陈雨忠：企查查2004-12-10 / moomoo接口2011-11-29（履历2011-11起执行董事、2012-12起总工程师）；王大勇：企查查2012-12-13 / moomoo接口2012-12-06（履历since Dec 2012）；俞蓥奎：企查查2016-01-01 / moomoo接口2016-12-31（履历since January 2016）。职务本身一致，仅起始时点冲突，均标 candidate 并保留各源原值。",
+   "sources": [
+    "S-PERSON-002050-QCC",
+    "S-PERSON-002050-MOO"
+   ],
+   "entity_ids": [
+    "p-zhangyb",
+    "p-person-002050-chenyuzhong",
+    "p-person-002050-wangdayong",
+    "p-person-002050-yuyingkui"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-002050-4",
+   "title": "六名自然人个人司法风险三通道均为无记录",
+   "text": "张道才、张亚波、张少波、陈雨忠、王大勇、俞蓥奎：爱企查 get_p_dishonest_enforcement_records / get_p_enforcement_records / get_p_consumption_restrictions 均返回『该主体下未发现任何记录』（2026-12-05）——无失信/被执行/限高记录。表述为『未发现公开记录』，不推断绝对不存在。",
+   "sources": [
+    "S-PERSON-002050-AQC"
+   ],
+   "entity_ids": [
+    "p-zhangdc",
+    "p-zhangyb",
+    "p-zhangsb",
+    "p-person-002050-chenyuzhong",
+    "p-person-002050-wangdayong",
+    "p-person-002050-yuyingkui"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-002050-5",
+   "title": "董秘/财务负责人职务口径冲突（candidate）",
+   "text": "企查查+moomoo一致：李智密为董事会秘书（2026-04-22起）、王学民为财务总监（2026-10-22起）、胡凯程为副总裁；爱企查 aqc_get_latest_personnel 则记胡凯程为『上市公司董事会秘书』、俞蓥奎为『财务负责人』。爱企查口径疑为滞后，但不覆盖另两源，标 candidate 并逐源留值。",
+   "sources": [
+    "S-PERSON-002050-QCC",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-MOO"
+   ],
+   "entity_ids": [
+    "p-person-002050-yuyingkui",
+    "p-zhangyb"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-002050-6",
+   "title": "关键自然人关联企业/对外投资登记规模",
+   "text": "爱企查 executives 通道：张亚波 get_p_related_companies 39条、get_p_external_investments 792条；张少波 59条/871条；陈雨忠 11条/520条；王大勇 26条/548条；俞蓥奎 24条/284条（对外投资当前均返回前100条）。三花控股集团直接持股逐字引用：张亚波11.780822%、张少波10.041096%、陈雨忠1.917808%、王大勇2.60274%。",
+   "sources": [
+    "S-PERSON-002050-AQC"
+   ],
+   "entity_ids": [
+    "p-zhangyb",
+    "p-zhangsb",
+    "p-person-002050-chenyuzhong",
+    "p-person-002050-wangdayong",
+    "p-person-002050-yuyingkui"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-002050-7",
+   "title": "俞青娟/俞青妩身份与持股仅单源（candidate）",
+   "text": "档案既有披露记为张道才配偶、持新昌华清6%（2026年中期报告口径）；本次爱企查以两种姓名写法双锚定均『检索未找到匹配的主体』，企查查15人/爱企查13人/moomoo19人名单均无此人，无法第二源复核。标 candidate，不臆断姓名写法与穿透口径。",
+   "sources": [
+    "S-PERSON-002050-H1",
+    "S-PERSON-002050-AQC",
+    "S-PERSON-002050-QCC",
+    "S-PERSON-002050-MOO"
+   ],
+   "entity_ids": [
+    "p-yuqing"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-002050-8",
+   "title": "年报线索已定位、董监高报酬未采到",
+   "text": "巨潮检索『年度报告』返回20条，含2025年年度报告（2026-03-23，1225026522.PDF）、2026年半年度报告（2026-08-26，1225514004.PDF）。moomoo 高管接口 annual_salary 均为 null。本次未解析年报正文『董监高报酬』表，故薪酬字段统一记为未披露，不做推测。",
+   "sources": [
+    "S-PERSON-002050-CNINFO",
+    "S-PERSON-002050-MOO"
+   ],
+   "entity_ids": [
+    "p-zhangyb",
+    "p-zhangsb",
+    "p-person-002050-chenyuzhong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-privacy-002050",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-002050-QCC"
+   ],
+   "entity_ids": [
+    "co-sanhua"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

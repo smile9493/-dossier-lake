@@ -4,7 +4,7 @@
   "title": "国电电力 完整资本网络调查",
   "subtitle": "资本网络穿透调查（广发电力ETF权重5.28%）",
   "root_id": "co-gdpd",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "snapshot_at": "2026-12-04",
   "summary": "国资委—国家能源集团直接50.68%(合计51.32%)单一股东绝对控股；国电电力是集团常规能源发电(火电+水电)唯一整合平台，与中国神华(69.97%)/龙源电力(58.71%)按电源类型分工；2026-08启动7项资产收购(在建1354万千瓦)兑现同业竞争承诺，证金5.03%+险资约7%+陆股通2.36%构成第二类资本力量。",
   "core_ids": [
@@ -345,6 +345,426 @@
    "fields": [],
    "facts": [],
    "short_name": "7项收购标的"
+  },
+  {
+   "id": "p-person-600795-huwensen",
+   "name": "胡文森",
+   "role": "董事长、董事、法定代表人",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、董事、法定代表人、党委书记；董事会战略与ESG管理委员会主任委员",
+     "sources": [
+      "S-PERSON-600795-KUAICHA",
+      "S-PERSON-600795-WEB"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-11-26 起（第八届董事会，快查未给届满日）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA",
+      "S-PERSON-600795-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查 annual_salary 字段为空",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "工学博士，正高级工程师；1968年7月生",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-11-26",
+     "title": "董事长（现任）",
+     "text": "公开履历：历任石嘴山发电厂总工程师/副厂长/厂长、国电荆门热电厂厂长、国电华中分公司总工程师、国电西北分公司副总经理、国电陕西电力党组书记/副总经理、国电甘肃电力总经理、国家能源集团办公厅副主任、国电新能源技术研究院院长/董事长、国家能源集团职工董事/工会常务副主席/总法律顾问/首席合规官、企业管理与法律事务部主任；现任国电电力董事长、党委书记、法定代表人。2026-11-26临时股东会选举其为董事并由董事会选举为董事长。",
+     "sources": [
+      "S-PERSON-600795-KUAICHA",
+      "S-PERSON-600795-WEB"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-WEB"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、董事、法定代表人；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600795-zhaoshibin",
+   "name": "赵世斌",
+   "role": "董事、总经理、党委副书记",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事、总经理、党委副书记；2025年12月起曾代行董事长、法定代表人职责",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-10-11 起（快查未给届满日）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1296000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA",
+      "S-PERSON-600795-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "正高级工程师；1969年9月生",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-10-30",
+     "title": "董事、总经理（现任）",
+     "text": "公开履历：历任电力部计划司统计处副主任科员、国家电网总经理工作部秘书处副处长、中国神华国华电力分公司副总经理/纪委书记/工会主席、神华（福建）能源董事/总经理、神皖能源党委书记/董事长；现任国电电力董事、总经理、党委副书记，2025年12月起曾代行董事长、法定代表人职责。",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事、总经理、党委副书记；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600795-liuyan",
+   "name": "刘焱",
+   "role": "董事、一级业务总监",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事、一级业务总监（董事会）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2020-02-11 起（快查未给届满日）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1332000.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA",
+      "S-PERSON-600795-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "硕士，高级经济师；1965年9月生",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2021-06-30",
+     "title": "董事、一级业务总监（现任）",
+     "text": "公开履历：历任国家电力公司人事劳动局领导班子建设处副处长、人事与董事管理部干部一处副处长、电网建设分公司人力资源处处长、国电集团人力资源部副主任、国电财务公司党组书记/副总经理、国电资本控股党组书记/副总经理；现任国电电力一级业务总监、董事。",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事、一级业务总监；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600795-liuchunfeng",
+   "name": "刘春峰",
+   "role": "董事会秘书、总会计师、副总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "党委委员、副总经理、总会计师、董事会秘书（高管）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-07-13 起（快查未给届满日）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1353600.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA",
+      "S-PERSON-600795-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "高级会计师；1972年1月生",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2024-06-29",
+     "title": "副总经理、总会计师、董事会秘书（现任）",
+     "text": "公开履历：历任三河电厂总会计师、绥中电厂副总经理/总会计师、国华电力财务产权部经理、神华煤制油化工副总经理/财务总监、国家能源集团财务共享中心主任、金融产业运营管理中心副主任、国家能源集团财务公司党委书记/董事长；现任国电电力党委委员、副总经理、总会计师、董事会秘书。",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事会秘书、总会计师、副总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600795-zhujiangtao",
+   "name": "朱江涛",
+   "role": "副总经理",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "党委委员、副总经理（高管）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2022-08-19 起（快查未给届满日）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "1371600.0人民币元（快查转录年报口径）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA",
+      "S-PERSON-600795-CNINFO"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "高级工程师；1968年10月生",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2022-08-23",
+     "title": "副总经理（现任）",
+     "text": "公开履历：历任浙江国华浙能发电B厂副厂长/总工程师、神华国华舟山发电董事长/总经理、浙江国华余姚燃气发电董事长、神华国华电力分公司战略发展部总经理、国家能源集团对美合作办公室副主任、电力营销中心副总经理；现任国电电力党委委员、副总经理。",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总经理；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-600795-chaishouping",
+   "name": "柴守平",
+   "role": "独立董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "独立董事（董事会），已退休",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-01-27 起（快查未给届满日）",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "税前薪酬(报告期)",
+     "value": "未取得：快查 annual_salary 字段为空",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "学历/出生年",
+     "value": "正高级会计师；1962年11月生",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-01-28",
+     "title": "独立董事（现任）",
+     "text": "公开履历：历任中国石油财务部副总经理/总经理、昆仑金融租赁监事会主席、中油勘探开发副总经理兼财务总监、中石油国际投资财务总监、中石油财务总监兼董事会秘书、中油财务副董事长、国家石油天然气管网集团董事；2026年1月起任国电电力独立董事。",
+     "sources": [
+      "S-PERSON-600795-KUAICHA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-600795-KUAICHA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "独立董事；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -707,6 +1127,83 @@
     "S-600795-CHAIR"
    ],
    "percent": 100.0
+  },
+  {
+   "id": "r-person-600795-p-person-600795-huwensen",
+   "from": "p-person-600795-huwensen",
+   "to": "co-gdpd",
+   "type": "employment",
+   "label": "胡文森·董事长、董事、法定代表人",
+   "text": "胡文森任co-gdpd董事长、董事、法定代表人（公开披露/官方登记）。 任期口径：2026-11-26 起（第八届董事会，快查未给届满日）。",
+   "date": "2026-11-26",
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-WEB"
+   ]
+  },
+  {
+   "id": "r-person-600795-p-person-600795-zhaoshibin",
+   "from": "p-person-600795-zhaoshibin",
+   "to": "co-gdpd",
+   "type": "employment",
+   "label": "赵世斌·董事、总经理、党委副书记",
+   "text": "赵世斌任co-gdpd董事、总经理、党委副书记（公开披露/官方登记）。 任期口径：2024-10-11 起（快查未给届满日）。",
+   "date": "2024-10-11",
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600795-p-person-600795-liuyan",
+   "from": "p-person-600795-liuyan",
+   "to": "co-gdpd",
+   "type": "employment",
+   "label": "刘焱·董事、一级业务总监",
+   "text": "刘焱任co-gdpd董事、一级业务总监（公开披露/官方登记）。 任期口径：2020-02-11 起（快查未给届满日）。",
+   "date": "2020-02-11",
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600795-p-person-600795-liuchunfeng",
+   "from": "p-person-600795-liuchunfeng",
+   "to": "co-gdpd",
+   "type": "employment",
+   "label": "刘春峰·董事会秘书、总会计师、副总经理",
+   "text": "刘春峰任co-gdpd董事会秘书、总会计师、副总经理（公开披露/官方登记）。 任期口径：2023-07-13 起（快查未给届满日）。",
+   "date": "2023-07-13",
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600795-p-person-600795-zhujiangtao",
+   "from": "p-person-600795-zhujiangtao",
+   "to": "co-gdpd",
+   "type": "employment",
+   "label": "朱江涛·副总经理",
+   "text": "朱江涛任co-gdpd副总经理（公开披露/官方登记）。 任期口径：2022-08-19 起（快查未给届满日）。",
+   "date": "2022-08-19",
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-600795-p-person-600795-chaishouping",
+   "from": "p-person-600795-chaishouping",
+   "to": "co-gdpd",
+   "type": "employment",
+   "label": "柴守平·独立董事",
+   "text": "柴守平任co-gdpd独立董事（公开披露/官方登记）。 任期口径：2026-01-27 起（快查未给届满日）。",
+   "date": "2026-01-27",
+   "sources": [
+    "S-PERSON-600795-KUAICHA"
+   ]
   }
  ],
  "sources": [
@@ -783,6 +1280,27 @@
    "observed_at": "2026-12-04",
    "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
    "locator": ""
+  },
+  {
+   "id": "S-PERSON-600795-KUAICHA",
+   "title": "快查上市企业董监高信息（职务/任职起止/履历/薪酬/持股，公告日期2026-11-27等）",
+   "url": "#source-PERSON-600795-KUAICHA",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600795-CNINFO",
+   "title": "巨潮资讯：国电电力年度报告/临时公告（董监高报酬与董事长选举法定披露载体）",
+   "url": "#source-PERSON-600795-CNINFO",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-600795-WEB",
+   "title": "权威媒体/公司公告：胡文森2026-11-26当选国电电力董事长（上证报/澎湃/新浪财经等）",
+   "url": "#source-PERSON-600795-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -891,6 +1409,64 @@
    "entity_ids": [
     "co-gdpd"
    ]
+  },
+  {
+   "id": "f-person-600795-1",
+   "title": "董事长胡文森任职双源一致",
+   "text": "快查董监高表记胡文森2026-11-26起任董事长、法定代表人；多家权威媒体与公司公告载2026-11-26国电电力2026年第二次临时股东会选举其为董事、董事会选举其为董事长并任战略与ESG管理委员会主任委员。两源一致。",
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-WEB"
+   ],
+   "entity_ids": [
+    "p-person-600795-huwensen"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-600795-2",
+   "title": "薪酬单源转录、持股未取得",
+   "text": "赵世斌1296000元、刘焱1332000元、刘春峰1353600元、朱江涛1371600元等薪酬为快查转录年报口径，巨潮核到公告载体但未逐项开PDF；六人held_ratio均为空，直接持股未取得。均标candidate。",
+   "sources": [
+    "S-PERSON-600795-KUAICHA",
+    "S-PERSON-600795-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-600795-zhaoshibin",
+    "p-person-600795-liuyan",
+    "p-person-600795-liuchunfeng",
+    "p-person-600795-zhujiangtao"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-600795-3",
+   "title": "个人风险维度缺口",
+   "text": "爱企查个人风险接口额度不足，六人风险维度均未取得（非无记录），标candidate；企查查get_key_personnel本轮积分余额不足，名单改用快查。",
+   "sources": [
+    "S-PERSON-600795-KUAICHA"
+   ],
+   "entity_ids": [
+    "p-person-600795-huwensen",
+    "p-person-600795-zhaoshibin",
+    "p-person-600795-liuyan",
+    "p-person-600795-liuchunfeng",
+    "p-person-600795-zhujiangtao",
+    "p-person-600795-chaishouping"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-600795",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-600795-KUAICHA"
+   ],
+   "entity_ids": [
+    "co-gdpd"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

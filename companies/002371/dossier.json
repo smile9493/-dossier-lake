@@ -4,7 +4,7 @@
   "title": "北方华创 完整资本网络调查",
   "subtitle": "资本网络穿透调查（国联安半导体ETF权重6.36%）",
   "root_id": "co-bfhc",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "snapshot_at": "2026-12-04",
   "summary": "北京市国资委经北京电控合计控制40.51%（直接7.30%+七星集团33.15%），2025-12转让2%给国新投资引入央企资本；资本网络以装备并购基金『先养后收』和A吃A控股芯源微(17.87%)为特色，2026-10再以4.05亿从二期基金收购诺合键维。",
   "core_ids": [
@@ -367,6 +367,472 @@
    "fields": [],
    "facts": [],
    "short_name": "飞行博达"
+  },
+  {
+   "id": "p-person-002371-zhaojinrong",
+   "name": "赵晋荣",
+   "role": "董事长、非独立董事、职业经理人",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、非独立董事、职业经理人",
+     "sources": [
+      "S-PERSON-002371-QCC",
+      "S-PERSON-002371-MEDIA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2015-11-02 至今",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "135,000股(0.0185%)",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "2025年报税前报酬",
+     "value": "376万元（2025年报口径，较上年降4.81%；媒体转载）",
+     "sources": [
+      "S-PERSON-002371-MEDIA"
+     ]
+    },
+    {
+     "label": "履职注意",
+     "value": "2026-10诺合键维关联交易审议中回避表决（公司公告，档案timeline已载）",
+     "sources": [
+      "S-PERSON-002371-CNINFO"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：董事长、非独立董事、职业经理人，任期2015-11-02至今；直接持股135,000股(0.0185%)。",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "date": "2026-04-18",
+     "title": "履历（公开资料）",
+     "text": "1964年8月生，中国国籍，硕士，教授级高级工程师；任公司董事长、执行委员会主席，兼任中国半导体行业协会副理事长、国家集成电路封测产业链技术创新战略联盟理事长等。",
+     "sources": [
+      "S-PERSON-002371-MEDIA"
+     ]
+    },
+    {
+     "date": "2026-04-18",
+     "title": "年报签字人",
+     "text": "北方华创2025年报载明赵晋荣为公司负责人（财务报告签字声明）。",
+     "sources": [
+      "S-PERSON-002371-CNINFO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-CNINFO",
+    "S-PERSON-002371-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事长、非独立董事、职业经理人；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-002371-dongboyu",
+   "name": "董博宇",
+   "role": "非独立董事、总裁、职业经理人",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "非独立董事、总裁、职业经理人",
+     "sources": [
+      "S-PERSON-002371-QCC",
+      "S-PERSON-002371-MEDIA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2024-12-16 至今（总裁任期2026-05-11至2029-05-10）",
+     "sources": [
+      "S-PERSON-002371-QCC",
+      "S-PERSON-002371-MEDIA"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "企查查主要人员公示未列示持股数/持股比例（未披露）",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：非独立董事、总裁、职业经理人，任期2024-12-16至今。",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "date": "2026-05-12",
+     "title": "总裁变更交叉核验",
+     "text": "新浪财经：北方华创总裁变更，董博宇任期2026-05-11至2029-05-10（陶海虹2019-12-06至2026-05-11）—— 与企查查职务一致。",
+     "sources": [
+      "S-PERSON-002371-MEDIA"
+     ]
+    },
+    {
+     "date": "2025-06-25",
+     "title": "芯源微任职",
+     "text": "1981年生，日本福井大学物质工学博士，曾任职日本荏原制作所，2013年归国加入北方华创；北方华创取得芯源微控制权后，董博宇获提名进入芯源微董事会。",
+     "sources": [
+      "S-PERSON-002371-MEDIA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "非独立董事、总裁、职业经理人；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-002371-taohaihong",
+   "name": "陶海虹",
+   "role": "副董事长、非独立董事",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副董事长、非独立董事",
+     "sources": [
+      "S-PERSON-002371-QCC",
+      "S-PERSON-002371-MEDIA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2018-05-08 至今",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "94,500股(0.013%)",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "2025年报税前报酬",
+     "value": "316万元（2025年报口径，媒体转载；2019-12至2026-05曾任总裁）",
+     "sources": [
+      "S-PERSON-002371-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：副董事长、非独立董事，任期2018-05-08至今；直接持股94,500股(0.013%)。",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "date": "2026-05-12",
+     "title": "总裁任期届满",
+     "text": "新浪财经总裁变更表：陶海虹总裁任期2019-12-06至2026-05-11，此后由董博宇接任总裁；陶仍任副董事长。",
+     "sources": [
+      "S-PERSON-002371-MEDIA"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副董事长、非独立董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-002371-liyanhui",
+   "name": "李延辉",
+   "role": "首席财务官",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "首席财务官",
+     "sources": [
+      "S-PERSON-002371-QCC",
+      "S-PERSON-002371-CNINFO"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2026-05-11 至今",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "72,225股(0.0099%)",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：首席财务官，任期2026-05-11至今；直接持股72,225股(0.0099%)。",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "date": "2026-04-18",
+     "title": "年报签字人",
+     "text": "北方华创2025年报/2026半年报载明李延辉为主管会计工作负责人（公司负责人赵晋荣、会计机构负责人崔卉淼共同签署声明）。",
+     "sources": [
+      "S-PERSON-002371-CNINFO"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-CNINFO"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "首席财务官；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-002371-wangxiaoning",
+   "name": "王晓宁",
+   "role": "副总裁、董事会秘书",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总裁、董事会秘书",
+     "sources": [
+      "S-PERSON-002371-QCC",
+      "S-PERSON-002371-MEDIA"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2019-01-04 至今",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "58,725股(0.0081%)",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "2025年报税前报酬",
+     "value": "2025年报列示薪酬（执行委员会委员、副总裁、董秘口径；具体数额媒体转载未完整披露，candidate）",
+     "sources": [
+      "S-PERSON-002371-MEDIA"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：副总裁、董事会秘书，任期2019-01-04至今；直接持股58,725股(0.0081%)。",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-MEDIA"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总裁、董事会秘书；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-002371-zhengwei",
+   "name": "郑炜",
+   "role": "副总裁",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总裁",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2019-12-06 至今",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "94,500股(0.013%)",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：副总裁，任期2019-12-06至今；直接持股94,500股(0.013%)。",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-002371-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总裁；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-002371-xiawei",
+   "name": "夏威",
+   "role": "副总裁",
+   "fields": [
+    {
+     "label": "职务",
+     "value": "副总裁",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "本届任期",
+     "value": "2023-03-29 至今",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "44,550股(0.0061%)",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "现任职务",
+     "text": "企查查主要人员公示：副总裁，任期2023-03-29至今；直接持股44,550股(0.0061%)。",
+     "sources": [
+      "S-PERSON-002371-QCC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-002371-QCC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "副总裁；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -751,6 +1217,96 @@
     "S-002371-ACQ"
    ],
    "percent": 100.0
+  },
+  {
+   "id": "r-person-002371-p-person-002371-zhaojinrong",
+   "from": "p-person-002371-zhaojinrong",
+   "to": "co-bfhc",
+   "type": "employment",
+   "label": "赵晋荣·董事长、非独立董事、职业经理人",
+   "text": "赵晋荣任co-bfhc董事长、非独立董事、职业经理人（公开披露/官方登记）。 任期口径：2015-11-02 至今。",
+   "date": "2015-11-02",
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-CNINFO",
+    "S-PERSON-002371-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-002371-p-person-002371-dongboyu",
+   "from": "p-person-002371-dongboyu",
+   "to": "co-bfhc",
+   "type": "employment",
+   "label": "董博宇·非独立董事、总裁、职业经理人",
+   "text": "董博宇任co-bfhc非独立董事、总裁、职业经理人（公开披露/官方登记）。 任期口径：2024-12-16 至今（总裁任期2026-05-11至2029-05-10）。",
+   "date": "2024-12-16",
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-002371-p-person-002371-taohaihong",
+   "from": "p-person-002371-taohaihong",
+   "to": "co-bfhc",
+   "type": "employment",
+   "label": "陶海虹·副董事长、非独立董事",
+   "text": "陶海虹任co-bfhc副董事长、非独立董事（公开披露/官方登记）。 任期口径：2018-05-08 至今。",
+   "date": "2018-05-08",
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-002371-p-person-002371-liyanhui",
+   "from": "p-person-002371-liyanhui",
+   "to": "co-bfhc",
+   "type": "employment",
+   "label": "李延辉·首席财务官",
+   "text": "李延辉任co-bfhc首席财务官（公开披露/官方登记）。 任期口径：2026-05-11 至今。",
+   "date": "2026-05-11",
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-CNINFO"
+   ]
+  },
+  {
+   "id": "r-person-002371-p-person-002371-wangxiaoning",
+   "from": "p-person-002371-wangxiaoning",
+   "to": "co-bfhc",
+   "type": "employment",
+   "label": "王晓宁·副总裁、董事会秘书",
+   "text": "王晓宁任co-bfhc副总裁、董事会秘书（公开披露/官方登记）。 任期口径：2019-01-04 至今。",
+   "date": "2019-01-04",
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-MEDIA"
+   ]
+  },
+  {
+   "id": "r-person-002371-p-person-002371-zhengwei",
+   "from": "p-person-002371-zhengwei",
+   "to": "co-bfhc",
+   "type": "employment",
+   "label": "郑炜·副总裁",
+   "text": "郑炜任co-bfhc副总裁（公开披露/官方登记）。 任期口径：2019-12-06 至今。",
+   "date": "2019-12-06",
+   "sources": [
+    "S-PERSON-002371-QCC"
+   ]
+  },
+  {
+   "id": "r-person-002371-p-person-002371-xiawei",
+   "from": "p-person-002371-xiawei",
+   "to": "co-bfhc",
+   "type": "employment",
+   "label": "夏威·副总裁",
+   "text": "夏威任co-bfhc副总裁（公开披露/官方登记）。 任期口径：2023-03-29 至今。",
+   "date": "2023-03-29",
+   "sources": [
+    "S-PERSON-002371-QCC"
+   ]
   }
  ],
  "sources": [
@@ -827,6 +1383,27 @@
    "observed_at": "2026-12-04",
    "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
    "locator": ""
+  },
+  {
+   "id": "S-PERSON-002371-QCC",
+   "title": "企查查主要人员公示（北方华创16人名单：姓名/职务/本届任期/持股数/持股比例，T+0）",
+   "url": "#source-PERSON-002371-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-002371-CNINFO",
+   "title": "北方华创2025年度报告/2025年度董事会工作报告/2026半年报（公司负责人与财务负责人签字、关联交易回避表决）",
+   "url": "https://http://static.cninfo.com.cn/finalpage/2026-04-18/1225122931.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-002371-MEDIA",
+   "title": "权威媒体：新浪财经/中国基金报/EET电子工程专辑（赵晋荣履历与薪酬、董博宇总裁变更、2025年报董监高报酬）",
+   "url": "#source-PERSON-002371-MEDIA",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -918,6 +1495,103 @@
    "entity_ids": [
     "co-bfhc"
    ]
+  },
+  {
+   "id": "f-person-002371-1",
+   "title": "董事长赵晋荣任职两源一致（high）",
+   "text": "企查查公示赵晋荣任董事长、非独立董事、职业经理人（2015-11-02至今）；北方华创2025年报及新浪财经一致载明其为董事长/执行委员会主席、公司负责人 —— 两源一致，标 high。持股135,000股(0.0185%)逐字引用企查查终值。",
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-CNINFO",
+    "S-PERSON-002371-MEDIA"
+   ],
+   "entity_ids": [
+    "p-person-002371-zhaojinrong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-002371-2",
+   "title": "2026年总裁变更董博宇接任（两源一致，high）",
+   "text": "企查查公示董博宇任总裁（2024-12-16至今）；新浪财经总裁变更表载明董博宇任期2026-05-11至2029-05-10、陶海虹总裁任期至2026-05-11 —— 职务两源一致，标 high；持股企查查未列示（未披露）。",
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-MEDIA"
+   ],
+   "entity_ids": [
+    "p-person-002371-dongboyu",
+    "p-person-002371-taohaihong"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-002371-3",
+   "title": "财务负责人签字链交叉核验（high）",
+   "text": "企查查公示李延辉任首席财务官（2026-05-11至今）；北方华创2025年报/2026半年报载明李延辉为主管会计工作负责人 —— 两源一致，标 high。",
+   "sources": [
+    "S-PERSON-002371-QCC",
+    "S-PERSON-002371-CNINFO"
+   ],
+   "entity_ids": [
+    "p-person-002371-liyanhui"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-002371-4",
+   "title": "核心高管持股（企查查单源，candidate）",
+   "text": "赵晋荣135,000股(0.0185%)、陶海虹94,500股(0.013%)、郑炜94,500股(0.013%)、李延辉72,225股(0.0099%)、王晓宁58,725股(0.0081%)、夏威44,550股(0.0061%) —— 逐字引用企查查聚合终值，单源标 candidate 待年报核。",
+   "sources": [
+    "S-PERSON-002371-QCC"
+   ],
+   "entity_ids": [
+    "p-person-002371-zhaojinrong",
+    "p-person-002371-taohaihong",
+    "p-person-002371-zhengwei",
+    "p-person-002371-liyanhui",
+    "p-person-002371-wangxiaoning",
+    "p-person-002371-xiawei"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-002371-5",
+   "title": "2025年报董监高薪酬（媒体转载，candidate）",
+   "text": "2025年报口径：董监高税前报酬合计2640.50万元，董事长赵晋荣376万元（降4.81%）、副董事长陶海虹316万元；王晓宁具体数额媒体转载未完整披露 —— 年报法定披露经媒体转载，标 candidate 待年报原文核。",
+   "sources": [
+    "S-PERSON-002371-CNINFO",
+    "S-PERSON-002371-MEDIA"
+   ],
+   "entity_ids": [
+    "p-person-002371-zhaojinrong",
+    "p-person-002371-taohaihong",
+    "p-person-002371-wangxiaoning"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-002371-6",
+   "title": "个人风险接口缺口（candidate）",
+   "text": "爱企查(aqc)个人风险/关联接口体验金耗尽，未取得个人司法/失信/被执行/限高等风险数据 —— 非无记录，标 candidate 待核。",
+   "sources": [
+    "S-PERSON-002371-QCC"
+   ],
+   "entity_ids": [
+    "p-person-002371-zhaojinrong"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-002371",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-002371-QCC"
+   ],
+   "entity_ids": [
+    "co-bfhc"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],

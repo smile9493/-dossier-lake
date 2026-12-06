@@ -4,7 +4,7 @@
   "title": "京海互联 完整资本网络调查",
   "subtitle": "资本网络穿透调查（扩散圆心）",
   "root_id": "co-jinghai",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "summary": "格力全国经销商联盟平台，持格力7.83%；股东为格力系区域经销商+杭州国资通道(工商信托穿透10.45%)。",
   "core_ids": [
    "co-jinghai",
@@ -170,10 +170,54 @@
    "summary": "持重庆精信65%",
    "aliases": [],
    "sources": [
-    "S-JINGHAI-KUAICHA"
+    "S-JINGHAI-KUAICHA",
+    "S-PERSON-JINGHAI-AQC",
+    "S-PERSON-JINGHAI-QCC",
+    "S-PERSON-JINGHAI-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "身份口径",
+     "value": "企查查/aqc 京海现任董监高名单（7人）均未列周真华；aqc 关联企业显示其持重庆精信格力中央空调工程有限公司65%，而该公司为京海股东（22.2854%）——据此为股东方关联自然人（candidate，非京海现任董监高）",
+     "sources": [
+      "S-PERSON-JINGHAI-QCC",
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "aqc：关联20条，含重庆精信格力中央空调工程65%、重庆精信格力中央空调设备销售65%、重庆分享投资25%、重庆立融投资65%、重庆尚泓酒类销售86.5%、重庆格力电器销售34.452696%、重庆新兴格力电器销售51.267203%等（多为格力经销商体系）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "对外投资",
+     "value": "aqc：对外投资618条（返回前100），直接14条（含上述重庆系企业），间接含重庆精信至上建设37.64%、恩瑞恺诺生物系21.89%、世纪精信系15.25%等（逐字引用聚合值）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "股东方关联自然人（重庆精信格力中央空调持股65%，该公司持京海22.2854%；candidate）",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "股东方关联身份",
+     "text": "经 aqc 关联企业链条定位为京海股东重庆精信格力中央空调的控股自然人，非京海现任董监高（candidate）；未采非公开信息。",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    }
+   ]
   },
   {
    "id": "person-guoshuzhan",
@@ -186,10 +230,57 @@
    "summary": "持河南格力安装60%",
    "aliases": [],
    "sources": [
-    "S-JINGHAI-KUAICHA"
+    "S-JINGHAI-KUAICHA",
+    "S-PERSON-JINGHAI-AQC",
+    "S-PERSON-JINGHAI-QCC",
+    "S-PERSON-JINGHAI-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务",
+     "value": "企查查：董事长/总经理/董事；aqc：法定代表人/董事长/总经理/董事；公开工商信息亦列法定代表人为郭书战（三源一致，high）",
+     "sources": [
+      "S-PERSON-JINGHAI-QCC",
+      "S-PERSON-JINGHAI-AQC",
+      "S-PERSON-JINGHAI-WEB"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "aqc：关联21条，含河南格力安装工程有限公司法定代表人/股东60%、河南格力电器客户服务60%、河南省弘力电器销售60%、洛阳格力电器物流法定代表人/总经理、河南盛世欣兴格力贸易法定代表人、京海法定代表人/董事长/总经理等（格力河南经销商体系）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "对外投资(穿透引用)",
+     "value": "aqc：对外投资472条（返回前100），直接17条（河南格力安装60%、河南格力客户服务60%、海南弘之力80%等），间接含京海互联网科技发展11.96%、珠海高瓴翔远10.55%等（逐字引用聚合终值，不自算）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事长、总经理、董事、法定代表人",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "任董事长、总经理、法定代表人",
+     "text": "企查查与aqc职务一致，公开工商信息确认法定代表人；经多家河南格力经销企业持股与任职。",
+     "sources": [
+      "S-PERSON-JINGHAI-QCC",
+      "S-PERSON-JINGHAI-AQC",
+      "S-PERSON-JINGHAI-WEB"
+     ]
+    }
+   ]
   },
   {
    "id": "person-duanxiufeng",
@@ -202,10 +293,169 @@
    "summary": "持海南红四月90%+海南乔源5%",
    "aliases": [],
    "sources": [
-    "S-JINGHAI-KUAICHA"
+    "S-JINGHAI-KUAICHA",
+    "S-PERSON-JINGHAI-AQC",
+    "S-PERSON-JINGHAI-QCC",
+    "S-PERSON-JINGHAI-WEB"
    ],
-   "fields": [],
-   "facts": []
+   "fields": [
+    {
+     "label": "本届职务",
+     "value": "企查查：董事；aqc：董事（两源一致，high）",
+     "sources": [
+      "S-PERSON-JINGHAI-QCC",
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "aqc：关联35条，含山东红四月控股集团法定代表人/股东/执行董事兼经理99%、海南红四月创业投资法定代表人/股东/执行董事兼总经理90.00009%、山东红四月品牌管理49%、山东捷瑞物流14.768398%、山东蓝色经济产业基金管理法定代表人/董事长等（红四月系/格力山东经销商体系）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "对外投资",
+     "value": "aqc：对外投资1024条（返回前100），直接24条（含山东红四月系、珠海祥兔99%、北京德泰恒润99%等），间接含大量红四月/格力经销企业（逐字引用聚合终值）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "媒体报道",
+     "value": "雪球等自媒体有《扑朔迷离的京海互联网公司和段秀峰其人》一文（普通媒体，单源，candidate；仅记录存在该报道，不采信其定性）",
+     "sources": [
+      "S-PERSON-JINGHAI-WEB"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    }
+   ],
+   "facts": [],
+   "role": "董事",
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "任京海董事",
+     "text": "企查查与aqc一致；aqc 显示其控制山东红四月控股集团等企业，属格力山东经销商体系核心自然人。",
+     "sources": [
+      "S-PERSON-JINGHAI-QCC",
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-person-jinghai-zhangjundu",
+   "name": "张军督",
+   "role": "董事",
+   "fields": [
+    {
+     "label": "本届职务",
+     "value": "企查查：董事；aqc：董事（两源一致，high）",
+     "sources": [
+      "S-PERSON-JINGHAI-QCC",
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "关联企业",
+     "value": "aqc：关联12条，含珠海格力电器股份有限公司董事、浙江通诚格力电器有限公司法定代表人/股东/董事长20%、浙江盛世欣兴格力贸易法定代表人/执行董事兼总经理、温州/宁波/湖州通诚格力董事等（格力浙江经销商体系）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "对外投资(穿透引用)",
+     "value": "aqc：对外投资434条（返回前100），直接4条（浙江通诚格力20%、浙江瑞通汽车5%、珠海世纪明华商贸35%、长兴万通投资8.108108%），间接含京海互联网科技发展2.43%、多家盛世欣兴格力贸易各1.33%（逐字引用聚合终值，不自算）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "任京海董事",
+     "text": "企查查与aqc一致；同时任珠海格力电器董事、浙江通诚格力董事长，属格力浙江经销商体系核心自然人。",
+     "sources": [
+      "S-PERSON-JINGHAI-QCC",
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-JINGHAI-QCC",
+    "S-PERSON-JINGHAI-AQC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "董事；个人维度来自公开披露/官方登记。"
+  },
+  {
+   "id": "p-person-jinghai-sunlixing",
+   "name": "孙力行",
+   "role": "财务负责人",
+   "fields": [
+    {
+     "label": "本届职务",
+     "value": "企查查：财务负责人；aqc：财务负责人（两源一致，high）",
+     "sources": [
+      "S-PERSON-JINGHAI-QCC",
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "任职口径",
+     "value": "aqc/aqc 董监高名单共7人（郭书战、张军督、周琦、黄金海、段秀峰、刘伟、孙力行），孙力行为唯一财务负责人",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    },
+    {
+     "label": "风险核查",
+     "value": "本次未取得失信/被执行/限高核查结果（aqc 额度耗尽），不据此断言无记录（candidate）",
+     "sources": [
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    }
+   ],
+   "career": [
+    {
+     "date": "2026-12-05",
+     "title": "任财务负责人",
+     "text": "企查查与aqc董监高名单一致；未取得其个人关联企业与对外投资明细（aqc 额度耗尽）。",
+     "sources": [
+      "S-PERSON-JINGHAI-QCC",
+      "S-PERSON-JINGHAI-AQC"
+     ]
+    }
+   ],
+   "sources": [
+    "S-PERSON-JINGHAI-QCC",
+    "S-PERSON-JINGHAI-AQC"
+   ],
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "aliases": [],
+   "summary": "财务负责人；个人维度来自公开披露/官方登记。"
   }
  ],
  "relationships": [
@@ -376,6 +626,77 @@
    "sources": [
     "S-JINGHAI-KUAICHA"
    ]
+  },
+  {
+   "id": "r-person-jinghai-person-zhouzhenhua",
+   "from": "person-zhouzhenhua",
+   "to": "co-jinghai",
+   "type": "ownership",
+   "label": "周真华·股东方关联自然人（重庆精信格力中央空调持股65%，该公司持京海22.2854%；candidate）",
+   "text": "周真华持有co-jinghai股东方关联自然人（重庆精信格力中央空调持股65%，该公司持京海22.2854%；candidate）（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-JINGHAI-KUAICHA",
+    "S-PERSON-JINGHAI-AQC",
+    "S-PERSON-JINGHAI-QCC",
+    "S-PERSON-JINGHAI-WEB"
+   ]
+  },
+  {
+   "id": "r-person-jinghai-person-guoshuzhan",
+   "from": "person-guoshuzhan",
+   "to": "co-jinghai",
+   "type": "employment",
+   "label": "郭书战·董事长、总经理、董事、法定代表人",
+   "text": "郭书战任co-jinghai董事长、总经理、董事、法定代表人（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-JINGHAI-KUAICHA",
+    "S-PERSON-JINGHAI-AQC",
+    "S-PERSON-JINGHAI-QCC",
+    "S-PERSON-JINGHAI-WEB"
+   ]
+  },
+  {
+   "id": "r-person-jinghai-person-duanxiufeng",
+   "from": "person-duanxiufeng",
+   "to": "co-jinghai",
+   "type": "employment",
+   "label": "段秀峰·董事",
+   "text": "段秀峰任co-jinghai董事（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-JINGHAI-KUAICHA",
+    "S-PERSON-JINGHAI-AQC",
+    "S-PERSON-JINGHAI-QCC",
+    "S-PERSON-JINGHAI-WEB"
+   ]
+  },
+  {
+   "id": "r-person-jinghai-p-person-jinghai-zhangjundu",
+   "from": "p-person-jinghai-zhangjundu",
+   "to": "co-jinghai",
+   "type": "employment",
+   "label": "张军督·董事",
+   "text": "张军督任co-jinghai董事（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-PERSON-JINGHAI-QCC",
+    "S-PERSON-JINGHAI-AQC"
+   ]
+  },
+  {
+   "id": "r-person-jinghai-p-person-jinghai-sunlixing",
+   "from": "p-person-jinghai-sunlixing",
+   "to": "co-jinghai",
+   "type": "employment",
+   "label": "孙力行·财务负责人",
+   "text": "孙力行任co-jinghai财务负责人（公开披露/官方登记）。",
+   "date": null,
+   "sources": [
+    "S-PERSON-JINGHAI-QCC",
+    "S-PERSON-JINGHAI-AQC"
+   ]
   }
  ],
  "sources": [
@@ -385,6 +706,27 @@
    "url": "https://open.kuaicha365.com",
    "kind": "registry",
    "observed_at": "2026-12-04"
+  },
+  {
+   "id": "S-PERSON-JINGHAI-QCC",
+   "title": "企查查 主要人员（京海互联网科技发展有限公司，2026-12-05）",
+   "url": "#source-PERSON-JINGHAI-QCC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-JINGHAI-AQC",
+   "title": "爱企查 aqc 董监高名单/人员关联企业对外投资（京海互联网，2026-12-05）",
+   "url": "#source-PERSON-JINGHAI-AQC",
+   "kind": "registry",
+   "observed_at": "2026-12-05"
+  },
+  {
+   "id": "S-PERSON-JINGHAI-WEB",
+   "title": "公开工商与媒体报道（百度百科/雪球/财联社，2026-12-05）",
+   "url": "#source-PERSON-JINGHAI-WEB",
+   "kind": "media",
+   "observed_at": "2026-12-05"
   }
  ],
  "assets": [],
@@ -401,6 +743,76 @@
     "co-hz-gsxt",
     "gov-hz-finance"
    ]
+  },
+  {
+   "id": "f-person-jinghai-1",
+   "title": "京海为格力经销商联盟持股平台",
+   "text": "企查查/aqc 董监高7人一致；股东为重庆精信格力中央空调（22.2854%）、河南格力安装（19.9396%）、杭州工商信托（19.0687%）等8家机构；企查查全库扫描实际控制人数据库无记录。",
+   "sources": [
+    "S-PERSON-JINGHAI-QCC",
+    "S-PERSON-JINGHAI-AQC"
+   ],
+   "entity_ids": [
+    "person-guoshuzhan",
+    "person-duanxiufeng"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-jinghai-2",
+   "title": "董监高多为格力区域经销商体系自然人",
+   "text": "aqc 显示郭书战控制河南格力系、段秀峰控制山东红四月系、张军督控制浙江通诚格力系并任珠海格力电器董事——京海董监高与格力经销网络高度重合（工商登记事实，交叉一致）。",
+   "sources": [
+    "S-PERSON-JINGHAI-AQC"
+   ],
+   "entity_ids": [
+    "person-guoshuzhan",
+    "person-duanxiufeng",
+    "p-person-jinghai-zhangjundu"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "f-person-jinghai-3",
+   "title": "周真华为股东方关联自然人（candidate）",
+   "text": "周真华不在京海现任董监高名单，但持京海股东重庆精信格力中央空调65%；据此定位为股东方关联方，标candidate，不臆断其为京海任职人员。",
+   "sources": [
+    "S-PERSON-JINGHAI-AQC",
+    "S-PERSON-JINGHAI-QCC"
+   ],
+   "entity_ids": [
+    "person-zhouzhenhua"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-jinghai-4",
+   "title": "风险核查覆盖度说明",
+   "text": "aqc 体验金余额不足，本档5人失信/被执行/限高均未取得核查结果，全部标candidate，不据此断言无记录；段秀峰相关自媒体报道仅记录存在、不采信定性。",
+   "sources": [
+    "S-PERSON-JINGHAI-AQC",
+    "S-PERSON-JINGHAI-WEB"
+   ],
+   "entity_ids": [
+    "person-zhouzhenhua",
+    "person-guoshuzhan",
+    "person-duanxiufeng",
+    "p-person-jinghai-zhangjundu",
+    "p-person-jinghai-sunlixing"
+   ],
+   "confidence": "candidate"
+  },
+  {
+   "id": "f-person-privacy-jinghai",
+   "title": "隐私边界声明",
+   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
+   "sources": [
+    "S-PERSON-JINGHAI-QCC"
+   ],
+   "entity_ids": [
+    "co-jinghai"
+   ],
+   "confidence": "high"
   }
  ],
  "sections": [],
