@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "内蒙古君正能源化工集团股份有限公司 资本网络调查",
+  "subtitle": "红利避险——煤化工+氯碱，EPS 0.39，每10股派3.8元",
+  "root_id": "co-junzheng",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "君正集团(601216.SH)煤化工+氯碱。2025年营收252.38亿(+0.11%)、归母净利33.17亿(+18.32%)，EPS 0.3932，每10股派3.8元(含税)。内蒙古君正实业为实控人。",
+  "core_ids": [
+   "co-junzheng"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-junzheng",
+   "name": "内蒙古君正能源化工集团股份有限公司",
+   "short_name": "君正集团",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(601216.SH)煤化工+氯碱。2025年营收252.38亿(+0.11%)、归母净利33.17亿(+18.32%)，EPS 0.3932，每10股派3.8元(含税)。内蒙古君正实业为实控人。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "601216.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "252.38亿元（同比+0.11%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "33.17亿元（同比+18.32%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "EPS",
+     "value": "0.3932元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派3.8元（含税）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "君正集团2025年年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601216&id=12182384",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "君正集团2025年净利润33.17亿元同比+18.32%拟10派3.8元",
+   "url": "https://www.jiemian.com/article/14320232.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-coal",
+   "title": "煤化工+氯碱净利33.17亿+18.32%——红利避险",
+   "text": "君正集团2025年营收252.38亿(+0.11%)、归母净利33.17亿(+18.32%)，EPS 0.3932，每10股派3.8元。煤化工+氯碱，内蒙古君正实业实控，红利避险B类对照。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-junzheng"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-25",
+   "title": "2025年年报披露",
+   "text": "君正集团披露2025年年报：营收252.38亿(+0.11%)、归母净利33.17亿(+18.32%)，每10股派3.8元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-junzheng"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "252.38亿元",
+   "detail": "同比+0.11%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "33.17亿元",
+   "detail": "同比+18.32%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "EPS",
+   "value": "0.3932元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派3.8元",
+   "detail": "含税",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "君正集团2025年营收252.38亿(+0.11%)、归母净利33.17亿(+18.32%)，EPS 0.3932，每10股派3.8元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-junzheng"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

@@ -1,0 +1,153 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国重汽集团济南卡车股份有限公司 资本网络调查",
+  "subtitle": "红利避险——重卡龙头，营收577亿+28.51%，每10股派5.12元",
+  "root_id": "co-sinotruk",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "中国重汽(000951.SZ)重卡龙头。2025年营收577.37亿(+28.51%)、归母净利16.66亿(+12.58%)，每10股派5.12元(含税)。山东国资(中国重汽集团)为实控人。",
+  "core_ids": [
+   "co-sinotruk"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-sinotruk",
+   "name": "中国重汽集团济南卡车股份有限公司",
+   "short_name": "中国重汽",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000951.SZ)重卡龙头。2025年营收577.37亿(+28.51%)、归母净利16.66亿(+12.58%)，每10股派5.12元(含税)。山东国资(中国重汽集团)为实控人。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000951.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "577.37亿元（同比+28.51%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "16.66亿元（同比+12.58%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派5.12元（含税）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "中国重汽2025年年度报告摘要",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=000951&id=12031834",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "中国重汽2025年净利润同比+12.58%拟10派5.12元",
+   "url": "https://finance.ifeng.com/c/8rqLnqTLG9g",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-truck",
+   "title": "重卡龙头营收+28.51%——红利避险",
+   "text": "中国重汽2025年营收577.37亿(+28.51%)、归母净利16.66亿(+12.58%)，每10股派5.12元(含税)。重卡龙头，山东国资实控，红利避险B类对照。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-sinotruk"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-28",
+   "title": "2025年年报披露",
+   "text": "中国重汽披露2025年年报：营收577.37亿(+28.51%)、归母净利16.66亿(+12.58%)，每10股派5.12元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-sinotruk"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "577.37亿元",
+   "detail": "同比+28.51%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "16.66亿元",
+   "detail": "同比+12.58%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派5.12元",
+   "detail": "含税",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "中国重汽2025年营收577.37亿(+28.51%)、归母净利16.66亿(+12.58%)，每10股派5.12元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-sinotruk"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

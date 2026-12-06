@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "上海爱建集团股份有限公司 资本网络调查",
+  "subtitle": "金融控股——2025亏损放大，爱建证券参股",
+  "root_id": "co-aj",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "爱建集团(600643.SH)持爱建证券(参股)。2025年营收15.69亿(-20.58%)、归母净利-19.22亿(亏损放大)，每股净资产6.17。上海国资为实控人。",
+  "core_ids": [
+   "co-aj"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-aj",
+   "name": "上海爱建集团股份有限公司",
+   "short_name": "爱建集团",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600643.SH)。持爱建证券(参股)。2025年营收15.69亿(-20.58%)、归母净利-19.22亿(亏损放大)。每股净资产6.17。上海国资为实控人。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600643.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "15.69亿元（同比-20.58%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "-19.22亿元（亏损放大）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "6.17元",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "爱建集团财务数据（搜狐证券）",
+   "url": "https://q.stock.sohu.com/cn/600643/index.shtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "爱建集团2025年净利润-19.22亿元同比亏损放大",
+   "url": "https://www.jiemian.com/article/14371394.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-loss",
+   "title": "2025年亏损放大——爱建证券承压",
+   "text": "爱建集团2025年营收15.69亿(-20.58%)、归母净利-19.22亿(亏损放大)。爱建证券参股承压，信托+证券双主业拖累。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-aj"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-30",
+   "title": "2025年年报披露",
+   "text": "爱建集团披露2025年年报：营收15.69亿(-20.58%)、归母净利-19.22亿(亏损)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-aj"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "15.69亿元",
+   "detail": "同比-20.58%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "-19.22亿元",
+   "detail": "亏损放大",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "6.17元",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "爱建集团2025年营收15.69亿(-20.58%)、归母净利-19.22亿(亏损放大)，每股净资产6.17元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-aj"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "恒逸石化股份有限公司 资本网络调查",
+  "subtitle": "红利避险——PTA+炼化，2025净利2.58亿+10.43%",
+  "root_id": "co-hengyi",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "恒逸石化(000703.SZ)PTA+炼化。2025年营收1135.27亿(-9.51%)、归母净利2.58亿(+10.43%)，EPS 0.08，每10股派0.5元(含税)。",
+  "core_ids": [
+   "co-hengyi"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-hengyi",
+   "name": "恒逸石化股份有限公司",
+   "short_name": "恒逸石化",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000703.SZ)PTA+炼化。2025年营收1135.27亿(-9.51%)、归母净利2.58亿(+10.43%)，EPS 0.08，每10股派0.5元(含税)。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000703.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "1135.27亿元（同比-9.51%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "2.58亿元（同比+10.43%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "EPS",
+     "value": "0.08元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派0.5元（含税）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "恒逸石化2025年年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=000703&id=12091149",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "恒逸石化2025年净利润同比+10.43%拟10派0.5元",
+   "url": "https://www.yicai.com/news/103133015.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-pta",
+   "title": "PTA+炼化营收1135亿——净利2.58亿+10.43%",
+   "text": "恒逸石化2025年营收1135.27亿(-9.51%)、归母净利2.58亿(+10.43%)，EPS 0.08，每10股派0.5元。PTA+炼化双主业，红利避险B类对照。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-hengyi"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-15",
+   "title": "2025年年报披露",
+   "text": "恒逸石化披露2025年年报：营收1135.27亿(-9.51%)、归母净利2.58亿(+10.43%)，每10股派0.5元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-hengyi"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "1135.27亿元",
+   "detail": "同比-9.51%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "2.58亿元",
+   "detail": "同比+10.43%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "EPS",
+   "value": "0.08元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派0.5元",
+   "detail": "含税",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "恒逸石化2025年营收1135.27亿(-9.51%)、归母净利2.58亿(+10.43%)，每10股派0.5元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-hengyi"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

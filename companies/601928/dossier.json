@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "江苏凤凰出版传媒股份有限公司 资本网络调查",
+  "subtitle": "红利避险——出版传媒，净利17.95亿+12.37%",
+  "root_id": "co-phoenix",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "凤凰传媒(601928.SH)出版传媒。2025年营收123.47亿、归母净利17.95亿(+12.37%)。2025中报每10股派1.00元。江苏国资为实控人。",
+  "core_ids": [
+   "co-phoenix"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-phoenix",
+   "name": "江苏凤凰出版传媒股份有限公司",
+   "short_name": "凤凰传媒",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(601928.SH)出版传媒。2025年营收123.47亿、归母净利17.95亿(+12.37%)。2025中报每10股派1.00元。江苏国资为实控人。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "601928.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "123.47亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "17.95亿元（同比+12.37%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "中报分红",
+     "value": "每10股派1.00元（含税）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "凤凰传媒2025年半年度报告摘要",
+   "url": "https://static.cninfo.com.cn/finalpage/2025-08-28/1224597855.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "凤凰传媒2025年度净利润17.95亿元同比+12.37%",
+   "url": "https://m.cls.cn/detail/2349897",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-pub",
+   "title": "出版传媒净利17.95亿+12.37%——红利避险",
+   "text": "凤凰传媒2025年营收123.47亿、归母净利17.95亿(+12.37%)，2025中报每10股派1.00元。出版传媒，江苏国资实控，红利避险B类对照。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-phoenix"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-20",
+   "title": "2025年年报披露",
+   "text": "凤凰传媒披露2025年年报：营收123.47亿、归母净利17.95亿(+12.37%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-phoenix"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "123.47亿元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "17.95亿元",
+   "detail": "同比+12.37%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "中报分红",
+   "value": "每10股派1.00元",
+   "detail": "含税",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "凤凰传媒2025年营收123.47亿、归母净利17.95亿(+12.37%)，中报每10股派1.00元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-phoenix"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

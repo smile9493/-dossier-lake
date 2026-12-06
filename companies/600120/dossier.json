@@ -1,0 +1,151 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "浙江东方控股集团股份有限公司 资本网络调查",
+  "subtitle": "金融控股——东方证券参股+信托+期货",
+  "root_id": "co-zjdf",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "浙江东方(600120.SH)持东方证券(参股)+信托+期货。2025年营收8.18亿(-2.04%)、归母净利9.35亿(-0.18%)，每股净资产5.49。浙江国资为实控人。",
+  "core_ids": [
+   "co-zjdf"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-zjdf",
+   "name": "浙江东方控股集团股份有限公司",
+   "short_name": "浙江东方",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600120.SH)。持东方证券(参股)+信托+期货。2025年营收8.18亿(-2.04%)、归母净利9.35亿(-0.18%)，每股净资产5.49。浙江国资为实控人。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600120.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "8.18亿元（同比-2.04%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "9.35亿元（同比-0.18%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "5.49元",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "浙江东方2025年年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600120&id=12114315",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "浙江东方2025年净利润9.35亿元拟派息1.64亿元",
+   "url": "https://www.chnfund.com/article/c453f5f9-3073-1414-d777-3a20ae0523da",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-zjdf",
+   "title": "东方证券参股+信托期货——金融控股型",
+   "text": "浙江东方持东方证券(参股)+信托+期货，2025年营收8.18亿(-2.04%)、归母净利9.35亿(-0.18%)。金融及类金融占比98.77%。浙江国资实控。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zjdf"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-18",
+   "title": "2025年年报披露",
+   "text": "浙江东方披露2025年年报：营收8.18亿(-2.04%)、归母净利9.35亿(-0.18%)。拟派息1.64亿元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zjdf"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "8.18亿元",
+   "detail": "同比-2.04%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "9.35亿元",
+   "detail": "同比-0.18%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "5.49元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "浙江东方持东方证券(参股)+信托+期货，2025年营收8.18亿(-2.04%)、归母净利9.35亿(-0.18%)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-zjdf"
+   ],
+   "source_ids": [
+    "S002"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

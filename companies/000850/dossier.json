@@ -1,0 +1,136 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "安徽华茂纺织股份有限公司 资本网络调查",
+  "subtitle": "国泰海通系影子股——纺织+参股金融",
+  "root_id": "co-hm",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "华茂股份(000850.SZ)纺织+参股金融(国贸期货等)。2025中报净利9650.48万(+374.51%)。前十大股东持49.49%。",
+  "core_ids": [
+   "co-hm"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-hm",
+   "name": "安徽华茂纺织股份有限公司",
+   "short_name": "华茂股份",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000850.SZ)。2025中报净利9650.48万(+374.51%)。纺织+参股金融(国贸期货等)。前十大股东持49.49%。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000850.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025中报净利",
+     "value": "9650.48万元（同比+374.51%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "前十大股东持股",
+     "value": "49.49%",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "华茂股份股本结构（搜狐证券）",
+   "url": "https://q.stock.sohu.com/cn/000850/gbjg.shtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "华茂股份2025年中报净利润9650.48万元同比+374.51%",
+   "url": "https://cj.sina.cn/articles/view/5570287027/14c03d5b302001icqk",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-textile",
+   "title": "纺织+参股金融——2025中报净利+374.51%",
+   "text": "华茂股份2025中报净利9650.48万(+374.51%)，主因参股金融投资收益。纺织主业+参股金融双轮驱动。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-hm"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2025-08-28",
+   "title": "2025年中报披露",
+   "text": "华茂股份发布2025年中报：净利9650.48万(+374.51%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-hm"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025中报净利",
+   "value": "9650.48万元",
+   "detail": "同比+374.51%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "前十大股东持股",
+   "value": "49.49%",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "华茂股份2025中报净利9650.48万(+374.51%)，前十大股东持49.49%。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-hm"
+   ],
+   "source_ids": [
+    "S002"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

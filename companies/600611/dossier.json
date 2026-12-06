@@ -1,0 +1,129 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "大众交通（集团）股份有限公司 资本网络调查",
+  "subtitle": "国泰海通系影子股——交运+地产，2025亏损",
+  "root_id": "co-dzjt",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "大众交通(600611.SH)交运+地产双主业。2025年TTM营收19.41亿(-11.1%)、净利-2.77亿(亏损)。上海国资为实控人。",
+  "core_ids": [
+   "co-dzjt"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-dzjt",
+   "name": "大众交通（集团）股份有限公司",
+   "short_name": "大众交通",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600611.SH)。2025年TTM营收19.41亿(-11.1%)、净利-2.77亿(亏损)。交运+地产双主业。上海国资为实控人。",
+   "sources": [
+    "S001"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600611.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年TTM营收",
+     "value": "19.41亿元（同比-11.1%）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年TTM净利",
+     "value": "-2.77亿元（亏损）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "大众交通2025年财务数据（搜狐证券）",
+   "url": "https://q.stock.sohu.com/cn/600611/index_kp.shtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-loss",
+   "title": "2025年亏损——交运主业承压",
+   "text": "大众交通2025年TTM营收19.41亿(-11.1%)、净利-2.77亿(亏损)。交运+地产双主业均承压，国泰海通系影子股中基本面最弱。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-dzjt"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2025-10-31",
+   "title": "2025年三季报披露",
+   "text": "大众交通发布2025年三季报：持续经营净利1.17亿。",
+   "sources": [
+    "S001"
+   ],
+   "entity_ids": [
+    "co-dzjt"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年TTM营收",
+   "value": "19.41亿元",
+   "detail": "同比-11.1%",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "2025年TTM净利",
+   "value": "-2.77亿元",
+   "detail": "亏损",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "大众交通2025年TTM营收19.41亿(-11.1%)、净利-2.77亿(亏损)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-dzjt"
+   ],
+   "source_ids": [
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

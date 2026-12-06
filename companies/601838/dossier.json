@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "成都银行股份有限公司 资本网络调查",
+  "subtitle": "红利避险——城商行，EPS 3.07，每10股派9.21元",
+  "root_id": "co-cdb",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "成都银行(601838.SH)城商行。2025年营收236.03亿(+2.70%)、归母净利132.83亿(+3.31%)，EPS 3.07，每股净资产21.98。每10股派9.21元(含税)。成都国资为实控人。",
+  "core_ids": [
+   "co-cdb"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cdb",
+   "name": "成都银行股份有限公司",
+   "short_name": "成都银行",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(601838.SH)城商行。2025年营收236.03亿(+2.70%)、归母净利132.83亿(+3.31%)，EPS 3.07，每股净资产21.98。每10股派9.21元(含税)。成都国资为实控人。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "601838.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "236.03亿元（同比+2.70%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "132.83亿元（同比+3.31%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "EPS",
+     "value": "3.07元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "21.98元",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派9.21元（含税）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "成都银行财务数据（搜狐证券）",
+   "url": "https://q.stock.sohu.com/cn/601838/cwzb.shtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "成都银行2025年净利润132.83亿同比+3.31%拟10派9.21元",
+   "url": "https://www.cls.cn/detail/2352641",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-div",
+   "title": "每10股派9.21元——高股息城商行",
+   "text": "成都银行2025年营收236.03亿(+2.70%)、归母净利132.83亿(+3.31%)，EPS 3.07，每10股派9.21元(含税)。营收净利双稳增，高股息+稳健增长，红利避险B类典型。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cdb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-23",
+   "title": "2025年年报披露",
+   "text": "成都银行披露2025年年报：营收236.03亿(+2.70%)、归母净利132.83亿(+3.31%)，每10股派9.21元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cdb"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "236.03亿元",
+   "detail": "同比+2.70%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "132.83亿元",
+   "detail": "同比+3.31%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "EPS",
+   "value": "3.07元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "21.98元",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派9.21元",
+   "detail": "含税",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "成都银行2025年营收236.03亿(+2.70%)、归母净利132.83亿(+3.31%)，EPS 3.07，每10股派9.21元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-cdb"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "九州通医药集团股份有限公司 资本网络调查",
+  "subtitle": "红利避险——医药流通龙头，营收1614亿",
+  "root_id": "co-jzte",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "九州通(600998.SH)医药流通龙头。2025年营收1613.90亿(+6.31%)、归母净利22.55亿(-10.07%)，每股净资产5.46(2025年报)/7.37(新浪口径)。分红比例44.23%。民营药企。",
+  "core_ids": [
+   "co-jzte"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-jzte",
+   "name": "九州通医药集团股份有限公司",
+   "short_name": "九州通",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600998.SH)医药流通龙头。2025年营收1613.90亿(+6.31%)、归母净利22.55亿(-10.07%)，每股净资产5.46。分红比例44.23%。民营药企。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600998.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "1613.90亿元（同比+6.31%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "22.55亿元（同比-10.07%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "5.46元（2025年报）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "分红比例",
+     "value": "44.23%",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "九州通2025年年度报告摘要",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600998&id=12221296",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "九州通2025年年报&2026一季报点评",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202604291821787608_1.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-pharma",
+   "title": "医药流通龙头营收1614亿——净利22.55亿-10.07%",
+   "text": "九州通2025年营收1613.90亿(+6.31%)、归母净利22.55亿(-10.07%)，每股净资产5.46，分红比例44.23%。医药流通龙头，民营，红利避险B类对照。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-jzte"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-28",
+   "title": "2025年年报披露",
+   "text": "九州通披露2025年年报：营收1613.90亿(+6.31%)、归母净利22.55亿(-10.07%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-jzte"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "1613.90亿元",
+   "detail": "同比+6.31%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "22.55亿元",
+   "detail": "同比-10.07%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "5.46元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "分红比例",
+   "value": "44.23%",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "九州通2025年营收1613.90亿(+6.31%)、归母净利22.55亿(-10.07%)，每股净资产5.46元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-jzte"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

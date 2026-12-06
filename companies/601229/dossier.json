@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "上海银行股份有限公司 资本网络调查",
+  "subtitle": "红利避险——城商行，全年每10股派5.20元",
+  "root_id": "co-shbank",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "上海银行(601229.SH)城商行。2025年营收547.61亿(+3.35%)、归母净利241.93亿(+2.69%)，每股净资产17.78。全年每10股派5.20元(含税)。上海国资为实控人。",
+  "core_ids": [
+   "co-shbank"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-shbank",
+   "name": "上海银行股份有限公司",
+   "short_name": "上海银行",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(601229.SH)城商行。2025年营收547.61亿(+3.35%)、归母净利241.93亿(+2.69%)，每股净资产17.78。全年每10股派5.20元(含税)。上海国资为实控人。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "601229.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "547.61亿元（同比+3.35%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "241.93亿元（同比+2.69%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "17.78元",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "全年股息",
+     "value": "每10股派5.20元（含税）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "上海银行2025年度报告摘要",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601229&id=12174068",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "上海银行2025年年报净利润241.93亿元同比+2.69%",
+   "url": "https://m.jiemian.com/article/14307922.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-shbank",
+   "title": "全年每10股派5.20元——城商行红利",
+   "text": "上海银行2025年营收547.61亿(+3.35%)、归母净利241.93亿(+2.69%)，每股净资产17.78，全年每10股派5.20元(含税)。城商行，红利避险B类对照。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-shbank"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-24",
+   "title": "2025年年报披露",
+   "text": "上海银行披露2025年年报：营收547.61亿(+3.35%)、归母净利241.93亿(+2.69%)，全年每10股派5.20元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-shbank"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "547.61亿元",
+   "detail": "同比+3.35%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "241.93亿元",
+   "detail": "同比+2.69%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "17.78元",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "全年股息",
+   "value": "每10股派5.20元",
+   "detail": "含税",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "上海银行2025年营收547.61亿(+3.35%)、归母净利241.93亿(+2.69%)，全年每10股派5.20元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-shbank"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

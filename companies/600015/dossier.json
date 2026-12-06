@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "华夏银行股份有限公司 资本网络调查",
+  "subtitle": "红利避险——股份行，营收919亿，净利272亿",
+  "root_id": "co-hxb",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "华夏银行(600015.SH)股份行。2025年营收919.14亿(-5.39%)、归母净利272.00亿(-1.72%)，每股净资产19.84。资产总额4.74万亿。北京国资为实控人。",
+  "core_ids": [
+   "co-hxb"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-hxb",
+   "name": "华夏银行股份有限公司",
+   "short_name": "华夏银行",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600015.SH)股份行。2025年营收919.14亿(-5.39%)、归母净利272.00亿(-1.72%)，每股净资产19.84。资产总额4.74万亿。北京国资为实控人。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600015.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "919.14亿元（同比-5.39%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "272.00亿元（同比-1.72%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "19.84元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "资产总额",
+     "value": "4.74万亿元",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "华夏银行2025年年度报告摘要",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600015&id=12041863",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "华夏银行2025年业绩快报：营收919.14亿-5.39%、归母净利272.00亿-1.72%",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600015&id=11965069",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-stable",
+   "title": "营收净利微降——股份行稳健",
+   "text": "华夏银行2025年营收919.14亿(-5.39%)、归母净利272.00亿(-1.72%)，每股净资产19.84。资产总额4.74万亿。股份行中稳健，红利避险B类对照。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-hxb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-31",
+   "title": "2025年年报披露",
+   "text": "华夏银行披露2025年年报：营收919.14亿(-5.39%)、归母净利272.00亿(-1.72%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-hxb"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "919.14亿元",
+   "detail": "同比-5.39%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "272.00亿元",
+   "detail": "同比-1.72%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "19.84元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "资产总额",
+   "value": "4.74万亿元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "华夏银行2025年营收919.14亿(-5.39%)、归母净利272.00亿(-1.72%)，每股净资产19.84元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-hxb"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

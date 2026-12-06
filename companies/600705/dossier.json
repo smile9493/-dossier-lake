@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中航工业产融控股股份有限公司 资本网络调查",
+  "subtitle": "金融控股——中航证券100%控股，中航工业39.87%",
+  "root_id": "co-avic",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "中航产融(600705.SH)持中航证券100%(全资)。2025年营收75.22亿(-8.76%)、净利5.99亿(-13.24%)，每股净资产4.41。中航工业持39.87%为控股股东(央企)。",
+  "core_ids": [
+   "co-avic"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-avic",
+   "name": "中航工业产融控股股份有限公司",
+   "short_name": "中航产融",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600705.SH)。持中航证券100%(全资)。2025年营收75.22亿(-8.76%)、净利5.99亿(-13.24%)，每股净资产4.41。中航工业持39.87%为控股股东(央企)。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600705.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "75.22亿元（同比-8.76%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年净利",
+     "value": "5.99亿元（同比-13.24%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "4.41元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "控股股东",
+     "value": "中航工业39.87%（央企）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "中航产融前十大股东（上交所）",
+   "url": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=600705",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "中航产融财务数据：营收75.22亿-8.76%、净利5.99亿-13.24%、每股净资产4.41",
+   "url": "https://q.stock.sohu.com/cn/600705/index.shtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-avic-sec",
+   "title": "中航证券100%控股——央企金融控股平台",
+   "text": "中航产融持中航证券100%(全资券商)。2025年营收75.22亿(-8.76%)、净利5.99亿(-13.24%)。中航工业持39.87%为控股股东(央企)。租赁+证券+信托+投资四大板块。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-avic"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-28",
+   "title": "2025年年报披露",
+   "text": "中航产融披露2025年年报：营收75.22亿(-8.76%)、净利5.99亿(-13.24%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-avic"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "75.22亿元",
+   "detail": "同比-8.76%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年净利",
+   "value": "5.99亿元",
+   "detail": "同比-13.24%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "4.41元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "中航工业39.87%",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "中航产融持中航证券100%，中航工业持39.87%为控股股东，2025年营收75.22亿(-8.76%)、净利5.99亿(-13.24%)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-avic"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

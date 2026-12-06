@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "浙江浙能电力股份有限公司 资本网络调查",
+  "subtitle": "红利避险——火电龙头，每10股派2.8元",
+  "root_id": "co-zheneng",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "浙能电力(600023.SH)火电龙头。2025年营收795.54亿、归母净利75.28亿(-2.99%)，每股净资产5.58。每10股派2.8元(含税)。浙江国资为实控人。",
+  "core_ids": [
+   "co-zheneng"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-zheneng",
+   "name": "浙江浙能电力股份有限公司",
+   "short_name": "浙能电力",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600023.SH)火电龙头。2025年营收795.54亿、归母净利75.28亿(-2.99%)，每股净资产5.58。每10股派2.8元(含税)。浙江国资为实控人。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600023.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "795.54亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "75.28亿元（同比-2.99%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "5.58元",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派2.8元（含税）",
+     "sources": [
+      "S002"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "浙能电力2025年年报（每10股派2.8元）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225200695.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "浙能电力2025年年报净利润75.28亿元同比-2.99%",
+   "url": "https://finance.eastmoney.com/a/202604283721866856.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-power",
+   "title": "火电龙头+每10股派2.8元——红利避险",
+   "text": "浙能电力2025年营收795.54亿、归母净利75.28亿(-2.99%)，每股净资产5.58，每10股派2.8元(含税)。火电龙头，浙江国资实控，红利避险B类对照。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zheneng"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-28",
+   "title": "2025年年报披露",
+   "text": "浙能电力披露2025年年报：营收795.54亿、归母净利75.28亿(-2.99%)，每10股派2.8元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-zheneng"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "795.54亿元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "75.28亿元",
+   "detail": "同比-2.99%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "5.58元",
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派2.8元",
+   "detail": "含税",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "浙能电力2025年营收795.54亿、归母净利75.28亿(-2.99%)，每股净资产5.58元，每10股派2.8元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-zheneng"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}
