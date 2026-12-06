@@ -61,6 +61,41 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "4422399.0583万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1996-08-22",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "911000001000237368",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "北京市西城区西长安街88号1至13层",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "谭炯",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -79,6 +114,13 @@
    "title": "中国人保总资产突破2万亿元净利润同比增长9.0%",
    "url": "https://www.21jingji.com/article/20260327/herald/b9cc8bbbbb9bc38bf7d2d48a368be1b9.html",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

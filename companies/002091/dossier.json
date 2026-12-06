@@ -84,6 +84,41 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "162771.469万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1998-05-07",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91320000703675629U",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "张家港市杨舍镇人民中路15号2幢31楼",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "张子燕",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   },
@@ -201,6 +236,13 @@
    "id": "S003",
    "title": "江苏国泰PB与股息率及新点软件持股（用户提供，2026-11-20）",
    "url": "#source-JSGT-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

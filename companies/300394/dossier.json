@@ -68,6 +68,41 @@
      "sources": [
       "S001"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "200万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2017-03-31",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91110106MA00D7Q96Q",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "北京市北京经济技术开发区(通州)东石东四路2号院10号楼13层1307",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "刁红宇",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -86,6 +121,13 @@
    "title": "天孚通信2025年净利润20.17亿元同比+50.15%拟10转4派7元",
    "url": "https://wap.eastmoney.com/a/202604083697382434.html",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

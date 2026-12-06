@@ -76,6 +76,41 @@
      "sources": [
       "S003"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "249180.0768万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1992-09-09",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91310000132207927C",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "上海市虹口区吴淞路130号19楼",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "张辰",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -100,6 +135,13 @@
    "id": "S003",
    "title": "城投控股PB与持股（用户提供，2026-11-20）",
    "url": "#source-CT-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

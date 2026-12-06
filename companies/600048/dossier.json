@@ -68,6 +68,41 @@
      "sources": [
       "S001"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "1197044.3418万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1992-09-14",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91440101741884392G",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "广州市海珠区阅江中路832号保利发展广场53-59层",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "刘平",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -86,6 +121,13 @@
    "title": "保利发展2025年年报点评：营收3081.44亿-1.13%、归母净利10.35亿-79.31%",
    "url": "https://pdf.dfcfw.com/pdf/H3_AP202604211821360102_1.pdf",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

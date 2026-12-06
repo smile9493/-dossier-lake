@@ -68,6 +68,41 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "5564516.2264万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1987-04-20",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91110000101690725E",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "北京市朝阳区光华路10号院1号楼6-30层、32-42层",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "方合英",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -86,6 +121,13 @@
    "title": "中信银行2025年净利润706.18亿同比+2.98%拟10派1.93元",
    "url": "https://finance.eastmoney.com/a/202603223679773742.html",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

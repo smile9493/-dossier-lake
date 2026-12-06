@@ -54,6 +54,41 @@
      "sources": [
       "S001"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "0万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2007-05-23",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "92520290MA6EYHJU9D",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "贵州省六盘水市钟山区天龙路4号（三段）",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "陈玉梅",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -72,6 +107,13 @@
    "title": "凤凰传媒2025年度净利润17.95亿元同比+12.37%",
    "url": "https://m.cls.cn/detail/2349897",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

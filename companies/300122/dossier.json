@@ -47,6 +47,41 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "239378.9747万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1995-07-20",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91500000203049808L",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "重庆市江北区庆云路1号50层",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "蒋仁生",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -65,6 +100,13 @@
    "title": "智飞生物2025年实现营业总收入89.58亿元归母净亏损147.23亿",
    "url": "https://wap.eastmoney.com/a/202604283721937126.html",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

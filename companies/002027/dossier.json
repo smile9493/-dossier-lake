@@ -54,6 +54,41 @@
      "sources": [
       "S001"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "1444219.9726万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1997-08-26",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "914401016185128337",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "上海市长宁区江苏路369号27H",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "杭璇",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -72,6 +107,13 @@
    "title": "分众传媒2025年净利润29.46亿元同比降42.85%",
    "url": "https://www.chnfund.com/article/eed29c8a-511a-e1f0-5c48-3a20e6fe9f14",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

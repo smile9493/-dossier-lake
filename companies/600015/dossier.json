@@ -61,6 +61,41 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "1591492.8468万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1992-10-14",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "9111000010112001XW",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "北京市东城区建国门内大街22号",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "杨书剑",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -79,6 +114,13 @@
    "title": "华夏银行2025年业绩快报：营收919.14亿-5.39%、归母净利272.00亿-1.72%",
    "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600015&id=11965069",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

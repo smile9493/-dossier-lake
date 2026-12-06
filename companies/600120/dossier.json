@@ -54,6 +54,41 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "341538.1492万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1994-10-26",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91330000142927960N",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "浙江省杭州市上城区香樟街39号国贸金融大厦31-33层",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "王正甲",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -72,6 +107,13 @@
    "title": "浙江东方2025年净利润9.35亿元拟派息1.64亿元",
    "url": "https://www.chnfund.com/article/c453f5f9-3073-1414-d777-3a20ae0523da",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

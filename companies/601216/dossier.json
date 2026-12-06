@@ -61,6 +61,41 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "500万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2017-12-28",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91110114MA019M2D6B",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "北京市昌平区科技园区超前路37号院16号楼2层B0281",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "刘晶",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -79,6 +114,13 @@
    "title": "君正集团2025年净利润33.17亿元同比+18.32%拟10派3.8元",
    "url": "https://www.jiemian.com/article/14320232.html",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

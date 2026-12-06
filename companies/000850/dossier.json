@@ -47,6 +47,13 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "0.0",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -65,6 +72,13 @@
    "title": "华茂股份2025年中报净利润9650.48万元同比+374.51%",
    "url": "https://cj.sina.cn/articles/view/5570287027/14c03d5b302001icqk",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

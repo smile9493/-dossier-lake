@@ -76,6 +76,41 @@
      "sources": [
       "S003"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "121848.0419万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2017-09-11",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91320505MA1QG69X3T",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "苏州高新区华佗路99号6幢",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "宋才俊",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -100,6 +135,13 @@
    "id": "S003",
    "title": "苏州高新持股（用户提供，2026-11-20）",
    "url": "#source-SZ-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

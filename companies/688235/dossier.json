@@ -47,6 +47,41 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "272278.7023万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2011-01-24",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91110114567400208U",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "北京市昌平区中关村生命科学园科学园路30号院1号楼101、201、402、502室",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "汪来（WANG LAI）",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -65,6 +100,13 @@
    "title": "百济神州2025年净利润14.61亿元上市以来首次实现盈利",
    "url": "https://finance.ifeng.com/c/8sKGSI6cjzH",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

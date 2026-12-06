@@ -47,6 +47,41 @@
      "sources": [
       "S001"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "724739.5805万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2004-05-24",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91440300760482233Q",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "深圳市宝安区沙井街道蚝一西部三洋新工业区A栋2层",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "王来春",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -65,6 +100,13 @@
    "title": "立讯精密H股上市文件：2025年净利润78.43亿元",
    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082401865_c.pdf",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

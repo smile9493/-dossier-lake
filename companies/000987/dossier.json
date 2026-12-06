@@ -84,6 +84,41 @@
      "sources": [
       "S001"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "501713.2462万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1992-12-24",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "914401011904817725",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "广州市天河区珠江西路5号6301房自编B单元",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "李锋",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   },
@@ -208,6 +243,13 @@
    "id": "S003",
    "title": "越秀资本PB与股息率（用户提供，2026-11-20）",
    "url": "#source-YX-VALUATION",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

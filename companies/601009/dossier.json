@@ -98,6 +98,41 @@
      "sources": [
       "S002"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "1236356.7245万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1996-02-06",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "913201002496827567",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "南京市建邺区江山大街88号",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "谢宁",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   },
@@ -229,6 +264,13 @@
    "title": "南京银行2026年中报（营收315.96亿+10.94%、归母净利136.50亿+8.17%）",
    "url": "https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=sh601009&color=b",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

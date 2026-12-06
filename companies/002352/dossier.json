@@ -68,6 +68,41 @@
      "sources": [
       "S001"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "503942.1659万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2003-05-22",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91340500150660397M",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "深圳市宝安区航城街道草围社区深圳机场航站四路1111号顺丰华南转运中心综合楼三层",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "王卫",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -86,6 +121,13 @@
    "title": "顺丰控股2025年净利润同比+9.31%拟10派4.3元",
    "url": "https://wap.eastmoney.com/a/202603303689001132.html",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

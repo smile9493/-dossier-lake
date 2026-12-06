@@ -61,6 +61,41 @@
      "sources": [
       "S001"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "5000万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2023-04-17",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91140100MA0LY6PFX6",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "山西省太原市杏花岭区胜利东街鼎盛国际青创城4号楼三层3003室",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "史源卿",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -78,6 +113,13 @@
    "id": "S002",
    "title": "中航产融财务数据：营收75.22亿-8.76%、净利5.99亿-13.24%、每股净资产4.41",
    "url": "https://q.stock.sohu.com/cn/600705/index.shtml",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

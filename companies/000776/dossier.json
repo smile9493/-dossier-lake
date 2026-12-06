@@ -86,6 +86,41 @@
      "sources": [
       "S001"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "782484.5511万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1994-01-21",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91440000126335439C",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "广东省广州市黄埔区中新广州知识城腾飞一街2号618室",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "林传辉",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   },
@@ -283,6 +318,13 @@
    "title": "广发证券2026年中期业绩：营收268.83亿(+74.59%)、归母净利116.52亿(+80.10%)",
    "url": "https://stock.finance.sina.com.cn/stock/view/paper.php?symbol=sh000001&reportid=841395704397",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],

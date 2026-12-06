@@ -61,6 +61,41 @@
      "sources": [
       "S001"
      ]
+    },
+    {
+     "label": "注册资本",
+     "value": "5000万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2019-12-09",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91350104MA33F7K97A",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "福建省福州市仓山区金山工业区橘园洲仓山园38#楼3层311室",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "刘宗长",
+     "sources": [
+      "S-88CHA"
+     ]
     }
    ]
   }
@@ -79,6 +114,13 @@
    "title": "工业富联2025年营收9028.87亿+48.22%、归母净利352.86亿+51.99%",
    "url": "https://www.fii-foxconn.com/NewsDetail?id=4815",
    "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
    "observed_at": "2026-12-07"
   }
  ],
