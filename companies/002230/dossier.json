@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "科大讯飞股份有限公司 资本网络调查",
+  "subtitle": "中证A50——AI语音龙头，营收271.05亿，净利8.39亿",
+  "root_id": "co-iflytek",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "科大讯飞(002230.SZ)AI语音龙头。2025年营收271.05亿(+16.12%)、归母净利8.39亿(+49.85%)，扣非2.64亿。负责人刘庆峰。",
+  "core_ids": [
+   "co-iflytek"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-iflytek",
+   "name": "科大讯飞股份有限公司",
+   "short_name": "科大讯飞",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(002230.SZ)AI语音龙头。2025年营收271.05亿(+16.12%)、归母净利8.39亿(+49.85%)，扣非2.64亿。负责人刘庆峰。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "002230.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "271.05亿元（同比+16.12%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "8.39亿元（同比+49.85%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年扣非净利",
+     "value": "2.64亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "负责人",
+     "value": "刘庆峰",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "科大讯飞2025年年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002230&id=12252781",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "科大讯飞2025年年报净利润8.39亿元",
+   "url": "https://m.jiemian.com/article/14350014.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-iflytek",
+   "title": "AI语音营收271.05亿+16.12%——净利8.39亿+49.85%",
+   "text": "科大讯飞2025年营收271.05亿(+16.12%)、归母净利8.39亿(+49.85%)，扣非2.64亿。负责人刘庆峰。AI大模型商业化推进。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-iflytek"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-29",
+   "title": "2025年年报披露",
+   "text": "科大讯飞披露2025年年报：营收271.05亿(+16.12%)、归母净利8.39亿(+49.85%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-iflytek"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "271.05亿元",
+   "detail": "同比+16.12%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "8.39亿元",
+   "detail": "同比+49.85%",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "科大讯飞2025年营收271.05亿(+16.12%)、归母净利8.39亿(+49.85%)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-iflytek"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

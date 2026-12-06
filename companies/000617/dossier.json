@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国石油集团资本股份有限公司 资本网络调查",
+  "subtitle": "中证A50——中石油系金融控股，营收337.97亿，净利43.0亿",
+  "root_id": "co-cnpc-cap",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "中油资本(000617.SZ)中石油系金融控股(银行/信托/租赁/保险)。2025年营收337.97亿(-13.39%)、归母净利43.0亿(-7.57%)，每股净资产8.57，资产总额1.13万亿。营收净利双降。",
+  "core_ids": [
+   "co-cnpc-cap"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cnpc-cap",
+   "name": "中国石油集团资本股份有限公司",
+   "short_name": "中油资本",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000617.SZ)中石油系金融控股(银行/信托/租赁/保险)。2025年营收337.97亿(-13.39%)、归母净利43.0亿(-7.57%)，每股净资产8.57，资产总额1.13万亿。营收净利双降。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000617.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "337.97亿元（同比-13.39%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "43.0亿元（同比-7.57%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "8.57元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "资产总额",
+     "value": "1.13万亿元（较年初+4.21%）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "中油资本2025年年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=000617&id=12204489",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "中油资本2025年归母净利润约43亿元同比下降7.57%",
+   "url": "https://finance.cnr.cn/ycbd/20260427/t20260427_527601696.shtml",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-cnpc-cap",
+   "title": "中石油系金融控股营收337.97亿——净利43.0亿双降",
+   "text": "中油资本2025年营收337.97亿(-13.39%)、归母净利43.0亿(-7.57%)，每股净资产8.57，资产总额1.13万亿万亿规模。营收净利双降，经营现金流大降。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cnpc-cap"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-26",
+   "title": "2025年年报披露",
+   "text": "中油资本披露2025年年报：营收337.97亿(-13.39%)、归母净利43.0亿(-7.57%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cnpc-cap"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "337.97亿元",
+   "detail": "同比-13.39%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "43.0亿元",
+   "detail": "同比-7.57%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "8.57元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "中油资本2025年营收337.97亿(-13.39%)、归母净利43.0亿(-7.57%)，每股净资产8.57元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-cnpc-cap"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

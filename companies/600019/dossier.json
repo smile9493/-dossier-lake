@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "宝山钢铁股份有限公司 资本网络调查",
+  "subtitle": "中证A50——钢铁龙头，营收3175.08亿，净利103.46亿+40.53%",
+  "root_id": "co-baosteel",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "宝钢股份(600019.SH)钢铁龙头。2025年营收3175.08亿(-1.43%)、归母净利103.46亿(+40.53%)，利润总额131.6亿。销售商品坯材5246.3万吨。中国宝武实控(央企)。",
+  "core_ids": [
+   "co-baosteel"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-baosteel",
+   "name": "宝山钢铁股份有限公司",
+   "short_name": "宝钢股份",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600019.SH)钢铁龙头。2025年营收3175.08亿(-1.43%)、归母净利103.46亿(+40.53%)，利润总额131.6亿。销售商品坯材5246.3万吨。中国宝武实控(央企)。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600019.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "3175.08亿元（同比-1.43%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "103.46亿元（同比+40.53%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "利润总额",
+     "value": "131.6亿元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "销售商品坯材",
+     "value": "5246.3万吨",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "实控人",
+     "value": "中国宝武钢铁集团（央企）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "宝钢股份2025年年度报告",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600019&id=12277876",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "宝钢股份2025年年报净利润103.46亿元同比+40.53%",
+   "url": "https://www.jiemian.com/article/14362775.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-baosteel",
+   "title": "钢铁龙头营收3175.08亿——净利103.46亿+40.53%盈利大增",
+   "text": "宝钢股份2025年营收3175.08亿(-1.43%)、归母净利103.46亿(+40.53%)，利润总额131.6亿，高端产品占比提升。中国宝武实控(央企)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-baosteel"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-30",
+   "title": "2025年年报披露",
+   "text": "宝钢股份披露2025年年报：营收3175.08亿(-1.43%)、归母净利103.46亿(+40.53%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-baosteel"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "3175.08亿元",
+   "detail": "同比-1.43%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "103.46亿元",
+   "detail": "同比+40.53%",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "宝钢股份2025年营收3175.08亿(-1.43%)、归母净利103.46亿(+40.53%)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-baosteel"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

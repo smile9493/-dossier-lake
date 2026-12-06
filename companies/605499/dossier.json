@@ -1,0 +1,201 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "东鹏饮料（集团）股份有限公司 资本网络调查",
+  "subtitle": "中证A50——能量饮料龙头，营收208.75亿+31.80%，ROE 51.61%",
+  "root_id": "co-dongpeng",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "东鹏饮料(605499.SH)能量饮料龙头。2025年营收208.75亿(+31.80%)、归母净利44.15亿(+32.72%)，ROE 51.61%(+4.68pct)。每10股转3股派25元。总动销量破百亿瓶。",
+  "core_ids": [
+   "co-dongpeng"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-dongpeng",
+   "name": "东鹏饮料（集团）股份有限公司",
+   "short_name": "东鹏饮料",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(605499.SH)能量饮料龙头。2025年营收208.75亿(+31.80%)、归母净利44.15亿(+32.72%)，ROE 51.61%(+4.68pct)。每10股转3股派25元。总动销量破百亿瓶。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "605499.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "208.75亿元（同比+31.80%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "44.15亿元（同比+32.72%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "ROE",
+     "value": "51.61%（同比+4.68pct）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "分红方案",
+     "value": "每10股转3股派25元（含税）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "73419.93万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1994-06-30",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91440300192277214F",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "深圳市南山区桃源街道珠光北路142号众冠红花岭工业西区3栋1楼",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "林木勤",
+     "sources": [
+      "S-88CHA"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "东鹏饮料2025年年度报告",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=605499&id=12048019",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "东鹏饮料2025年净利润44.15亿元同比+32.72%拟10转3派25元",
+   "url": "https://wap.eastmoney.com/a/202603313690108397.html",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-dongpeng",
+   "title": "能量饮料营收208.75亿+31.80%——ROE 51.61%",
+   "text": "东鹏饮料2025年营收208.75亿(+31.80%)、归母净利44.15亿(+32.72%)，ROE 51.61%(+4.68pct)，每10股转3股派25元。总动销量破百亿瓶。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-dongpeng"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-31",
+   "title": "2025年年报披露",
+   "text": "东鹏饮料披露2025年年报：营收208.75亿(+31.80%)、归母净利44.15亿(+32.72%)，每10股转3股派25元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-dongpeng"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "208.75亿元",
+   "detail": "同比+31.80%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "44.15亿元",
+   "detail": "同比+32.72%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "ROE",
+   "value": "51.61%",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "东鹏饮料2025年营收208.75亿(+31.80%)、归母净利44.15亿(+32.72%)，ROE 51.61%。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-dongpeng"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国移动有限公司 资本网络调查",
+  "subtitle": "中证A50——通信运营商龙头，营收1.05万亿，全年股息5.27港元",
+  "root_id": "co-cmcc",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "中国移动(600941.SH/0941.HK)通信运营商龙头。2025年营收1.05万亿(+0.9%)、归母净利1370.95亿(-0.9%)。全年股息每股5.27港元(+3.5%)，分红超千亿。负责人陈忠岳。",
+  "core_ids": [
+   "co-cmcc"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cmcc",
+   "name": "中国移动有限公司",
+   "short_name": "中国移动",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600941.SH)+港交所(0941.HK)通信运营商龙头。2025年营收1.05万亿(+0.9%)、归母净利1370.95亿(-0.9%)。全年股息每股5.27港元(+3.5%)，分红超千亿。负责人陈忠岳。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600941.SH / 0941.HK",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "1.05万亿元（同比+0.9%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "1370.95亿元（同比-0.9%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "全年股息",
+     "value": "每股5.27港元（同比+3.5%）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "负责人",
+     "value": "陈忠岳",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "0.0",
+     "sources": [
+      "S-88CHA"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "中国移动2025年年度报告摘要",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600941&id=12022999",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "中国移动2025年营收1.05万亿、归母净利1370.95亿、分红超千亿",
+   "url": "https://news.qq.com/rain/a/20260327A04RIK00",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-cmcc",
+   "title": "通信运营商营收1.05万亿——全年股息5.27港元分红超千亿",
+   "text": "中国移动2025年营收1.05万亿(+0.9%)、归母净利1370.95亿(-0.9%)，全年股息每股5.27港元(+3.5%)，分红超千亿。负责人陈忠岳。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cmcc"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-27",
+   "title": "2025年年报披露",
+   "text": "中国移动披露2025年年报：营收1.05万亿(+0.9%)、归母净利1370.95亿(-0.9%)，全年股息5.27港元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-cmcc"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "1.05万亿元",
+   "detail": "同比+0.9%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "1370.95亿元",
+   "detail": "同比-0.9%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "全年股息",
+   "value": "每股5.27港元",
+   "detail": "同比+3.5%",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "中国移动2025年营收1.05万亿(+0.9%)、归母净利1370.95亿(-0.9%)，全年股息每股5.27港元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-cmcc"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

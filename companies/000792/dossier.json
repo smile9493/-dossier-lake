@@ -1,0 +1,201 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "青海盐湖工业股份有限公司 资本网络调查",
+  "subtitle": "中证A50——钾肥锂盐龙头，净利89.40亿+90.09%",
+  "root_id": "co-yanhu",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "盐湖股份(000792.SZ)钾肥+锂盐龙头。2025年营收189.9亿(+58.37%)、归母净利89.40亿(+90.09%)，每股净资产9.563。拟46.05亿现金收购五矿盐湖51%股权。负责人侯昭飞。",
+  "core_ids": [
+   "co-yanhu"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-yanhu",
+   "name": "青海盐湖工业股份有限公司",
+   "short_name": "盐湖股份",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000792.SZ)钾肥+锂盐龙头。2025年营收189.9亿(+58.37%)、归母净利89.40亿(+90.09%)，每股净资产9.563。拟46.05亿现金收购五矿盐湖51%股权。负责人侯昭飞。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000792.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "189.9亿元（同比+58.37%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "89.40亿元（同比+90.09%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "9.563元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "负责人",
+     "value": "侯昭飞",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "529157.2541万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1997-08-25",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91630000226593742J",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "青海省格尔木市黄河路28号",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "侯昭飞",
+     "sources": [
+      "S-88CHA"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "盐湖股份2025年年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=000792&id=12046427",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "盐湖股份2025年财务数据：营收189.9亿+58.37%、归母净利89.40亿+90.09%",
+   "url": "https://data.eastmoney.com/stockdata/000792.html",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-yanhu",
+   "title": "钾肥锂盐龙头净利89.40亿+90.09%——锂价回升",
+   "text": "盐湖股份2025年营收189.9亿(+58.37%)、归母净利89.40亿(+90.09%)，每股净资产9.563。拟46.05亿现金收购五矿盐湖51%股权深化盐湖产业整合。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-yanhu"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-31",
+   "title": "2025年年报披露",
+   "text": "盐湖股份披露2025年年报：营收189.9亿(+58.37%)、归母净利89.40亿(+90.09%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-yanhu"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "189.9亿元",
+   "detail": "同比+58.37%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "89.40亿元",
+   "detail": "同比+90.09%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "9.563元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "盐湖股份2025年营收189.9亿(+58.37%)、归母净利89.40亿(+90.09%)，每股净资产9.563元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-yanhu"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

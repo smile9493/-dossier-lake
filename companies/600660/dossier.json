@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "福耀玻璃工业集团股份有限公司 资本网络调查",
+  "subtitle": "中证A50——汽车玻璃全球龙头，营收457.87亿+16.65%",
+  "root_id": "co-fuyao",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "福耀玻璃(600660.SH/3606.HK)汽车玻璃全球龙头。2025年营收457.87亿(+16.65%)、利润总额111.62亿(+24.15%)，归母净利93.12亿（国际准则），每股净资产14.39。负责人曹晖。",
+  "core_ids": [
+   "co-fuyao"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-fuyao",
+   "name": "福耀玻璃工业集团股份有限公司",
+   "short_name": "福耀玻璃",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600660.SH)+港交所(3606.HK)汽车玻璃全球龙头。2025年营收457.87亿(+16.65%)、利润总额111.62亿(+24.15%)，归母净利93.12亿（国际准则），每股净资产14.39。负责人曹晖。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600660.SH / 3606.HK",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "457.87亿元（同比+16.65%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年利润总额",
+     "value": "111.62亿元（同比+24.15%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "93.12亿元（国际财务报告准则）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "14.39元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "负责人",
+     "value": "曹晖",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "注册资本",
+     "value": "260974.3532万",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "成立日期",
+     "value": "1992-06-21",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "91350100611300758B",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "注册地址",
+     "value": "福清市福耀工业村",
+     "sources": [
+      "S-88CHA"
+     ]
+    },
+    {
+     "label": "法定代表人",
+     "value": "曹晖",
+     "sources": [
+      "S-88CHA"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "福耀玻璃2025年年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600660&id=12000286",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "福耀玻璃2025年年报点评：营收457.87亿+16.65%、每股净资产14.39",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202603201820664676_1.pdf",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-88CHA",
+   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
+   "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-fuyao",
+   "title": "汽车玻璃全球龙头营收457.87亿+16.65%——利润总额111.62亿",
+   "text": "福耀玻璃2025年营收457.87亿(+16.65%)、利润总额111.62亿(+24.15%)，归母净利93.12亿（国际准则），每股净资产14.39。负责人曹晖。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-fuyao"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-17",
+   "title": "2025年年报披露",
+   "text": "福耀玻璃披露2025年年报：营收457.87亿(+16.65%)、利润总额111.62亿(+24.15%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-fuyao"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "457.87亿元",
+   "detail": "同比+16.65%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "93.12亿元",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股净资产",
+   "value": "14.39元",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "福耀玻璃2025年营收457.87亿(+16.65%)、利润总额111.62亿(+24.15%)，每股净资产14.39元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-fuyao"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

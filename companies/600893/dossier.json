@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国航发动力股份有限公司 资本网络调查",
+  "subtitle": "中证A50——航空发动机龙头，营收294.1亿+28.38%",
+  "root_id": "co-daedong",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "航发动力(600893.SH)航空发动机龙头。2025年营收294.1亿(+28.38%)、归母净利1.528亿(+41.55%)，每股净资产15.07，每10股派0.72元。中国航空发动机集团持12.21亿股为第一大股东(国有法人)。",
+  "core_ids": [
+   "co-daedong"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-daedong",
+   "name": "中国航发动力股份有限公司",
+   "short_name": "航发动力",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "上交所主板(600893.SH)航空发动机龙头。2025年营收294.1亿(+28.38%)、归母净利1.528亿(+41.55%)，每股净资产15.07，每10股派0.72元。中国航空发动机集团持12.21亿股为第一大股东(国有法人)。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "600893.SH（上交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "294.1亿元（同比+28.38%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "1.528亿元（同比+41.55%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股净资产",
+     "value": "15.07元",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "每股分红",
+     "value": "每10股派0.72元（含税）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "第一大股东",
+     "value": "中国航空发动机集团（国有法人，12.21亿股）",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "航发动力2025年年度报告",
+   "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600893&id=12056193",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "航发动力2025年财务数据：营收294.1亿+28.38%、归母净利1.528亿+41.55%",
+   "url": "https://data.eastmoney.com/stockdata/600893.html",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-daedong",
+   "title": "航空发动机营收294.1亿+28.38%——归母净利1.528亿+41.55%",
+   "text": "航发动力2025年营收294.1亿(+28.38%)、归母净利1.528亿(+41.55%)，每股净资产15.07，每10股派0.72元。中国航空发动机集团为第一大股东(国有法人)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-daedong"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-02",
+   "title": "2025年年报披露",
+   "text": "航发动力披露2025年年报：营收294.1亿(+28.38%)、归母净利1.528亿(+41.55%)，每10股派0.72元。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-daedong"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "294.1亿元",
+   "detail": "同比+28.38%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "1.528亿元",
+   "detail": "同比+41.55%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "每股分红",
+   "value": "每10股派0.72元",
+   "sources": [
+    "S001"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "航发动力2025年营收294.1亿(+28.38%)、归母净利1.528亿(+41.55%)，每10股派0.72元。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-daedong"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}

@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "华工科技产业股份有限公司 资本网络调查",
+  "subtitle": "中证A50——激光装备龙头，营收143.55亿，净利14.71亿",
+  "root_id": "co-hgtech",
+  "as_of": "2026-12-07",
+  "language": "zh",
+  "summary": "华工科技(000988.SZ)激光+传感器+光通信。2025年营收143.55亿(+22.59%)、归母净利14.71亿(+20.48%)。董事长兼总经理马新强。三大业务板块协同发力。",
+  "core_ids": [
+   "co-hgtech"
+  ],
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-hgtech",
+   "name": "华工科技产业股份有限公司",
+   "short_name": "华工科技",
+   "type": "company",
+   "status": "current",
+   "cluster": "core",
+   "importance": 5,
+   "summary": "深交所主板(000988.SZ)激光+传感器+光通信。2025年营收143.55亿(+22.59%)、归母净利14.71亿(+20.48%)。董事长兼总经理马新强。三大业务板块协同发力。",
+   "sources": [
+    "S001",
+    "S002"
+   ],
+   "fields": [
+    {
+     "label": "证券代码",
+     "value": "000988.SZ（深交所主板）",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "label": "2025年营收",
+     "value": "143.55亿元（同比+22.59%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "2025年归母净利",
+     "value": "14.71亿元（同比+20.48%）",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "label": "董事长兼总经理",
+     "value": "马新强",
+     "sources": [
+      "S001"
+     ]
+    }
+   ]
+  }
+ ],
+ "relationships": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "华工科技2025年年度报告",
+   "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=000988&id=12018524",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S002",
+   "title": "华工科技2025年年度报告摘要：营收143.55亿+22.59%、归母净利14.71亿+20.48%",
+   "url": "https://paper.cnstock.com/html/2026-03/26/content_2192100.htm",
+   "kind": "official",
+   "observed_at": "2026-12-07"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f-hgtech",
+   "title": "激光装备营收143.55亿+22.59%——三大板块协同",
+   "text": "华工科技2025年营收143.55亿(+22.59%)、归母净利14.71亿(+20.48%)。董事长兼总经理马新强。激光装备+敏感电子+光通信三大板块协同发力。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-hgtech"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-26",
+   "title": "2025年年报披露",
+   "text": "华工科技披露2025年年报：营收143.55亿(+22.59%)、归母净利14.71亿(+20.48%)。",
+   "sources": [
+    "S002"
+   ],
+   "entity_ids": [
+    "co-hgtech"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "label": "2025年营收",
+   "value": "143.55亿元",
+   "detail": "同比+22.59%",
+   "sources": [
+    "S002"
+   ]
+  },
+  {
+   "label": "2025年归母净利",
+   "value": "14.71亿元",
+   "detail": "同比+20.48%",
+   "sources": [
+    "S002"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "华工科技2025年营收143.55亿(+22.59%)、归母净利14.71亿(+20.48%)。",
+   "kind": "fact",
+   "entity_ids": [
+    "co-hgtech"
+   ],
+   "source_ids": [
+    "S002",
+    "S001"
+   ],
+   "locator": "见来源",
+   "published_at": null,
+   "effective_at": null,
+   "as_of": "2026-12-07",
+   "accessed_at": "2026-12-07",
+   "evidence": []
+  }
+ ],
+ "questions": [],
+ "sections": [],
+ "evidence_manifest": []
+}
