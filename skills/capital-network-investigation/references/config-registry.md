@@ -123,7 +123,7 @@ agent 取数**优先走这一个 MCP 入口**（`http://<host>:8790/mcp`，Beare
 | `sec_edgar` | 美股/中概：company / filings(20-F等) / facts(us-gaap 财报数值) | `call("sec_edgar",'{"tool":"facts","args_json":"{\"ticker\":\"BABA\",\"tag\":\"Revenues\"}"}')` |
 | `aqc` | **爱企查企业数据 MCP**（一手商业源）：工商/股东/对外投资、风险司法(失信/执行/限高)、知产(商标/专利/ICP/软著)、经营、高管 | `call("aqc",'{"server":"company","tool":"aqc_search_companies","args_json":"{\"keyword\":\"贵州茅台\"}"}')`；`server` ∈ company/risk/ipr/operation/executives/common，`tool`:工具体名或 `__list__` 列该 server 全部工具 |
 | `fengniao` | **风鸟 Riskbird 企业查询 REST**（`FN_API_KEY`）：模糊搜索→工商/股东/董监高/对外投资/变更/被执行/失信/限高/经营异常/严重违法/行政处罚 | `call("fengniao",'{"tool":"biz_fuzzy_search","args_json":"{\"key\":\"贵州茅台\"}"}')` 取 entid，再 `call("fengniao",'{"tool":"biz_executives","args_json":"{\"entid\":\"...\"}"}')`；维度 tool：`biz_basic_info/biz_shareholders/biz_executives/biz_investments/biz_changes/risk_executed/risk_dishonest/risk_limit_consumption/risk_abnormal_operation/risk_serious_illegal/risk_admin_penalty` |
-| `88cha` | **88查 sidecar**（compose 服务 `cha88`，无头 Chrome）：企业检索 + 企业卡片 + AI 概览；登录（微信扫码 `:8866/login/qr`）解锁更多 | `call("88cha",'{"q":"贵州茅台"}')`；登录态存 `data/88cha-profile`，未登录也能查基础信息 |
+| `88cha` | **88查 sidecar**（compose 服务 `cha88`，无头 Chrome）：企业检索 + 企业卡片 + AI 概览；登录（微信扫码 `:8866/login` 登录页）解锁更多 | `call("88cha",'{"q":"贵州茅台"}')`；登录态存 `data/88cha-profile`，未登录也能查基础信息 |
 | `fund` | 公募基金季报十大重仓（`search`→`holdings`） | `search{keyword}` 得 code/org_id → `holdings{code,org_id}` |
 | `tdx_query` | 通达信实时快照/K线/板块/选股（后缀码 600519.SH） | `call("tdx_query",'{"tool":"snapshot","args_json":"{\"stock_code\":\"600519.SH\"}"}')` |
 | `gupiao_query` | NAS 行情 API：历史K线/估值/北向/两融/行业 | `call("gupiao_query",'{"path":"engine/kline/SH600519","params_json":"{\"days\":60}"}')` |
