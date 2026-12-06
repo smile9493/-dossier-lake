@@ -68,6 +68,20 @@
      "sources": [
       "S-88CHA"
      ]
+    },
+    {
+     "label": "成立日期",
+     "value": "2000年（境外注册）",
+     "sources": [
+      "S-WEB2"
+     ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "境外注册公司，无统一社会信用代码",
+     "sources": [
+      "S-WEB2"
+     ]
     }
    ]
   }
@@ -92,6 +106,13 @@
    "id": "S-88CHA",
    "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
    "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-WEB2",
+   "title": "工商登记补强（WebSearch 天眼查/企查查/年报，2026-12-07）",
+   "url": "#source-WEB2-88CHA-MISS",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

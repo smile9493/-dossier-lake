@@ -98,6 +98,13 @@
      "sources": [
       "S-WEB"
      ]
+    },
+    {
+     "label": "统一社会信用代码",
+     "value": "9142000030019146XY",
+     "sources": [
+      "S-WEB2"
+     ]
     }
    ]
   },
@@ -172,6 +179,13 @@
    "id": "S-WEB",
    "title": "工商登记信息（WebSearch 公司简介/工商公告页交叉，2026-12-07）",
    "url": "#source-WEB-88CHA-MISS",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-WEB2",
+   "title": "工商登记补强（WebSearch 天眼查/企查查/年报，2026-12-07）",
+   "url": "#source-WEB2-88CHA-MISS",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }
