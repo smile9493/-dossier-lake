@@ -2,125 +2,87 @@
  "schema_version": 1,
  "meta": {
   "title": "国电电力 完整资本网络调查",
-  "subtitle": "资本网络穿透调查（广发电力ETF权重5.28%）",
-  "root_id": "co-gdpd",
-  "as_of": "2026-12-05",
+  "subtitle": "资本网络穿透调查（广发电力ETF前十大持仓）",
+  "root_id": "co-gdpower",
+  "as_of": "2026-12-04",
   "snapshot_at": "2026-12-04",
-  "summary": "国资委—国家能源集团直接50.68%(合计51.32%)单一股东绝对控股；国电电力是集团常规能源发电(火电+水电)唯一整合平台，与中国神华(69.97%)/龙源电力(58.71%)按电源类型分工；2026-08启动7项资产收购(在建1354万千瓦)兑现同业竞争承诺，证金5.03%+险资约7%+陆股通2.36%构成第二类资本力量。",
+  "summary": "国家能源集团直持50.68%的火水风光综合电力平台，实际控制人国务院国资委（穿透51.3286%）；证金5.03%+险资底仓，2017年国电神华合并后旗舰地位。",
   "core_ids": [
-   "co-gdpd",
+   "co-gdpower",
    "gov-sasac",
-   "co-nei"
+   "co-china-energy"
   ],
   "language": "zh-CN",
   "navigation": []
  },
  "entities": [
   {
-   "id": "co-gdpd",
+   "id": "co-gdpower",
    "name": "国电电力发展股份有限公司",
    "type": "company",
    "status": "current",
    "cluster": "root",
    "importance": "5",
-   "summary": "国家能源集团常规能源发电(火电+水电)唯一整合平台(600795.SH)",
+   "summary": "国家能源集团旗下火电+水电综合电力平台(600795.SH)",
    "aliases": [],
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "fields": [],
    "facts": [],
    "short_name": "国电电力"
   },
   {
-   "id": "gov-sasac",
-   "name": "国务院国有资产监督管理委员会",
-   "type": "investor",
-   "status": "current",
-   "cluster": "gd-sh",
-   "importance": "5",
-   "summary": "最终控制人",
-   "aliases": [],
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "fields": [],
-   "facts": [],
-   "short_name": "国务院国资委"
-  },
-  {
-   "id": "co-nei",
+   "id": "co-china-energy",
    "name": "国家能源投资集团有限责任公司",
    "type": "investor",
    "status": "current",
-   "cluster": "gd-sh",
+   "cluster": "gdpower-sh",
    "importance": "5",
-   "summary": "控股股东直接50.68%+间接0.64%=51.32%绝对控股",
+   "summary": "直接持国电电力50.68%，控股股东，世界最大煤炭电力央企",
    "aliases": [],
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "fields": [],
    "facts": [],
    "short_name": "国家能源集团"
   },
   {
-   "id": "co-nei-cap",
-   "name": "国家能源集团资本控股有限公司",
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
    "type": "investor",
    "status": "current",
-   "cluster": "gd-sh",
-   "importance": "3",
-   "summary": "集团全资平台持0.64%，一致行动人",
+   "cluster": "gdpower-sh",
+   "importance": "5",
+   "summary": "国家能源集团控股股东及实控人，中国国电与神华集团2017年合并而成",
    "aliases": [],
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "fields": [],
    "facts": [],
-   "short_name": "集团资本控股"
+   "short_name": "国务院国资委"
   },
   {
-   "id": "co-csf",
+   "id": "co-sfc",
    "name": "中国证券金融股份有限公司",
    "type": "investor",
    "status": "current",
-   "cluster": "gd-sh",
-   "importance": "3",
-   "summary": "国家队战略持股5.03%",
+   "cluster": "gdpower-sh",
+   "importance": "4",
+   "summary": "持国电电力5.03%，第二大股东",
    "aliases": [],
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "fields": [],
    "facts": [],
@@ -131,18 +93,14 @@
    "name": "中国人寿保险股份有限公司",
    "type": "investor",
    "status": "current",
-   "cluster": "gd-sh",
+   "cluster": "gdpower-sh",
    "importance": "3",
-   "summary": "传统险持3.52%，2026Q3减持1919万股",
+   "summary": "传统普通保险产品持国电电力3.52%",
    "aliases": [],
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "fields": [],
    "facts": [],
@@ -153,725 +111,146 @@
    "name": "香港中央结算有限公司",
    "type": "investor",
    "status": "current",
-   "cluster": "gd-sh",
+   "cluster": "gdpower-sh",
    "importance": "3",
-   "summary": "陆股通持2.36%，2026Q3增持6510万股",
+   "summary": "陆股通持国电电力2.36%",
    "aliases": [],
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "fields": [],
    "facts": [],
    "short_name": "港结算"
   },
   {
-   "id": "co-ruizhong",
+   "id": "co-ruiZhong",
    "name": "瑞众人寿保险有限责任公司",
    "type": "investor",
    "status": "current",
-   "cluster": "gd-sh",
+   "cluster": "gdpower-sh",
    "importance": "2",
-   "summary": "自有资金1.37%+万能0.57%，承接原华夏人寿保单",
+   "summary": "自有资金1.37%+万能产品0.57%，合计约1.94%",
    "aliases": [],
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "fields": [],
    "facts": [],
    "short_name": "瑞众人寿"
   },
   {
-   "id": "co-shanghai-elec",
+   "id": "co-sh-electric",
    "name": "上海电气控股集团有限公司",
-   "type": "investor",
+   "type": "institution",
    "status": "current",
-   "cluster": "gd-sh",
-   "importance": "2",
-   "summary": "国有法人持1.10%",
+   "cluster": "gdpower-inv",
+   "importance": "3",
+   "summary": "持国电电力1.10%，上海国资装备央企",
    "aliases": [],
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "fields": [],
    "facts": [],
    "short_name": "上海电气控股"
   },
   {
-   "id": "co-xinhua",
+   "id": "co-newchina",
    "name": "新华人寿保险股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "gdpower-inv",
+   "importance": "2",
+   "summary": "传统产品0.97%+团体分红0.61%",
+   "aliases": [],
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "新华人寿"
+  },
+  {
+   "id": "co-energy-cap",
+   "name": "国家能源集团资本控股有限公司",
    "type": "investor",
    "status": "current",
-   "cluster": "gd-sh",
+   "cluster": "gdpower-sh",
    "importance": "2",
-   "summary": "传统险0.97%+团体分红0.61%",
+   "summary": "持国电电力0.64%，集团金融板块",
    "aliases": [],
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "fields": [],
    "facts": [],
-   "short_name": "新华保险"
-  },
-  {
-   "id": "co-shenhua",
-   "name": "中国神华能源股份有限公司",
-   "type": "institution",
-   "status": "current",
-   "cluster": "gd-sib",
-   "importance": "4",
-   "summary": "601088.SH，集团A+H旗舰69.97%，煤电路港航化一体化，燃料端协同",
-   "aliases": [],
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "fields": [],
-   "facts": [],
-   "short_name": "中国神华"
-  },
-  {
-   "id": "co-longyuan",
-   "name": "龙源电力集团股份有限公司",
-   "type": "institution",
-   "status": "current",
-   "cluster": "gd-sib",
-   "importance": "3",
-   "summary": "001289.SZ，集团新能源(风电)整合平台58.71%",
-   "aliases": [],
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "fields": [],
-   "facts": [],
-   "short_name": "龙源电力"
-  },
-  {
-   "id": "co-changyuan",
-   "name": "国家能源集团长源电力股份有限公司",
-   "type": "institution",
-   "status": "current",
-   "cluster": "gd-sib",
-   "importance": "2",
-   "summary": "000966.SZ，湖北区域常规能源平台59.62%",
-   "aliases": [],
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "fields": [],
-   "facts": [],
-   "short_name": "长源电力"
-  },
-  {
-   "id": "co-daduhe",
-   "name": "国能大渡河流域水电开发有限公司",
-   "type": "institution",
-   "status": "current",
-   "cluster": "gd-sub",
-   "importance": "3",
-   "summary": "国电电力控股子公司，承接金沙江奔子栏/旭龙水电收购",
-   "aliases": [],
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "fields": [],
-   "facts": [],
-   "short_name": "大渡河公司"
-  },
-  {
-   "id": "co-asset7",
-   "name": "国能湖北松滋抽蓄/安徽能源/衡水热电/开远发电/德令哈煤电等7项资产",
-   "type": "institution",
-   "status": "current",
-   "cluster": "gd-sub",
-   "importance": "3",
-   "summary": "2026-08启动收购，在运32万千瓦+在建1354万千瓦",
-   "aliases": [],
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "fields": [],
-   "facts": [],
-   "short_name": "7项收购标的"
-  },
-  {
-   "id": "p-person-600795-huwensen",
-   "name": "胡文森",
-   "role": "董事长、董事、法定代表人",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "董事长、董事、法定代表人、党委书记；董事会战略与ESG管理委员会主任委员",
-     "sources": [
-      "S-PERSON-600795-KUAICHA",
-      "S-PERSON-600795-WEB"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2026-11-26 起（第八届董事会，快查未给届满日）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA",
-      "S-PERSON-600795-WEB"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "税前薪酬(报告期)",
-     "value": "未取得：快查 annual_salary 字段为空",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "学历/出生年",
-     "value": "工学博士，正高级工程师；1968年7月生",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-11-26",
-     "title": "董事长（现任）",
-     "text": "公开履历：历任石嘴山发电厂总工程师/副厂长/厂长、国电荆门热电厂厂长、国电华中分公司总工程师、国电西北分公司副总经理、国电陕西电力党组书记/副总经理、国电甘肃电力总经理、国家能源集团办公厅副主任、国电新能源技术研究院院长/董事长、国家能源集团职工董事/工会常务副主席/总法律顾问/首席合规官、企业管理与法律事务部主任；现任国电电力董事长、党委书记、法定代表人。2026-11-26临时股东会选举其为董事并由董事会选举为董事长。",
-     "sources": [
-      "S-PERSON-600795-KUAICHA",
-      "S-PERSON-600795-WEB"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-WEB"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "董事长、董事、法定代表人；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-600795-zhaoshibin",
-   "name": "赵世斌",
-   "role": "董事、总经理、党委副书记",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "董事、总经理、党委副书记；2025年12月起曾代行董事长、法定代表人职责",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2024-10-11 起（快查未给届满日）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "税前薪酬(报告期)",
-     "value": "1296000.0人民币元（快查转录年报口径）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA",
-      "S-PERSON-600795-CNINFO"
-     ]
-    },
-    {
-     "label": "学历/出生年",
-     "value": "正高级工程师；1969年9月生",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2024-10-30",
-     "title": "董事、总经理（现任）",
-     "text": "公开履历：历任电力部计划司统计处副主任科员、国家电网总经理工作部秘书处副处长、中国神华国华电力分公司副总经理/纪委书记/工会主席、神华（福建）能源董事/总经理、神皖能源党委书记/董事长；现任国电电力董事、总经理、党委副书记，2025年12月起曾代行董事长、法定代表人职责。",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-CNINFO"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "董事、总经理、党委副书记；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-600795-liuyan",
-   "name": "刘焱",
-   "role": "董事、一级业务总监",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "董事、一级业务总监（董事会）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2020-02-11 起（快查未给届满日）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "税前薪酬(报告期)",
-     "value": "1332000.0人民币元（快查转录年报口径）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA",
-      "S-PERSON-600795-CNINFO"
-     ]
-    },
-    {
-     "label": "学历/出生年",
-     "value": "硕士，高级经济师；1965年9月生",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2021-06-30",
-     "title": "董事、一级业务总监（现任）",
-     "text": "公开履历：历任国家电力公司人事劳动局领导班子建设处副处长、人事与董事管理部干部一处副处长、电网建设分公司人力资源处处长、国电集团人力资源部副主任、国电财务公司党组书记/副总经理、国电资本控股党组书记/副总经理；现任国电电力一级业务总监、董事。",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-CNINFO"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "董事、一级业务总监；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-600795-liuchunfeng",
-   "name": "刘春峰",
-   "role": "董事会秘书、总会计师、副总经理",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "党委委员、副总经理、总会计师、董事会秘书（高管）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2023-07-13 起（快查未给届满日）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "税前薪酬(报告期)",
-     "value": "1353600.0人民币元（快查转录年报口径）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA",
-      "S-PERSON-600795-CNINFO"
-     ]
-    },
-    {
-     "label": "学历/出生年",
-     "value": "高级会计师；1972年1月生",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2024-06-29",
-     "title": "副总经理、总会计师、董事会秘书（现任）",
-     "text": "公开履历：历任三河电厂总会计师、绥中电厂副总经理/总会计师、国华电力财务产权部经理、神华煤制油化工副总经理/财务总监、国家能源集团财务共享中心主任、金融产业运营管理中心副主任、国家能源集团财务公司党委书记/董事长；现任国电电力党委委员、副总经理、总会计师、董事会秘书。",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-CNINFO"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "董事会秘书、总会计师、副总经理；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-600795-zhujiangtao",
-   "name": "朱江涛",
-   "role": "副总经理",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "党委委员、副总经理（高管）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2022-08-19 起（快查未给届满日）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "税前薪酬(报告期)",
-     "value": "1371600.0人民币元（快查转录年报口径）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA",
-      "S-PERSON-600795-CNINFO"
-     ]
-    },
-    {
-     "label": "学历/出生年",
-     "value": "高级工程师；1968年10月生",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2022-08-23",
-     "title": "副总经理（现任）",
-     "text": "公开履历：历任浙江国华浙能发电B厂副厂长/总工程师、神华国华舟山发电董事长/总经理、浙江国华余姚燃气发电董事长、神华国华电力分公司战略发展部总经理、国家能源集团对美合作办公室副主任、电力营销中心副总经理；现任国电电力党委委员、副总经理。",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-CNINFO"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "副总经理；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-600795-chaishouping",
-   "name": "柴守平",
-   "role": "独立董事",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "独立董事（董事会），已退休",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2026-01-27 起（快查未给届满日）",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未取得：快查 held_ratio 字段为空，不据此认定无持股",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "税前薪酬(报告期)",
-     "value": "未取得：快查 annual_salary 字段为空",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "学历/出生年",
-     "value": "正高级会计师；1962年11月生",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-01-28",
-     "title": "独立董事（现任）",
-     "text": "公开履历：历任中国石油财务部副总经理/总经理、昆仑金融租赁监事会主席、中油勘探开发副总经理兼财务总监、中石油国际投资财务总监、中石油财务总监兼董事会秘书、中油财务副董事长、国家石油天然气管网集团董事；2026年1月起任国电电力独立董事。",
-     "sources": [
-      "S-PERSON-600795-KUAICHA"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600795-KUAICHA"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "独立董事；个人维度来自公开披露/官方登记。"
+   "short_name": "能源资本"
   }
  ],
  "relationships": [
   {
-   "id": "r-gd-1",
-   "from": "gov-sasac",
-   "to": "co-nei",
+   "id": "r-gdp-1",
+   "from": "co-china-energy",
+   "to": "co-gdpower",
    "type": "ownership",
-   "label": "国资委最终控制国家能源集团",
+   "label": "国家能源集团直接持国电电力50.68%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "percent": 100.0
-  },
-  {
-   "id": "r-gd-2",
-   "from": "co-nei",
-   "to": "co-gdpd",
-   "type": "ownership",
-   "label": "国家能源集团直接持50.68%",
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "percent": 50.68
   },
   {
-   "id": "r-gd-3",
-   "from": "co-nei",
-   "to": "co-nei-cap",
+   "id": "r-gdp-2",
+   "from": "gov-sasac",
+   "to": "co-china-energy",
    "type": "ownership",
-   "label": "集团控股资本控股公司",
+   "label": "国资委持国家能源集团（2017年由国电集团与神华集团合并设立）",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "percent": 100.0
   },
   {
-   "id": "r-gd-4",
-   "from": "co-nei-cap",
-   "to": "co-gdpd",
+   "id": "r-gdp-3",
+   "from": "gov-sasac",
+   "to": "co-gdpower",
    "type": "ownership",
-   "label": "资本控股持0.64%",
+   "label": "国资委为国电电力实际控制人（总持股51.3286%）",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
-   "percent": 0.64
+   "percent": 51.3286,
+   "detail": "企查查穿透口径"
   },
   {
-   "id": "r-gd-5",
-   "from": "co-nei",
-   "to": "co-gdpd",
-   "type": "ownership",
-   "label": "直接+间接合计51.32%绝对控股",
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "percent": 51.32
-  },
-  {
-   "id": "r-gd-6",
-   "from": "co-csf",
-   "to": "co-gdpd",
+   "id": "r-gdp-4",
+   "from": "co-sfc",
+   "to": "co-gdpower",
    "type": "ownership",
    "label": "证金公司持5.03%",
    "date": "2026-12-04",
@@ -879,337 +258,112 @@
    "nature": "capital",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "percent": 5.03
   },
   {
-   "id": "r-gd-7",
+   "id": "r-gdp-5",
    "from": "co-china-life",
-   "to": "co-gdpd",
+   "to": "co-gdpower",
    "type": "ownership",
-   "label": "中国人寿传统险持3.52%",
+   "label": "中国人寿持3.52%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "percent": 3.52
   },
   {
-   "id": "r-gd-8",
+   "id": "r-gdp-6",
    "from": "co-hkscc",
-   "to": "co-gdpd",
+   "to": "co-gdpower",
    "type": "ownership",
-   "label": "陆股通持2.36%（Q3增6510万股）",
+   "label": "港结算(陆股通)持2.36%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "percent": 2.36
   },
   {
-   "id": "r-gd-9",
-   "from": "co-ruizhong",
-   "to": "co-gdpd",
+   "id": "r-gdp-7",
+   "from": "co-ruiZhong",
+   "to": "co-gdpower",
    "type": "ownership",
-   "label": "瑞众人寿合计约1.94%",
+   "label": "瑞众人寿合计持约1.94%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "percent": 1.94
   },
   {
-   "id": "r-gd-10",
-   "from": "co-shanghai-elec",
-   "to": "co-gdpd",
-   "type": "ownership",
+   "id": "r-gdp-8",
+   "from": "co-sh-electric",
+   "to": "co-gdpower",
+   "type": "investment",
    "label": "上海电气控股持1.10%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "percent": 1.1
   },
   {
-   "id": "r-gd-11",
-   "from": "co-xinhua",
-   "to": "co-gdpd",
-   "type": "ownership",
-   "label": "新华保险合计约1.58%",
+   "id": "r-gdp-9",
+   "from": "co-newchina",
+   "to": "co-gdpower",
+   "type": "investment",
+   "label": "新华人寿合计持约1.58%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "percent": 1.58
   },
   {
-   "id": "r-gd-12",
-   "from": "co-nei",
-   "to": "co-shenhua",
-   "type": "investment",
-   "label": "集团持中国神华69.97%",
+   "id": "r-gdp-10",
+   "from": "co-energy-cap",
+   "to": "co-gdpower",
+   "type": "ownership",
+   "label": "能源资本控股持0.64%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
-   "percent": 69.97
-  },
-  {
-   "id": "r-gd-13",
-   "from": "co-nei",
-   "to": "co-longyuan",
-   "type": "investment",
-   "label": "集团持龙源电力58.71%",
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "percent": 58.71
-  },
-  {
-   "id": "r-gd-14",
-   "from": "co-nei",
-   "to": "co-changyuan",
-   "type": "investment",
-   "label": "集团持长源电力59.62%",
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "percent": 59.62
-  },
-  {
-   "id": "r-gd-15",
-   "from": "co-gdpd",
-   "to": "co-daduhe",
-   "type": "investment",
-   "label": "控股大渡河公司",
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "percent": 100.0
-  },
-  {
-   "id": "r-gd-16",
-   "from": "co-nei",
-   "to": "co-asset7",
-   "type": "investment",
-   "label": "集团7项常规能源资产待注入(关联交易)",
-   "date": "2026-08-19",
-   "status": "current",
-   "nature": "business",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "percent": 100.0
-  },
-  {
-   "id": "r-gd-17",
-   "from": "co-daduhe",
-   "to": "co-asset7",
-   "type": "investment",
-   "label": "大渡河公司收购金沙江奔子栏/旭龙水电51%",
-   "date": "2026-08-19",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "percent": 51.0
-  },
-  {
-   "id": "r-gd-18",
-   "from": "co-shenhua",
-   "to": "co-gdpd",
-   "type": "partnership",
-   "label": "2017年火电合资：国电电力控股，神华火电资产292.74亿",
-   "date": "2017-01-01",
-   "status": "current",
-   "nature": "business",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "percent": 100.0
-  },
-  {
-   "id": "r-person-600795-p-person-600795-huwensen",
-   "from": "p-person-600795-huwensen",
-   "to": "co-gdpd",
-   "type": "employment",
-   "label": "胡文森·董事长、董事、法定代表人",
-   "text": "胡文森任co-gdpd董事长、董事、法定代表人（公开披露/官方登记）。 任期口径：2026-11-26 起（第八届董事会，快查未给届满日）。",
-   "date": "2026-11-26",
-   "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-WEB"
-   ]
-  },
-  {
-   "id": "r-person-600795-p-person-600795-zhaoshibin",
-   "from": "p-person-600795-zhaoshibin",
-   "to": "co-gdpd",
-   "type": "employment",
-   "label": "赵世斌·董事、总经理、党委副书记",
-   "text": "赵世斌任co-gdpd董事、总经理、党委副书记（公开披露/官方登记）。 任期口径：2024-10-11 起（快查未给届满日）。",
-   "date": "2024-10-11",
-   "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-CNINFO"
-   ]
-  },
-  {
-   "id": "r-person-600795-p-person-600795-liuyan",
-   "from": "p-person-600795-liuyan",
-   "to": "co-gdpd",
-   "type": "employment",
-   "label": "刘焱·董事、一级业务总监",
-   "text": "刘焱任co-gdpd董事、一级业务总监（公开披露/官方登记）。 任期口径：2020-02-11 起（快查未给届满日）。",
-   "date": "2020-02-11",
-   "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-CNINFO"
-   ]
-  },
-  {
-   "id": "r-person-600795-p-person-600795-liuchunfeng",
-   "from": "p-person-600795-liuchunfeng",
-   "to": "co-gdpd",
-   "type": "employment",
-   "label": "刘春峰·董事会秘书、总会计师、副总经理",
-   "text": "刘春峰任co-gdpd董事会秘书、总会计师、副总经理（公开披露/官方登记）。 任期口径：2023-07-13 起（快查未给届满日）。",
-   "date": "2023-07-13",
-   "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-CNINFO"
-   ]
-  },
-  {
-   "id": "r-person-600795-p-person-600795-zhujiangtao",
-   "from": "p-person-600795-zhujiangtao",
-   "to": "co-gdpd",
-   "type": "employment",
-   "label": "朱江涛·副总经理",
-   "text": "朱江涛任co-gdpd副总经理（公开披露/官方登记）。 任期口径：2022-08-19 起（快查未给届满日）。",
-   "date": "2022-08-19",
-   "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-CNINFO"
-   ]
-  },
-  {
-   "id": "r-person-600795-p-person-600795-chaishouping",
-   "from": "p-person-600795-chaishouping",
-   "to": "co-gdpd",
-   "type": "employment",
-   "label": "柴守平·独立董事",
-   "text": "柴守平任co-gdpd独立董事（公开披露/官方登记）。 任期口径：2026-01-27 起（快查未给届满日）。",
-   "date": "2026-01-27",
-   "sources": [
-    "S-PERSON-600795-KUAICHA"
-   ]
+   "percent": 0.64
   }
  ],
  "sources": [
   {
    "id": "S-600795-MARKET",
-   "title": "本地行情库 market.duckdb：国电电力 年度收盘价/PE/PB/股息率 + 流动性",
+   "title": "本地行情库 market.duckdb：国电电力 年度收盘价/PE/PB/股息率",
    "url": "#source-MARKET",
    "kind": "analysis",
    "observed_at": "2026-12-04",
@@ -1217,256 +371,54 @@
    "locator": "daily_bars + valuation_daily"
   },
   {
-   "id": "S-600795-H1",
-   "title": "国电电力2026年半年度报告（最终控制方/子公司/联营企业）",
-   "url": "https://file.finance.qq.com/finance/hs/pdf/2026/08/18/1225477101.PDF",
+   "id": "S-600795-CNINFO-Q3",
+   "title": "国电电力2026年三季度报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623604.PDF",
    "kind": "official",
-   "observed_at": "2026-12-04",
-   "publisher": "国电电力",
-   "locator": "第八节 财务报告"
-  },
-  {
-   "id": "S-600795-ACQ",
-   "title": "关于启动收购控股股东部分资产的公告",
-   "url": "https://paper.cnstock.com/html/2026-08/20/content_2256748.htm",
-   "kind": "official",
-   "observed_at": "2026-12-04",
-   "publisher": "国电电力",
-   "locator": "临2026-20"
-  },
-  {
-   "id": "S-600795-NEWS",
-   "title": "国电电力拟收购国家能源集团资产（中国基金报）",
-   "url": "https://www.163.com/dy/article/L4NR4JAI0530NLC9.html",
-   "kind": "media",
-   "observed_at": "2026-12-04",
-   "publisher": "中国基金报",
-   "locator": "2026-08-19"
-  },
-  {
-   "id": "S-600795-SHENHUA",
-   "title": "中国神华2024年报（集团持股各上市平台）",
-   "url": "https://file.finance.qq.com/finance/hs/pdf/2025/03/22/1222870380.PDF",
-   "kind": "official",
-   "observed_at": "2026-12-04",
-   "publisher": "中国神华",
-   "locator": "控股股东/实控人"
-  },
-  {
-   "id": "S-600795-MERGE",
-   "title": "神华国电合并：国电系上市公司变更实控人",
-   "url": "https://www.cs.com.cn/ssgs/zt2017/20150325_73075/01/201711/t20171121_5581981.html",
-   "kind": "media",
-   "observed_at": "2026-12-04",
-   "publisher": "中证网",
-   "locator": "2017-11"
-  },
-  {
-   "id": "S-600795-CHAIR",
-   "title": "国家能源集团两家旗舰上市公司同日换帅",
-   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261127232056a71255e7&s=b",
-   "kind": "media",
-   "observed_at": "2026-12-04",
-   "publisher": "能源情报",
-   "locator": "2026-11-26"
+   "observed_at": "2026-12-08",
+   "publisher": "巨潮资讯·三季报原文",
+   "locator": "前十大股东表"
   },
   {
    "id": "S-600795-QCC",
-   "title": "企查查工商库交叉验证（get_shareholder_info/get_actual_controller，T+0官方登记口径）",
-   "url": "https://www.qcc.com/",
-   "kind": "registry",
-   "publisher": "企查查",
-   "published_at": "2026-12-04",
-   "observed_at": "2026-12-04",
-   "excerpt": "官方登记数据库实测：一层股东与实控人穿透终值，与档案披露口径逐值比对。",
-   "locator": ""
-  },
-  {
-   "id": "S-PERSON-600795-KUAICHA",
-   "title": "快查上市企业董监高信息（职务/任职起止/履历/薪酬/持股，公告日期2026-11-27等）",
-   "url": "#source-PERSON-600795-KUAICHA",
-   "kind": "registry",
-   "observed_at": "2026-12-05"
-  },
-  {
-   "id": "S-PERSON-600795-CNINFO",
-   "title": "巨潮资讯：国电电力年度报告/临时公告（董监高报酬与董事长选举法定披露载体）",
-   "url": "#source-PERSON-600795-CNINFO",
+   "title": "企查查工商库：国电电力发展股份有限公司实际控制人",
+   "url": "#source-QCC",
    "kind": "official",
-   "observed_at": "2026-12-05"
-  },
-  {
-   "id": "S-PERSON-600795-WEB",
-   "title": "权威媒体/公司公告：胡文森2026-11-26当选国电电力董事长（上证报/澎湃/新浪财经等）",
-   "url": "#source-PERSON-600795-WEB",
-   "kind": "media",
-   "observed_at": "2026-12-05"
+   "observed_at": "2026-12-08",
+   "publisher": "企查查",
+   "locator": "实控人穿透"
   }
  ],
  "assets": [],
  "findings": [
   {
-   "id": "f-gd-ctrl",
-   "title": "国资委—国家能源集团直接50.68%(合计51.32%)单一股东绝对控股",
-   "text": "国家能源集团直接持90.39亿股50.68%，加全资资本控股0.64%合计51.32%(年报口径)；全部无限售无质押冻结。2017年国电集团与神华集团联合重组后控股股东由国电集团变更为国家能源集团，实控人始终为国务院国资委。",
+   "id": "f-gdp-ctrl",
+   "title": "国家能源集团绝对控股",
+   "text": "国家能源集团直持50.68%（9,038,709,571股），为2017年国电集团+神华集团合并后的旗舰上市平台；企查查实控人穿透国资委总持股51.3286%。",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "entity_ids": [
-    "co-gdpd",
-    "gov-sasac",
-    "co-nei"
-   ]
-  },
-  {
-   "id": "f-gd-platform",
-   "title": "国家能源集团上市平台矩阵：国电电力是常规能源(火电+水电)唯一整合平台",
-   "text": "集团按电源类型垂直分工：国电电力(火电+水电)、中国神华69.97%(煤电路港航化A+H旗舰)、龙源电力58.71%(风电)、长源电力59.62%(湖北区域平台，豁免注入)、龙源技术41.78%、英力特51.18%。2018年出具避免同业竞争承诺函，新增常规能源业务由国电电力整合并授予优先选择权。",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "entity_ids": [
-    "co-gdpd",
-    "co-shenhua",
-    "co-longyuan"
-   ]
-  },
-  {
-   "id": "f-gd-asset",
-   "title": "2026-08启动7项资产收购（关联交易）：在运32万千瓦+在建1354万千瓦",
-   "text": "现金收购松滋抽蓄67%/安徽能源100%/衡水热电65%/开远发电100%/德令哈煤电100%，大渡河公司收购金沙江奔子栏51%/旭龙水电51%；以在建拟建为主，首次启用集团→平台单向注入通道。标的资产总额占比<5%、营收占比<1%，不构成重大资产重组。",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "entity_ids": [
-    "co-asset7",
-    "co-daduhe",
-    "co-nei"
-   ]
-  },
-  {
-   "id": "f-gd-holder",
-   "title": "国家队+险资+外资约14%：证金5.03%+险资约6.5%+陆股通2.36%",
-   "text": "证金5.03%战略持股，中国人寿3.52%+瑞众1.94%+新华1.58%险资合计约7%，陆股通Q3增持6510万股至2.36%。股东户数单季-23.67%至33.63万户，自由流通盘不足35%。",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "entity_ids": [
-    "co-csf",
-    "co-china-life",
-    "co-hkscc"
-   ]
-  },
-  {
-   "id": "f-gd-fin",
-   "title": "煤电一体化闭环：燃料端受益中国神华煤炭与2408公里自有铁路",
-   "text": "国电电力煤电为主，燃料端直接受益同集团中国神华的煤炭供应与运输网络(自有铁路2408公里+3个煤炭码头)，构成集团内煤电一体化闭环，相对外购煤同行具结构性差异。2026前三季营收1243.55亿(-0.68%)、归母净利39.61亿(-41.55%)，电价下行叠加燃料成本上升。",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "entity_ids": [
-    "co-shenhua",
-    "co-gdpd"
-   ]
-  },
-  {
-   "id": "f-qcc-600795-xverify",
-   "title": "企查查工商库交叉验证一致",
-   "text": "企查查工商库逐值精确一致：国家能源集团50.68%、证金5.03%；合计51.32%=50.68+资本控股0.64复核成立。国资委受益终值51.3286%（国资委→国家能源集团穿透），与'直接50.68%、合计51.32%绝对控股'链条一致。",
-   "sources": [
+    "S-600795-CNINFO-Q3",
     "S-600795-QCC"
    ],
    "entity_ids": [
-    "co-gdpd"
+    "co-gdpower",
+    "gov-sasac",
+    "co-china-energy"
    ]
   },
   {
-   "id": "f-person-600795-1",
-   "title": "董事长胡文森任职双源一致",
-   "text": "快查董监高表记胡文森2026-11-26起任董事长、法定代表人；多家权威媒体与公司公告载2026-11-26国电电力2026年第二次临时股东会选举其为董事、董事会选举其为董事长并任战略与ESG管理委员会主任委员。两源一致。",
+   "id": "f-gdp-holder",
+   "title": "股东户数33.63万户，证金+险资为压舱石",
+   "text": "证金公司5.03%为第二大股东，中国人寿3.52%、瑞众人寿约1.94%、新华人寿约1.58%构成险资底仓；上海电气控股1.10%为产业股东。前十大合计约67.67%。",
    "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-WEB"
+    "S-600795-MARKET",
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "entity_ids": [
-    "p-person-600795-huwensen"
-   ],
-   "confidence": "high"
-  },
-  {
-   "id": "f-person-600795-2",
-   "title": "薪酬单源转录、持股未取得",
-   "text": "赵世斌1296000元、刘焱1332000元、刘春峰1353600元、朱江涛1371600元等薪酬为快查转录年报口径，巨潮核到公告载体但未逐项开PDF；六人held_ratio均为空，直接持股未取得。均标candidate。",
-   "sources": [
-    "S-PERSON-600795-KUAICHA",
-    "S-PERSON-600795-CNINFO"
-   ],
-   "entity_ids": [
-    "p-person-600795-zhaoshibin",
-    "p-person-600795-liuyan",
-    "p-person-600795-liuchunfeng",
-    "p-person-600795-zhujiangtao"
-   ],
-   "confidence": "candidate"
-  },
-  {
-   "id": "f-person-600795-3",
-   "title": "个人风险维度缺口",
-   "text": "爱企查个人风险接口额度不足，六人风险维度均未取得（非无记录），标candidate；企查查get_key_personnel本轮积分余额不足，名单改用快查。",
-   "sources": [
-    "S-PERSON-600795-KUAICHA"
-   ],
-   "entity_ids": [
-    "p-person-600795-huwensen",
-    "p-person-600795-zhaoshibin",
-    "p-person-600795-liuyan",
-    "p-person-600795-liuchunfeng",
-    "p-person-600795-zhujiangtao",
-    "p-person-600795-chaishouping"
-   ],
-   "confidence": "candidate"
-  },
-  {
-   "id": "f-person-privacy-600795",
-   "title": "隐私边界声明",
-   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
-   "sources": [
-    "S-PERSON-600795-KUAICHA"
-   ],
-   "entity_ids": [
-    "co-gdpd"
-   ],
-   "confidence": "high"
+    "co-sfc",
+    "co-china-life"
+   ]
   }
  ],
  "sections": [],
@@ -1474,124 +426,30 @@
  "archives": [],
  "timeline": [
   {
-   "date": "1997-03-18",
-   "title": "国电电力上交所主板上市",
-   "text": "",
+   "date": "2017-08",
+   "title": "神华集团与国电集团合并组建国家能源集团",
+   "text": "国电电力成为新集团旗下核心上市平台。",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "entity_ids": [
-    "co-gdpd"
+    "co-china-energy"
    ]
   },
   {
-   "date": "2017-08-28",
-   "title": "国电集团与神华集团联合重组为国家能源集团",
-   "text": "神华集团更名并吸收合并国电集团，控股股东变更国家能源集团，实控人仍国资委。",
+   "date": "2026-09-30",
+   "title": "2026年三季报披露前十大股东",
+   "text": "国家能源集团50.68%稳居第一；证金5.03%第二。",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ],
    "entity_ids": [
-    "co-nei",
-    "gov-sasac"
-   ]
-  },
-  {
-   "date": "2017-01-01",
-   "title": "火电资产重组：国电电力以373.73亿与中国神华292.74亿火电资产组合资公司",
-   "text": "国电电力控股。",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "entity_ids": [
-    "co-shenhua"
-   ]
-  },
-  {
-   "date": "2018-03-01",
-   "title": "集团出具避免同业竞争承诺函（临2018-12）",
-   "text": "承诺逐步将常规能源资产注入国电电力。",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "entity_ids": [
-    "co-nei"
-   ]
-  },
-  {
-   "date": "2022-01-01",
-   "title": "收购集团大渡河公司11%股权",
-   "text": "",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "entity_ids": [
-    "co-daduhe"
-   ]
-  },
-  {
-   "date": "2026-08-19",
-   "title": "启动收购控股股东7项常规能源资产",
-   "text": "在运32万千瓦+在建1354万千瓦，关联交易。",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "entity_ids": [
-    "co-asset7"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "胡文森当选董事长（同日中国神华换帅张长岩）",
-   "text": "两平台董事长均出身原国电系统。",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ],
-   "entity_ids": [
-    "co-gdpd",
-    "co-shenhua"
+    "co-gdpower",
+    "co-china-energy"
    ]
   }
  ],
@@ -1599,59 +457,43 @@
  "evidence_manifest": [],
  "metrics": [
   {
+   "label": "实控人",
+   "value": "国务院国资委（国家能源集团直持50.68%，穿透51.3286%）",
+   "detail": "企查查 + 巨潮三季报",
+   "sources": [
+    "S-600795-MARKET",
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
+   ]
+  },
+  {
    "label": "控股股东",
-   "value": "国家能源集团50.68%(合计51.32%)",
-   "detail": "国资委最终控制",
+   "value": "国家能源集团 50.68%",
+   "detail": "2026Q3",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ]
   },
   {
-   "label": "平台定位",
-   "value": "常规能源发电唯一整合平台",
-   "detail": "火电+水电",
+   "label": "前十大合计",
+   "value": "约67.67%",
+   "detail": "2026Q3",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ]
   },
   {
-   "label": "7项资产收购",
-   "value": "在运32万千瓦+在建1354万千瓦",
-   "detail": "2026-08启动，关联交易",
+   "label": "股东户数",
+   "value": "336,339户",
+   "detail": "2026Q3末",
    "sources": [
     "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
-   ]
-  },
-  {
-   "label": "2026前三季归母净利",
-   "value": "39.61亿元(-41.55%)",
-   "detail": "电价下行+燃料成本上升",
-   "sources": [
-    "S-600795-MARKET",
-    "S-600795-H1",
-    "S-600795-ACQ",
-    "S-600795-NEWS",
-    "S-600795-SHENHUA",
-    "S-600795-MERGE",
-    "S-600795-CHAIR"
+    "S-600795-CNINFO-Q3",
+    "S-600795-QCC"
    ]
   }
  ]

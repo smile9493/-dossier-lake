@@ -2,1286 +2,649 @@
  "schema_version": 1,
  "meta": {
   "title": "中国核电 完整资本网络调查",
-  "subtitle": "资本网络穿透调查（ETF成分扩散）",
-  "root_id": "co-cnp",
-  "as_of": "2026-12-05",
-  "summary": "中核集团55.67%控股(国务院国资委57.32%穿透)+社保10.54%+国新4.83%；核电项目公司矩阵(茂名/山东/玉林/庄河)+田湾基金+碳资产。",
+  "subtitle": "资本网络穿透调查（广发电力ETF前十大持仓）",
+  "root_id": "co-cnnp",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "中核集团直持55.67%的核电运营龙头，实际控制人国务院国资委（穿透总持股61.0188%）；股东底仓为社保7.02%+国新4.83%+平安4.28%等长期资金，浙能电力以2.26%交叉持股。",
   "core_ids": [
-   "co-cnp",
-   "co-cncg",
-   "gov-sasac-cnp"
+   "co-cnnp",
+   "gov-sasac",
+   "co-cnsc"
   ],
   "language": "zh-CN",
   "navigation": []
  },
  "entities": [
   {
-   "id": "co-cnp",
+   "id": "co-cnnp",
    "name": "中国核能电力股份有限公司",
-   "short_name": "中国核电",
    "type": "company",
    "status": "current",
    "cluster": "root",
-   "importance": 5,
-   "summary": "核电运营龙头上市公司(601985.SH)",
+   "importance": "5",
+   "summary": "中核集团旗下核电运营龙头(601985.SH)，在运核电机组权益装机全国第一",
    "aliases": [],
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "中国核电"
   },
   {
-   "id": "co-cncg",
+   "id": "co-cnsc",
    "name": "中国核工业集团有限公司",
-   "short_name": "中核集团",
    "type": "investor",
    "status": "current",
-   "cluster": "cnp-sh",
-   "importance": 5,
-   "summary": "第一大股东55.67%(国务院国资委93.69%持)",
+   "cluster": "cnnp-sh",
+   "importance": "5",
+   "summary": "直接持中国核电55.67%，控股股东",
    "aliases": [],
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "中核集团"
   },
   {
-   "id": "gov-sasac-cnp",
+   "id": "gov-sasac",
    "name": "国务院国有资产监督管理委员会",
-   "short_name": "国务院国资委",
    "type": "investor",
    "status": "current",
-   "cluster": "cnp-sh",
-   "importance": 4,
-   "summary": "穿透57.32%(经中核集团93.69%→55.67%+经国新→国新产业4.83%+经三峡0.24%+经中远/平安等)",
+   "cluster": "cnnp-sh",
+   "importance": "5",
+   "summary": "中核集团控股股东及实控人，中国核电实际控制人（总持股61.0188%）",
    "aliases": [],
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "国务院国资委"
   },
   {
-   "id": "inv-ssf",
+   "id": "co-nssf",
    "name": "全国社会保障基金理事会",
-   "short_name": "社保基金",
    "type": "investor",
    "status": "current",
-   "cluster": "cnp-sh",
-   "importance": 3,
-   "summary": "持10.54%(经中核集团3.51%+直持7.02%+经华能/浙能0.01%)",
+   "cluster": "cnnp-sh",
+   "importance": "4",
+   "summary": "持中国核电7.02%，第二大股东",
    "aliases": [],
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "社保基金"
   },
   {
-   "id": "inv-cn-xinc",
-   "name": "中国国新控股有限责任公司",
-   "short_name": "中国国新",
-   "type": "investor",
-   "status": "current",
-   "cluster": "cnp-sh",
-   "importance": 3,
-   "summary": "经国新产业资本4.83%穿透",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-gx-cycap",
+   "id": "co-xincap",
    "name": "国新产业资本管理有限公司",
-   "short_name": "国新产业资本",
    "type": "investor",
    "status": "current",
-   "cluster": "cnp-sh",
-   "importance": 3,
-   "summary": "中国国新100%持,持中国核电4.83%",
+   "cluster": "cnnp-sh",
+   "importance": "3",
+   "summary": "持中国核电4.83%，第三大股东",
    "aliases": [],
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "国新产业资本"
   },
   {
-   "id": "inv-pingan-life",
+   "id": "co-pingan-life",
    "name": "中国平安人寿保险股份有限公司",
-   "short_name": "平安人寿",
    "type": "investor",
    "status": "current",
-   "cluster": "cnp-sh",
-   "importance": 3,
-   "summary": "持4.36%(直持4.28%+经浙能0.08%)",
+   "cluster": "cnnp-sh",
+   "importance": "3",
+   "summary": "持中国核电4.28%（自有资金）",
    "aliases": [],
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "平安人寿"
   },
   {
-   "id": "inv-pa-group",
-   "name": "中国平安保险(集团)股份有限公司",
-   "short_name": "中国平安",
-   "type": "investor",
-   "status": "current",
-   "cluster": "cnp-sh",
-   "importance": 3,
-   "summary": "经平安人寿99.54%持4.34%",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-zj-power",
+   "id": "co-zenergy",
    "name": "浙江浙能电力股份有限公司",
-   "short_name": "浙能电力",
-   "type": "investor",
+   "type": "institution",
    "status": "current",
-   "cluster": "cnp-sh",
-   "importance": 2,
-   "summary": "持2.26%(平安人寿经浙能穿透)",
+   "cluster": "cnnp-inv",
+   "importance": "4",
+   "summary": "持中国核电2.26%，浙江国资电力平台交叉持股",
    "aliases": [],
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "浙能电力"
   },
   {
-   "id": "co-sanxia",
-   "name": "中国长江三峡集团有限公司",
-   "short_name": "三峡集团",
-   "type": "investor",
-   "status": "current",
-   "cluster": "cnp-sh",
-   "importance": 2,
-   "summary": "穿透0.24%",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "inv-hkex-cnp",
-   "name": "香港交易及结算所有限公司",
-   "short_name": "港交所",
-   "type": "investor",
-   "status": "current",
-   "cluster": "cnp-sh",
-   "importance": 2,
-   "summary": "穿透3.29%(港结算1.73%+经平安多条通道)",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "inv-hkscc-cnp",
+   "id": "co-hkscc",
    "name": "香港中央结算有限公司",
-   "short_name": "港结算",
    "type": "investor",
    "status": "current",
-   "cluster": "cnp-sh",
-   "importance": 2,
-   "summary": "持1.73%(经平安通道0.12%+直持1.58%)",
+   "cluster": "cnnp-sh",
+   "importance": "3",
+   "summary": "陆股通持中国核电1.58%",
    "aliases": [],
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "港结算"
   },
   {
-   "id": "co-cnp-maoming",
-   "name": "中核(茂名)核能有限公司",
-   "short_name": "茂名核能",
-   "type": "company",
-   "status": "current",
-   "cluster": "cnp-sub",
-   "importance": 3,
-   "summary": "60%/3亿,2026-11新设,核电项目",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-cnp-shandong",
-   "name": "中核(山东)能源发展有限公司",
-   "short_name": "山东核能",
-   "type": "company",
-   "status": "current",
-   "cluster": "cnp-sub",
-   "importance": 3,
-   "summary": "100%/5亿,2025-09,核电项目",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-cnp-beijing",
-   "name": "中核核能开发(北京)有限公司",
-   "short_name": "北京核能开发",
-   "type": "company",
-   "status": "current",
-   "cluster": "cnp-sub",
-   "importance": 3,
-   "summary": "100%/5亿,2025-01,发电",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-cnp-yulin",
-   "name": "中核玉林核电有限公司",
-   "short_name": "玉林核电",
-   "type": "company",
-   "status": "current",
-   "cluster": "cnp-sub",
-   "importance": 3,
-   "summary": "51%/4.03亿,2024-03,核电项目",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-cnp-zhuanghe",
-   "name": "中核大唐庄河核电有限公司",
-   "short_name": "庄河核电",
-   "type": "company",
-   "status": "current",
-   "cluster": "cnp-sub",
-   "importance": 3,
-   "summary": "51%/2.55亿,2023-04,与大唐合资核电",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-cnp-maoming-green",
-   "name": "中核东华茂名绿能有限公司",
-   "short_name": "茂名绿能",
-   "type": "company",
-   "status": "current",
-   "cluster": "cnp-sub",
-   "importance": 3,
-   "summary": "51%/2.55亿,2022-10,热力/发电",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-cnp-ops",
-   "name": "中核运维技术有限公司",
-   "short_name": "中核运维",
-   "type": "company",
-   "status": "current",
-   "cluster": "cnp-sub",
-   "importance": 3,
-   "summary": "51%/1.53亿,2023-09,核电运维/检修",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-cnp-shandong-tech",
-   "name": "中核(山东)技术服务有限公司",
-   "short_name": "山东技术服务",
-   "type": "company",
-   "status": "current",
-   "cluster": "cnp-sub",
-   "importance": 2,
-   "summary": "100%/2亿,2022-05,技术服务/物业",
-   "aliases": [],
-   "sources": [
-    "S-601985-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-cnp-tianwan-fund",
-   "name": "中核田湾(北京)核电股权投资基金合伙企业(有限合伙)",
-   "short_name": "田湾核电基金",
+   "id": "co-taiping",
+   "name": "太平人寿保险有限公司",
    "type": "investor",
    "status": "current",
-   "cluster": "cnp-fund",
-   "importance": 3,
-   "summary": "18.59%/2.79亿,2025-06,股权投资基金(广州金宏GP)",
+   "cluster": "cnnp-sh",
+   "importance": "2",
+   "summary": "持中国核电1.15%",
    "aliases": [],
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "太平人寿"
   },
   {
-   "id": "co-cnp-carbon",
-   "name": "中核碳资产经营有限公司",
-   "short_name": "中核碳资产",
-   "type": "company",
+   "id": "co-gf-etf",
+   "name": "广发基金·广发中证全指电力公用事业ETF",
+   "type": "institution",
    "status": "current",
-   "cluster": "cnp-invest",
-   "importance": 3,
-   "summary": "12.95%/1500万,2022-05,碳资产/碳减排",
+   "cluster": "cnnp-inv",
+   "importance": "2",
+   "summary": "持中国核电0.40%，本ETF组合成分股",
    "aliases": [],
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "广发电力ETF"
   },
   {
-   "id": "p-person-601985-lutiezhong",
-   "name": "卢铁忠",
-   "role": "董事长、董事",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "董事长、董事；兼中国核工业集团有限公司总经理助理、雄安兴融核电创新中心有限公司董事",
-     "sources": [
-      "S-PERSON-601985-KUAICHA",
-      "S-PERSON-601985-WEB"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2021-07-15 至 2028-01-19（快查 employ_date/employ_ed）；2025-01-21 董事会选举为第五届董事会董事长",
-     "sources": [
-      "S-PERSON-601985-KUAICHA",
-      "S-PERSON-601985-WEB"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未披露（快查 held_ratio 字段未公示）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "报告期薪酬",
-     "value": "1791400.0人民币元（快查董监高口径）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "1975 年出生，中国国籍，无境外居留权，工学学士，研究员级高级工程师；第十四届全国政协委员、人口资源环境委员会委员。现任中国核能电力股份有限公司董事长、党委书记、董事。历任成员公司运行处副处长兼电站值长、生产计划处副处长/处长、副总工程师兼设计管理二处处长、副总经理、总经理、党委副书记。",
-     "sources": [
-      "S-PERSON-601985-KUAICHA",
-      "S-PERSON-601985-WEB"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-601985-KUAICHA",
-    "S-PERSON-601985-WEB",
-    "S-PERSON-601985-CNINFO"
-   ],
-   "type": "person",
+   "id": "co-cn-indfund",
+   "name": "中核产业基金管理有限公司",
+   "type": "investor",
    "status": "current",
-   "cluster": "executive",
-   "importance": 4,
+   "cluster": "cnnp-sh",
+   "importance": "2",
+   "summary": "持中国核电0.36%",
    "aliases": [],
-   "summary": "董事长、董事；个人维度来自公开披露/官方登记。"
+   "sources": [
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中核产业基金"
   },
   {
-   "id": "p-person-601985-zouzhengyu",
-   "name": "邹正宇",
-   "role": "董事、总经理",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "董事、总经理（快查 position_name 记为总经理、董事）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA",
-      "S-PERSON-601985-WEB"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2023-04-25 至 2028-01-19（快查 employ_date/employ_ed）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未披露（快查 held_ratio 字段未公示）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "报告期薪酬",
-     "value": "1757900.0人民币元（快查董监高口径）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "1968 年出生，中国国籍，无境外居留权，硕士研究生，正高级工程师。现任中国核能电力股份有限公司董事、总经理；历任成员公司值长、运行处副处长/处长、总经理助理兼运行处处长、副总经理、总经理、党委副书记。",
-     "sources": [
-      "S-PERSON-601985-KUAICHA",
-      "S-PERSON-601985-WEB"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-601985-KUAICHA",
-    "S-PERSON-601985-WEB",
-    "S-PERSON-601985-CNINFO"
-   ],
+   "id": "person-guo",
+   "name": "郭宏伟",
    "type": "person",
    "status": "current",
-   "cluster": "executive",
-   "importance": 4,
+   "cluster": "cnnp-sh",
+   "importance": "2",
+   "summary": "持中国核电0.29%（5999万股）前十大唯一自然人",
    "aliases": [],
-   "summary": "董事、总经理；个人维度来自公开披露/官方登记。"
+   "sources": [
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "郭宏伟"
   },
   {
-   "id": "p-person-601985-wuhanijing",
-   "name": "武汉璟",
-   "role": "董事",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "董事；快查简历载现任中国核工业集团有限公司专职董事",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2020-04-03 至 2028-01-19（快查 employ_date/employ_ed）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未披露（快查 held_ratio 字段未公示）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "报告期薪酬",
-     "value": "1146800.0人民币元（快查董监高口径）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "1967 年出生，中国国籍，无境外居留权，工学学士，高级工程师。历任核工业第二研究设计院设计总工程师，新时代工程咨询有限公司项目部主任、专家咨询委员会副主任，中国核工业建设集团公司规划部处长、安全质量环保部副主任，中核晶环有限公司董事长，中核高温堆控股有限公司总经理；现任中国核工业集团有限公司专职董事。",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-601985-KUAICHA"
-   ],
-   "type": "person",
+   "id": "co-chengxiang",
+   "name": "北京诚旸投资有限公司",
+   "type": "investor",
    "status": "current",
-   "cluster": "executive",
-   "importance": 4,
+   "cluster": "cnnp-sh",
+   "importance": "1",
+   "summary": "诚旸低碳经济私募基金持中国核电0.26%",
    "aliases": [],
-   "summary": "董事；个人维度来自公开披露/官方登记。"
+   "sources": [
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "诚旸投资"
   },
   {
-   "id": "p-person-601985-zhanyingwu",
-   "name": "詹应武",
-   "role": "职工董事、人力资源总监、人力资源部主任",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "职工董事、人力资源总监、人力资源部主任；兼中核核电运行管理有限公司董事、中核国电漳州能源有限公司董事",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2023-12-21 至 2028-01-19（快查 employ_date/employ_ed）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未披露（快查 held_ratio 字段未公示）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "报告期薪酬",
-     "value": "898200.0人民币元（快查董监高口径）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "1983 年出生，中国国籍，无境外居留权，大学本科，高级经济师。现任中国核能电力股份有限公司人力资源总监、人力资源部主任、职工董事；历任成员公司副科长、科长、副处长、处长。",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-601985-KUAICHA"
-   ],
-   "type": "person",
+   "id": "co-ctg",
+   "name": "中国长江三峡集团有限公司",
+   "type": "institution",
    "status": "current",
-   "cluster": "executive",
-   "importance": 4,
+   "cluster": "cnnp-inv",
+   "importance": "2",
+   "summary": "持中国核电0.24%（5000万股）",
    "aliases": [],
-   "summary": "职工董事、人力资源总监、人力资源部主任；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-601985-zhanghongjun",
-   "name": "张红军",
-   "role": "董事会秘书、党委委员",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "董事会秘书、党委委员；兼中国铀业股份有限公司董事、中国聚变能源有限公司董事、中核汇能有限公司董事",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2024-05-24 至 2028-01-19（快查 employ_date/employ_ed）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未披露（快查 held_ratio 字段未公示）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "报告期薪酬",
-     "value": "1424900.0人民币元（快查董监高口径）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "1980 年出生，中国国籍，无境外永久居留权，硕士研究生，高级工程师。历任企业集团办公厅秘书处秘书，中国核电工程建设部业务经理、投资者关系部副主任、综合办公室副主任/主任，中核辽宁核电有限公司副总经理、经营总经理。",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    }
-   ],
    "sources": [
-    "S-PERSON-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "董事会秘书、党委委员；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-601985-liuhuanbing",
-   "name": "刘焕冰",
-   "role": "总会计师、总审计师、总法律顾问",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "总会计师；2026-07 起兼总审计师、2026-10 起兼总法律顾问（快查简历原文）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "总会计师自 2022-11-30 起；快查 employ_ed 为 2028-01-19",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未披露（快查 held_ratio 字段未公示）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "报告期薪酬",
-     "value": "1471600.0人民币元（快查董监高口径）",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "1973 年出生，中国国籍，无境外居留权，硕士，高级会计师（研究员级）。2015-07 至 2020-10 任中核（天津）机械有限公司总会计师，2020-10 至 2022-09 任中国原子能工业有限公司总会计师，2021-09 起任中核财务有限责任公司董事，2022-11 起任中国核能电力股份有限公司总会计师，2023-04 至 2025-06 任中核核电运行管理有限公司监事会主席，2023-04 起任中核融资租赁有限公司董事。",
-     "sources": [
-      "S-PERSON-601985-KUAICHA"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-601985-KUAICHA"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "总会计师、总审计师、总法律顾问；个人维度来自公开披露/官方登记。"
+   "fields": [],
+   "facts": [],
+   "short_name": "三峡集团"
   }
  ],
  "relationships": [
   {
-   "id": "r-cn-1",
-   "from": "gov-sasac-cnp",
-   "to": "co-cncg",
+   "id": "r-cnnp-1",
+   "from": "co-cnsc",
+   "to": "co-cnnp",
    "type": "ownership",
-   "label": "国务院国资委93.69%持中核集团",
-   "percent": 93.69,
+   "label": "中核集团直接持中国核电55.67%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-601985-KUAICHA"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 55.67
   },
   {
-   "id": "r-cn-2",
-   "from": "co-cncg",
-   "to": "co-cnp",
+   "id": "r-cnnp-2",
+   "from": "gov-sasac",
+   "to": "co-cnsc",
    "type": "ownership",
-   "label": "中核集团持55.67%",
-   "percent": 55.67,
+   "label": "国资委持中核集团100%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-601985-KUAICHA"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 100.0
   },
   {
-   "id": "r-cn-3",
-   "from": "gov-sasac-cnp",
-   "to": "co-cnp",
+   "id": "r-cnnp-3",
+   "from": "gov-sasac",
+   "to": "co-cnnp",
    "type": "ownership",
-   "label": "国务院国资委穿透57.32%",
-   "percent": 57.3176,
+   "label": "国资委为中国核电实际控制人（总持股61.0188%，含中核集团55.67%+其他路径）",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-601985-KUAICHA"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 61.0188,
+   "detail": "企查查实控人穿透口径"
   },
   {
-   "id": "r-cn-4",
-   "from": "inv-ssf",
-   "to": "co-cncg",
+   "id": "r-cnnp-4",
+   "from": "co-nssf",
+   "to": "co-cnnp",
    "type": "ownership",
-   "label": "社保基金持中核集团6.31%",
-   "percent": 6.31,
+   "label": "社保基金持7.02%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-601985-KUAICHA"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 7.02
   },
   {
-   "id": "r-cn-5",
-   "from": "inv-ssf",
-   "to": "co-cncg",
-   "type": "ownership",
-   "label": "社保持中核集团穿透",
-   "percent": 3.5128,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-6",
-   "from": "inv-ssf",
-   "to": "co-cnp",
-   "type": "ownership",
-   "label": "社保穿透10.54%",
-   "percent": 10.5424,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-7",
-   "from": "inv-cn-xinc",
-   "to": "co-gx-cycap",
-   "type": "ownership",
-   "label": "中国国新100%持国新产业资本",
-   "percent": 100.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-8",
-   "from": "co-gx-cycap",
-   "to": "co-cnp",
+   "id": "r-cnnp-5",
+   "from": "co-xincap",
+   "to": "co-cnnp",
    "type": "ownership",
    "label": "国新产业资本持4.83%",
-   "percent": 4.83,
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-601985-KUAICHA"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 4.83
   },
   {
-   "id": "r-cn-9",
-   "from": "inv-pa-group",
-   "to": "inv-pingan-life",
+   "id": "r-cnnp-6",
+   "from": "co-pingan-life",
+   "to": "co-cnnp",
    "type": "ownership",
-   "label": "中国平安99.54%持平安人寿",
-   "percent": 99.5379,
+   "label": "平安人寿持4.28%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-601985-KUAICHA"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 4.28
   },
   {
-   "id": "r-cn-10",
-   "from": "inv-pingan-life",
-   "to": "co-cnp",
-   "type": "ownership",
-   "label": "平安人寿持4.36%",
-   "percent": 4.36,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-11",
-   "from": "inv-pa-group",
-   "to": "co-cnp",
-   "type": "ownership",
-   "label": "中国平安穿透4.34%",
-   "percent": 4.3398,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-12",
-   "from": "co-sanxia",
-   "to": "co-cnp",
-   "type": "ownership",
-   "label": "三峡集团穿透0.24%",
-   "percent": 0.2431,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-13",
-   "from": "inv-hkscc-cnp",
-   "to": "co-cnp",
-   "type": "ownership",
-   "label": "港结算持1.73%",
-   "percent": 1.7342,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-14",
-   "from": "inv-hkex-cnp",
-   "to": "co-cnp",
-   "type": "ownership",
-   "label": "港交所穿透3.29%",
-   "percent": 3.2943,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-15",
-   "from": "co-cnp",
-   "to": "co-cnp-maoming",
-   "type": "ownership",
-   "label": "茂名核能60%/3亿",
-   "percent": 60.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-16",
-   "from": "co-cnp",
-   "to": "co-cnp-shandong",
-   "type": "ownership",
-   "label": "山东核能100%/5亿",
-   "percent": 100.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-17",
-   "from": "co-cnp",
-   "to": "co-cnp-beijing",
-   "type": "ownership",
-   "label": "北京核能开发100%/5亿",
-   "percent": 100.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-18",
-   "from": "co-cnp",
-   "to": "co-cnp-yulin",
-   "type": "ownership",
-   "label": "玉林核电51%/4.03亿",
-   "percent": 51.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-19",
-   "from": "co-cnp",
-   "to": "co-cnp-zhuanghe",
-   "type": "ownership",
-   "label": "庄河核电51%/2.55亿",
-   "percent": 51.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-20",
-   "from": "co-cnp",
-   "to": "co-cnp-maoming-green",
-   "type": "ownership",
-   "label": "茂名绿能51%/2.55亿",
-   "percent": 51.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-21",
-   "from": "co-cnp",
-   "to": "co-cnp-ops",
-   "type": "ownership",
-   "label": "中核运维51%/1.53亿",
-   "percent": 51.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-22",
-   "from": "co-cnp",
-   "to": "co-cnp-shandong-tech",
-   "type": "ownership",
-   "label": "山东技术服务100%/2亿",
-   "percent": 100.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-cn-23",
-   "from": "co-cnp",
-   "to": "co-cnp-tianwan-fund",
+   "id": "r-cnnp-7",
+   "from": "co-zenergy",
+   "to": "co-cnnp",
    "type": "investment",
-   "label": "田湾核电基金18.59%",
-   "percent": 18.5876,
+   "label": "浙能电力持2.26%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-601985-KUAICHA"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 2.26
   },
   {
-   "id": "r-cn-24",
-   "from": "co-cnp",
-   "to": "co-cnp-carbon",
+   "id": "r-cnnp-8",
+   "from": "co-hkscc",
+   "to": "co-cnnp",
+   "type": "ownership",
+   "label": "港结算(陆股通)持1.58%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 1.58
+  },
+  {
+   "id": "r-cnnp-9",
+   "from": "co-taiping",
+   "to": "co-cnnp",
+   "type": "ownership",
+   "label": "太平人寿持1.15%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 1.15
+  },
+  {
+   "id": "r-cnnp-10",
+   "from": "co-gf-etf",
+   "to": "co-cnnp",
    "type": "investment",
-   "label": "中核碳资产12.95%",
-   "percent": 12.947,
+   "label": "广发电力ETF持0.40%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-601985-KUAICHA"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 0.4
   },
   {
-   "id": "r-person-601985-p-person-601985-lutiezhong",
-   "from": "p-person-601985-lutiezhong",
-   "to": "co-cnp",
-   "type": "employment",
-   "label": "卢铁忠·董事长、董事",
-   "text": "卢铁忠任co-cnp董事长、董事（公开披露/官方登记）。 任期口径：2021-07-15 至 2028-01-19（快查 employ_date/employ_ed）；2025-01-21 董事会选举为第五届董事会董事长。",
-   "date": "2021-07-15",
+   "id": "r-cnnp-11",
+   "from": "co-cn-indfund",
+   "to": "co-cnnp",
+   "type": "ownership",
+   "label": "中核产业基金持0.36%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
    "sources": [
-    "S-PERSON-601985-KUAICHA",
-    "S-PERSON-601985-WEB",
-    "S-PERSON-601985-CNINFO"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 0.36
   },
   {
-   "id": "r-person-601985-p-person-601985-zouzhengyu",
-   "from": "p-person-601985-zouzhengyu",
-   "to": "co-cnp",
-   "type": "employment",
-   "label": "邹正宇·董事、总经理",
-   "text": "邹正宇任co-cnp董事、总经理（公开披露/官方登记）。 任期口径：2023-04-25 至 2028-01-19（快查 employ_date/employ_ed）。",
-   "date": "2023-04-25",
+   "id": "r-cnnp-12",
+   "from": "person-guo",
+   "to": "co-cnnp",
+   "type": "ownership",
+   "label": "郭宏伟持0.29%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
    "sources": [
-    "S-PERSON-601985-KUAICHA",
-    "S-PERSON-601985-WEB",
-    "S-PERSON-601985-CNINFO"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 0.29
   },
   {
-   "id": "r-person-601985-p-person-601985-wuhanijing",
-   "from": "p-person-601985-wuhanijing",
-   "to": "co-cnp",
-   "type": "employment",
-   "label": "武汉璟·董事",
-   "text": "武汉璟任co-cnp董事（公开披露/官方登记）。 任期口径：2020-04-03 至 2028-01-19（快查 employ_date/employ_ed）。",
-   "date": "2020-04-03",
+   "id": "r-cnnp-13",
+   "from": "co-chengxiang",
+   "to": "co-cnnp",
+   "type": "ownership",
+   "label": "诚旸投资持0.26%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
    "sources": [
-    "S-PERSON-601985-KUAICHA"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 0.26
   },
   {
-   "id": "r-person-601985-p-person-601985-zhanyingwu",
-   "from": "p-person-601985-zhanyingwu",
-   "to": "co-cnp",
-   "type": "employment",
-   "label": "詹应武·职工董事、人力资源总监、人力资源部主任",
-   "text": "詹应武任co-cnp职工董事、人力资源总监、人力资源部主任（公开披露/官方登记）。 任期口径：2023-12-21 至 2028-01-19（快查 employ_date/employ_ed）。",
-   "date": "2023-12-21",
+   "id": "r-cnnp-14",
+   "from": "co-ctg",
+   "to": "co-cnnp",
+   "type": "investment",
+   "label": "三峡集团持0.24%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
    "sources": [
-    "S-PERSON-601985-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-person-601985-p-person-601985-zhanghongjun",
-   "from": "p-person-601985-zhanghongjun",
-   "to": "co-cnp",
-   "type": "employment",
-   "label": "张红军·董事会秘书、党委委员",
-   "text": "张红军任co-cnp董事会秘书、党委委员（公开披露/官方登记）。 任期口径：2024-05-24 至 2028-01-19（快查 employ_date/employ_ed）。",
-   "date": "2024-05-24",
-   "sources": [
-    "S-PERSON-601985-KUAICHA"
-   ]
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "percent": 0.24
   }
  ],
  "sources": [
   {
-   "id": "S-601985-KUAICHA",
-   "title": "快查 持股穿透+对外投资(2026-12-04)",
-   "url": "https://open.kuaicha365.com",
-   "kind": "registry",
-   "observed_at": "2026-12-04"
+   "id": "S-601985-MARKET",
+   "title": "本地行情库 market.duckdb：中国核电 年度收盘价/PE/PB/股息率",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
   },
   {
-   "id": "S-PERSON-601985-KUAICHA",
-   "title": "快查（同花顺旗下）上市企业董监高信息·中国核电（601985）",
-   "url": "#source-PERSON-601985-KUAICHA",
-   "kind": "registry",
-   "observed_at": "2026-12-05"
-  },
-  {
-   "id": "S-PERSON-601985-CNINFO",
-   "title": "巨潮资讯·中国核电 2025 年年度报告（2026-04-29 披露）",
-   "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225257680.PDF",
+   "id": "S-601985-CNINFO-Q3",
+   "title": "中国核电2026年第三季度报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225630598.PDF",
    "kind": "official",
-   "observed_at": "2026-12-05"
+   "observed_at": "2026-12-08",
+   "publisher": "巨潮资讯·三季报原文",
+   "locator": "前十大股东表"
   },
   {
-   "id": "S-PERSON-601985-WEB",
-   "title": "公开披露/媒体：财联社董事会选举与聘任公告报道、百度百科人物资料、新浪财经高管页",
-   "url": "#source-PERSON-601985-WEB",
-   "kind": "media",
-   "observed_at": "2026-12-05"
+   "id": "S-601985-QCC",
+   "title": "企查查工商库：中国核能电力股份有限公司股东信息+实际控制人",
+   "url": "#source-QCC",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "企查查",
+   "locator": "股东信息12条/实控人穿透"
   }
  ],
  "assets": [],
  "findings": [
   {
-   "id": "f-cnp-structure",
-   "title": "中核集团55.67%+国务院国资委57.32%穿透+社保10.54%+国新4.83%",
-   "text": "中国核电由中核集团55.67%控股(国务院国资委93.69%持中核集团)；国务院国资委穿透57.32%(含经国新→国新产业4.83%+经三峡0.24%+经中远/平安通道)；社保基金10.54%(经中核集团3.51%+直持7.02%)；中国国新4.83%(经国新产业资本)；平安人寿4.36%(经平安集团99.54%)。",
+   "id": "f-cnnp-ctrl",
+   "title": "中核集团绝对控股，国资委实控",
+   "text": "中核集团直接持55.67%（11,449,937,095股），社保基金7.02%、国新产业资本4.83%、平安人寿4.28%跟随。前十大合计约77%。企查查实控人穿透：国资委总持股61.0188%。",
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "entity_ids": [
-    "co-cncg",
-    "gov-sasac-cnp",
-    "inv-ssf"
+    "co-cnnp",
+    "gov-sasac",
+    "co-cnsc"
    ]
   },
   {
-   "id": "f-cnp-portfolio",
-   "title": "核电项目公司矩阵：茂名60%/山东100%/玉林51%/庄河51%+田湾基金18.59%+碳资产12.95%",
-   "text": "对外投资51条：核电项目公司矩阵(茂名核能60%/3亿2026-11、山东核能100%/5亿2025-09、玉林核电51%/4.03亿、庄河核电51%/2.55亿与大唐合资、茂名绿能51%、中核运维51%/1.53亿运维)、北京核能开发100%/5亿、田湾核电股权投资基金18.59%/2.79亿、中核碳资产12.95%/1500万。",
+   "id": "f-cnnp-cross",
+   "title": "浙能电力交叉持股中国核电",
+   "text": "浙能电力(600023)持中国核电2.26%（465,574,629股），为前十大第5大股东；反向看华能集团持浙能电力4.27%、浙能集团持浙能电力69.45%——浙江国资体系在核电与火电间交叉配置。",
    "sources": [
-    "S-601985-KUAICHA"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "entity_ids": [
-    "co-cnp-maoming",
-    "co-cnp-shandong",
-    "co-cnp-yulin"
+    "co-zenergy"
    ]
   },
   {
-   "id": "f-person-601985-1",
-   "title": "董事长与总经理任职两源一致",
-   "text": "2025-01-21 公告选举卢铁忠为第五届董事会董事长、聘任邹正宇为总经理，与快查登记职务及任期一致，标 high。",
+   "id": "f-cnnp-nature",
+   "title": "股东结构以国资+长期险资为底仓",
+   "text": "前十大中社保/国新/平安/太平合计约17%，自然人仅郭宏伟0.29%入围；股东户数38.24万户。2026Q3末前十大合计约77.77%。",
    "sources": [
-    "S-PERSON-601985-KUAICHA",
-    "S-PERSON-601985-WEB"
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
    ],
    "entity_ids": [
-    "p-person-601985-lutiezhong",
-    "p-person-601985-zouzhengyu"
-   ],
-   "confidence": "high"
-  },
-  {
-   "id": "f-person-601985-2",
-   "title": "本届任期终点单源登记",
-   "text": "快查对多名董事/高管给出统一终点 2028-01-19，未取得第二独立通道逐人复核，标 candidate。",
-   "sources": [
-    "S-PERSON-601985-KUAICHA",
-    "S-PERSON-601985-CNINFO"
-   ],
-   "entity_ids": [
-    "p-person-601985-wuhanijing",
-    "p-person-601985-zhanyingwu",
-    "p-person-601985-zhanghongjun",
-    "p-person-601985-liuhuanbing"
-   ],
-   "confidence": "candidate"
-  },
-  {
-   "id": "f-person-601985-3",
-   "title": "薪酬与持股口径",
-   "text": "薪酬逐字引用快查 annual_salary 原值（卢铁忠 1791400.0人民币元、邹正宇 1757900.0人民币元等），未自行换算；held_ratio 未公示即写未披露。",
-   "sources": [
-    "S-PERSON-601985-KUAICHA",
-    "S-PERSON-601985-CNINFO"
-   ],
-   "entity_ids": [
-    "p-person-601985-lutiezhong",
-    "p-person-601985-zouzhengyu"
-   ],
-   "confidence": "candidate"
-  },
-  {
-   "id": "f-person-601985-4",
-   "title": "个人风险维度缺口",
-   "text": "爱企查 aqc 个人风险接口额度不足未取得，非无记录；未对任何个人作司法/失信/限高判断，标 candidate。",
-   "sources": [
-    "S-PERSON-601985-KUAICHA"
-   ],
-   "entity_ids": [
-    "p-person-601985-lutiezhong",
-    "p-person-601985-zouzhengyu",
-    "p-person-601985-wuhanijing",
-    "p-person-601985-zhanyingwu",
-    "p-person-601985-zhanghongjun",
-    "p-person-601985-liuhuanbing"
-   ],
-   "confidence": "candidate"
-  },
-  {
-   "id": "f-person-privacy-601985",
-   "title": "隐私边界声明",
-   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
-   "sources": [
-    "S-PERSON-601985-KUAICHA"
-   ],
-   "entity_ids": [
-    "co-cnp"
-   ],
-   "confidence": "high"
+    "co-nssf",
+    "co-xincap",
+    "person-guo"
+   ]
   }
  ],
  "sections": [],
  "questions": [],
  "archives": [],
- "timeline": [],
+ "timeline": [
+  {
+   "date": "2026-09-30",
+   "title": "2026年三季报披露前十大股东",
+   "text": "中核集团55.67%稳居第一大股东；社保基金7.02%第二；国新产业资本4.83%第三；平安人寿4.28%第四；浙能电力2.26%第五。",
+   "sources": [
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "entity_ids": [
+    "co-cnnp",
+    "co-cnsc"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "企查查实控人穿透确认",
+   "text": "国资委为中核集团100%母公司，中国核电实际控制人总持股61.0188%。",
+   "sources": [
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ],
+   "entity_ids": [
+    "gov-sasac"
+   ]
+  }
+ ],
  "claims": [],
  "evidence_manifest": [],
- "metrics": []
+ "metrics": [
+  {
+   "label": "实控人",
+   "value": "国务院国资委（中核集团55.67%直持，总持股61.0188%）",
+   "detail": "企查查穿透 + 巨潮三季报",
+   "sources": [
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "中核集团 55.67%",
+   "detail": "2026Q3 巨潮三季报",
+   "sources": [
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ]
+  },
+  {
+   "label": "前十大合计",
+   "value": "约77.77%",
+   "detail": "2026Q3",
+   "sources": [
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ]
+  },
+  {
+   "label": "股东户数",
+   "value": "382,356户",
+   "detail": "2026Q3末",
+   "sources": [
+    "S-601985-MARKET",
+    "S-601985-CNINFO-Q3",
+    "S-601985-QCC"
+   ]
+  }
+ ]
 }

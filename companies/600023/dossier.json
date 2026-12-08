@@ -1,208 +1,508 @@
 {
  "schema_version": 1,
  "meta": {
-  "title": "浙江浙能电力股份有限公司 资本网络调查",
-  "subtitle": "红利避险——火电龙头，每10股派2.8元",
-  "root_id": "co-zheneng",
-  "as_of": "2026-12-07",
-  "language": "zh",
-  "summary": "浙能电力(600023.SH)火电龙头。2025年营收795.54亿、归母净利75.28亿(-2.99%)，每股净资产5.58。每10股派2.8元(含税)。浙江国资为实控人。",
+  "title": "浙能电力 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（广发电力ETF前十大持仓）",
+  "root_id": "co-zenergy",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "浙能集团直持69.45%的浙江国资发电平台，实际控制人浙江省国资委（穿透65.862%）——10家中地方国资控股比例最高；华能集团4.27%为唯一央企大股东，险资底仓平安3.54%+太保2.11%。",
   "core_ids": [
-   "co-zheneng"
+   "co-zenergy",
+   "gov-zj",
+   "co-zenergy-group"
   ],
+  "language": "zh-CN",
   "navigation": []
  },
  "entities": [
   {
-   "id": "co-zheneng",
+   "id": "co-zenergy",
    "name": "浙江浙能电力股份有限公司",
-   "short_name": "浙能电力",
    "type": "company",
    "status": "current",
-   "cluster": "core",
-   "importance": 5,
-   "summary": "上交所主板(600023.SH)火电龙头。2025年营收795.54亿、归母净利75.28亿(-2.99%)，每股净资产5.58。每10股派2.8元(含税)。浙江国资为实控人。",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "浙江省国资旗下最大发电平台(600023.SH)，火电+核电参股",
+   "aliases": [],
    "sources": [
-    "S001",
-    "S002"
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
    ],
-   "fields": [
-    {
-     "label": "证券代码",
-     "value": "600023.SH（上交所主板）",
-     "sources": [
-      "S001"
-     ]
-    },
-    {
-     "label": "2025年营收",
-     "value": "795.54亿元",
-     "sources": [
-      "S002"
-     ]
-    },
-    {
-     "label": "2025年归母净利",
-     "value": "75.28亿元（同比-2.99%）",
-     "sources": [
-      "S002"
-     ]
-    },
-    {
-     "label": "每股净资产",
-     "value": "5.58元",
-     "sources": [
-      "S001"
-     ]
-    },
-    {
-     "label": "每股分红",
-     "value": "每10股派2.8元（含税）",
-     "sources": [
-      "S002"
-     ]
-    },
-    {
-     "label": "注册资本",
-     "value": "1340873.2749万",
-     "sources": [
-      "S-88CHA"
-     ]
-    },
-    {
-     "label": "成立日期",
-     "value": "1992-03-14",
-     "sources": [
-      "S-88CHA"
-     ]
-    },
-    {
-     "label": "统一社会信用代码",
-     "value": "913300001429120051",
-     "sources": [
-      "S-88CHA"
-     ]
-    },
-    {
-     "label": "注册地址",
-     "value": "浙江省杭州市天目山路152号浙能大楼2楼",
-     "sources": [
-      "S-88CHA"
-     ]
-    },
-    {
-     "label": "法定代表人",
-     "value": "刘为民",
-     "sources": [
-      "S-88CHA"
-     ]
-    }
-   ]
+   "fields": [],
+   "facts": [],
+   "short_name": "浙能电力"
+  },
+  {
+   "id": "co-zenergy-group",
+   "name": "浙江省能源集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zenergy-sh",
+   "importance": "5",
+   "summary": "直接持浙能电力69.45%，控股股东",
+   "aliases": [],
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "浙能集团"
+  },
+  {
+   "id": "gov-zj",
+   "name": "浙江省人民政府国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zenergy-sh",
+   "importance": "5",
+   "summary": "浙能集团控股股东及实控人，浙能电力实际控制人（总持股65.862%）",
+   "aliases": [],
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "浙江省国资委"
+  },
+  {
+   "id": "co-hng",
+   "name": "中国华能集团有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "zenergy-inv",
+   "importance": "4",
+   "summary": "持浙能电力4.27%，第二大股东，央企参股",
+   "aliases": [],
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "华能集团"
+  },
+  {
+   "id": "co-zenergy-xingyuan",
+   "name": "浙江浙能兴源节能科技有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zenergy-sh",
+   "importance": "3",
+   "summary": "持浙能电力3.73%，浙能系关联平台",
+   "aliases": [],
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "浙能兴源节能"
+  },
+  {
+   "id": "co-pingan-life",
+   "name": "中国平安人寿保险股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zenergy-sh",
+   "importance": "3",
+   "summary": "自有资金持浙能电力3.54%",
+   "aliases": [],
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "平安人寿"
+  },
+  {
+   "id": "co-cpic-life",
+   "name": "中国太平洋人寿保险股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zenergy-sh",
+   "importance": "2",
+   "summary": "高分红股票管理组合1.61%+个人分红0.50%，合计约2.11%",
+   "aliases": [],
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "太保寿险"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "zenergy-sh",
+   "importance": "2",
+   "summary": "陆股通持浙能电力1.20%",
+   "aliases": [],
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-hebei-port",
+   "name": "河北港口集团有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "zenergy-inv",
+   "importance": "1",
+   "summary": "持浙能电力0.95%",
+   "aliases": [],
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "河北港口集团"
+  },
+  {
+   "id": "person-yu",
+   "name": "郁磊",
+   "type": "person",
+   "status": "current",
+   "cluster": "zenergy-sh",
+   "importance": "1",
+   "summary": "持浙能电力0.43%（5704.37万股）前十大自然人",
+   "aliases": [],
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "郁磊"
+  },
+  {
+   "id": "co-gf-etf",
+   "name": "广发基金·广发中证全指电力公用事业ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "zenergy-inv",
+   "importance": "2",
+   "summary": "持浙能电力0.30%，本ETF组合成分股",
+   "aliases": [],
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "广发电力ETF"
   }
  ],
- "relationships": [],
+ "relationships": [
+  {
+   "id": "r-ze-1",
+   "from": "co-zenergy-group",
+   "to": "co-zenergy",
+   "type": "ownership",
+   "label": "浙能集团直接持浙能电力69.45%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "percent": 69.45
+  },
+  {
+   "id": "r-ze-2",
+   "from": "gov-zj",
+   "to": "co-zenergy-group",
+   "type": "ownership",
+   "label": "浙江省国资委持浙能集团（实控人总持股65.862%）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "percent": 65.862,
+   "detail": "企查查实控人穿透口径"
+  },
+  {
+   "id": "r-ze-3",
+   "from": "co-hng",
+   "to": "co-zenergy",
+   "type": "investment",
+   "label": "华能集团持4.27%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "percent": 4.27
+  },
+  {
+   "id": "r-ze-4",
+   "from": "co-zenergy-xingyuan",
+   "to": "co-zenergy",
+   "type": "ownership",
+   "label": "浙能兴源节能持3.73%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "percent": 3.73
+  },
+  {
+   "id": "r-ze-5",
+   "from": "co-pingan-life",
+   "to": "co-zenergy",
+   "type": "ownership",
+   "label": "平安人寿持3.54%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "percent": 3.54
+  },
+  {
+   "id": "r-ze-6",
+   "from": "co-cpic-life",
+   "to": "co-zenergy",
+   "type": "ownership",
+   "label": "太保寿险合计持约2.11%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "percent": 2.11
+  },
+  {
+   "id": "r-ze-7",
+   "from": "co-hkscc",
+   "to": "co-zenergy",
+   "type": "ownership",
+   "label": "港结算(陆股通)持1.20%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "percent": 1.2
+  },
+  {
+   "id": "r-ze-8",
+   "from": "co-hebei-port",
+   "to": "co-zenergy",
+   "type": "investment",
+   "label": "河北港口集团持0.95%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "percent": 0.95
+  },
+  {
+   "id": "r-ze-9",
+   "from": "person-yu",
+   "to": "co-zenergy",
+   "type": "ownership",
+   "label": "郁磊持0.43%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "percent": 0.43
+  },
+  {
+   "id": "r-ze-10",
+   "from": "co-gf-etf",
+   "to": "co-zenergy",
+   "type": "investment",
+   "label": "广发电力ETF持0.30%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "percent": 0.3
+  }
+ ],
  "sources": [
   {
-   "id": "S001",
-   "title": "浙能电力2025年年报（每10股派2.8元）",
-   "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225200695.PDF",
-   "kind": "official",
-   "observed_at": "2026-12-07"
+   "id": "S-600023-MARKET",
+   "title": "本地行情库 market.duckdb：浙能电力 年度收盘价/PE/PB/股息率",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
   },
   {
-   "id": "S002",
-   "title": "浙能电力2025年年报净利润75.28亿元同比-2.99%",
-   "url": "https://finance.eastmoney.com/a/202604283721866856.html",
+   "id": "S-600023-CNINFO-Q3",
+   "title": "浙能电力2026年第三季度报告（巨潮）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634267.PDF",
    "kind": "official",
-   "observed_at": "2026-12-07"
+   "observed_at": "2026-12-08",
+   "publisher": "巨潮资讯·三季报原文",
+   "locator": "前十大股东表"
   },
   {
-   "id": "S-88CHA",
-   "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
-   "url": "https://88cha.com",
-   "kind": "registry",
-   "observed_at": "2026-12-07"
+   "id": "S-600023-QCC",
+   "title": "企查查工商库：浙江浙能电力股份有限公司实际控制人",
+   "url": "#source-QCC",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "企查查",
+   "locator": "实控人穿透"
   }
  ],
+ "assets": [],
  "findings": [
   {
-   "id": "f-power",
-   "title": "火电龙头+每10股派2.8元——红利避险",
-   "text": "浙能电力2025年营收795.54亿、归母净利75.28亿(-2.99%)，每股净资产5.58，每10股派2.8元(含税)。火电龙头，浙江国资实控，红利避险B类对照。",
+   "id": "f-ze-ctrl",
+   "title": "浙能集团绝对控股，地方国资最集中",
+   "text": "浙能集团直持69.45%（9,312,667,001股），浙江省国资委穿透总持股65.862%——10家中地方国资控股比例最高。",
    "sources": [
-    "S002"
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
    ],
    "entity_ids": [
-    "co-zheneng"
+    "co-zenergy",
+    "gov-zj",
+    "co-zenergy-group"
+   ]
+  },
+  {
+   "id": "f-ze-hng",
+   "title": "华能集团4.27%为唯一央企大股东",
+   "text": "华能集团持浙能电力4.27%为第二大股东；反向浙能电力持中国核电2.26%——浙江国资与央企双向资本往来。",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "entity_ids": [
+    "co-hng"
+   ]
+  },
+  {
+   "id": "f-ze-holder",
+   "title": "股东户数15.05万户，险资+陆股通活跃",
+   "text": "平安人寿3.54%+太保寿险约2.11%构成险资底仓，陆股通1.20%；自然人郁磊0.43%入围。",
+   "sources": [
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
+   ],
+   "entity_ids": [
+    "co-pingan-life",
+    "co-cpic-life"
    ]
   }
  ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
  "timeline": [
   {
-   "date": "2026-04-28",
-   "title": "2025年年报披露",
-   "text": "浙能电力披露2025年年报：营收795.54亿、归母净利75.28亿(-2.99%)，每10股派2.8元。",
+   "date": "2026-09-30",
+   "title": "2026年三季报披露前十大股东",
+   "text": "浙能集团69.45%第一；华能集团4.27%第二；浙能兴源节能3.73%第三。",
    "sources": [
-    "S002"
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
    ],
    "entity_ids": [
-    "co-zheneng"
+    "co-zenergy",
+    "co-zenergy-group"
    ]
   }
  ],
+ "claims": [],
+ "evidence_manifest": [],
  "metrics": [
   {
-   "label": "2025年营收",
-   "value": "795.54亿元",
+   "label": "实控人",
+   "value": "浙江省国资委（浙能集团直持69.45%，穿透65.862%）",
+   "detail": "企查查 + 巨潮三季报",
    "sources": [
-    "S002"
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
    ]
   },
   {
-   "label": "2025年归母净利",
-   "value": "75.28亿元",
-   "detail": "同比-2.99%",
+   "label": "控股股东",
+   "value": "浙能集团 69.45%",
+   "detail": "2026Q3",
    "sources": [
-    "S002"
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
    ]
   },
   {
-   "label": "每股净资产",
-   "value": "5.58元",
+   "label": "股东户数",
+   "value": "150,494户",
+   "detail": "2026Q3末",
    "sources": [
-    "S001"
-   ]
-  },
-  {
-   "label": "每股分红",
-   "value": "每10股派2.8元",
-   "detail": "含税",
-   "sources": [
-    "S002"
+    "S-600023-MARKET",
+    "S-600023-CNINFO-Q3",
+    "S-600023-QCC"
    ]
   }
- ],
- "claims": [
-  {
-   "id": "c1",
-   "text": "浙能电力2025年营收795.54亿、归母净利75.28亿(-2.99%)，每股净资产5.58元，每10股派2.8元。",
-   "kind": "fact",
-   "entity_ids": [
-    "co-zheneng"
-   ],
-   "source_ids": [
-    "S002",
-    "S001"
-   ],
-   "locator": "见来源",
-   "published_at": null,
-   "effective_at": null,
-   "as_of": "2026-12-07",
-   "accessed_at": "2026-12-07",
-   "evidence": []
-  }
- ],
- "questions": [],
- "sections": [],
- "evidence_manifest": []
+ ]
 }

@@ -2,1222 +2,580 @@
  "schema_version": 1,
  "meta": {
   "title": "三峡能源 完整资本网络调查",
-  "subtitle": "资本网络穿透调查（ETF成分扩散）",
-  "root_id": "co-tgn",
-  "as_of": "2026-12-05",
-  "summary": "三峡集团53.62%控股(国务院国资委56.27%穿透)+电建集团2.93%；全国新能源项目公司矩阵524条(风光储/海洋能/海水淡化)。",
+  "subtitle": "资本网络穿透调查（广发电力ETF前十大持仓）",
+  "root_id": "co-ctenergy",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "三峡集团系（直持29.53%+三峡投资20.99%+三峡资本3.49%≈53.62%）控股的风光运营平台，实际控制人国务院国资委（穿透约56.27%）；浙能资本3.49%与长江电力同属三峡系生态。",
   "core_ids": [
-   "co-tgn",
-   "co-sg-group",
-   "gov-sasac-tgn"
+   "co-ctenergy",
+   "gov-sasac",
+   "co-ctg"
   ],
   "language": "zh-CN",
   "navigation": []
  },
  "entities": [
   {
-   "id": "co-tgn",
-   "name": "中国三峡新能源(集团)股份有限公司",
-   "short_name": "三峡能源",
+   "id": "co-ctenergy",
+   "name": "中国三峡新能源（集团）股份有限公司",
    "type": "company",
    "status": "current",
    "cluster": "root",
-   "importance": 5,
-   "summary": "新能源发电龙头上市公司(600905.SH)",
+   "importance": "5",
+   "summary": "三峡集团旗下风电光伏运营平台(600905.SH)，全球最大新能源发电运营商之一",
    "aliases": [],
    "sources": [
-    "S-600905-KUAICHA"
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "三峡能源"
   },
   {
-   "id": "co-sg-group",
+   "id": "co-ctg",
    "name": "中国长江三峡集团有限公司",
-   "short_name": "三峡集团",
    "type": "investor",
    "status": "current",
-   "cluster": "tgn-sh",
-   "importance": 5,
-   "summary": "第一大股东53.62%(直持29.66%+经长江三峡投资20.99%)",
+   "cluster": "ctenergy-sh",
+   "importance": "5",
+   "summary": "直接持三峡能源29.53%，控股股东",
    "aliases": [],
    "sources": [
-    "S-600905-KUAICHA"
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "三峡集团"
   },
   {
-   "id": "gov-sasac-tgn",
-   "name": "国务院国有资产监督管理委员会",
-   "short_name": "国务院国资委",
-   "type": "investor",
-   "status": "current",
-   "cluster": "tgn-sh",
-   "importance": 4,
-   "summary": "穿透56.27%(经三峡集团100%→53.62%+经电建→水电设计→水利咨询1%+经电建直持1.93%)",
-   "aliases": [],
-   "sources": [
-    "S-600905-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-ct-group",
-   "name": "中国电力建设集团有限公司",
-   "short_name": "电建集团",
-   "type": "investor",
-   "status": "current",
-   "cluster": "tgn-sh",
-   "importance": 3,
-   "summary": "持2.93%(经水电规划设计总院→水利水电建设咨询1%+直持1.93%)",
-   "aliases": [],
-   "sources": [
-    "S-600905-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-cq-invest",
+   "id": "co-ct-invest",
    "name": "长江三峡投资管理有限公司",
-   "short_name": "长江三峡投资",
    "type": "investor",
    "status": "current",
-   "cluster": "tgn-sh",
-   "importance": 4,
-   "summary": "持22.39%(三峡集团100%持,直持三峡能源20.99%+经三峡资本1.40%)",
+   "cluster": "ctenergy-sh",
+   "importance": "4",
+   "summary": "三峡集团100%子公司，直接持三峡能源20.99%",
    "aliases": [],
    "sources": [
-    "S-600905-KUAICHA"
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "三峡投资"
   },
   {
-   "id": "co-sg-capital",
+   "id": "co-ct-capital",
    "name": "三峡资本控股有限责任公司",
-   "short_name": "三峡资本",
    "type": "investor",
    "status": "current",
-   "cluster": "tgn-sh",
-   "importance": 3,
-   "summary": "持3.49%(三峡集团30%持)",
+   "cluster": "ctenergy-sh",
+   "importance": "3",
+   "summary": "三峡集团30%持股平台，直接持三峡能源3.49%",
    "aliases": [],
    "sources": [
-    "S-600905-KUAICHA"
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "三峡资本"
   },
   {
-   "id": "inv-hkscc-tgn",
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctenergy-sh",
+   "importance": "5",
+   "summary": "三峡集团控股股东及实控人，穿透持三峡能源约56.27%",
+   "aliases": [],
+   "sources": [
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "co-zenergy-cap",
+   "name": "浙能资本控股有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctenergy-sh",
+   "importance": "3",
+   "summary": "持三峡能源3.49%，浙江国资能源资本平台",
+   "aliases": [],
+   "sources": [
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "浙能资本"
+  },
+  {
+   "id": "co-duceg",
+   "name": "都城伟业集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctenergy-sh",
+   "importance": "2",
+   "summary": "持三峡能源3.49%",
+   "aliases": [],
+   "sources": [
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "都城伟业"
+  },
+  {
+   "id": "co-zhuhai-ronglang",
+   "name": "珠海融朗投资管理合伙企业",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctenergy-sh",
+   "importance": "2",
+   "summary": "持三峡能源2.46%",
+   "aliases": [],
+   "sources": [
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "珠海融朗"
+  },
+  {
+   "id": "co-hkscc",
    "name": "香港中央结算有限公司",
-   "short_name": "港结算",
    "type": "investor",
    "status": "current",
-   "cluster": "tgn-sh",
-   "importance": 2,
-   "summary": "持2.04%(直持2.02%+经华泰资管0.01%+经长江电力0.02%)",
+   "cluster": "ctenergy-sh",
+   "importance": "3",
+   "summary": "陆股通持三峡能源2.02%",
    "aliases": [],
    "sources": [
-    "S-600905-KUAICHA"
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "港结算"
   },
   {
-   "id": "inv-hkex-tgn",
-   "name": "香港交易及结算所有限公司",
-   "short_name": "港交所",
-   "type": "investor",
+   "id": "co-powerchina",
+   "name": "中国电力建设集团有限公司",
+   "type": "institution",
    "status": "current",
-   "cluster": "tgn-sh",
-   "importance": 2,
-   "summary": "穿透2.04%(港结算2.02%+经中国人寿→云南能源0.01%+经华泰0.01%)",
+   "cluster": "ctenergy-inv",
+   "importance": "3",
+   "summary": "持三峡能源1.93%，电力建设央企",
    "aliases": [],
    "sources": [
-    "S-600905-KUAICHA"
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "中国电建"
   },
   {
-   "id": "co-tgn-qingdao",
-   "name": "三峡新能源发电(青岛)有限公司",
-   "short_name": "青岛三峡新能源",
-   "type": "company",
+   "id": "co-heXie",
+   "name": "和谐健康保险股份有限公司",
+   "type": "institution",
    "status": "current",
-   "cluster": "tgn-sub",
-   "importance": 3,
-   "summary": "99%/755万,2026-10,风电/光伏发电",
+   "cluster": "ctenergy-inv",
+   "importance": "2",
+   "summary": "万能产品持三峡能源1.62%",
    "aliases": [],
    "sources": [
-    "S-600905-KUAICHA"
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
    ],
    "fields": [],
-   "facts": []
+   "facts": [],
+   "short_name": "和谐健康"
   },
   {
-   "id": "co-tgn-qinghai",
-   "name": "三峡集团青海能源投资有限公司",
-   "short_name": "青海三峡能源",
-   "type": "company",
+   "id": "co-watercon",
+   "name": "中国水利水电建设工程咨询有限公司",
+   "type": "institution",
    "status": "current",
-   "cluster": "tgn-sub",
-   "importance": 3,
-   "summary": "34%/3.4亿,2026-09,风光储/生态修复",
+   "cluster": "ctenergy-inv",
+   "importance": "2",
+   "summary": "持三峡能源1.00%",
    "aliases": [],
    "sources": [
-    "S-600905-KUAICHA"
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
    ],
    "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-tgn-qinglong",
-   "name": "三峡秦能(青龙满族自治县)科技发展有限公司",
-   "short_name": "青龙三峡秦能",
-   "type": "company",
-   "status": "current",
-   "cluster": "tgn-sub",
-   "importance": 2,
-   "summary": "100%/1300万,2026-08,储能/检验检测",
-   "aliases": [],
-   "sources": [
-    "S-600905-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-tgn-pingxiang",
-   "name": "三峡(平乡)科技发展有限公司",
-   "short_name": "平乡三峡科技",
-   "type": "company",
-   "status": "current",
-   "cluster": "tgn-sub",
-   "importance": 2,
-   "summary": "100%/1520万,2026-08,企业管理/软件",
-   "aliases": [],
-   "sources": [
-    "S-600905-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-tgn-changshun",
-   "name": "三峡新能源发电(长顺)有限公司",
-   "short_name": "长顺三峡新能源",
-   "type": "company",
-   "status": "current",
-   "cluster": "tgn-sub",
-   "importance": 2,
-   "summary": "100%/200万,2026-06,风光储/生物质能",
-   "aliases": [],
-   "sources": [
-    "S-600905-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-tgn-chengcheng",
-   "name": "三峡(澄城)新能源发电有限公司",
-   "short_name": "澄城三峡新能源",
-   "type": "company",
-   "status": "current",
-   "cluster": "tgn-sub",
-   "importance": 2,
-   "summary": "100%/1100万,2025-11,风电/光伏",
-   "aliases": [],
-   "sources": [
-    "S-600905-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-tgn-rudong",
-   "name": "三峡(如东)风力发电有限公司",
-   "short_name": "如东三峡风电",
-   "type": "company",
-   "status": "current",
-   "cluster": "tgn-sub",
-   "importance": 3,
-   "summary": "80%/5600万,2025-09,海上风电",
-   "aliases": [],
-   "sources": [
-    "S-600905-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-tgn-qingdao-marine",
-   "name": "三峡(青岛)海洋发展有限公司",
-   "short_name": "青岛三峡海洋",
-   "type": "company",
-   "status": "current",
-   "cluster": "tgn-sub",
-   "importance": 3,
-   "summary": "51%/1.49亿,2025-09,海洋工程/海洋能",
-   "aliases": [],
-   "sources": [
-    "S-600905-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-tgn-liaoning",
-   "name": "三峡(辽宁)能源投资有限公司",
-   "short_name": "辽宁三峡能源投资",
-   "type": "company",
-   "status": "current",
-   "cluster": "tgn-sub",
-   "importance": 3,
-   "summary": "100%/5亿,2025-07,风光储/海水淡化",
-   "aliases": [],
-   "sources": [
-    "S-600905-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "co-tgn-wuqiao",
-   "name": "三峡(吴桥)咨询有限公司",
-   "short_name": "吴桥三峡咨询",
-   "type": "company",
-   "status": "current",
-   "cluster": "tgn-sub",
-   "importance": 2,
-   "summary": "100%/100万,2025-06,企业管理咨询",
-   "aliases": [],
-   "sources": [
-    "S-600905-KUAICHA"
-   ],
-   "fields": [],
-   "facts": []
-  },
-  {
-   "id": "p-person-600905-zhuchengjun",
-   "name": "朱承军",
-   "role": "董事长,非独立董事",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "董事长,非独立董事",
-     "sources": [
-      "S-PERSON-600905-QCC",
-      "S-PERSON-600905-WEB"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2024-07-18 至今",
-     "sources": [
-      "S-PERSON-600905-QCC",
-      "S-PERSON-600905-WEB"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未披露（企查查持股数字段为空）",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "税前报酬(天眼查聚合，单源candidate)",
-     "value": "112.4万元（天眼查2026-01-16更新聚合值，未经年报正文复核，candidate）",
-     "sources": [
-      "S-PERSON-600905-WEB"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "企查查工商登记：董事长,非独立董事；本届任期 2024-07-18 至今。",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "title": "任职交叉核验",
-     "text": "网易财经2024-07-18报道其经第二届董事会第25次会议选举为董事长，兼战略与可持续发展委员会主任委员；天眼查显示任期2024-07-18至2029-01-15，起始日与企查查一致。",
-     "sources": [
-      "S-PERSON-600905-WEB"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600905-QCC",
-    "S-PERSON-600905-WEB"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "董事长,非独立董事；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-600905-liuzi",
-   "name": "刘姿",
-   "role": "非独立董事,总经理",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "非独立董事,总经理",
-     "sources": [
-      "S-PERSON-600905-QCC",
-      "S-PERSON-600905-WEB"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2025-04-08 至今",
-     "sources": [
-      "S-PERSON-600905-QCC",
-      "S-PERSON-600905-WEB"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "123,300 股，持股比例 0.0004%",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "企查查工商登记：非独立董事,总经理；本届任期 2025-04-08 至今。",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "title": "任职交叉核验",
-     "text": "新浪财经2025-04-09载董事会决议聘任刘姿为总经理，任期2025-04-08至2025-08-23；上交所披露文件显示2025-04-08第二届董事会第三十五次会议聘任，起始日与企查查一致。",
-     "sources": [
-      "S-PERSON-600905-WEB"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600905-QCC",
-    "S-PERSON-600905-WEB"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "非独立董事,总经理；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-600905-wangzhongliang",
-   "name": "王忠亮",
-   "role": "副总经理",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "副总经理",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2025-01-26 至今",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "103,400 股，持股比例 0.0004%",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "企查查工商登记：副总经理；本届任期 2025-01-26 至今。",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600905-QCC"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "副总经理；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-600905-lvpengyuan",
-   "name": "吕鹏远",
-   "role": "副总经理",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "副总经理",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2021-08-06 至今",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "123,300 股，持股比例 0.0004%",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "企查查工商登记：副总经理；本届任期 2021-08-06 至今。",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600905-QCC"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "副总经理；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-600905-yangliying",
-   "name": "杨丽迎",
-   "role": "董事会秘书,总法律顾问,首席合规官",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "董事会秘书,总法律顾问,首席合规官",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2025-04-28 至今",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "52,700 股，持股比例 0.0002%",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "企查查工商登记：董事会秘书,总法律顾问,首席合规官；本届任期 2025-04-28 至今。",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600905-QCC"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "董事会秘书,总法律顾问,首席合规官；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-600905-zhaozenghai",
-   "name": "赵增海",
-   "role": "非独立董事",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "非独立董事",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2022-08-24 至今",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未披露（企查查持股数字段为空）",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "企查查工商登记：非独立董事；本届任期 2022-08-24 至今。",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600905-QCC"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "非独立董事；个人维度来自公开披露/官方登记。"
-  },
-  {
-   "id": "p-person-600905-yangqinghua",
-   "name": "杨庆华",
-   "role": "总会计师",
-   "fields": [
-    {
-     "label": "职务",
-     "value": "总会计师",
-     "sources": [
-      "S-PERSON-600905-QCC",
-      "S-PERSON-600905-WEB"
-     ]
-    },
-    {
-     "label": "本届任期",
-     "value": "2024-12-09 至今",
-     "sources": [
-      "S-PERSON-600905-QCC",
-      "S-PERSON-600905-WEB"
-     ]
-    },
-    {
-     "label": "直接持股",
-     "value": "未披露（企查查持股数字段为空）",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "风险核查",
-     "value": "爱企查个人风险接口额度不足，未取得（非无记录），candidate",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "label": "薪酬",
-     "value": "未取得——年报董监高报酬表未在本轮解析，缺口",
-     "sources": [
-      "S-PERSON-600905-CNINFO"
-     ]
-    }
-   ],
-   "career": [
-    {
-     "date": "2026-12-05",
-     "title": "现任职务",
-     "text": "企查查工商登记：总会计师；本届任期 2024-12-09 至今。",
-     "sources": [
-      "S-PERSON-600905-QCC"
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "title": "任职交叉核验",
-     "text": "搜狐转载2026年三季报显示公司负责人朱承军、主管会计工作负责人杨庆华；爱企查主要人员列其为财务负责人，与企查查总会计师职务相符。",
-     "sources": [
-      "S-PERSON-600905-WEB"
-     ]
-    }
-   ],
-   "sources": [
-    "S-PERSON-600905-QCC",
-    "S-PERSON-600905-WEB"
-   ],
-   "type": "person",
-   "status": "current",
-   "cluster": "executive",
-   "importance": 4,
-   "aliases": [],
-   "summary": "总会计师；个人维度来自公开披露/官方登记。"
+   "facts": [],
+   "short_name": "水利咨询"
   }
  ],
  "relationships": [
   {
-   "id": "r-t-1",
-   "from": "gov-sasac-tgn",
-   "to": "co-sg-group",
+   "id": "r-cte-1",
+   "from": "co-ctg",
+   "to": "co-ctenergy",
    "type": "ownership",
-   "label": "国务院国资委100%持三峡集团",
-   "percent": 100.0,
+   "label": "三峡集团直接持三峡能源29.53%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 29.53
   },
   {
-   "id": "r-t-2",
-   "from": "co-sg-group",
-   "to": "co-tgn",
+   "id": "r-cte-2",
+   "from": "co-ct-invest",
+   "to": "co-ctenergy",
    "type": "ownership",
-   "label": "三峡集团持53.62%",
-   "percent": 53.6228,
+   "label": "三峡投资持20.99%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 20.99
   },
   {
-   "id": "r-t-3",
-   "from": "gov-sasac-tgn",
-   "to": "co-tgn",
-   "type": "ownership",
-   "label": "国务院国资委穿透56.27%",
-   "percent": 56.2689,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600905-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-t-4",
-   "from": "co-sg-group",
-   "to": "co-cq-invest",
-   "type": "ownership",
-   "label": "三峡集团100%持长江三峡投资",
-   "percent": 100.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600905-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-t-5",
-   "from": "co-cq-invest",
-   "to": "co-tgn",
-   "type": "ownership",
-   "label": "长江三峡投资持22.39%",
-   "percent": 22.3865,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600905-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-t-6",
-   "from": "co-sg-group",
-   "to": "co-sg-capital",
-   "type": "ownership",
-   "label": "三峡集团30%持三峡资本",
-   "percent": 30.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600905-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-t-7",
-   "from": "co-sg-capital",
-   "to": "co-tgn",
+   "id": "r-cte-3",
+   "from": "co-ct-capital",
+   "to": "co-ctenergy",
    "type": "ownership",
    "label": "三峡资本持3.49%",
-   "percent": 3.49,
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 3.49
   },
   {
-   "id": "r-t-8",
-   "from": "co-ct-group",
-   "to": "co-tgn",
+   "id": "r-cte-4",
+   "from": "co-ctg",
+   "to": "co-ctenergy",
    "type": "ownership",
-   "label": "电建集团持2.93%",
-   "percent": 2.93,
+   "label": "三峡系穿透合计约53.62%（直持29.53%+三峡投资20.99%+三峡资本1.40%间接）",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 53.62,
+   "detail": "快查穿透口径53.6228%"
   },
   {
-   "id": "r-t-9",
-   "from": "inv-hkscc-tgn",
-   "to": "co-tgn",
+   "id": "r-cte-5",
+   "from": "gov-sasac",
+   "to": "co-ctg",
    "type": "ownership",
-   "label": "港结算持2.04%",
-   "percent": 2.0385,
+   "label": "国资委持三峡集团100%（穿透总持股约56.27%）",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 56.27,
+   "detail": "含经电建→水电设计→水利咨询1%+经电建直持1.93%路径"
   },
   {
-   "id": "r-t-10",
-   "from": "inv-hkex-tgn",
-   "to": "co-tgn",
+   "id": "r-cte-6",
+   "from": "co-zenergy-cap",
+   "to": "co-ctenergy",
    "type": "ownership",
-   "label": "港交所穿透2.04%",
-   "percent": 2.0448,
+   "label": "浙能资本持3.49%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 3.49
   },
   {
-   "id": "r-t-11",
-   "from": "co-tgn",
-   "to": "co-tgn-qingdao",
+   "id": "r-cte-7",
+   "from": "co-duceg",
+   "to": "co-ctenergy",
    "type": "ownership",
-   "label": "青岛三峡新能源99%/755万",
-   "percent": 99.0,
+   "label": "都城伟业持3.49%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 3.49
   },
   {
-   "id": "r-t-12",
-   "from": "co-tgn",
-   "to": "co-tgn-qinghai",
+   "id": "r-cte-8",
+   "from": "co-zhuhai-ronglang",
+   "to": "co-ctenergy",
    "type": "ownership",
-   "label": "青海三峡能源34%/3.4亿",
-   "percent": 34.0,
+   "label": "珠海融朗持2.46%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 2.46
   },
   {
-   "id": "r-t-13",
-   "from": "co-tgn",
-   "to": "co-tgn-qinglong",
+   "id": "r-cte-9",
+   "from": "co-hkscc",
+   "to": "co-ctenergy",
    "type": "ownership",
-   "label": "青龙三峡秦能100%/1300万",
-   "percent": 100.0,
+   "label": "港结算(陆股通)持2.02%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 2.02
   },
   {
-   "id": "r-t-14",
-   "from": "co-tgn",
-   "to": "co-tgn-pingxiang",
-   "type": "ownership",
-   "label": "平乡三峡科技100%/1520万",
-   "percent": 100.0,
+   "id": "r-cte-10",
+   "from": "co-powerchina",
+   "to": "co-ctenergy",
+   "type": "investment",
+   "label": "中国电建持1.93%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 1.93
   },
   {
-   "id": "r-t-15",
-   "from": "co-tgn",
-   "to": "co-tgn-changshun",
-   "type": "ownership",
-   "label": "长顺三峡新能源100%/200万",
-   "percent": 100.0,
+   "id": "r-cte-11",
+   "from": "co-heXie",
+   "to": "co-ctenergy",
+   "type": "investment",
+   "label": "和谐健康持1.62%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 1.62
   },
   {
-   "id": "r-t-16",
-   "from": "co-tgn",
-   "to": "co-tgn-chengcheng",
-   "type": "ownership",
-   "label": "澄城三峡新能源100%/1100万",
-   "percent": 100.0,
+   "id": "r-cte-12",
+   "from": "co-watercon",
+   "to": "co-ctenergy",
+   "type": "investment",
+   "label": "水利咨询持1.00%",
    "date": "2026-12-04",
    "status": "current",
    "nature": "capital",
    "sources": [
-    "S-600905-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-t-17",
-   "from": "co-tgn",
-   "to": "co-tgn-rudong",
-   "type": "ownership",
-   "label": "如东三峡风电80%/5600万",
-   "percent": 80.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600905-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-t-18",
-   "from": "co-tgn",
-   "to": "co-tgn-qingdao-marine",
-   "type": "ownership",
-   "label": "青岛三峡海洋51%/1.49亿",
-   "percent": 51.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600905-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-t-19",
-   "from": "co-tgn",
-   "to": "co-tgn-liaoning",
-   "type": "ownership",
-   "label": "辽宁三峡能源投资100%/5亿",
-   "percent": 100.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600905-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-t-20",
-   "from": "co-tgn",
-   "to": "co-tgn-wuqiao",
-   "type": "ownership",
-   "label": "吴桥三峡咨询100%/100万",
-   "percent": 100.0,
-   "date": "2026-12-04",
-   "status": "current",
-   "nature": "capital",
-   "sources": [
-    "S-600905-KUAICHA"
-   ]
-  },
-  {
-   "id": "r-person-600905-p-person-600905-zhuchengjun",
-   "from": "p-person-600905-zhuchengjun",
-   "to": "co-tgn",
-   "type": "employment",
-   "label": "朱承军·董事长,非独立董事",
-   "text": "朱承军任co-tgn董事长,非独立董事（公开披露/官方登记）。 任期口径：2024-07-18 至今。",
-   "date": "2024-07-18",
-   "sources": [
-    "S-PERSON-600905-QCC",
-    "S-PERSON-600905-WEB"
-   ]
-  },
-  {
-   "id": "r-person-600905-p-person-600905-liuzi",
-   "from": "p-person-600905-liuzi",
-   "to": "co-tgn",
-   "type": "employment",
-   "label": "刘姿·非独立董事,总经理",
-   "text": "刘姿任co-tgn非独立董事,总经理（公开披露/官方登记）。 任期口径：2025-04-08 至今。",
-   "date": "2025-04-08",
-   "sources": [
-    "S-PERSON-600905-QCC",
-    "S-PERSON-600905-WEB"
-   ]
-  },
-  {
-   "id": "r-person-600905-p-person-600905-wangzhongliang",
-   "from": "p-person-600905-wangzhongliang",
-   "to": "co-tgn",
-   "type": "employment",
-   "label": "王忠亮·副总经理",
-   "text": "王忠亮任co-tgn副总经理（公开披露/官方登记）。 任期口径：2025-01-26 至今。",
-   "date": "2025-01-26",
-   "sources": [
-    "S-PERSON-600905-QCC"
-   ]
-  },
-  {
-   "id": "r-person-600905-p-person-600905-lvpengyuan",
-   "from": "p-person-600905-lvpengyuan",
-   "to": "co-tgn",
-   "type": "employment",
-   "label": "吕鹏远·副总经理",
-   "text": "吕鹏远任co-tgn副总经理（公开披露/官方登记）。 任期口径：2021-08-06 至今。",
-   "date": "2021-08-06",
-   "sources": [
-    "S-PERSON-600905-QCC"
-   ]
-  },
-  {
-   "id": "r-person-600905-p-person-600905-yangliying",
-   "from": "p-person-600905-yangliying",
-   "to": "co-tgn",
-   "type": "employment",
-   "label": "杨丽迎·董事会秘书,总法律顾问,首席合规官",
-   "text": "杨丽迎任co-tgn董事会秘书,总法律顾问,首席合规官（公开披露/官方登记）。 任期口径：2025-04-28 至今。",
-   "date": "2025-04-28",
-   "sources": [
-    "S-PERSON-600905-QCC"
-   ]
-  },
-  {
-   "id": "r-person-600905-p-person-600905-zhaozenghai",
-   "from": "p-person-600905-zhaozenghai",
-   "to": "co-tgn",
-   "type": "employment",
-   "label": "赵增海·非独立董事",
-   "text": "赵增海任co-tgn非独立董事（公开披露/官方登记）。 任期口径：2022-08-24 至今。",
-   "date": "2022-08-24",
-   "sources": [
-    "S-PERSON-600905-QCC"
-   ]
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "percent": 1.0
   }
  ],
  "sources": [
   {
-   "id": "S-600905-KUAICHA",
-   "title": "快查 持股穿透+对外投资(2026-12-04)",
-   "url": "https://open.kuaicha365.com",
-   "kind": "registry",
-   "observed_at": "2026-12-04"
+   "id": "S-600905-MARKET",
+   "title": "本地行情库 market.duckdb：三峡能源 年度收盘价/PE/PB/股息率",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
   },
   {
-   "id": "S-PERSON-600905-QCC",
-   "title": "企查查主要人员/实控人/股东（工商登记，T+0）",
-   "url": "#source-PERSON-600905-QCC",
-   "kind": "registry",
-   "observed_at": "2026-12-05"
-  },
-  {
-   "id": "S-PERSON-600905-WEB",
-   "title": "联网检索：公司公告/年报/权威媒体（任职交叉核验）",
-   "url": "#source-PERSON-600905-WEB",
-   "kind": "media",
-   "observed_at": "2026-12-05"
-  },
-  {
-   "id": "S-PERSON-600905-CNINFO",
-   "title": "巨潮资讯网：三峡能源2025年年度报告（2026-04-29，PDF索引）",
-   "url": "#source-PERSON-600905-CNINFO",
+   "id": "S-600905-CNINFO-Q3",
+   "title": "三峡能源2026年第三季度报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225650145.PDF",
    "kind": "official",
-   "observed_at": "2026-12-05"
+   "observed_at": "2026-12-08",
+   "publisher": "巨潮资讯·三季报原文",
+   "locator": "前十大股东表"
+  },
+  {
+   "id": "S-600905-PEN",
+   "title": "快查穿透：中国三峡新能源(集团)股东穿透持股",
+   "url": "#source-KUAICHA",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "快查/工商穿透",
+   "locator": "holders_invest.json 穿透口径"
   }
  ],
  "assets": [],
  "findings": [
   {
-   "id": "f-tgn-structure",
-   "title": "三峡集团53.62%+国务院国资委56.27%穿透+电建集团2.93%",
-   "text": "三峡能源由三峡集团53.62%控股(直持29.66%+经长江三峡投资20.99%+经三峡资本1.40%)；国务院国资委经三峡集团100%穿透56.27%；中国电建集团2.93%(经水电规划设计总院→水利水电建设咨询1%+直持1.93%)；港结算2.04%。",
+   "id": "f-cte-ctrl",
+   "title": "三峡系三层控股，国资委实控",
+   "text": "三峡集团直持29.53%+全资子公司三峡投资20.99%+三峡资本3.49%（穿透后三峡系合计约53.62%）；国资委再持三峡集团100%，穿透总持股约56.27%（另含经中国电建路径1.93%+1%）。",
    "sources": [
-    "S-600905-KUAICHA"
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
    ],
    "entity_ids": [
-    "co-sg-group",
-    "gov-sasac-tgn",
-    "co-ct-group"
+    "co-ctenergy",
+    "gov-sasac",
+    "co-ctg"
    ]
   },
   {
-   "id": "f-tgn-portfolio",
-   "title": "全国新能源项目公司矩阵524条：风光储项目公司网络",
-   "text": "对外投资524条以全国新能源项目公司为主：青岛三峡新能源99%/755万(2026-10)、青海三峡能源34%/3.4亿(2026-09)、青龙/平乡/长顺/澄城各100%、如东三峡风电80%/5600万(海上风电2025-09)、青岛三峡海洋51%/1.49亿(海洋工程2025-09)、辽宁三峡能源投资100%/5亿(2025-07)、吴桥咨询100%。覆盖风电/光伏/储能/生物质/海洋能/海水淡化。",
+   "id": "f-cte-sibling",
+   "title": "与长江电力同属三峡集团两大上市平台",
+   "text": "三峡集团持长江电力约53.2%、三峡能源约53.62%、湖北能源50.80%——水电(长江电力)与风光(三峡能源)双平台格局。",
    "sources": [
-    "S-600905-KUAICHA"
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
    ],
    "entity_ids": [
-    "co-tgn-qingdao",
-    "co-tgn-qinghai",
-    "co-tgn-rudong",
-    "co-tgn-liaoning"
+    "co-ctg"
    ]
   },
   {
-   "id": "f-person-600905-1",
-   "title": "中国三峡新能源(集团)股份有限公司 董监高名单与直接持股（企查查工商登记）",
-   "text": "企查查列示14名主要人员，本档建档7人：朱承军、刘姿、王忠亮、吕鹏远、杨丽迎、赵增海、杨庆华。其中4人直接持股（刘姿123,300股/0.0004%、王忠亮103,400股/0.0004%、吕鹏远123,300股/0.0004%、杨丽迎52,700股/0.0002%），逐字引用企查查原值，未自算穿透比例。",
+   "id": "f-cte-cross",
+   "title": "浙能资本与三峡系双向资本往来",
+   "text": "浙能资本持三峡能源3.49%；反向浙能电力持中国核电2.26%——浙江国资能源资本在央企电力资产中多点布局。",
    "sources": [
-    "S-PERSON-600905-QCC"
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
    ],
    "entity_ids": [
-    "p-person-600905-zhuchengjun",
-    "p-person-600905-liuzi",
-    "p-person-600905-wangzhongliang",
-    "p-person-600905-lvpengyuan",
-    "p-person-600905-yangliying",
-    "p-person-600905-zhaozenghai",
-    "p-person-600905-yangqinghua"
-   ],
-   "confidence": "high"
-  },
-  {
-   "id": "f-person-600905-2",
-   "title": "关键任职第二源交叉核验",
-   "text": "朱承军董事长起始日2024-07-18（企查查=天眼查/网易财经）、刘姿总经理聘任日2025-04-08（企查查=上交所公告/新浪财经）、杨庆华主管会计工作负责人（企查查=2026三季报/爱企查）两源一致，标 high。巨潮已取得2025年年报PDF索引，正文董监高报酬表未在本轮解析。",
-   "sources": [
-    "S-PERSON-600905-QCC",
-    "S-PERSON-600905-WEB",
-    "S-PERSON-600905-CNINFO"
-   ],
-   "entity_ids": [
-    "p-person-600905-zhuchengjun",
-    "p-person-600905-liuzi",
-    "p-person-600905-wangzhongliang",
-    "p-person-600905-lvpengyuan",
-    "p-person-600905-yangliying",
-    "p-person-600905-zhaozenghai",
-    "p-person-600905-yangqinghua"
-   ],
-   "confidence": "high"
-  },
-  {
-   "id": "f-person-600905-3",
-   "title": "个人风险与薪酬维度缺口（candidate）",
-   "text": "爱企查体验金耗尽，个人风险/关联接口不可用：所有人员风险字段为「接口额度不足未取得（非无记录），candidate」，不得解读为无风险记录。moomoo 高管接口对 A 股码不可用；年报董监高报酬表未在本轮解析，薪酬维度为缺口，不编造。",
-   "sources": [
-    "S-PERSON-600905-QCC"
-   ],
-   "entity_ids": [
-    "p-person-600905-zhuchengjun",
-    "p-person-600905-liuzi",
-    "p-person-600905-wangzhongliang",
-    "p-person-600905-lvpengyuan",
-    "p-person-600905-yangliying",
-    "p-person-600905-zhaozenghai",
-    "p-person-600905-yangqinghua"
-   ],
-   "confidence": "candidate"
-  },
-  {
-   "id": "f-person-privacy-600905",
-   "title": "隐私边界声明",
-   "text": "本档案个人维度仅采公开披露与官方登记信息（上市公司董监高法定披露、工商登记任职、公开履历与权威报道），逐条标注来源与访问日期；未采集身份证号、家庭住址、私人电话/邮箱、家庭成员隐私、行踪轨迹、社媒私人内容及非公开健康/财务信息。敏感判断标 candidate 并留证待核，不臆断。符合《个人信息保护法》合理处理范围，仅用于尽职调查必要范围。",
-   "sources": [
-    "S-PERSON-600905-QCC"
-   ],
-   "entity_ids": [
-    "co-tgn"
-   ],
-   "confidence": "high"
+    "co-zenergy-cap"
+   ]
   }
  ],
  "sections": [],
  "questions": [],
  "archives": [],
- "timeline": [],
+ "timeline": [
+  {
+   "date": "2021-06",
+   "title": "三峡能源上交所主板上市",
+   "text": "三峡集团新能源旗舰平台登陆A股，募资投向风电光伏基地。",
+   "sources": [
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "entity_ids": [
+    "co-ctenergy"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "2026年三季报披露前十大股东",
+   "text": "三峡集团29.53%+三峡投资20.99%+三峡资本3.49%，三峡系合计约53.62%。",
+   "sources": [
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ],
+   "entity_ids": [
+    "co-ctenergy",
+    "co-ctg"
+   ]
+  }
+ ],
  "claims": [],
  "evidence_manifest": [],
- "metrics": []
+ "metrics": [
+  {
+   "label": "实控人",
+   "value": "国务院国资委（三峡系穿透约56.27%）",
+   "detail": "快查穿透 + 巨潮三季报",
+   "sources": [
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "三峡集团系约53.62%",
+   "detail": "直持29.53%+三峡投资20.99%+三峡资本3.49%",
+   "sources": [
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ]
+  },
+  {
+   "label": "前十大合计",
+   "value": "约68.42%（2026Q3十大股东口径）",
+   "detail": "巨潮三季报",
+   "sources": [
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ]
+  },
+  {
+   "label": "股东户数",
+   "value": "499,063户",
+   "detail": "2026Q3末",
+   "sources": [
+    "S-600905-MARKET",
+    "S-600905-CNINFO-Q3",
+    "S-600905-PEN"
+   ]
+  }
+ ]
 }

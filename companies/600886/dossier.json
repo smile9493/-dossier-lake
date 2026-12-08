@@ -1,0 +1,519 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "国投电力 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（广发电力ETF前十大持仓）",
+  "root_id": "co-sdpower",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "国投集团直持47.89%的雅砻江水电平台，实际控制人国务院国资委（穿透56.4875%）；长江电力直接持13.05%（含间接合计17.39%权益法参股并派董事），央企电力旗舰互为战略股东。",
+  "core_ids": [
+   "co-sdpower",
+   "gov-sasac",
+   "co-sdic"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-sdpower",
+   "name": "国投电力控股股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "国投集团旗下水电为主+雅砻江流域开发平台(600886.SH)",
+   "aliases": [],
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国投电力"
+  },
+  {
+   "id": "co-sdic",
+   "name": "国家开发投资集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sdpower-sh",
+   "importance": "5",
+   "summary": "直接持国投电力47.89%，控股股东",
+   "aliases": [],
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国投集团"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sdpower-sh",
+   "importance": "5",
+   "summary": "国投集团控股股东及实控人，穿透持国投电力56.4875%",
+   "aliases": [],
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "co-cypd",
+   "name": "中国长江电力股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "sdpower-inv",
+   "importance": "5",
+   "summary": "直接持国投电力13.05%（含间接合计参股17.39%，派1名董事）",
+   "aliases": [],
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "长江电力"
+  },
+  {
+   "id": "co-nssf",
+   "name": "全国社会保障基金理事会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sdpower-sh",
+   "importance": "4",
+   "summary": "持国投电力6.88%",
+   "aliases": [],
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "社保基金"
+  },
+  {
+   "id": "co-ct-invest2",
+   "name": "长电投资管理有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sdpower-sh",
+   "importance": "3",
+   "summary": "持国投电力3.24%",
+   "aliases": [],
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "长电投资"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sdpower-sh",
+   "importance": "3",
+   "summary": "陆股通持国投电力1.50%",
+   "aliases": [],
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-pingan-life",
+   "name": "中国平安人寿保险股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sdpower-sh",
+   "importance": "2",
+   "summary": "万能个险持国投电力1.49%",
+   "aliases": [],
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "平安人寿"
+  },
+  {
+   "id": "co-guofeng",
+   "name": "国丰兴华（北京）私募基金管理有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sdpower-sh",
+   "importance": "2",
+   "summary": "鸿鹄志远三期1号1.44%+2号1.07%，合计2.51%",
+   "aliases": [],
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国丰兴华"
+  },
+  {
+   "id": "co-china-life",
+   "name": "中国人寿保险股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sdpower-sh",
+   "importance": "2",
+   "summary": "持国投电力1.11%",
+   "aliases": [],
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中国人寿"
+  },
+  {
+   "id": "co-citi",
+   "name": "花旗银行 National Association",
+   "type": "investor",
+   "status": "current",
+   "cluster": "sdpower-sh",
+   "importance": "2",
+   "summary": "持国投电力1.02%，QFII",
+   "aliases": [],
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "花旗银行"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-sdp-1",
+   "from": "co-sdic",
+   "to": "co-sdpower",
+   "type": "ownership",
+   "label": "国投集团直接持国投电力47.89%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "percent": 47.89
+  },
+  {
+   "id": "r-sdp-2",
+   "from": "gov-sasac",
+   "to": "co-sdic",
+   "type": "ownership",
+   "label": "国资委持国投集团（穿透总持股56.4875%）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "percent": 56.4875,
+   "detail": "企查查实控人穿透口径"
+  },
+  {
+   "id": "r-sdp-3",
+   "from": "co-cypd",
+   "to": "co-sdpower",
+   "type": "ownership",
+   "label": "长江电力直接持13.05%（含间接参股合计17.39%，权益法，派1名董事）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "percent": 13.05,
+   "detail": "2025半年报：长江电力直接13.05%+间接4.34%=17.39%"
+  },
+  {
+   "id": "r-sdp-4",
+   "from": "co-nssf",
+   "to": "co-sdpower",
+   "type": "ownership",
+   "label": "社保基金持6.88%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "percent": 6.88
+  },
+  {
+   "id": "r-sdp-5",
+   "from": "co-ct-invest2",
+   "to": "co-sdpower",
+   "type": "ownership",
+   "label": "长电投资持3.24%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "percent": 3.24
+  },
+  {
+   "id": "r-sdp-6",
+   "from": "co-hkscc",
+   "to": "co-sdpower",
+   "type": "ownership",
+   "label": "港结算(陆股通)持1.50%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "percent": 1.5
+  },
+  {
+   "id": "r-sdp-7",
+   "from": "co-pingan-life",
+   "to": "co-sdpower",
+   "type": "ownership",
+   "label": "平安人寿持1.49%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "percent": 1.49
+  },
+  {
+   "id": "r-sdp-8",
+   "from": "co-guofeng",
+   "to": "co-sdpower",
+   "type": "ownership",
+   "label": "国丰兴华两只产品合计持2.51%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "percent": 2.51
+  },
+  {
+   "id": "r-sdp-9",
+   "from": "co-china-life",
+   "to": "co-sdpower",
+   "type": "ownership",
+   "label": "中国人寿持1.11%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "percent": 1.11
+  },
+  {
+   "id": "r-sdp-10",
+   "from": "co-citi",
+   "to": "co-sdpower",
+   "type": "ownership",
+   "label": "花旗银行(QFII)持1.02%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "percent": 1.02
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-600886-MARKET",
+   "title": "本地行情库 market.duckdb：国投电力 年度收盘价/PE/PB/股息率",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-600886-CNINFO-Q3",
+   "title": "国投电力2026年第三季度报告",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636575.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "巨潮资讯·三季报原文",
+   "locator": "前十大股东表"
+  },
+  {
+   "id": "S-600886-QCC",
+   "title": "企查查工商库：国投电力控股股份有限公司股东信息+实际控制人",
+   "url": "#source-QCC",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "企查查",
+   "locator": "股东10条/实控人穿透"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-sdp-ctrl",
+   "title": "国投集团绝对控股，长江电力战略性参股",
+   "text": "国投集团直持47.89%，国资委穿透56.4875%；长江电力直接持13.05%（含间接合计17.39%权益法参股并派董事）——两家央企电力旗舰互为战略股东。",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "entity_ids": [
+    "co-sdpower",
+    "gov-sasac",
+    "co-cypd"
+   ]
+  },
+  {
+   "id": "f-sdp-holder",
+   "title": "股东户数7.59万户，机构高度集中",
+   "text": "社保6.88%+长电投资3.24%（长江电力系合计约16.29%）+陆股通1.50%+平安1.49%+国丰兴华2.51%；QFII花旗1.02%亮相前十大。前十大合计约78.64%。",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "entity_ids": [
+    "co-cypd",
+    "co-nssf"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2026-09-30",
+   "title": "2026年三季报披露前十大股东",
+   "text": "国投集团47.89%第一；长江电力13.05%第二；社保6.88%第三。",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "entity_ids": [
+    "co-sdpower",
+    "co-sdic"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "企查查实控人穿透确认",
+   "text": "国资委为国投集团实控人，国投电力总持股56.4875%。",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ],
+   "entity_ids": [
+    "gov-sasac"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "实控人",
+   "value": "国务院国资委（国投集团直持47.89%，穿透56.4875%）",
+   "detail": "企查查 + 巨潮三季报",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "国投集团 47.89%",
+   "detail": "2026Q3",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ]
+  },
+  {
+   "label": "前十大合计",
+   "value": "约78.64%",
+   "detail": "2026Q3",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ]
+  },
+  {
+   "label": "股东户数",
+   "value": "75,949户",
+   "detail": "2026Q3末",
+   "sources": [
+    "S-600886-MARKET",
+    "S-600886-CNINFO-Q3",
+    "S-600886-QCC"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "中国广核 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（广发电力ETF前十大持仓）",
+  "root_id": "co-cgnp",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "中广核集团直持57.94%的核电运营龙头，实际控制人国务院国资委（穿透55.4411%）；陆股通14.94%+贝莱德1.61%，外资浓度10家最高；中核集团3.27%同业交叉持股。",
+  "core_ids": [
+   "co-cgnp",
+   "gov-sasac",
+   "co-cgn"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-cgnp",
+   "name": "中国广核电力股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "中广核集团旗下核电运营龙头(003816.SZ/01816.HK)，全球最大核电运营商之一",
+   "aliases": [],
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中国广核"
+  },
+  {
+   "id": "co-cgn",
+   "name": "中国广核集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cgnp-sh",
+   "importance": "5",
+   "summary": "直接持中国广核57.94%，控股股东",
+   "aliases": [],
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中广核集团"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cgnp-sh",
+   "importance": "5",
+   "summary": "中广核集团控股股东及实控人，中国广核实际控制人（总持股55.4411%）",
+   "aliases": [],
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cgnp-sh",
+   "importance": "4",
+   "summary": "持中国广核14.94%，陆股通为第二大股东",
+   "aliases": [],
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-hengjian",
+   "name": "广东恒健投资控股有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cgnp-sh",
+   "importance": "4",
+   "summary": "持中国广核5.93%，广东省国资资本运营平台",
+   "aliases": [],
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "广东恒健"
+  },
+  {
+   "id": "co-citic-sec",
+   "name": "中信证券股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cgnp-inv",
+   "importance": "3",
+   "summary": "持中国广核4.45%",
+   "aliases": [],
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中信证券"
+  },
+  {
+   "id": "co-cnsc",
+   "name": "中国核工业集团有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cgnp-inv",
+   "importance": "3",
+   "summary": "持中国广核3.27%，同业央企交叉持股",
+   "aliases": [],
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "中核集团"
+  },
+  {
+   "id": "co-pingan-life",
+   "name": "中国平安人寿保险股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cgnp-sh",
+   "importance": "2",
+   "summary": "自有资金持中国广核2.46%",
+   "aliases": [],
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "平安人寿"
+  },
+  {
+   "id": "co-blackrock",
+   "name": "贝莱德 BlackRock, Inc.",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cgnp-sh",
+   "importance": "2",
+   "summary": "持中国广核1.61%，外资资管",
+   "aliases": [],
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "贝莱德"
+  },
+  {
+   "id": "co-gf-etf",
+   "name": "广发基金·广发中证全指电力公用事业ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "cgnp-inv",
+   "importance": "2",
+   "summary": "持中国广核0.15%，本ETF组合成分股",
+   "aliases": [],
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "广发电力ETF"
+  },
+  {
+   "id": "co-schroder",
+   "name": "施罗德投资管理（香港）有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "cgnp-sh",
+   "importance": "1",
+   "summary": "施罗德环球基金中国A股持0.10%，QFII",
+   "aliases": [],
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "施罗德"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-cgnp-1",
+   "from": "co-cgn",
+   "to": "co-cgnp",
+   "type": "ownership",
+   "label": "中广核集团直接持中国广核57.94%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "percent": 57.94
+  },
+  {
+   "id": "r-cgnp-2",
+   "from": "gov-sasac",
+   "to": "co-cgn",
+   "type": "ownership",
+   "label": "国资委持中广核集团（中国广核实控人总持股55.4411%）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "percent": 55.4411,
+   "detail": "企查查实控人穿透口径"
+  },
+  {
+   "id": "r-cgnp-3",
+   "from": "co-hkscc",
+   "to": "co-cgnp",
+   "type": "ownership",
+   "label": "港结算(陆股通)持14.94%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "percent": 14.94
+  },
+  {
+   "id": "r-cgnp-4",
+   "from": "co-hengjian",
+   "to": "co-cgnp",
+   "type": "ownership",
+   "label": "广东恒健持5.93%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "percent": 5.93
+  },
+  {
+   "id": "r-cgnp-5",
+   "from": "co-citic-sec",
+   "to": "co-cgnp",
+   "type": "investment",
+   "label": "中信证券持4.45%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "percent": 4.45
+  },
+  {
+   "id": "r-cgnp-6",
+   "from": "co-cnsc",
+   "to": "co-cgnp",
+   "type": "investment",
+   "label": "中核集团持3.27%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "percent": 3.27
+  },
+  {
+   "id": "r-cgnp-7",
+   "from": "co-pingan-life",
+   "to": "co-cgnp",
+   "type": "ownership",
+   "label": "平安人寿持2.46%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "percent": 2.46
+  },
+  {
+   "id": "r-cgnp-8",
+   "from": "co-blackrock",
+   "to": "co-cgnp",
+   "type": "ownership",
+   "label": "贝莱德持1.61%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "percent": 1.61
+  },
+  {
+   "id": "r-cgnp-9",
+   "from": "co-gf-etf",
+   "to": "co-cgnp",
+   "type": "investment",
+   "label": "广发电力ETF持0.15%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "percent": 0.15
+  },
+  {
+   "id": "r-cgnp-10",
+   "from": "co-schroder",
+   "to": "co-cgnp",
+   "type": "ownership",
+   "label": "施罗德持0.10%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "percent": 0.1
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-003816-MARKET",
+   "title": "本地行情库 market.duckdb：中国广核 年度收盘价/PE/PB/股息率",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-003816-QCC",
+   "title": "企查查工商库：中国广核电力股份有限公司股东信息+实际控制人（巨潮未收录，用企查查一手）",
+   "url": "#source-QCC",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "企查查",
+   "locator": "股东10条/实控人穿透"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-cgnp-ctrl",
+   "title": "中广核集团绝对控股，国资委实控",
+   "text": "中广核集团直持57.94%（29,736,876,375股）；陆股通14.94%为第二大股东；广东恒健5.93%第三。企查查实控人穿透国资委总持股55.4411%。",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "entity_ids": [
+    "co-cgnp",
+    "gov-sasac",
+    "co-cgn"
+   ]
+  },
+  {
+   "id": "f-cgnp-hk",
+   "title": "A+H双平台，陆股通+外资活跃",
+   "text": "港结算14.94%（陆股通）+贝莱德1.61%+施罗德0.10%——外资合计约16.65%，在10家电力股中外资浓度最高。",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "entity_ids": [
+    "co-hkscc",
+    "co-blackrock"
+   ]
+  },
+  {
+   "id": "f-cgnp-cross",
+   "title": "中核与中广核两大核电集团交叉持股",
+   "text": "中广核集团持中国广核57.94%的同时，中核集团持中国广核3.27%；反向中国广核未持中核系上市平台——同业央企资本纽带。",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "entity_ids": [
+    "co-cnsc"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2026-12-08",
+   "title": "企查查确认股东与实控人",
+   "text": "中广核集团57.94%控股，国资委穿透55.4411%；陆股通14.94%为第二大股东。",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ],
+   "entity_ids": [
+    "co-cgnp",
+    "co-cgn"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "实控人",
+   "value": "国务院国资委（中广核集团57.94%直持，穿透55.4411%）",
+   "detail": "企查查",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "中广核集团 57.94%",
+   "detail": "企查查股东信息",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ]
+  },
+  {
+   "label": "陆股通持股",
+   "value": "14.94%（第二大股东）",
+   "detail": "企查查",
+   "sources": [
+    "S-003816-MARKET",
+    "S-003816-QCC"
+   ]
+  }
+ ]
+}

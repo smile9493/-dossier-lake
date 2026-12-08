@@ -1,0 +1,508 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "华能国际 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（广发电力ETF前十大持仓）",
+  "root_id": "co-hnp",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "华能系（华能电力开发32.28%+华能集团9.91%+华能香港3.01%≈51.63%）控股的A+H火电龙头，实际控制人国务院国资委（穿透38.7472%）；H股26.78%由代理人集中登记。",
+  "core_ids": [
+   "co-hnp",
+   "gov-sasac",
+   "co-hng"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-hnp",
+   "name": "华能国际电力股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "华能集团旗下最大上市电力平台(600011.SH/09002.HK)，A+H火电龙头",
+   "aliases": [],
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "华能国际"
+  },
+  {
+   "id": "co-hnp-dev",
+   "name": "华能国际电力开发公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hnp-sh",
+   "importance": "5",
+   "summary": "直接持华能国际32.28%，第一大股东（华能集团全资）",
+   "aliases": [],
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "华能电力开发"
+  },
+  {
+   "id": "co-hng",
+   "name": "中国华能集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hnp-sh",
+   "importance": "5",
+   "summary": "直接持华能国际9.91%，华能系合计控制约51.63%",
+   "aliases": [],
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "华能集团"
+  },
+  {
+   "id": "gov-sasac",
+   "name": "国务院国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hnp-sh",
+   "importance": "5",
+   "summary": "华能集团控股股东及实控人，华能国际实际控制人（总持股38.7472%）",
+   "aliases": [],
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "国务院国资委"
+  },
+  {
+   "id": "co-hkscc-agent",
+   "name": "香港中央结算（代理人）有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hnp-sh",
+   "importance": "4",
+   "summary": "持华能国际26.78%（H股集中登记）",
+   "aliases": [],
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算代理人"
+  },
+  {
+   "id": "co-hebei-invest",
+   "name": "河北建设投资集团有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "hnp-inv",
+   "importance": "3",
+   "summary": "持华能国际3.14%",
+   "aliases": [],
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "河北建投"
+  },
+  {
+   "id": "co-hng-hk",
+   "name": "中国华能集团香港有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hnp-sh",
+   "importance": "3",
+   "summary": "持华能国际3.01%",
+   "aliases": [],
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "华能香港"
+  },
+  {
+   "id": "co-dalian",
+   "name": "大连市国有资本管理运营有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hnp-sh",
+   "importance": "2",
+   "summary": "持华能国际1.92%",
+   "aliases": [],
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "大连国资运营"
+  },
+  {
+   "id": "co-jsgx",
+   "name": "江苏省国信集团有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "hnp-inv",
+   "importance": "2",
+   "summary": "持华能国际1.65%",
+   "aliases": [],
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "江苏国信"
+  },
+  {
+   "id": "co-ln-energy",
+   "name": "辽宁能源投资（集团）有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "hnp-inv",
+   "importance": "2",
+   "summary": "持华能国际1.56%",
+   "aliases": [],
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "辽宁能源投资"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "hnp-sh",
+   "importance": "2",
+   "summary": "陆股通持华能国际0.89%",
+   "aliases": [],
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-hnp-1",
+   "from": "co-hnp-dev",
+   "to": "co-hnp",
+   "type": "ownership",
+   "label": "华能电力开发直接持华能国际32.28%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "percent": 32.28
+  },
+  {
+   "id": "r-hnp-2",
+   "from": "co-hng",
+   "to": "co-hnp",
+   "type": "ownership",
+   "label": "华能集团直接持9.91%（华能系合计约51.63%）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "percent": 51.63,
+   "detail": "华能电力开发32.28%（华能集团全资）+华能集团直持9.91%+华能香港3.01%"
+  },
+  {
+   "id": "r-hnp-3",
+   "from": "gov-sasac",
+   "to": "co-hng",
+   "type": "ownership",
+   "label": "国资委持华能集团（实控人总持股38.7472%）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "percent": 38.7472,
+   "detail": "企查查实控人穿透口径"
+  },
+  {
+   "id": "r-hnp-4",
+   "from": "co-hkscc-agent",
+   "to": "co-hnp",
+   "type": "ownership",
+   "label": "港结算(代理人)持26.78%（H股）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "percent": 26.78
+  },
+  {
+   "id": "r-hnp-5",
+   "from": "co-hebei-invest",
+   "to": "co-hnp",
+   "type": "investment",
+   "label": "河北建投持3.14%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "percent": 3.14
+  },
+  {
+   "id": "r-hnp-6",
+   "from": "co-hng-hk",
+   "to": "co-hnp",
+   "type": "ownership",
+   "label": "华能香港持3.01%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "percent": 3.01
+  },
+  {
+   "id": "r-hnp-7",
+   "from": "co-dalian",
+   "to": "co-hnp",
+   "type": "ownership",
+   "label": "大连国资运营持1.92%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "percent": 1.92
+  },
+  {
+   "id": "r-hnp-8",
+   "from": "co-jsgx",
+   "to": "co-hnp",
+   "type": "investment",
+   "label": "江苏国信持1.65%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "percent": 1.65
+  },
+  {
+   "id": "r-hnp-9",
+   "from": "co-ln-energy",
+   "to": "co-hnp",
+   "type": "investment",
+   "label": "辽宁能源投资持1.56%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "percent": 1.56
+  },
+  {
+   "id": "r-hnp-10",
+   "from": "co-hkscc",
+   "to": "co-hnp",
+   "type": "ownership",
+   "label": "港结算(陆股通)持0.89%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "percent": 0.89
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-600011-MARKET",
+   "title": "本地行情库 market.duckdb：华能国际 年度收盘价/PE/PB/股息率",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-600011-CNINFO-Q3",
+   "title": "华能国际2026年第三季度报告（巨潮）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225632247.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "巨潮资讯·三季报原文",
+   "locator": "前十大股东表"
+  },
+  {
+   "id": "S-600011-QCC",
+   "title": "企查查工商库：华能国际电力股份有限公司实际控制人",
+   "url": "#source-QCC",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "企查查",
+   "locator": "实控人穿透"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-hnp-ctrl",
+   "title": "华能系三层控制，国资委实控",
+   "text": "华能电力开发32.28%（华能集团全资）+华能集团直持9.91%+华能香港3.01%，华能系合计约51.63%；企查查实控人穿透国资委总持股38.7472%。",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "entity_ids": [
+    "co-hnp",
+    "gov-sasac",
+    "co-hng"
+   ]
+  },
+  {
+   "id": "f-hnp-hk",
+   "title": "H股占三分之一，A+H双平台",
+   "text": "港结算(代理人)26.78%为H股集中登记——A+H结构下第一大股东为境内开发公司、H股由代理人集中持有；陆股通仅0.89%。",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "entity_ids": [
+    "co-hkscc-agent"
+   ]
+  },
+  {
+   "id": "f-hnp-cross",
+   "title": "浙能电力与华能集团双向持股",
+   "text": "华能集团持浙能电力4.27%；浙能电力持中国核电2.26%——华能系在浙江国资电力资产中亦有布局。",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "entity_ids": [
+    "co-hebei-invest"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2026-09-30",
+   "title": "2026年三季报披露前十大股东",
+   "text": "华能电力开发32.28%第一；港结算代理人26.78%第二；华能集团9.91%第三。",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ],
+   "entity_ids": [
+    "co-hnp",
+    "co-hnp-dev"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "实控人",
+   "value": "国务院国资委（华能系直持约51.63%，穿透38.7472%）",
+   "detail": "企查查 + 巨潮三季报",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "华能系约51.63%（华能电力开发32.28%+华能集团9.91%+华能香港3.01%）",
+   "detail": "2026Q3",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ]
+  },
+  {
+   "label": "H股占比",
+   "value": "26.78%（港结算代理人）",
+   "detail": "2026Q3",
+   "sources": [
+    "S-600011-MARKET",
+    "S-600011-CNINFO-Q3",
+    "S-600011-QCC"
+   ]
+  }
+ ]
+}

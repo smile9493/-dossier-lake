@@ -1,0 +1,526 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "川投能源 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（广发电力ETF前十大持仓）",
+  "root_id": "co-ctny",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "四川能投直持50.24%的雅砻江水电参股平台（持雅砻江水电48%），实际控制人四川省国资委（穿透46.3653%）；长江电力9.94%战略参股，大地远通系矿业资本合计约6.33%。",
+  "core_ids": [
+   "co-ctny",
+   "gov-sc",
+   "co-sc-invest"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-ctny",
+   "name": "四川川投能源股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "四川能投旗下雅砻江水电参股平台(600674.SH)，持雅砻江水电48%股权",
+   "aliases": [],
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "川投能源"
+  },
+  {
+   "id": "co-sc-invest",
+   "name": "四川省投资集团有限责任公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctny-sh",
+   "importance": "5",
+   "summary": "直接持川投能源50.24%，控股股东",
+   "aliases": [],
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "四川能投(川投集团)"
+  },
+  {
+   "id": "gov-sc",
+   "name": "四川省政府国有资产监督管理委员会",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctny-sh",
+   "importance": "5",
+   "summary": "四川能投控股股东及实控人，川投能源实际控制人（总持股46.3653%）",
+   "aliases": [],
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "四川省国资委"
+  },
+  {
+   "id": "co-cypd",
+   "name": "中国长江电力股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "ctny-inv",
+   "importance": "5",
+   "summary": "直接持川投能源9.94%，战略股东",
+   "aliases": [],
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "长江电力"
+  },
+  {
+   "id": "co-dayuan",
+   "name": "北京大地远通（集团）有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctny-sh",
+   "importance": "3",
+   "summary": "直接持川投能源4.31%（210,270,094股）",
+   "aliases": [],
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "大地远通"
+  },
+  {
+   "id": "co-yuantong",
+   "name": "北京远通鑫海商贸有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctny-sh",
+   "importance": "2",
+   "summary": "持川投能源1.46%（与大地远通同系）",
+   "aliases": [],
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "远通鑫海"
+  },
+  {
+   "id": "co-hebei",
+   "name": "河北远通矿业有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctny-sh",
+   "importance": "2",
+   "summary": "持川投能源0.56%（与大地远通同系）",
+   "aliases": [],
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "河北远通矿业"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctny-sh",
+   "importance": "3",
+   "summary": "陆股通持川投能源2.70%",
+   "aliases": [],
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-efund",
+   "name": "易方达蓝筹精选混合基金",
+   "type": "institution",
+   "status": "current",
+   "cluster": "ctny-inv",
+   "importance": "1",
+   "summary": "持川投能源0.60%",
+   "aliases": [],
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "易方达蓝筹"
+  },
+  {
+   "id": "co-gf-etf",
+   "name": "广发基金·广发中证全指电力公用事业ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "ctny-inv",
+   "importance": "2",
+   "summary": "持川投能源0.40%，本ETF组合成分股",
+   "aliases": [],
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "广发电力ETF"
+  },
+  {
+   "id": "co-abc-life",
+   "name": "农银人寿保险股份有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "ctny-sh",
+   "importance": "1",
+   "summary": "持川投能源0.39%",
+   "aliases": [],
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "农银人寿"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-ctny-1",
+   "from": "co-sc-invest",
+   "to": "co-ctny",
+   "type": "ownership",
+   "label": "四川能投(川投集团)直接持川投能源50.24%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "percent": 50.24
+  },
+  {
+   "id": "r-ctny-2",
+   "from": "gov-sc",
+   "to": "co-sc-invest",
+   "type": "ownership",
+   "label": "四川省国资委持四川能投（实控人总持股46.3653%）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "percent": 46.3653,
+   "detail": "企查查实控人穿透口径"
+  },
+  {
+   "id": "r-ctny-3",
+   "from": "co-cypd",
+   "to": "co-ctny",
+   "type": "investment",
+   "label": "长江电力直接持9.94%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "percent": 9.94
+  },
+  {
+   "id": "r-ctny-4",
+   "from": "co-dayuan",
+   "to": "co-ctny",
+   "type": "ownership",
+   "label": "大地远通持4.31%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "percent": 4.31
+  },
+  {
+   "id": "r-ctny-5",
+   "from": "co-yuantong",
+   "to": "co-ctny",
+   "type": "ownership",
+   "label": "远通鑫海持1.46%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "percent": 1.46
+  },
+  {
+   "id": "r-ctny-6",
+   "from": "co-hebei",
+   "to": "co-ctny",
+   "type": "ownership",
+   "label": "河北远通矿业持0.56%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "percent": 0.56
+  },
+  {
+   "id": "r-ctny-7",
+   "from": "co-dayuan",
+   "to": "co-yuantong",
+   "type": "ownership",
+   "label": "大地远通集团关联：远通鑫海/河北远通矿业为其一致行动体系（同系矿业资本）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "percent": 4.31,
+   "detail": "三主体合计约6.33%，为川投能源最大非控股股东力量"
+  },
+  {
+   "id": "r-ctny-8",
+   "from": "co-hkscc",
+   "to": "co-ctny",
+   "type": "ownership",
+   "label": "港结算(陆股通)持2.70%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "percent": 2.7
+  },
+  {
+   "id": "r-ctny-9",
+   "from": "co-efund",
+   "to": "co-ctny",
+   "type": "investment",
+   "label": "易方达蓝筹持0.60%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "percent": 0.6
+  },
+  {
+   "id": "r-ctny-10",
+   "from": "co-gf-etf",
+   "to": "co-ctny",
+   "type": "investment",
+   "label": "广发电力ETF持0.40%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "percent": 0.4
+  },
+  {
+   "id": "r-ctny-11",
+   "from": "co-abc-life",
+   "to": "co-ctny",
+   "type": "ownership",
+   "label": "农银人寿持0.39%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "percent": 0.39
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-600674-MARKET",
+   "title": "本地行情库 market.duckdb：川投能源 年度收盘价/PE/PB/股息率",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-600674-CNINFO-Q3",
+   "title": "四川川投能源股份有限公司2026年第三季度报告（巨潮）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603574.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "巨潮资讯·三季报原文",
+   "locator": "前十大股东表"
+  },
+  {
+   "id": "S-600674-QCC",
+   "title": "企查查工商库：四川川投能源股份有限公司实际控制人",
+   "url": "#source-QCC",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "企查查",
+   "locator": "实控人穿透"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-ctny-ctrl",
+   "title": "四川国资绝对控股",
+   "text": "四川能投(川投集团)直持50.24%（2,448,788,518股）；四川省国资委穿透总持股46.3653%（企查查口径）。",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "entity_ids": [
+    "co-ctny",
+    "gov-sc",
+    "co-sc-invest"
+   ]
+  },
+  {
+   "id": "f-ctny-cypd",
+   "title": "长江电力9.94%战略参股，共持雅砻江水电",
+   "text": "川投能源持雅砻江水电48%股权（雅砻江流域两河口/锦屏/官地等巨型水电），长江电力持川投能源9.94%并参股国投电力17.39%——长江电力系在雅砻江—国投电力—川投能源三角中深度布局。",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "entity_ids": [
+    "co-cypd"
+   ]
+  },
+  {
+   "id": "f-ctny-yuantong",
+   "title": "大地远通系矿业资本三主体合计约6.33%",
+   "text": "大地远通集团4.31%+远通鑫海商贸1.46%+河北远通矿业0.56%同系合计约6.33%，为川投能源最大非控股股东力量（巨潮列示同系三主体）。",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "entity_ids": [
+    "co-dayuan",
+    "co-yuantong",
+    "co-hebei"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2026-09-30",
+   "title": "2026年三季报披露前十大股东",
+   "text": "四川能投50.24%第一；长江电力9.94%第二；大地远通4.31%第三。",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ],
+   "entity_ids": [
+    "co-ctny",
+    "co-sc-invest"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "实控人",
+   "value": "四川省国资委（四川能投直持50.24%，穿透46.3653%）",
+   "detail": "企查查 + 巨潮三季报",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "四川能投(川投集团) 50.24%",
+   "detail": "2026Q3",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ]
+  },
+  {
+   "label": "战略股东",
+   "value": "长江电力 9.94%",
+   "detail": "2026Q3",
+   "sources": [
+    "S-600674-MARKET",
+    "S-600674-CNINFO-Q3",
+    "S-600674-QCC"
+   ]
+  }
+ ]
+}

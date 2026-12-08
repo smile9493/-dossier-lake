@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "永泰能源 完整资本网络调查",
+  "subtitle": "资本网络穿透调查（广发电力ETF前十大持仓）",
+  "root_id": "co-yongtai",
+  "as_of": "2026-12-04",
+  "snapshot_at": "2026-12-04",
+  "summary": "10家中唯一民营实控的综合能源企业：永泰控股18.46%控股（质押占其持股99.92%），实控人王广西穿透17.9013%；东方资产1.35%为第一大机构股东。",
+  "core_ids": [
+   "co-yongtai",
+   "person-wang",
+   "co-yongtai-hold"
+  ],
+  "language": "zh-CN",
+  "navigation": []
+ },
+ "entities": [
+  {
+   "id": "co-yongtai",
+   "name": "永泰能源集团股份有限公司",
+   "type": "company",
+   "status": "current",
+   "cluster": "root",
+   "importance": "5",
+   "summary": "民营综合能源企业(600157.SH)，煤电+储能布局，实控人王广西",
+   "aliases": [],
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "永泰能源"
+  },
+  {
+   "id": "co-yongtai-hold",
+   "name": "永泰控股集团有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "yongtai-sh",
+   "importance": "5",
+   "summary": "直接持永泰能源18.46%（4,027,292,382股），控股股东，质押4,024,096,952股",
+   "aliases": [],
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "永泰控股"
+  },
+  {
+   "id": "person-wang",
+   "name": "王广西",
+   "type": "person",
+   "status": "current",
+   "cluster": "yongtai-sh",
+   "importance": "5",
+   "summary": "永泰能源实际控制人（总持股17.9013%），江苏商人，永泰系创始人",
+   "aliases": [],
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "王广西"
+  },
+  {
+   "id": "co-cinda-jx",
+   "name": "中国东方资产管理股份有限公司江西省分公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "yongtai-inv",
+   "importance": "3",
+   "summary": "持永泰能源1.35%，AMC机构股东",
+   "aliases": [],
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "东方资产江西分公司"
+  },
+  {
+   "id": "co-hkscc",
+   "name": "香港中央结算有限公司",
+   "type": "investor",
+   "status": "current",
+   "cluster": "yongtai-sh",
+   "importance": "2",
+   "summary": "陆股通持永泰能源1.04%",
+   "aliases": [],
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "港结算"
+  },
+  {
+   "id": "co-gf-etf",
+   "name": "广发基金·广发中证全指电力公用事业ETF",
+   "type": "institution",
+   "status": "current",
+   "cluster": "yongtai-inv",
+   "importance": "2",
+   "summary": "持永泰能源1.00%，本ETF组合成分股",
+   "aliases": [],
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "广发电力ETF"
+  },
+  {
+   "id": "co-jiaxing",
+   "name": "嘉兴民安投资合伙企业（有限合伙）",
+   "type": "investor",
+   "status": "current",
+   "cluster": "yongtai-sh",
+   "importance": "1",
+   "summary": "持永泰能源0.70%",
+   "aliases": [],
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "嘉兴民安"
+  },
+  {
+   "id": "co-shaanxi-trust",
+   "name": "陕西省国际信托股份有限公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "yongtai-inv",
+   "importance": "1",
+   "summary": "唐兴8号信托计划持永泰能源0.50%",
+   "aliases": [],
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "陕国投"
+  },
+  {
+   "id": "co-jilin-trust",
+   "name": "吉林省信托有限责任公司",
+   "type": "institution",
+   "status": "current",
+   "cluster": "yongtai-inv",
+   "importance": "1",
+   "summary": "九兴能源信托贷款单一资金信托持永泰能源0.49%",
+   "aliases": [],
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "吉林信托"
+  },
+  {
+   "id": "co-taida",
+   "name": "泰达宏利基金",
+   "type": "institution",
+   "status": "current",
+   "cluster": "yongtai-inv",
+   "importance": "1",
+   "summary": "新毅3号资管计划持永泰能源0.48%",
+   "aliases": [],
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "泰达宏利"
+  },
+  {
+   "id": "person-wen",
+   "name": "温兴焕",
+   "type": "person",
+   "status": "current",
+   "cluster": "yongtai-sh",
+   "importance": "1",
+   "summary": "持永泰能源0.41%（9004.6万股）前十大自然人",
+   "aliases": [],
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "fields": [],
+   "facts": [],
+   "short_name": "温兴焕"
+  }
+ ],
+ "relationships": [
+  {
+   "id": "r-yt-1",
+   "from": "co-yongtai-hold",
+   "to": "co-yongtai",
+   "type": "ownership",
+   "label": "永泰控股直接持永泰能源18.46%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "percent": 18.46,
+   "detail": "质押4,024,096,952股，占其持股99.92%"
+  },
+  {
+   "id": "r-yt-2",
+   "from": "person-wang",
+   "to": "co-yongtai",
+   "type": "ownership",
+   "label": "王广西为永泰能源实际控制人（总持股17.9013%）",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "percent": 17.9013,
+   "detail": "企查查实控人穿透口径，经永泰控股等路径"
+  },
+  {
+   "id": "r-yt-3",
+   "from": "co-cinda-jx",
+   "to": "co-yongtai",
+   "type": "investment",
+   "label": "东方资产江西分公司持1.35%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "percent": 1.35
+  },
+  {
+   "id": "r-yt-4",
+   "from": "co-hkscc",
+   "to": "co-yongtai",
+   "type": "ownership",
+   "label": "港结算(陆股通)持1.04%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "percent": 1.04
+  },
+  {
+   "id": "r-yt-5",
+   "from": "co-gf-etf",
+   "to": "co-yongtai",
+   "type": "investment",
+   "label": "广发电力ETF持1.00%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "percent": 1.0
+  },
+  {
+   "id": "r-yt-6",
+   "from": "co-jiaxing",
+   "to": "co-yongtai",
+   "type": "ownership",
+   "label": "嘉兴民安持0.70%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "percent": 0.7
+  },
+  {
+   "id": "r-yt-7",
+   "from": "co-shaanxi-trust",
+   "to": "co-yongtai",
+   "type": "investment",
+   "label": "陕国投唐兴8号持0.50%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "percent": 0.5
+  },
+  {
+   "id": "r-yt-8",
+   "from": "co-jilin-trust",
+   "to": "co-yongtai",
+   "type": "investment",
+   "label": "吉林信托九兴能源信托持0.49%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "percent": 0.49
+  },
+  {
+   "id": "r-yt-9",
+   "from": "co-taida",
+   "to": "co-yongtai",
+   "type": "investment",
+   "label": "泰达宏利新毅3号持0.48%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "percent": 0.48
+  },
+  {
+   "id": "r-yt-10",
+   "from": "person-wen",
+   "to": "co-yongtai",
+   "type": "ownership",
+   "label": "温兴焕持0.41%",
+   "date": "2026-12-04",
+   "status": "current",
+   "nature": "capital",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "percent": 0.41
+  }
+ ],
+ "sources": [
+  {
+   "id": "S-600157-MARKET",
+   "title": "本地行情库 market.duckdb：永泰能源 年度收盘价/PE/PB/股息率",
+   "url": "#source-MARKET",
+   "kind": "analysis",
+   "observed_at": "2026-12-04",
+   "publisher": "本地行情库(实测)",
+   "locator": "daily_bars + valuation_daily"
+  },
+  {
+   "id": "S-600157-CNINFO-Q3",
+   "title": "永泰能源集团股份有限公司2026年第三季度报告（巨潮·PDF解析前十大股东）",
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648633.PDF",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "巨潮资讯·三季报原文",
+   "locator": "前十大股东表（pypdf解析）"
+  },
+  {
+   "id": "S-600157-QCC",
+   "title": "企查查工商库：永泰能源集团股份有限公司实际控制人",
+   "url": "#source-QCC",
+   "kind": "official",
+   "observed_at": "2026-12-08",
+   "publisher": "企查查",
+   "locator": "实控人穿透"
+  }
+ ],
+ "assets": [],
+ "findings": [
+  {
+   "id": "f-yt-nature",
+   "title": "10家中唯一民营实控人",
+   "text": "永泰控股18.46%控股，实控人王广西（穿透17.9013%）——其余9家均为国资实控；控股股东质押4,024,096,952股（占其持股99.92%）。",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "entity_ids": [
+    "co-yongtai",
+    "person-wang",
+    "co-yongtai-hold"
+   ]
+  },
+  {
+   "id": "f-yt-holder",
+   "title": "前十大无国资大股东，机构+自然人分散",
+   "text": "东方资产1.35%+陆股通1.04%+广发ETF 1.00%领跑；陕国投/吉林信托/泰达宏利等通道型资金合计约1.47%；自然人温兴焕0.41%入围。",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "entity_ids": [
+    "co-cinda-jx",
+    "person-wen"
+   ]
+  }
+ ],
+ "sections": [],
+ "questions": [],
+ "archives": [],
+ "timeline": [
+  {
+   "date": "2026-09-30",
+   "title": "2026年三季报披露前十大股东",
+   "text": "永泰控股18.46%稳居第一（质押占比99.92%）；东方资产1.35%第二。",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ],
+   "entity_ids": [
+    "co-yongtai",
+    "co-yongtai-hold"
+   ]
+  }
+ ],
+ "claims": [],
+ "evidence_manifest": [],
+ "metrics": [
+  {
+   "label": "实控人",
+   "value": "王广西（永泰控股18.46%直持，穿透17.9013%）",
+   "detail": "企查查 + 巨潮三季报",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ]
+  },
+  {
+   "label": "控股股东",
+   "value": "永泰控股 18.46%（质押99.92%）",
+   "detail": "2026Q3",
+   "sources": [
+    "S-600157-MARKET",
+    "S-600157-CNINFO-Q3",
+    "S-600157-QCC"
+   ]
+  }
+ ]
+}
