@@ -187,6 +187,50 @@
      ]
     }
    ]
+  },
+  {
+   "id": "p-gt-zhang",
+   "name": "张子燕",
+   "short_name": "张子燕",
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "summary": "张子燕，董事长。个人维度来自公开披露。",
+   "role": "董事长",
+   "sources": [
+    "S-PERSON-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    },
+    {
+     "label": "背景",
+     "value": "1964年1月生，大专学历，高级经济师、高级国际商务师",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    },
+    {
+     "label": "直接持股",
+     "value": "1013万股（0.62%，2025-06-30）",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "超500万元（2025）",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    }
+   ]
   }
  ],
  "relationships": [
@@ -214,6 +258,18 @@
    "nature": "capital",
    "sources": [
     "S003"
+   ]
+  },
+  {
+   "id": "rel-p-gt-zhang-co-jiangsugt",
+   "from": "p-gt-zhang",
+   "to": "co-jiangsugt",
+   "type": "employment",
+   "label": "董事长",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-PERSON-WEB"
    ]
   }
  ],
@@ -243,6 +299,13 @@
    "id": "S-88CHA",
    "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
    "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-PERSON-WEB",
+   "title": "董监高名单（WebSearch 新浪财经高管页/年报/财联社，2026-12-07）",
+   "url": "#source-PERSON-WEB",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

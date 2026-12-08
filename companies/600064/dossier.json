@@ -209,6 +209,36 @@
      ]
     }
    ]
+  },
+  {
+   "id": "p-njg-xu",
+   "name": "徐益民",
+   "short_name": "徐益民",
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "summary": "徐益民，董事长。个人维度来自公开披露。",
+   "role": "董事长",
+   "sources": [
+    "S-PERSON-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    },
+    {
+     "label": "背景",
+     "value": "1962年8月生，研究生学历，高级会计师",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    }
+   ]
   }
  ],
  "relationships": [
@@ -250,6 +280,18 @@
    "sources": [
     "S001"
    ]
+  },
+  {
+   "id": "rel-p-njg-xu-co-njgaoke",
+   "from": "p-njg-xu",
+   "to": "co-njgaoke",
+   "type": "employment",
+   "label": "董事长",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-PERSON-WEB"
+   ]
   }
  ],
  "sources": [
@@ -278,6 +320,13 @@
    "id": "S-88CHA",
    "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
    "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-PERSON-WEB",
+   "title": "董监高名单（WebSearch 新浪财经高管页/年报/财联社，2026-12-07）",
+   "url": "#source-PERSON-WEB",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

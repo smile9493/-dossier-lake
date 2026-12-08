@@ -194,6 +194,29 @@
      ]
     }
    ]
+  },
+  {
+   "id": "p-yxu-li",
+   "name": "李锋",
+   "short_name": "李锋",
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "summary": "李锋，董事长。个人维度来自公开披露。",
+   "role": "董事长",
+   "sources": [
+    "S-PERSON-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长（2026-01-12 当选，前任王恕慧因工作变动辞职）",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    }
+   ]
   }
  ],
  "relationships": [
@@ -221,6 +244,18 @@
    "nature": "capital",
    "sources": [
     "S001"
+   ]
+  },
+  {
+   "id": "rel-p-yxu-li-co-yuexiu",
+   "from": "p-yxu-li",
+   "to": "co-yuexiu",
+   "type": "employment",
+   "label": "董事长",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-PERSON-WEB"
    ]
   }
  ],
@@ -250,6 +285,13 @@
    "id": "S-88CHA",
    "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
    "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-PERSON-WEB",
+   "title": "董监高名单（WebSearch 新浪财经高管页/年报/财联社，2026-12-07）",
+   "url": "#source-PERSON-WEB",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

@@ -235,6 +235,66 @@
      ]
     }
    ]
+  },
+  {
+   "id": "p-gf-lin",
+   "name": "林传辉",
+   "short_name": "林传辉",
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "summary": "林传辉，董事长、执行董事。个人维度来自公开披露。",
+   "role": "董事长、执行董事",
+   "sources": [
+    "S-PERSON-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、执行董事（2024-05-10 起，任期至 2027-05-09）",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "361.7 万元（2025年报）",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-gf-qin",
+   "name": "秦力",
+   "short_name": "秦力",
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "summary": "秦力，总经理。个人维度来自公开披露。",
+   "role": "总经理",
+   "sources": [
+    "S-PERSON-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总经理（2024-05 起）",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "356.88 万元（2025年报）",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    }
+   ]
   }
  ],
  "relationships": [
@@ -289,6 +349,30 @@
    "sources": [
     "S001"
    ]
+  },
+  {
+   "id": "rel-p-gf-lin-co-gf-sec",
+   "from": "p-gf-lin",
+   "to": "co-gf-sec",
+   "type": "employment",
+   "label": "董事长、执行董事",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-PERSON-WEB"
+   ]
+  },
+  {
+   "id": "rel-p-gf-qin-co-gf-sec",
+   "from": "p-gf-qin",
+   "to": "co-gf-sec",
+   "type": "employment",
+   "label": "总经理",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-PERSON-WEB"
+   ]
   }
  ],
  "sources": [
@@ -324,6 +408,13 @@
    "id": "S-88CHA",
    "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
    "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-PERSON-WEB",
+   "title": "董监高名单（WebSearch 新浪财经高管页/年报/财联社，2026-12-07）",
+   "url": "#source-PERSON-WEB",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

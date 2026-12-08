@@ -187,6 +187,59 @@
      ]
     }
    ]
+  },
+  {
+   "id": "p-zs-guo",
+   "name": "郭敬谊",
+   "short_name": "郭敬谊",
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "summary": "郭敬谊，董事长、法定代表人（兼代总经理）。个人维度来自公开披露。",
+   "role": "董事长、法定代表人（兼代总经理）",
+   "sources": [
+    "S-PERSON-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、法定代表人（2025-02-10 起，任期至 2028-02-09；2025 年报显示兼代总经理）",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    },
+    {
+     "label": "税前薪酬",
+     "value": "84.56 万元（2025，为高管最高）",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-zs-liu",
+   "name": "刘雪涛",
+   "short_name": "刘雪涛",
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "summary": "刘雪涛，总经理、董事。个人维度来自公开披露。",
+   "role": "总经理、董事",
+   "sources": [
+    "S-PERSON-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "总经理、董事",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    }
+   ]
   }
  ],
  "relationships": [
@@ -214,6 +267,30 @@
    "nature": "capital",
    "sources": [
     "S001"
+   ]
+  },
+  {
+   "id": "rel-p-zs-guo-co-zs-utility",
+   "from": "p-zs-guo",
+   "to": "co-zs-utility",
+   "type": "employment",
+   "label": "董事长、法定代表人（兼代总经理）",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-PERSON-WEB"
+   ]
+  },
+  {
+   "id": "rel-p-zs-liu-co-zs-utility",
+   "from": "p-zs-liu",
+   "to": "co-zs-utility",
+   "type": "employment",
+   "label": "总经理、董事",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-PERSON-WEB"
    ]
   }
  ],
@@ -243,6 +320,13 @@
    "id": "S-88CHA",
    "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
    "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-PERSON-WEB",
+   "title": "董监高名单（WebSearch 新浪财经高管页/年报/财联社，2026-12-07）",
+   "url": "#source-PERSON-WEB",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

@@ -261,6 +261,36 @@
      ]
     }
    ]
+  },
+  {
+   "id": "p-chengda-xu",
+   "name": "徐飚",
+   "short_name": "徐飚",
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "summary": "徐飚，董事长。个人维度来自公开披露。",
+   "role": "董事长",
+   "sources": [
+    "S-PERSON-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长（2025-02 当选，接替尚书志）",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    },
+    {
+     "label": "背景",
+     "value": "1975年10月生，法律硕士；曾任粤民投执行总裁，2020年起任辽宁成大董事",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    }
+   ]
   }
  ],
  "relationships": [
@@ -302,6 +332,18 @@
    "sources": [
     "S002"
    ]
+  },
+  {
+   "id": "rel-p-chengda-xu-co-liaoning-chengda",
+   "from": "p-chengda-xu",
+   "to": "co-liaoning-chengda",
+   "type": "employment",
+   "label": "董事长",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-PERSON-WEB"
+   ]
   }
  ],
  "sources": [
@@ -330,6 +372,13 @@
    "id": "S-88CHA",
    "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
    "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-PERSON-WEB",
+   "title": "董监高名单（WebSearch 新浪财经高管页/年报/财联社，2026-12-07）",
+   "url": "#source-PERSON-WEB",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }

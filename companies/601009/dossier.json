@@ -201,6 +201,59 @@
      ]
     }
    ]
+  },
+  {
+   "id": "p-njb-xie",
+   "name": "谢宁",
+   "short_name": "谢宁",
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "summary": "谢宁，董事长、执行董事。个人维度来自公开披露。",
+   "role": "董事长、执行董事",
+   "sources": [
+    "S-PERSON-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "董事长、执行董事（2024-02-06 起，第10届董事会至 2027-01-07）",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p-njb-zhu",
+   "name": "朱钢",
+   "short_name": "朱钢",
+   "type": "person",
+   "status": "current",
+   "cluster": "executive",
+   "importance": 4,
+   "summary": "朱钢，行长、财务负责人、董事。个人维度来自公开披露。",
+   "role": "行长、财务负责人、董事",
+   "sources": [
+    "S-PERSON-WEB"
+   ],
+   "fields": [
+    {
+     "label": "职务",
+     "value": "党委副书记、行长、财务负责人、董事、首席合规官",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    },
+    {
+     "label": "背景",
+     "value": "1968年10月生，正高级经济师，南京银行元老级高管",
+     "sources": [
+      "S-PERSON-WEB"
+     ]
+    }
+   ]
   }
  ],
  "relationships": [
@@ -242,6 +295,30 @@
    "sources": [
     "S001"
    ]
+  },
+  {
+   "id": "rel-p-njb-xie-co-njbank",
+   "from": "p-njb-xie",
+   "to": "co-njbank",
+   "type": "employment",
+   "label": "董事长、执行董事",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-PERSON-WEB"
+   ]
+  },
+  {
+   "id": "rel-p-njb-zhu-co-njbank",
+   "from": "p-njb-zhu",
+   "to": "co-njbank",
+   "type": "employment",
+   "label": "行长、财务负责人、董事",
+   "status": "current",
+   "nature": "business",
+   "sources": [
+    "S-PERSON-WEB"
+   ]
   }
  ],
  "sources": [
@@ -270,6 +347,13 @@
    "id": "S-88CHA",
    "title": "88查·工商登记信息（88cha sidecar，2026-12-07 查询）",
    "url": "https://88cha.com",
+   "kind": "registry",
+   "observed_at": "2026-12-07"
+  },
+  {
+   "id": "S-PERSON-WEB",
+   "title": "董监高名单（WebSearch 新浪财经高管页/年报/财联社，2026-12-07）",
+   "url": "#source-PERSON-WEB",
    "kind": "registry",
    "observed_at": "2026-12-07"
   }
